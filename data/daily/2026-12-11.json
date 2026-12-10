@@ -58,11 +58,34 @@
   {
    "subject": "Physics 0625",
    "topic": "Motion, forces and energy",
-   "marks": 3,
-   "q": "A small irregular stone has a mass of 60 g.\n(a) Describe how to find the volume of the stone using a measuring cylinder and water. [1]\n(b) The volume is 24 cm³. Calculate the density of the stone. [2]",
-   "scheme": "(a) Read the water level, lower the stone in fully, read the new level; volume = difference between the two readings. [1]\n(b) density = mass ÷ volume [1] = 60 ÷ 24 = 2.5 g/cm³ [1] (unit needed).",
-   "explain_en": "(a) This is the displacement method: the stone pushes away its own volume of water. Read the water level before, put the stone in completely, read again; the difference is the stone's volume.\n(b) density = mass ÷ volume = 60 g ÷ 24 cm³ = 2.5 g/cm³. Always write the unit: without it you lose the last mark.",
-   "explain_vi": "(a) Đây là phương pháp chiếm chỗ (displacement): hòn đá đẩy ra một lượng nước bằng đúng thể tích của nó. Đọc mực nước trước, thả đá chìm hẳn, đọc lại; hiệu hai số đo là thể tích hòn đá.\n(b) density = mass ÷ volume = 60 g ÷ 24 cm³ = 2,5 g/cm³. Luôn ghi đơn vị, thiếu đơn vị là mất điểm cuối."
+   "marks": 1,
+   "q": "A stone of mass 60 g is lowered into a measuring cylinder. The water level rises from 50 cm³ to 74 cm³. What is the density of the stone?",
+   "options": [
+    "0.40 g/cm³",
+    "0.81 g/cm³",
+    "1.2 g/cm³",
+    "2.5 g/cm³"
+   ],
+   "answer": 3,
+   "scheme": "Volume = 74 − 50 = 24 cm³; density = mass ÷ volume = 60 ÷ 24 = 2.5 g/cm³.",
+   "explain_en": "First find the stone's volume: it is the rise in water level, 74 − 50 = 24 cm³ (displacement method). Then density = mass ÷ volume = 60 ÷ 24 = 2.5 g/cm³. Traps: 1.2 uses the starting level 50 instead of the rise; 0.81 uses 74; 0.40 divides the wrong way round.",
+   "explain_vi": "Trước hết tìm thể tích hòn đá: bằng phần nước dâng lên, 74 − 50 = 24 cm³ (phương pháp chiếm chỗ). Sau đó density = mass ÷ volume = 60 ÷ 24 = 2,5 g/cm³. Bẫy: 1,2 là lấy mực nước ban đầu 50 thay vì phần dâng lên; 0,81 là lấy 74; 0,40 là chia ngược."
+  },
+  {
+   "subject": "Physics 0625",
+   "topic": "Motion, forces and energy",
+   "marks": 1,
+   "q": "On a speed–time graph, what gives the acceleration of an object?",
+   "options": [
+    "the area under the graph",
+    "the gradient of the graph",
+    "the value where the line meets the speed axis",
+    "the highest point of the graph"
+   ],
+   "answer": 1,
+   "scheme": "Acceleration = gradient (slope) of a speed–time graph. The area under it gives distance.",
+   "explain_en": "Acceleration is how fast speed changes: change in speed ÷ time. On a speed–time graph that is 'rise ÷ run', which is the gradient. Do not mix it up with the area under the graph: that gives the distance travelled.",
+   "explain_vi": "Gia tốc là tốc độ thay đổi của vận tốc: độ thay đổi speed ÷ thời gian. Trên đồ thị speed–time, đó chính là 'độ dốc' (gradient). Đừng nhầm với diện tích dưới đồ thị: diện tích cho quãng đường đi được."
   },
   {
    "subject": "Physics 0625",
@@ -124,6 +147,22 @@
   {
    "subject": "Computer Science 0478",
    "topic": "Data representation",
+   "marks": 1,
+   "q": "What is the result of the 8-bit binary addition 01101100 + 00110110?",
+   "options": [
+    "10100010",
+    "10100100",
+    "10010010",
+    "11100010"
+   ],
+   "answer": 0,
+   "scheme": "01101100 (108) + 00110110 (54) = 10100010 (162). No overflow, because 162 ≤ 255.",
+   "explain_en": "Add column by column from the right, carrying 1 when a column adds to 2 (1+1 = 0 carry 1) or 3 (1+1+1 = 1 carry 1). Check in denary: 108 + 54 = 162 = 128 + 32 + 2 = 10100010. The result fits in 8 bits, so there is no overflow.",
+   "explain_vi": "Cộng từng cột từ phải sang trái, nhớ 1 khi một cột có tổng bằng 2 (1+1 = 0 nhớ 1) hoặc 3 (1+1+1 = 1 nhớ 1). Thử lại bằng hệ thập phân: 108 + 54 = 162 = 128 + 32 + 2 = 10100010. Kết quả vừa 8 bit nên không bị tràn số (overflow)."
+  },
+  {
+   "subject": "Computer Science 0478",
+   "topic": "Data representation",
    "marks": 2,
    "q": "Perform a logical left shift of two places on the binary number 00010110.\nGive the result and state the effect of the shift on the denary value.",
    "scheme": "Result: 01011000 [1]\nEffect: the value is multiplied by 4 (22 becomes 88) [1]",
@@ -138,6 +177,72 @@
    "scheme": "800 × 600 = 480 000 pixels × 16 bits = 7 680 000 bits [1]\n÷ 8 = 960 000 bytes [1]\n÷ 1024 [1]\n= 937.5 KiB [1]",
    "explain_en": "File size = width × height × colour depth. 800 × 600 = 480 000 pixels; × 16 bits = 7 680 000 bits. Divide by 8 for bytes: 960 000 bytes. Divide by 1024 for KiB: 937.5 KiB. Show every step: each step earns a mark even if the final number is wrong.",
    "explain_vi": "Kích thước file = rộng × cao × độ sâu màu. 800 × 600 = 480 000 pixel; × 16 bit = 7 680 000 bit. Chia 8 ra byte: 960 000 byte. Chia 1024 ra KiB: 937,5 KiB. Ghi đủ từng bước: mỗi bước đều có điểm kể cả khi kết quả cuối sai."
+  }
+ ],
+ "hard": [
+  {
+   "subject": "Physics 0625",
+   "topic": "Motion, forces and energy",
+   "marks": 1,
+   "q": "A ball is dropped from rest and falls freely for 3.0 s (g = 9.8 m/s², no air resistance). What is its speed after 3.0 s?",
+   "options": [
+    "3.3 m/s",
+    "9.8 m/s",
+    "29.4 m/s",
+    "44.1 m/s"
+   ],
+   "answer": 2,
+   "scheme": "Acceleration = 9.8 m/s², so speed increases by 9.8 m/s every second: v = 9.8 × 3.0 = 29.4 m/s.",
+   "explain_en": "Falling freely means the acceleration is g = 9.8 m/s²: the speed goes up by 9.8 m/s every second. Starting from rest, after 3.0 s: 9.8 × 3.0 = 29.4 m/s. Trap: 44.1 is the distance fallen (½ × 9.8 × 3.0²), not the speed.",
+   "explain_vi": "Rơi tự do nghĩa là gia tốc bằng g = 9,8 m/s²: mỗi giây vận tốc tăng thêm 9,8 m/s. Bắt đầu từ đứng yên, sau 3,0 s: 9,8 × 3,0 = 29,4 m/s. Bẫy: 44,1 là quãng đường rơi (½ × 9,8 × 3,0²), không phải vận tốc."
+  },
+  {
+   "subject": "Physics 0625",
+   "topic": "Motion, forces and energy",
+   "marks": 1,
+   "q": "A trolley of mass 2.0 kg accelerates at 3.0 m/s². A friction force of 4.0 N acts on it. What driving force is needed?",
+   "options": [
+    "2.0 N",
+    "6.0 N",
+    "10 N",
+    "24 N"
+   ],
+   "answer": 2,
+   "scheme": "Resultant force = ma = 2.0 × 3.0 = 6.0 N; driving force = 6.0 + 4.0 = 10 N.",
+   "explain_en": "F = ma gives the RESULTANT force: 2.0 × 3.0 = 6.0 N. Friction pulls backwards with 4.0 N, so the driving force must beat friction and still leave 6.0 N: 6.0 + 4.0 = 10 N. Trap: 6.0 N forgets the friction.",
+   "explain_vi": "F = ma cho lực TỔNG HỢP (resultant force): 2,0 × 3,0 = 6,0 N. Ma sát kéo ngược lại 4,0 N, nên lực đẩy phải thắng ma sát mà vẫn còn 6,0 N: 6,0 + 4,0 = 10 N. Bẫy: chọn 6,0 N là quên mất lực ma sát."
+  },
+  {
+   "subject": "Computer Science 0478",
+   "topic": "Data representation",
+   "marks": 1,
+   "q": "What is the 8-bit two's complement representation of −20?",
+   "options": [
+    "11101100",
+    "10010100",
+    "11101011",
+    "01101100"
+   ],
+   "answer": 0,
+   "scheme": "+20 = 00010100; invert the bits → 11101011; add 1 → 11101100.",
+   "explain_en": "Method: write +20 in binary (00010100), flip every bit (11101011), then add 1 (11101100). Check: −128 + 64 + 32 + 8 + 4 = −20. Traps: 11101011 forgets to add 1; 10010100 only changes the sign bit.",
+   "explain_vi": "Cách làm: viết +20 ở dạng nhị phân (00010100), đảo mọi bit (11101011), rồi cộng 1 (11101100). Thử lại: −128 + 64 + 32 + 8 + 4 = −20. Bẫy: 11101011 là quên cộng 1; 10010100 là chỉ đổi bit dấu."
+  },
+  {
+   "subject": "Computer Science 0478",
+   "topic": "Data representation",
+   "marks": 1,
+   "q": "A mono sound is sampled at 44 100 Hz with a sample resolution of 16 bits for 10 seconds. What is the file size?",
+   "options": [
+    "861.3 KiB",
+    "882.0 KiB",
+    "6890.6 KiB",
+    "7056 KiB"
+   ],
+   "answer": 0,
+   "scheme": "44 100 × 16 × 10 = 7 056 000 bits ÷ 8 = 882 000 bytes ÷ 1024 = 861.3 KiB.",
+   "explain_en": "File size = sample rate × resolution × seconds = 44 100 × 16 × 10 = 7 056 000 bits. ÷ 8 = 882 000 bytes. ÷ 1024 = 861.3 KiB. Traps: 882.0 divides by 1000 instead of 1024; 6890.6 forgets to divide by 8.",
+   "explain_vi": "Kích thước = tần số lấy mẫu × độ phân giải × số giây = 44 100 × 16 × 10 = 7 056 000 bit. ÷ 8 = 882 000 byte. ÷ 1024 = 861,3 KiB. Bẫy: 882,0 là chia 1000 thay vì 1024; 6890,6 là quên chia 8."
   }
  ]
 }

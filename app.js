@@ -1,0 +1,271 @@
+/* Gia sư của Juni – static app. All results are kept on this device (localStorage). */
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const st={get:(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const {SUBJ,ORDER,byCode}=window.JUNI;
+
+/* ---------- dates (Vietnam time) ---------- */
+const todayISO=()=>new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Ho_Chi_Minh",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+const toUTC=iso=>{const[y,m,d]=iso.split("-").map(Number);return Date.UTC(y,m-1,d)};
+const addDays=(iso,n)=>new Date(toUTC(iso)+n*864e5).toISOString().slice(0,10);
+const diffDays=(a,b)=>Math.round((toUTC(b)-toUTC(a))/864e5);
+const fmtDate=(iso,o={weekday:"long",day:"numeric",month:"long"})=>new Date(toUTC(iso)).toLocaleDateString("en-GB",{...o,timeZone:"UTC"});
+const mondayOf=iso=>{const wd=(new Date(toUTC(iso)).getUTCDay()+6)%7;return addDays(iso,-wd)};
+const fmtMs=ms=>{const s=Math.round(ms/1000);return s<60?s+" s":Math.floor(s/60)+" min "+(s%60)+" s"};
+
+/* ---------- state ---------- */
+let subj=st.get("juni-subj","cs");if(!SUBJ[subj])subj="cs";
+let tab=st.get("juni-tab","today");
+let lang=st.get("juni-lang","English");
+let SETS=[],POOL={},TODAY=null,REWARDS={vnd_per_point:100,examples:[700,600,500,400,300,200,100,0]};
+const RES=()=>st.get("juni-results",{});           // date -> {items:[{id,s,t,m,g,ms,rev}],score,max,pts,reviewed}
+const WRONG=()=>st.get("juni-wrong",{});           // id -> {due,tries,from}
+const exp=q=>lang==="English"?(q.explain_en||""):(q.explain_vi||q.explain_en||"");
+const hash=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return Math.abs(h)};
+
+/* ---------- navigation ---------- */
+const TABS=["today","week","review","syllabus"];
+function showTab(n){if(!TABS.includes(n))n="today";tab=n;st.set("juni-tab",n);TABS.forEach(t=>{$("t-"+t).setAttribute("aria-selected",t===n);$("p-"+t).hidden=t!==n});
+  $("subjs").hidden=!(n==="review"||n==="syllabus");
+  if(n==="week")drawWeek();if(n==="review")drawReview();if(n==="syllabus")drawSyl();if(n==="today")drawToday();window.scrollTo(0,0)}
+TABS.forEach(t=>$("t-"+t).onclick=()=>showTab(t));
+function drawSubjs(){$("subjs").innerHTML=ORDER.map(k=>`<button data-k="${k}" aria-pressed="${k===subj}">${esc(SUBJ[k].short)}</button>`).join("")}
+$("subjs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;subj=b.dataset.k;st.set("juni-subj",subj);drawSubjs();rTopic="";if(tab==="review")drawReview();if(tab==="syllabus")drawSyl()});
+
+/* ---------- mastery: harder questions for strong topics ---------- */
+function topicSessions(s,t){const R=RES();return Object.keys(R).sort().map(d=>{const xs=R[d].items.filter(x=>x.s===s&&x.t===t&&!x.rev&&x.g!=null);if(!xs.length)return null;const g=xs.reduce((a,x)=>a+x.g,0),m=xs.reduce((a,x)=>a+x.m,0);return{d,p:g/m,g,m}}).filter(Boolean)}
+function mastered(s,t,onDate){
+  const ss=topicSessions(s,t).filter(x=>x.d<onDate);
+  const last3=ss.slice(-3);
+  if(last3.length===3&&last3.every(x=>x.p>0.9))return true;
+  const mon=mondayOf(onDate);const wk=ss.filter(x=>x.d>=mon);const g=wk.reduce((a,x)=>a+x.g,0),m=wk.reduce((a,x)=>a+x.m,0);
+  return m>=5&&g/m>0.8;
+}
+
+/* ---------- build today's paper ---------- */
+function shuffle(n,seed){const a=[...Array(n).keys()];let h=seed||1;for(let i=n-1;i>0;i--){h=(h*1103515245+12345)&0x7fffffff;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]]}if(a.every((v,i)=>v===i)&&n>1)a.push(a.shift());return a}
+function buildPaper(set){
+  const used=new Set();const items=[];
+  set.questions.forEach((q,i)=>{
+    let id=set.date+"-q"+(i+1),hard=false;
+    const k=byCode(q.subject);
+    if(q.options&&mastered(k,q.topic,set.date)){
+      const h=(set.hard||[]).map((x,j)=>({x,id:set.date+"-h"+(j+1)})).find(o=>!used.has(o.id)&&byCode(o.x.subject)===k&&o.x.topic===q.topic);
+      if(h){used.add(h.id);id=h.id;hard=true}
+    }
+    items.push({id,hard});
+  });
+  const W=WRONG();const today=set.date;
+  const due=Object.entries(W).filter(([id,w])=>w.due<=today&&POOL[id]).sort((a,b)=>a[1].due.localeCompare(b[1].due)).slice(0,Math.max(0,15-items.length));
+  for(const [id] of due){const q=POOL[id];items.push({id,rev:true,perm:q.options?shuffle(q.options.length,hash(id+today)):null})}
+  return items;
+}
+function qOf(it){const q=POOL[it.id];if(!q||!it.perm)return q;return{...q,options:it.perm.map(j=>q.options[j]),answer:it.perm.indexOf(q.answer)}}
+
+/* ---------- session ---------- */
+const SKEY=()=>"juni-session-"+TODAY.date;
+let S=null;
+function loadSession(){S=st.get(SKEY(),null);if(!S){S={phase:"ready",items:buildPaper(TODAY),idx:0,ans:{},ms:{},self:{},rv:0};saveS()}}
+function saveS(){st.set(SKEY(),S)}
+let shownAt=0;
+
+function drawToday(){
+  const box=$("today");
+  if(!TODAY){box.innerHTML=`<div class="card muted">Loading today's questions…</div>`;return}
+  if(!S)loadSession();
+  const N=S.items.length,mc=S.items.filter(it=>qOf(it).options).length,revN=S.items.filter(it=>it.rev).length,hardN=S.items.filter(it=>it.hard).length;
+  const head=`<div class="card" style="margin-top:6px"><div class="qh"><div><p class="muted" style="margin:0">${esc(fmtDate(TODAY.date))}</p><h2 style="margin:0">Today's ${N}</h2></div><label class="muted">Explain in <select id="lang"><option>English</option><option>Tiếng Việt</option></select></label></div><p class="muted" style="margin:6px 0 0">${esc(TODAY.subjects.join(" · "))} · ${mc} multiple choice + ${N-mc} written${revN?` · ${revN} mistake${revN>1?"s":""} coming back`:""}${hardN?` · ${hardN} harder question${hardN>1?"s":""} for topics you're good at`:""}</p></div>`;
+  let body="";
+  if(S.phase==="ready"){
+    body=`<div class="card ready"><p style="margin-top:0">No time limit. The time you spend on each question is recorded. One question at a time; you can't go back.</p><button class="primary big-btn" id="go">I'm ready – Sẵn sàng nhé!</button></div>`;
+  }else if(S.phase==="test"){
+    const it=S.items[S.idx],q=qOf(it);
+    body=`<div class="card"><div class="qh"><span><b>Question ${S.idx+1} of ${N}</b> <span class="muted">· ${esc(q.subject)} · ${esc(q.topic)}</span></span><span class="mk">[${q.marks}]</span></div>
+      ${it.rev?`<p class="tag">Mistake from ${esc(it.id.slice(0,10))} – try again</p>`:""}${it.hard?`<p class="tag">Harder question</p>`:""}
+      <div class="qtext">${esc(q.q)}</div>
+      ${q.options?`<div class="opts" id="opts">${q.options.map((o,j)=>`<label><input type="radio" name="cur" value="${j}"><span><b>${"ABCD"[j]}</b> ${esc(o)}</span></label>`).join("")}</div>`
+        :`<textarea id="wans" placeholder="Write your answer…" aria-label="Your answer"></textarea><div class="row" style="margin-top:10px"><button class="primary" id="wnext">${S.idx+1<N?"Next question":"Finish"}</button></div>`}
+      <div class="bar" style="margin-top:14px;height:6px"><i style="width:${Math.round(S.idx/N*100)}%"></i></div></div>`;
+  }else if(S.phase==="self"){
+    const ws=S.items.map((it,i)=>({it,i,q:qOf(it)})).filter(x=>!x.q.options);
+    body=`<div class="card"><h2>Mark your written answers</h2><p class="muted" style="margin-top:0">Multiple choice is already marked. Compare your answer with the mark scheme and tap the marks you really earned.</p></div>`+
+      ws.map(({it,i,q})=>`<div class="card"><div class="qh"><span><b>${i+1}.</b> <span class="muted">${esc(q.topic)}</span></span><span class="mk">[${q.marks}]</span></div><div class="qtext">${esc(q.q)}</div><div class="ctx"><b>Your answer</b>\n${esc(S.ans[i]||"(no answer)")}</div><div class="ans">${esc(q.scheme)}</div><div class="selfmark" role="group" aria-label="Your mark">${Array.from({length:q.marks+1},(_,m)=>`<button data-sm="${i}" data-m="${m}" aria-pressed="${S.self[i]===m}">${m}</button>`).join("")}<span class="muted">/ ${q.marks}</span></div></div>`).join("")+
+      `<div class="sticky"><button class="primary" id="selfdone" ${ws.every(x=>S.self[x.i]!=null)?"":"disabled"}>See my score</button></div>`;
+  }else{ // result
+    const r=RES()[TODAY.date];const wrong=S.items.map((it,i)=>({it,i,q:qOf(it)})).filter(x=>r.items[x.i].g<x.q.marks);
+    const left=wrong.length-S.rv;
+    body=`<div class="card"><p class="muted" style="margin:0">Today's score</p><p class="big" style="margin:0">${r.score} / ${r.max}</p><p style="margin:4px 0 0"><mark>${r.pts} points</mark> added to this week</p><p class="muted">Total time ${fmtMs(r.items.reduce((a,x)=>a+x.ms,0))}</p>
+      ${left>0?`<button class="primary big-btn" id="startrev">Watch the explanations (${left} left)</button><p class="muted">You must watch every explanation for your mistakes to finish today.</p>`:`<p>✅ ${wrong.length?"All explanations watched. ":""}Today is complete. Great work!</p><button id="d-copy">Copy my score for Mum</button> <span id="d-copied" class="muted" aria-live="polite"></span>`}</div>
+      <div class="card"><h3>Question by question</h3><table><thead><tr><th>#</th><th>Topic</th><th class="n">Mark</th><th class="n">Time</th></tr></thead><tbody>${S.items.map((it,i)=>{const q=qOf(it),x=r.items[i];return `<tr><td>${i+1}${it.rev?" ↺":""}</td><td>${esc(q.topic)}<br><span class="muted">${esc(q.subject)}</span></td><td class="n ${x.g<q.marks?"bad":"good"}">${x.g}/${q.marks}</td><td class="n">${fmtMs(x.ms)}</td></tr>`}).join("")}</tbody></table></div>`;
+  }
+  box.innerHTML=head+body;
+  $("lang").value=lang;
+  if(S.phase==="test")shownAt=performance.now();
+}
+$("today").addEventListener("change",e=>{
+  if(e.target.id==="lang"){lang=e.target.value;st.set("juni-lang",lang);return}
+  const r=e.target.closest("#opts input");if(!r||S.phase!=="test")return;
+  record(+r.value);
+});
+$("today").addEventListener("click",e=>{
+  const t=e.target;
+  if(t.id==="go"){S.phase="test";S.idx=0;saveS();drawToday();window.scrollTo(0,0);return}
+  if(t.id==="wnext"){record($("wans").value);return}
+  const sm=t.closest("[data-sm]");if(sm){S.self[+sm.dataset.sm]=+sm.dataset.m;saveS();drawToday();return}
+  if(t.id==="selfdone"){grade();return}
+  if(t.id==="startrev"){startReview();return}
+  if(t.id==="d-copy"){copy(dayReport(),"d-copied")}
+});
+function record(v){
+  const ms=Math.max(0,Math.round(performance.now()-shownAt));
+  S.ans[S.idx]=v;S.ms[S.idx]=(S.ms[S.idx]||0)+ms;
+  document.querySelectorAll("#opts input,#wans,#wnext").forEach(x=>x.disabled=true);
+  S.idx++;
+  if(S.idx>=S.items.length){S.phase=S.items.some(it=>!qOf(it).options)?"self":"result";saveS();if(S.phase==="result")grade();else drawToday();window.scrollTo(0,0);return}
+  saveS();setTimeout(()=>{drawToday();window.scrollTo(0,0)},250);
+}
+function grade(){
+  const items=S.items.map((it,i)=>{const q=qOf(it);const g=q.options?(S.ans[i]===q.answer?q.marks:0):(S.self[i]??0);return{id:it.id,s:byCode(q.subject),t:q.topic,m:q.marks,g,ms:S.ms[i]||0,rev:!!it.rev,hard:!!it.hard}});
+  const score=items.reduce((a,x)=>a+x.g,0),max=items.reduce((a,x)=>a+x.m,0);
+  const R=RES();R[TODAY.date]={items,score,max,pts:Math.round(score/max*100),reviewed:false,at:Date.now()};st.set("juni-results",R);
+  const W=WRONG();
+  items.forEach(x=>{if(x.g<x.m){const w=W[x.id]||{tries:0,from:TODAY.date};w.tries++;w.due=addDays(TODAY.date,x.rev?3:3+hash(x.id)%3);W[x.id]=w}else if(x.rev)delete W[x.id]});
+  st.set("juni-wrong",W);
+  S.phase="result";S.rv=0;saveS();drawToday();window.scrollTo(0,0);
+}
+
+/* ---------- explanation player (no skipping) ---------- */
+let PL=null;
+function stepsOf(q,chosen){
+  const txt=exp(q)||q.scheme;
+  const parts=txt.split(/\n+|(?<=[.!?])\s+(?=[A-ZĐÂĂÊÔƠƯÁÀẢÃẠ(0-9])/).map(s=>s.trim()).filter(Boolean);
+  const first=lang==="English"?`You answered: ${chosen}. Let's see why the right answer is what it is.`:`Con đã trả lời: ${chosen}. Cùng xem vì sao đáp án đúng là như vậy nhé.`;
+  const last=q.options?(lang==="English"?`So the correct answer is ${"ABCD"[q.answer]}: ${q.options[q.answer]}.`:`Vậy đáp án đúng là ${"ABCD"[q.answer]}: ${q.options[q.answer]}.`):(lang==="English"?"Check the mark scheme: every point in it is one mark.":"Xem lại barem: mỗi ý trong barem là một điểm.");
+  return [first,...parts,last];
+}
+function startReview(){
+  const r=RES()[TODAY.date];
+  const list=S.items.map((it,i)=>({it,i,q:qOf(it)})).filter(x=>r.items[x.i].g<x.q.marks);
+  PL={list,k:S.rv,step:0,steps:[]};openItem();$("player").hidden=false;document.body.style.overflow="hidden";
+}
+function openItem(){
+  const {list,k}=PL;const {i,q}=list[k];
+  const chosen=q.options?(S.ans[i]!=null&&S.ans[i]!==""?"ABCD"[S.ans[i]]+" – "+q.options[S.ans[i]]:"no answer"):(String(S.ans[i]||"").slice(0,120)||"no answer");
+  PL.steps=stepsOf(q,chosen);PL.step=0;
+  $("pl-count").textContent=`Explanation ${k+1} of ${list.length}`;
+  $("pl-title").textContent=`${q.subject} · ${q.topic}`;
+  $("pl-q").textContent=q.q+(q.options?"\n"+q.options.map((o,j)=>`${"ABCD"[j]}  ${o}`).join("\n"):"");
+  playStep();
+}
+let tmr=null,spoken=false,minDone=false;
+function playStep(){
+  const t=PL.steps[PL.step];
+  $("pl-step").textContent=t;$("pl-dots").textContent=`Step ${PL.step+1} / ${PL.steps.length}`;
+  $("pl-next").disabled=true;spoken=false;minDone=false;
+  const minMs=Math.max(4000,t.length*(lang==="English"?55:70));
+  const bar=$("pl-bar");bar.style.transition="none";bar.style.width="0";requestAnimationFrame(()=>{bar.style.transition=`width ${minMs}ms linear`;bar.style.width="100%"});
+  clearTimeout(tmr);tmr=setTimeout(()=>{minDone=true;unlock()},minMs);
+  speak(t);
+}
+function speak(t){
+  try{
+    const ss=window.speechSynthesis;if(!ss){spoken=true;return}
+    ss.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=lang==="English"?"en-GB":"vi-VN";u.rate=0.95;
+    const vs=ss.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(u.lang.slice(0,2)));if(v)u.voice=v;else if(lang!=="English"){spoken=true;return}
+    u.onend=()=>{spoken=true;unlock()};u.onerror=()=>{spoken=true;unlock()};ss.speak(u);
+    setTimeout(()=>{if(!ss.speaking&&!ss.pending){spoken=true;unlock()}},1500);
+  }catch(e){spoken=true}
+}
+function unlock(){if(spoken&&minDone)$("pl-next").disabled=false}
+$("pl-replay").onclick=()=>playStep();
+$("pl-next").onclick=()=>{
+  if($("pl-next").disabled)return;
+  if(PL.step<PL.steps.length-1){PL.step++;playStep();return}
+  PL.k++;S.rv=PL.k;saveS();
+  if(PL.k<PL.list.length){openItem();return}
+  try{speechSynthesis.cancel()}catch(e){}
+  const R=RES();if(R[TODAY.date]){R[TODAY.date].reviewed=true;st.set("juni-results",R)}
+  $("player").hidden=true;document.body.style.overflow="";drawToday();
+};
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&!$("player").hidden){try{speechSynthesis.cancel()}catch(e){}}else if(!document.hidden&&!$("player").hidden)playStep()});
+
+/* ---------- week ---------- */
+function weekData(mon){const R=RES();const today=todayISO();return Array.from({length:7},(_,i)=>{const d=addDays(mon,i);const r=R[d];return{d,future:d>today||d<"2026-12-11",r,pts:r?r.pts:0}})}
+const vnd=n=>Math.round(n*(REWARDS.vnd_per_point||100)).toLocaleString("vi-VN")+" đ";
+function drawWeek(){
+  const today=todayISO(),mon=mondayOf(today),days=weekData(mon);
+  const total=days.reduce((a,x)=>a+x.pts,0),done=days.filter(x=>x.r).length,elapsed=days.filter(x=>!x.future).length;
+  $("w-range").textContent=`${fmtDate(mon,{day:"numeric",month:"short"})} – ${fmtDate(addDays(mon,6),{day:"numeric",month:"short"})}`;
+  $("w-days").innerHTML=days.map(x=>`<div class="prow" style="grid-template-columns:5.5em minmax(0,1fr) 4.2em"><span>${esc(fmtDate(x.d,{weekday:"short",day:"numeric"}))}</span><div class="bar"><i style="width:${x.pts}%;background:${x.pts>=80?"var(--good)":x.pts>=50?"var(--acc)":"var(--bad)"}"></i></div><span class="num">${x.future?"–":x.pts}${x.r&&!x.r.reviewed?" ⚠":""}</span></div>`).join("");
+  $("w-total").textContent=`${total} / 700`;$("w-avg").textContent=`${Math.round(total/7)} / 100`;
+  $("w-tier").innerHTML=`Reward so far: <mark>${vnd(total)}</mark> <span class="muted">(100 points = ${vnd(100)})</span>`;
+  $("w-rewards").innerHTML=`<tr class="now"><td><b>This week: ${total}</b></td><td class="n"><b>${vnd(total)}</b></td></tr>`+(REWARDS.examples||[]).map(x=>`<tr><td>${x} points</td><td class="n">${vnd(x)}</td></tr>`).join("");
+  $("w-eval").innerHTML=evaluate(days,elapsed,done,total);
+  const R=RES();const weeks={};Object.keys(R).forEach(d=>{const m=mondayOf(d);if(m!==mon)weeks[m]=(weeks[m]||0)+R[d].pts});
+  $("w-hist").innerHTML=Object.entries(weeks).sort((a,b)=>b[0].localeCompare(a[0])).map(([m,p])=>{return `<div><b>${p}/700</b> · week of ${esc(fmtDate(m,{day:"numeric",month:"short"}))} · ${vnd(p)}</div>`}).join("")||`<div class="muted">No earlier weeks yet.</div>`;
+}
+function evaluate(days,elapsed,done,total){
+  const items=days.filter(x=>x.r).flatMap(x=>x.r.items);
+  if(!items.length)return `<p class="muted">No questions done this week yet.</p>`;
+  const by=k=>{const m=new Map();items.forEach(x=>{const key=k(x);const v=m.get(key)||{g:0,m:0,n:0,ms:0};v.g+=x.g;v.m+=x.m;v.n++;v.ms+=x.ms;m.set(key,v)});return [...m.entries()].map(([key,v])=>({key,...v,p:Math.round(v.g/v.m*100)}))};
+  const subs=by(x=>x.s).sort((a,b)=>b.p-a.p),tops=by(x=>SUBJ[x.s].short+": "+x.t).filter(x=>x.m>=3).sort((a,b)=>a.p-b.p);
+  const missed=elapsed-done,acc=Math.round(items.reduce((a,x)=>a+x.g,0)/items.reduce((a,x)=>a+x.m,0)*100);
+  const mcqT=items.filter(x=>x.m===1);const avgT=mcqT.length?mcqT.reduce((a,x)=>a+x.ms,0)/mcqT.length:0;
+  const revs=items.filter(x=>x.rev),fixed=revs.filter(x=>x.g===x.m).length;
+  const L=[];
+  L.push(`<li>Done <b>${done}</b> of ${elapsed} day${elapsed>1?"s":""} so far${missed>0?` – <span class="bad">${missed} day${missed>1?"s":""} missed (0 points)</span>`:""}.</li>`);
+  L.push(`<li>Accuracy <b>${acc}%</b> on ${items.length} questions.</li>`);
+  L.push(`<li>By subject: ${subs.map(x=>`${esc(SUBJ[x.key].short)} ${x.p}%`).join(", ")}.</li>`);
+  if(tops.length)L.push(`<li>Needs work: ${tops.slice(0,3).map(x=>`${esc(x.key)} (${x.p}%)`).join(", ")}.</li>`);
+  const strong=tops.filter(x=>x.p>=80).slice(-2);if(strong.length)L.push(`<li>Strong: ${strong.map(x=>`${esc(x.key)} (${x.p}%)`).join(", ")}.</li>`);
+  if(avgT)L.push(`<li>Average time per multiple-choice question: <b>${fmtMs(avgT)}</b>.</li>`);
+  if(revs.length)L.push(`<li>Mistakes that came back: fixed ${fixed} of ${revs.length}.</li>`);
+  const msg=total>=560?"Excellent week – keep it up!":acc>=70?"Good work. Doing every day is the easiest way to add points.":"Keep going: watch the explanations carefully and the mistakes will come back easier.";
+  return `<ul>${L.join("")}</ul><p><mark>Coach</mark> ${msg}</p>`;
+}
+function weekReport(){const today=todayISO(),mon=mondayOf(today),days=weekData(mon);const total=days.reduce((a,x)=>a+x.pts,0);
+  return `Juni – week of ${mon}: ${total}/700 (avg ${Math.round(total/7)}/100) – reward ${vnd(total)}\n`+days.filter(x=>!x.future).map(x=>`${x.d}: ${x.r?x.pts+" pts ("+x.r.score+"/"+x.r.max+")":"not done – 0"}`).join("\n")}
+function dayReport(){const r=RES()[TODAY.date];const per={};r.items.forEach(x=>{const k=SUBJ[x.s].short;per[k]=per[k]||[0,0];per[k][0]+=x.g;per[k][1]+=x.m});
+  return `Juni – ${TODAY.date}: ${r.score}/${r.max} = ${r.pts} points, time ${fmtMs(r.items.reduce((a,x)=>a+x.ms,0))}\n`+Object.entries(per).map(([k,v])=>`${k}: ${v[0]}/${v[1]}`).join("\n")}
+async function copy(txt,where){try{await navigator.clipboard.writeText(txt);$(where).textContent="Copied – paste it to Mum."}catch(e){$(where).textContent=txt}}
+$("w-copy").onclick=()=>copy(weekReport(),"w-copied");
+
+/* ---------- review tab ---------- */
+let rTopic="";
+function drawReview(){
+  const S0=SUBJ[subj];const R=RES();const W=WRONG();
+  const all=Object.values(R).flatMap(r=>r.items).filter(x=>x.s===subj);
+  const m=new Map();all.forEach(x=>{const v=m.get(x.t)||{n:0,w:0};v.n++;if(x.g<x.m)v.w++;m.set(x.t,v)});
+  const pend=Object.entries(W).filter(([id])=>POOL[id]&&byCode(POOL[id].subject)===subj);
+  $("m-stats").innerHTML=m.size?`<table><thead><tr><th>Topic</th><th class="n">Wrong</th><th class="n">Done</th><th class="n">Coming back</th></tr></thead><tbody>${[...m.entries()].sort((a,b)=>b[1].w-a[1].w).map(([t,v])=>`<tr><td>${esc(t)}${mastered(subj,t,addDays(todayISO(),1))?' <span class="tag">harder now</span>':""}</td><td class="n ${v.w?"bad":""}">${v.w}</td><td class="n">${v.n}</td><td class="n">${pend.filter(([id])=>POOL[id].topic===t).length}</td></tr>`).join("")}</tbody></table>`:`<p class="muted">No ${esc(S0.short)} questions done yet.</p>`;
+  const qs=Object.entries(POOL).filter(([id,q])=>byCode(q.subject)===subj&&!id.includes("-h")&&id.slice(0,10)<=todayISO()&&id.slice(0,10)<(TODAY?TODAY.date:"")).map(([id,q])=>({id,...q})).reverse();
+  const topics=[...new Set(qs.map(q=>q.topic))];
+  $("r-topic").innerHTML=`<option value="">All topics (${qs.length})</option>`+topics.map(t=>`<option ${t===rTopic?"selected":""}>${esc(t)}</option>`).join("");
+  const xs=qs.filter(q=>!rTopic||q.topic===rTopic);
+  $("r-list").innerHTML=xs.length?xs.map((q,n)=>`<div class="card"><div class="qh"><span class="muted">${esc(q.topic)} · ${esc(q.id.slice(0,10))}</span><span class="mk">[${q.marks}]</span></div><div class="qtext">${esc(q.q)}</div>${q.options?`<div class="opts" data-ans="${q.answer}">${q.options.map((o,j)=>`<label><input type="radio" name="rv${n}" value="${j}"><span><b>${"ABCD"[j]}</b> ${esc(o)}</span></label>`).join("")}</div>`:""}<details class="exp"><summary><b style="display:inline">Show answer</b></summary><div class="ans">${q.options?"Answer: "+"ABCD"[q.answer]+". ":""}${esc(q.scheme)}</div>${exp(q)?`<div style="margin-top:8px">${esc(exp(q))}</div>`:""}</details></div>`).join("")
+    :`<div class="card muted">Questions from earlier days appear here.</div>`;
+}
+$("r-topic").onchange=()=>{rTopic=$("r-topic").value;drawReview()};
+$("r-list").addEventListener("change",e=>{const r=e.target.closest("input[type=radio]");if(!r)return;const box=r.closest(".opts");const ans=+box.dataset.ans;box.querySelectorAll("label").forEach((l,j)=>{l.classList.toggle("ok",j===ans);l.classList.toggle("no",j===+r.value&&j!==ans)})});
+
+/* ---------- syllabus ---------- */
+function drawSyl(){const S0=SUBJ[subj];
+  $("syl").innerHTML=`<h2>${esc(S0.board)}</h2><p class="muted" style="margin-top:0">${esc(S0.note)}</p><h3>Exams</h3><table><thead><tr><th>Paper</th><th>Time</th><th class="n">Marks</th><th class="n">Weight</th></tr></thead><tbody>${S0.papers.map(p=>`<tr><td>${esc(p[0])}</td><td style="white-space:nowrap">${esc(p[1])}</td><td class="n">${esc(p[2])}</td><td class="n">${esc(p[3])}</td></tr>`).join("")}</tbody></table><h3 style="margin-top:16px">Topics</h3><ol class="tp">${S0.topics.map(t=>`<li>${esc(t)}</li>`).join("")}</ol>`}
+
+/* ---------- start ---------- */
+drawSubjs();showTab(tab);
+try{speechSynthesis.getVoices()}catch(e){}
+Promise.all([
+  fetch("data/index.json",{cache:"no-store"}).then(r=>r.json()),
+  fetch("data/rewards.json",{cache:"no-store"}).then(r=>r.json()).catch(()=>({tiers:[]})),
+]).then(async([ix,rw])=>{
+  REWARDS=rw;
+  const today=todayISO();
+  const dates=(ix.dates||[]).filter(d=>d<=today).sort();
+  SETS=(await Promise.all(dates.map(d=>fetch(`data/daily/${d}.json`).then(r=>r.ok?r.json():null).catch(()=>null)))).filter(Boolean);
+  SETS.forEach(s=>{s.questions.forEach((q,i)=>POOL[s.date+"-q"+(i+1)]=q);(s.hard||[]).forEach((q,i)=>POOL[s.date+"-h"+(i+1)]=q)});
+  TODAY=SETS[SETS.length-1]||null;
+  if(tab==="today")drawToday();else showTab(tab);
+}).catch(()=>{$("today").innerHTML=`<div class="card">Could not load the questions. Check the internet and refresh.</div>`});
+}

@@ -6,6 +6,8 @@
 <title>Gia sư của Juni</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#18213d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Gia sư Juni">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -78,10 +80,22 @@ nav.tabbar button[aria-selected=true] svg{background:var(--hi);color:var(--hiInk
 
 .opts label.ok:has(input){border-color:var(--good);box-shadow:inset 0 0 0 2px var(--good)}.opts label.no:has(input){border-color:var(--bad);box-shadow:inset 0 0 0 2px var(--bad)}
 .selfmark{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}
-.selfmark button{min-height:40px;min-width:44px;padding:0 12px;border-radius:999px}
+.selfmark button{min-height:44px;min-width:48px;padding:0 12px;border-radius:999px}
 .selfmark button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .exp{margin-top:10px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;white-space:pre-wrap;font-size:15px}
-.exp b{display:block;margin-bottom:4px}
+.qtext{white-space:pre-wrap;margin:8px 0 4px;font-size:17px;font-weight:500}
+.tag{display:inline-block;margin:6px 0 0;font-size:13px;font-weight:600;background:var(--hi);color:var(--hiInk);border-radius:6px;padding:0 8px}
+.big-btn{min-height:56px;font-size:18px;width:100%}
+.ready{text-align:left}
+td.bad,.bad{color:var(--bad)}td.good{color:var(--good)}
+tr.now td{background:var(--hi);color:var(--hiInk)}
+.wk-total{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+ul{padding-left:20px}
+.player{position:fixed;inset:0;background:rgba(10,14,30,.72);z-index:20;display:grid;place-items:center;padding:max(12px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom))}
+.pl-box{background:var(--paper);color:var(--ink);border-radius:18px;padding:18px;width:min(640px,100%);max-height:100%;overflow:auto;display:grid;gap:4px}
+.pl-q{white-space:pre-wrap;font-size:14px;color:var(--soft);background:var(--bg);border-radius:10px;padding:8px 10px;max-height:30vh;overflow:auto}
+.pl-step{font-size:clamp(19px,5vw,24px);line-height:1.45;font-weight:500;min-height:6.5em;padding:12px 0;white-space:pre-wrap}
+
 </style>
 </head>
 <body>
@@ -92,141 +106,49 @@ nav.tabbar button[aria-selected=true] svg{background:var(--hi);color:var(--hiInk
   <div id="subjs" class="subj" role="group" aria-label="Subject"></div>
 </header>
 
-<section id="p-today">
-  <div class="card" style="margin-top:6px">
-    <div class="qh"><div><p class="muted" id="d-date" style="margin:0"></p><h2 style="margin:0">Today's 10</h2></div><label class="muted">Explain in <select id="lang"><option>English</option><option>Tiếng Việt</option></select></label></div>
-    <p class="muted" id="d-sub" style="margin:6px 0 0">Loading…</p>
+<section id="p-today"><div id="today"></div></section>
+
+<section id="p-week" hidden>
+  <div class="card"><div class="qh"><h2 style="margin:0">This week</h2><span class="muted" id="w-range"></span></div>
+    <div id="w-days" style="margin-top:10px"></div>
+    <div class="wk-total"><div><span class="muted">Week total</span><p class="big" id="w-total" style="margin:0"></p></div><div><span class="muted">Daily average</span><p class="big" id="w-avg" style="margin:0"></p></div></div>
+    <div id="w-tier" style="margin-top:10px"></div>
   </div>
-  <div id="d-qs"></div>
-  <div class="sticky" id="d-bar"><button class="primary" id="d-check">Check my answers</button><span id="d-score" class="muted" aria-live="polite"></span></div>
-  <div id="d-done" hidden class="card"><p id="d-total" class="big" style="margin:0"></p><p class="muted" id="d-left"></p><button id="d-copy">Copy my score for Mum</button> <span id="d-copied" class="muted" aria-live="polite"></span></div>
+  <div class="card"><h2>Weekly review</h2><div id="w-eval"></div></div>
+  <div class="card"><h2>Rewards</h2><p class="muted" style="margin-top:0">Each day is worth up to 100 points. A day not done counts as 0. Maximum 700 a week. 100 points = 10.000 đ, so a perfect week = 70.000 đ.</p><table><thead><tr><th>Week total</th><th class="n">Reward</th></tr></thead><tbody id="w-rewards"></tbody></table></div>
+  <div class="card"><h3>Earlier weeks</h3><div id="w-hist" class="hist"></div></div>
+  <div class="card"><button id="w-copy">Copy this week's report for Mum</button> <span id="w-copied" class="muted" aria-live="polite"></span></div>
 </section>
 
 <section id="p-review" hidden>
-  <div class="card"><h2>Review past questions</h2><p class="muted" style="margin-top:0">Every question from earlier days, for the subject above. Try it, then open the answer.</p>
-    <div class="row"><select id="r-topic" aria-label="Topic"></select></div></div>
+  <div class="card"><h2>Mistakes by topic</h2><p class="muted" style="margin-top:0">Wrong answers come back in Today's set 3–5 days later, with the options in a new order.</p><div id="m-stats"></div></div>
+  <div class="card"><h2>Past questions</h2><div class="row"><select id="r-topic" aria-label="Topic"></select></div></div>
   <div id="r-list"></div>
-</section>
-
-<section id="p-progress" hidden>
-  <div class="card">
-    <h2 id="ptitle">Progress</h2>
-    <p class="muted" style="margin-top:0">Saved on this phone from Today's 10.</p>
-    <div id="prog"></div>
-    <p id="weak" style="margin-top:14px"></p>
-  </div>
-  <div class="card"><h3>Recent days</h3><div id="days" class="hist"></div></div>
 </section>
 
 <section id="p-syllabus" hidden><div class="card" id="syl"></div></section>
 <p class="muted">Compiled by Juni Au. Mark schemes are written in the style of the exam board; they are a practice guide, not official mark schemes.</p>
 </div>
 
+<div id="player" class="player" hidden role="dialog" aria-modal="true" aria-labelledby="pl-title">
+  <div class="pl-box">
+    <p class="muted" id="pl-count" style="margin:0"></p>
+    <h2 id="pl-title" style="margin:4px 0 6px"></h2>
+    <div id="pl-q" class="pl-q"></div>
+    <div id="pl-step" class="pl-step" aria-live="polite"></div>
+    <div class="bar" style="margin:12px 0"><i id="pl-bar" style="width:0"></i></div>
+    <div class="row" style="justify-content:space-between"><span class="muted" id="pl-dots"></span><span class="row"><button id="pl-replay">Replay</button><button class="primary" id="pl-next" disabled>Next</button></span></div>
+  </div>
+</div>
+
 <nav class="tabbar" role="tablist" aria-label="Sections" style="grid-template-columns:repeat(4,minmax(0,1fr))">
   <button role="tab" id="t-today" aria-selected="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M9 15l2 2 4-4"/></svg>Today</button>
+  <button role="tab" id="t-week" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>Week</button>
   <button role="tab" id="t-review" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v4h4"/></svg>Review</button>
-  <button role="tab" id="t-progress" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M5 20V11M12 20V5M19 20v-6"/></svg>Progress</button>
   <button role="tab" id="t-syllabus" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M5 4h10l4 4v12H5z"/><path d="M9 12h6M9 16h6"/></svg>Syllabus</button>
 </nav>
 
 <script src="subjects.js"></script>
-<script>
-{
-const $=id=>document.getElementById(id);
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const st={get:(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-const {SUBJ,ORDER,byCode}=window.JUNI;
-let subj=st.get("juni-subj","cs");if(!SUBJ[subj])subj="cs";
-let tab=st.get("juni-tab","today");
-let D=null,ALL=[];
-$("lang").value=st.get("juni-lang","English");
-const lang=()=>$("lang").value;
-const exp=q=>lang()==="English"?(q.explain_en||""):(q.explain_vi||q.explain_en||"");
-const fmtDate=iso=>{const[y,m,d]=iso.split("-").map(Number);return new Date(Date.UTC(y,m-1,d)).toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"UTC"})};
-
-/* nav */
-const TABS=["today","review","progress","syllabus"];
-function showTab(n){if(!TABS.includes(n))n="today";tab=n;st.set("juni-tab",n);TABS.forEach(t=>{$("t-"+t).setAttribute("aria-selected",t===n);$("p-"+t).hidden=t!==n});$("subjs").hidden=n==="today";
-  if(n==="progress")drawProgress();if(n==="syllabus")drawSyl();if(n==="review")drawReview();window.scrollTo(0,0)}
-TABS.forEach(t=>$("t-"+t).onclick=()=>showTab(t));
-function drawSubjs(){$("subjs").innerHTML=ORDER.map(k=>`<button data-k="${k}" aria-pressed="${k===subj}">${esc(SUBJ[k].short)}</button>`).join("")}
-$("subjs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;subj=b.dataset.k;st.set("juni-subj",subj);drawSubjs();rTopic="";if(tab==="progress")drawProgress();if(tab==="syllabus")drawSyl();if(tab==="review")drawReview()});
-
-/* ---------- Today ---------- */
-const key=()=>"juni-day-"+D.date;
-function state(){return st.get(key(),{a:{},self:{},checked:false})}
-function save(s){st.set(key(),s)}
-function drawToday(){
-  const S=state();
-  $("d-date").textContent=fmtDate(D.date);
-  $("d-sub").textContent=D.subjects.join(" · ")+" · "+D.questions.reduce((s,q)=>s+q.marks,0)+" marks · about 25 min";
-  let last="";
-  $("d-qs").innerHTML=D.questions.map((q,i)=>{const head=q.subject!==last?`<h2 class="sec">${esc(q.subject)}</h2>`:"";last=q.subject;
-    const a=S.a[i];
-    const body=q.options?`<div class="opts">${q.options.map((o,j)=>`<label class="${S.checked?(j===q.answer?"ok":(a===j?"no":"")):""}"><input type="radio" name="dq${i}" value="${j}" ${a===j?"checked":""} ${S.checked?"disabled":""}><span><b>${"ABCD"[j]}</b> ${esc(o)}</span></label>`).join("")}</div>`
-      :`<textarea data-i="${i}" ${S.checked?"readonly":""} aria-label="Answer to question ${i+1}" placeholder="Write your answer…">${esc(a||"")}</textarea>`;
-    let after="";
-    if(S.checked){
-      after=`<div class="ans">${q.options?"Answer: "+"ABCD"[q.answer]+". ":""}${esc(q.scheme)}</div>`;
-      if(!q.options){after+=`<div class="selfmark" role="group" aria-label="Marks you earned"><span class="muted">Your mark:</span>${Array.from({length:q.marks+1},(_,m)=>`<button data-sm="${i}" data-m="${m}" aria-pressed="${S.self[i]===m}">${m}</button>`).join("")}<span class="muted">/ ${q.marks}</span></div>`}
-      if(exp(q))after+=`<details class="exp"><summary><b style="display:inline">Explain this to me</b></summary><div style="margin-top:6px">${esc(exp(q))}</div></details>`;
-    }
-    return `${head}<div class="card"><div class="qh"><span><b>${i+1}.</b> <span class="muted">${esc(q.topic)}</span></span><span class="mk">[${q.marks}]</span></div><div style="white-space:pre-wrap;margin:6px 0 4px">${esc(q.q)}</div>${body}${after}</div>`}).join("");
-  $("d-bar").hidden=S.checked;drawTotal();
-}
-$("d-qs").addEventListener("change",e=>{const r=e.target.closest("input[type=radio]");if(!r)return;const S=state();S.a[+r.name.slice(2)]=+r.value;save(S)});
-$("d-qs").addEventListener("input",e=>{const t=e.target.closest("textarea");if(!t)return;const S=state();S.a[+t.dataset.i]=t.value;save(S)});
-$("d-qs").addEventListener("click",e=>{const b=e.target.closest("[data-sm]");if(!b)return;const S=state();S.self[+b.dataset.sm]=+b.dataset.m;save(S);
-  b.parentElement.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));drawTotal();record()});
-$("d-check").onclick=()=>{const S=state();S.checked=true;save(S);drawToday();record();$("d-done").scrollIntoView({behavior:"smooth",block:"center"})};
-function totals(){const S=state();let got=0,max=0,left=0;D.questions.forEach((q,i)=>{max+=q.marks;if(q.options){if(S.a[i]===q.answer)got+=q.marks}else if(S.self[i]==null)left++;else got+=S.self[i]});return{got,max,left}}
-function drawTotal(){const S=state();$("d-done").hidden=!S.checked;if(!S.checked)return;const t=totals();
-  $("d-total").textContent=`${t.got} / ${t.max} · ${Math.round(t.got/t.max*100)}%`;
-  $("d-left").textContent=t.left?`Tap your mark on ${t.left} written answer${t.left>1?"s":""} to finish the total.`:"All marked. Well done!";}
-function record(){const S=state();const hist=st.get("juni-hist",{});
-  hist[D.date]=D.questions.map((q,i)=>({s:byCode(q.subject),t:q.topic,m:q.marks,g:q.options?(S.a[i]===q.answer?q.marks:0):(S.self[i]??null)}));st.set("juni-hist",hist)}
-$("d-copy").onclick=async()=>{const t=totals();const per={};D.questions.forEach((q,i)=>{const S=state();const g=q.options?(S.a[i]===q.answer?q.marks:0):(S.self[i]||0);per[q.subject]=per[q.subject]||[0,0];per[q.subject][0]+=g;per[q.subject][1]+=q.marks});
-  const txt=`Juni – Today's 10 (${D.date}): ${t.got}/${t.max} (${Math.round(t.got/t.max*100)}%)\n`+Object.entries(per).map(([k,v])=>`${k}: ${v[0]}/${v[1]}`).join("\n");
-  try{await navigator.clipboard.writeText(txt);$("d-copied").textContent="Copied – paste it to Mum."}catch(e){$("d-copied").textContent=txt}};
-$("lang").onchange=()=>{st.set("juni-lang",lang());if(D)drawToday();if(tab==="review")drawReview()};
-
-/* ---------- Review ---------- */
-let rTopic="";
-function drawReview(){const S=SUBJ[subj];
-  const qs=ALL.flatMap(d=>d.questions.map((q,i)=>({...q,date:d.date,i}))).filter(q=>byCode(q.subject)===subj).reverse();
-  const topics=[...new Set(qs.map(q=>q.topic))];
-  $("r-topic").innerHTML=`<option value="">All topics (${qs.length})</option>`+topics.map(t=>`<option ${t===rTopic?"selected":""}>${esc(t)}</option>`).join("");
-  const xs=qs.filter(q=>!rTopic||q.topic===rTopic);
-  $("r-list").innerHTML=xs.length?xs.map((q,n)=>`<div class="card"><div class="qh"><span class="muted">${esc(q.topic)} · ${esc(q.date)}</span><span class="mk">[${q.marks}]</span></div><div style="white-space:pre-wrap;margin:6px 0 4px">${esc(q.q)}</div>${q.options?`<div class="opts" data-ans="${q.answer}">${q.options.map((o,j)=>`<label><input type="radio" name="rv${n}" value="${j}"><span><b>${"ABCD"[j]}</b> ${esc(o)}</span></label>`).join("")}</div>`:""}<details class="exp"><summary><b style="display:inline">Show answer</b></summary><div class="ans">${q.options?"Answer: "+"ABCD"[q.answer]+". ":""}${esc(q.scheme)}</div>${exp(q)?`<div style="margin-top:8px">${esc(exp(q))}</div>`:""}</details></div>`).join("")
-    :`<div class="card muted">No ${esc(S.short)} questions yet. They appear here after they come up in Today's 10.</div>`}
-$("r-topic").onchange=()=>{rTopic=$("r-topic").value;drawReview()};
-$("r-list").addEventListener("change",e=>{const r=e.target.closest("input[type=radio]");if(!r)return;const box=r.closest(".opts");const ans=+box.dataset.ans;
-  box.querySelectorAll("label").forEach((l,j)=>{l.classList.toggle("ok",j===ans);l.classList.toggle("no",j===+r.value&&j!==ans)})});
-
-/* ---------- Progress ---------- */
-function drawProgress(){const S=SUBJ[subj];const hist=st.get("juni-hist",{});
-  const items=Object.values(hist).flat().filter(x=>x.s===subj&&x.g!=null);
-  $("ptitle").textContent=S.short+" progress";
-  const rows=S.topics.map(t=>{const xs=items.filter(a=>a.t===t);const g=xs.reduce((s,a)=>s+a.g,0),m=xs.reduce((s,a)=>s+a.m,0);return{t,n:xs.length,p:m?Math.round(g/m*100):null}});
-  $("prog").innerHTML=rows.map((r,i)=>`<div class="prow"><span>${i+1}. ${esc(r.t)}</span><div class="bar"><i style="width:${r.p??0}%;background:${r.p==null?"transparent":r.p<50?"var(--bad)":r.p<70?"var(--acc)":"var(--good)"}"></i></div><span class="num">${r.p==null?"–":r.p+"%"} <span class="muted">(${r.n})</span></span></div>`).join("");
-  const weak=rows.filter(r=>r.n).sort((a,b)=>a.p-b.p).slice(0,3);
-  $("weak").innerHTML=weak.length?`<mark>Focus next</mark> ${weak.map(w=>esc(w.t)+" ("+w.p+"%)").join(", ")}`:`<span class="muted">No marked answers yet for ${esc(S.short)}.</span>`;
-  $("days").innerHTML=Object.entries(hist).sort((a,b)=>b[0].localeCompare(a[0])).slice(0,14).map(([d,xs])=>{const g=xs.reduce((s,a)=>s+(a.g||0),0),m=xs.reduce((s,a)=>s+a.m,0);return `<div><b>${g}/${m}</b> · ${esc(d)}</div>`}).join("")||`<div class="muted">No days yet.</div>`}
-
-/* ---------- Syllabus ---------- */
-function drawSyl(){const S=SUBJ[subj];
-  $("syl").innerHTML=`<h2>${esc(S.board)}</h2><p class="muted" style="margin-top:0">${esc(S.note)}</p><h3>Exams</h3><table><thead><tr><th>Paper</th><th>Time</th><th class="n">Marks</th><th class="n">Weight</th></tr></thead><tbody>${S.papers.map(p=>`<tr><td>${esc(p[0])}</td><td style="white-space:nowrap">${esc(p[1])}</td><td class="n">${esc(p[2])}</td><td class="n">${esc(p[3])}</td></tr>`).join("")}</tbody></table><h3 style="margin-top:16px">Topics</h3><ol class="tp">${S.topics.map(t=>`<li>${esc(t)}</li>`).join("")}</ol>`}
-
-/* ---------- start ---------- */
-drawSubjs();showTab(tab);
-fetch("data/index.json",{cache:"no-store"}).then(r=>r.json()).then(async ix=>{
-  const dates=(ix.dates||[]).slice().sort();
-  ALL=(await Promise.all(dates.map(d=>fetch(`data/daily/${d}.json`).then(r=>r.ok?r.json():null).catch(()=>null)))).filter(Boolean);
-  D=ALL[ALL.length-1];
-  if(!D){$("d-sub").textContent="No questions yet.";return}
-  drawToday();if(tab==="review")drawReview();
-}).catch(()=>{$("d-sub").textContent="Could not load today's questions. Check the internet and pull down to refresh."});
-}
-</script>
+<script src="app.js"></script>
 </body>
 </html>
