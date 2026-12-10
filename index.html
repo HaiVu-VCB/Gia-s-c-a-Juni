@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gia sư của Juni</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#18213d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+/* VOICE: calm, encouraging study partner; exam-board precise.
+   IDEA: a pocket revision notebook with one lime highlighter.
+   PICTURE: the live question card is the picture, right under the title.
+   COLOUR and TYPE: paper white + deep ink, lime accent; Lexend for readability.
+   LAYOUT: one column to 760px; subject chips scroll sideways; bottom tab bar for the thumb. */
+:root{color-scheme:light dark;--bg:light-dark(#f7f8fb,#0f1424);--paper:light-dark(#ffffff,#161d33);--ink:light-dark(#18213d,#e8ecf8);--soft:light-dark(#5b6585,#a3acc9);--line:light-dark(#dfe4f0,#2a3352);--hi:light-dark(#d9f99d,#3f5a12);--hiInk:light-dark(#1a2e05,#e7ffc2);--acc:light-dark(#2f4bd8,#8ea2ff);--bad:light-dark(#b42318,#ff8a80);--good:light-dark(#157f3b,#7ee2a1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Lexend,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:max(16px,env(safe-area-inset-top)) max(4vw,14px) calc(96px + env(safe-area-inset-bottom))}
+h1{font-size:clamp(28px,7vw,40px);line-height:1.05;margin:0;font-weight:700}
+h2{font-size:19px;margin:0 0 8px}h3{font-size:15px;margin:0}
+button,select,textarea,input{font:inherit;color:inherit}
+button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--paper);padding:0 16px;cursor:pointer}
+button.primary{background:var(--ink);color:var(--paper);border-color:var(--ink);font-weight:600}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.muted{color:var(--soft);font-size:14px}
+mark{background:var(--hi);color:var(--hiInk);padding:0 4px;border-radius:3px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(14px,3vw,22px);margin:12px 0}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+select{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--paper);padding:0 10px;font-size:16px;max-width:100%}
+textarea{width:100%;min-height:140px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;line-height:32px;font-size:16px;resize:vertical;background-color:var(--paper);background-image:repeating-linear-gradient(transparent 0 31px,var(--line) 31px 32px);background-attachment:local}
+.subj{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 0 4px;margin:0 -4px;scrollbar-width:none}
+.subj button{flex:none;scroll-snap-align:start;border-radius:999px;min-height:40px;font-size:15px}
+.subj button[aria-pressed=true]{background:var(--hi);color:var(--hiInk);border-color:transparent;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.chips button{min-height:38px;font-size:14px;border-radius:999px;text-align:left;padding:4px 14px;line-height:1.3}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.q{margin-top:16px;border-left:4px solid var(--hi);padding:4px 0 4px 14px}
+.ctx{background:var(--bg);border-radius:10px;padding:10px 12px;font-size:15px;margin:10px 0;white-space:pre-wrap}
+.mk{display:inline-block;font-weight:600;background:var(--hi);color:var(--hiInk);border-radius:6px;padding:0 8px;font-size:14px;white-space:nowrap}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opts label{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;background:var(--paper)}
+.opts input{margin-top:5px;width:18px;height:18px;flex:none}
+.opts label:has(input:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.opts label.ok{border-color:var(--good);box-shadow:inset 0 0 0 2px var(--good)}.opts label.no{border-color:var(--bad);box-shadow:inset 0 0 0 2px var(--bad)}
+.fb{margin-top:16px;display:grid;gap:12px}.fb ul{margin:4px 0 0;padding-left:20px}
+.score{display:flex;align-items:center;gap:12px;font-weight:600}
+.bar{flex:1;height:12px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--good);transition:width .6s}
+.model{white-space:pre-wrap;background:var(--bg);border-radius:10px;padding:10px 12px;font-size:15px}
+.ans{margin-top:10px;border-left:4px solid var(--good);padding:6px 12px;white-space:pre-wrap;font-size:15px;background:var(--bg);border-radius:0 10px 10px 0}
+.fbk{margin-top:10px;font-size:15px;border-radius:10px;padding:8px 12px;background:var(--bg);white-space:pre-wrap}
+.qh{display:flex;gap:10px;align-items:baseline;justify-content:space-between}
+.sec{margin:22px 0 4px;font-size:17px}
+.chat{display:grid;gap:10px;max-height:58vh;overflow-y:auto;padding:4px 2px 8px}
+.msg{padding:10px 14px;border-radius:14px;white-space:pre-wrap;max-width:92%;font-size:15px}
+.me{justify-self:end;background:var(--ink);color:var(--paper);border-bottom-right-radius:4px}
+.ai{justify-self:start;background:var(--bg);border:1px solid var(--line);border-bottom-left-radius:4px}
+.ask{display:flex;gap:8px;margin-top:10px}.ask textarea,.ask input{min-height:52px;line-height:1.5;padding:10px 12px;background-image:none;flex:1;border:1px solid var(--line);border-radius:10px;font-size:16px;background-color:var(--paper)}
+.tut{margin-top:10px;border:1px solid var(--line);border-radius:12px;padding:10px;display:grid;gap:8px}
+.prow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 4.6em;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.35}
+.prow .bar{height:10px}.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hist{font-size:14px;margin-top:14px}.hist div{padding:6px 0;border-bottom:1px dashed var(--line)}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:top}td.n{text-align:right;white-space:nowrap}
+ol.tp{margin:6px 0 0;padding-left:22px}ol.tp li{padding:2px 0}
+.big{font-size:clamp(28px,8vw,40px);font-weight:700;line-height:1.1}
+.sticky{position:sticky;bottom:calc(72px + env(safe-area-inset-bottom));background:var(--bg);padding:10px 0;display:flex;flex-wrap:wrap;gap:10px;align-items:center;border-top:1px solid var(--line);z-index:2}
+nav.tabbar{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:4px max(6px,env(safe-area-inset-left)) calc(4px + env(safe-area-inset-bottom));z-index:5}
+nav.tabbar button{border:0;background:none;display:grid;justify-items:center;gap:1px;font-size:12px;min-height:56px;padding:4px 2px;color:var(--soft);border-radius:12px}
+nav.tabbar button svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav.tabbar button[aria-selected=true]{color:var(--ink);font-weight:600}
+nav.tabbar button[aria-selected=true] svg{background:var(--hi);color:var(--hiInk);border-radius:10px;padding:2px;width:40px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.opts label.ok:has(input){border-color:var(--good);box-shadow:inset 0 0 0 2px var(--good)}.opts label.no:has(input){border-color:var(--bad);box-shadow:inset 0 0 0 2px var(--bad)}
+.selfmark{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}
+.selfmark button{min-height:40px;min-width:44px;padding:0 12px;border-radius:999px}
+.selfmark button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.exp{margin-top:10px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;white-space:pre-wrap;font-size:15px}
+.exp b{display:block;margin-bottom:4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <p class="muted" style="margin:0 0 2px">Year 10 · IGCSE · exams May/June 2028</p>
+  <h1>Gia sư của <mark>Juni</mark></h1>
+  <div id="subjs" class="subj" role="group" aria-label="Subject"></div>
+</header>
+
+<section id="p-today">
+  <div class="card" style="margin-top:6px">
+    <div class="qh"><div><p class="muted" id="d-date" style="margin:0"></p><h2 style="margin:0">Today's 10</h2></div><label class="muted">Explain in <select id="lang"><option>English</option><option>Tiếng Việt</option></select></label></div>
+    <p class="muted" id="d-sub" style="margin:6px 0 0">Loading…</p>
+  </div>
+  <div id="d-qs"></div>
+  <div class="sticky" id="d-bar"><button class="primary" id="d-check">Check my answers</button><span id="d-score" class="muted" aria-live="polite"></span></div>
+  <div id="d-done" hidden class="card"><p id="d-total" class="big" style="margin:0"></p><p class="muted" id="d-left"></p><button id="d-copy">Copy my score for Mum</button> <span id="d-copied" class="muted" aria-live="polite"></span></div>
+</section>
+
+<section id="p-review" hidden>
+  <div class="card"><h2>Review past questions</h2><p class="muted" style="margin-top:0">Every question from earlier days, for the subject above. Try it, then open the answer.</p>
+    <div class="row"><select id="r-topic" aria-label="Topic"></select></div></div>
+  <div id="r-list"></div>
+</section>
+
+<section id="p-progress" hidden>
+  <div class="card">
+    <h2 id="ptitle">Progress</h2>
+    <p class="muted" style="margin-top:0">Saved on this phone from Today's 10.</p>
+    <div id="prog"></div>
+    <p id="weak" style="margin-top:14px"></p>
+  </div>
+  <div class="card"><h3>Recent days</h3><div id="days" class="hist"></div></div>
+</section>
+
+<section id="p-syllabus" hidden><div class="card" id="syl"></div></section>
+<p class="muted">Compiled by Juni Au. Mark schemes are written in the style of the exam board; they are a practice guide, not official mark schemes.</p>
+</div>
+
+<nav class="tabbar" role="tablist" aria-label="Sections" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+  <button role="tab" id="t-today" aria-selected="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M9 15l2 2 4-4"/></svg>Today</button>
+  <button role="tab" id="t-review" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v4h4"/></svg>Review</button>
+  <button role="tab" id="t-progress" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M5 20V11M12 20V5M19 20v-6"/></svg>Progress</button>
+  <button role="tab" id="t-syllabus" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M5 4h10l4 4v12H5z"/><path d="M9 12h6M9 16h6"/></svg>Syllabus</button>
+</nav>
+
+<script src="subjects.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const st={get:(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const {SUBJ,ORDER,byCode}=window.JUNI;
+let subj=st.get("juni-subj","cs");if(!SUBJ[subj])subj="cs";
+let tab=st.get("juni-tab","today");
+let D=null,ALL=[];
+$("lang").value=st.get("juni-lang","English");
+const lang=()=>$("lang").value;
+const exp=q=>lang()==="English"?(q.explain_en||""):(q.explain_vi||q.explain_en||"");
+const fmtDate=iso=>{const[y,m,d]=iso.split("-").map(Number);return new Date(Date.UTC(y,m-1,d)).toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"UTC"})};
+
+/* nav */
+const TABS=["today","review","progress","syllabus"];
+function showTab(n){if(!TABS.includes(n))n="today";tab=n;st.set("juni-tab",n);TABS.forEach(t=>{$("t-"+t).setAttribute("aria-selected",t===n);$("p-"+t).hidden=t!==n});$("subjs").hidden=n==="today";
+  if(n==="progress")drawProgress();if(n==="syllabus")drawSyl();if(n==="review")drawReview();window.scrollTo(0,0)}
+TABS.forEach(t=>$("t-"+t).onclick=()=>showTab(t));
+function drawSubjs(){$("subjs").innerHTML=ORDER.map(k=>`<button data-k="${k}" aria-pressed="${k===subj}">${esc(SUBJ[k].short)}</button>`).join("")}
+$("subjs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;subj=b.dataset.k;st.set("juni-subj",subj);drawSubjs();rTopic="";if(tab==="progress")drawProgress();if(tab==="syllabus")drawSyl();if(tab==="review")drawReview()});
+
+/* ---------- Today ---------- */
+const key=()=>"juni-day-"+D.date;
+function state(){return st.get(key(),{a:{},self:{},checked:false})}
+function save(s){st.set(key(),s)}
+function drawToday(){
+  const S=state();
+  $("d-date").textContent=fmtDate(D.date);
+  $("d-sub").textContent=D.subjects.join(" · ")+" · "+D.questions.reduce((s,q)=>s+q.marks,0)+" marks · about 25 min";
+  let last="";
+  $("d-qs").innerHTML=D.questions.map((q,i)=>{const head=q.subject!==last?`<h2 class="sec">${esc(q.subject)}</h2>`:"";last=q.subject;
+    const a=S.a[i];
+    const body=q.options?`<div class="opts">${q.options.map((o,j)=>`<label class="${S.checked?(j===q.answer?"ok":(a===j?"no":"")):""}"><input type="radio" name="dq${i}" value="${j}" ${a===j?"checked":""} ${S.checked?"disabled":""}><span><b>${"ABCD"[j]}</b> ${esc(o)}</span></label>`).join("")}</div>`
+      :`<textarea data-i="${i}" ${S.checked?"readonly":""} aria-label="Answer to question ${i+1}" placeholder="Write your answer…">${esc(a||"")}</textarea>`;
+    let after="";
+    if(S.checked){
+      after=`<div class="ans">${q.options?"Answer: "+"ABCD"[q.answer]+". ":""}${esc(q.scheme)}</div>`;
+      if(!q.options){after+=`<div class="selfmark" role="group" aria-label="Marks you earned"><span class="muted">Your mark:</span>${Array.from({length:q.marks+1},(_,m)=>`<button data-sm="${i}" data-m="${m}" aria-pressed="${S.self[i]===m}">${m}</button>`).join("")}<span class="muted">/ ${q.marks}</span></div>`}
+      if(exp(q))after+=`<details class="exp"><summary><b style="display:inline">Explain this to me</b></summary><div style="margin-top:6px">${esc(exp(q))}</div></details>`;
+    }
+    return `${head}<div class="card"><div class="qh"><span><b>${i+1}.</b> <span class="muted">${esc(q.topic)}</span></span><span class="mk">[${q.marks}]</span></div><div style="white-space:pre-wrap;margin:6px 0 4px">${esc(q.q)}</div>${body}${after}</div>`}).join("");
+  $("d-bar").hidden=S.checked;drawTotal();
+}
+$("d-qs").addEventListener("change",e=>{const r=e.target.closest("input[type=radio]");if(!r)return;const S=state();S.a[+r.name.slice(2)]=+r.value;save(S)});
+$("d-qs").addEventListener("input",e=>{const t=e.target.closest("textarea");if(!t)return;const S=state();S.a[+t.dataset.i]=t.value;save(S)});
+$("d-qs").addEventListener("click",e=>{const b=e.target.closest("[data-sm]");if(!b)return;const S=state();S.self[+b.dataset.sm]=+b.dataset.m;save(S);
+  b.parentElement.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));drawTotal();record()});
+$("d-check").onclick=()=>{const S=state();S.checked=true;save(S);drawToday();record();$("d-done").scrollIntoView({behavior:"smooth",block:"center"})};
+function totals(){const S=state();let got=0,max=0,left=0;D.questions.forEach((q,i)=>{max+=q.marks;if(q.options){if(S.a[i]===q.answer)got+=q.marks}else if(S.self[i]==null)left++;else got+=S.self[i]});return{got,max,left}}
+function drawTotal(){const S=state();$("d-done").hidden=!S.checked;if(!S.checked)return;const t=totals();
+  $("d-total").textContent=`${t.got} / ${t.max} · ${Math.round(t.got/t.max*100)}%`;
+  $("d-left").textContent=t.left?`Tap your mark on ${t.left} written answer${t.left>1?"s":""} to finish the total.`:"All marked. Well done!";}
+function record(){const S=state();const hist=st.get("juni-hist",{});
+  hist[D.date]=D.questions.map((q,i)=>({s:byCode(q.subject),t:q.topic,m:q.marks,g:q.options?(S.a[i]===q.answer?q.marks:0):(S.self[i]??null)}));st.set("juni-hist",hist)}
+$("d-copy").onclick=async()=>{const t=totals();const per={};D.questions.forEach((q,i)=>{const S=state();const g=q.options?(S.a[i]===q.answer?q.marks:0):(S.self[i]||0);per[q.subject]=per[q.subject]||[0,0];per[q.subject][0]+=g;per[q.subject][1]+=q.marks});
+  const txt=`Juni – Today's 10 (${D.date}): ${t.got}/${t.max} (${Math.round(t.got/t.max*100)}%)\n`+Object.entries(per).map(([k,v])=>`${k}: ${v[0]}/${v[1]}`).join("\n");
+  try{await navigator.clipboard.writeText(txt);$("d-copied").textContent="Copied – paste it to Mum."}catch(e){$("d-copied").textContent=txt}};
+$("lang").onchange=()=>{st.set("juni-lang",lang());if(D)drawToday();if(tab==="review")drawReview()};
+
+/* ---------- Review ---------- */
+let rTopic="";
+function drawReview(){const S=SUBJ[subj];
+  const qs=ALL.flatMap(d=>d.questions.map((q,i)=>({...q,date:d.date,i}))).filter(q=>byCode(q.subject)===subj).reverse();
+  const topics=[...new Set(qs.map(q=>q.topic))];
+  $("r-topic").innerHTML=`<option value="">All topics (${qs.length})</option>`+topics.map(t=>`<option ${t===rTopic?"selected":""}>${esc(t)}</option>`).join("");
+  const xs=qs.filter(q=>!rTopic||q.topic===rTopic);
+  $("r-list").innerHTML=xs.length?xs.map((q,n)=>`<div class="card"><div class="qh"><span class="muted">${esc(q.topic)} · ${esc(q.date)}</span><span class="mk">[${q.marks}]</span></div><div style="white-space:pre-wrap;margin:6px 0 4px">${esc(q.q)}</div>${q.options?`<div class="opts" data-ans="${q.answer}">${q.options.map((o,j)=>`<label><input type="radio" name="rv${n}" value="${j}"><span><b>${"ABCD"[j]}</b> ${esc(o)}</span></label>`).join("")}</div>`:""}<details class="exp"><summary><b style="display:inline">Show answer</b></summary><div class="ans">${q.options?"Answer: "+"ABCD"[q.answer]+". ":""}${esc(q.scheme)}</div>${exp(q)?`<div style="margin-top:8px">${esc(exp(q))}</div>`:""}</details></div>`).join("")
+    :`<div class="card muted">No ${esc(S.short)} questions yet. They appear here after they come up in Today's 10.</div>`}
+$("r-topic").onchange=()=>{rTopic=$("r-topic").value;drawReview()};
+$("r-list").addEventListener("change",e=>{const r=e.target.closest("input[type=radio]");if(!r)return;const box=r.closest(".opts");const ans=+box.dataset.ans;
+  box.querySelectorAll("label").forEach((l,j)=>{l.classList.toggle("ok",j===ans);l.classList.toggle("no",j===+r.value&&j!==ans)})});
+
+/* ---------- Progress ---------- */
+function drawProgress(){const S=SUBJ[subj];const hist=st.get("juni-hist",{});
+  const items=Object.values(hist).flat().filter(x=>x.s===subj&&x.g!=null);
+  $("ptitle").textContent=S.short+" progress";
+  const rows=S.topics.map(t=>{const xs=items.filter(a=>a.t===t);const g=xs.reduce((s,a)=>s+a.g,0),m=xs.reduce((s,a)=>s+a.m,0);return{t,n:xs.length,p:m?Math.round(g/m*100):null}});
+  $("prog").innerHTML=rows.map((r,i)=>`<div class="prow"><span>${i+1}. ${esc(r.t)}</span><div class="bar"><i style="width:${r.p??0}%;background:${r.p==null?"transparent":r.p<50?"var(--bad)":r.p<70?"var(--acc)":"var(--good)"}"></i></div><span class="num">${r.p==null?"–":r.p+"%"} <span class="muted">(${r.n})</span></span></div>`).join("");
+  const weak=rows.filter(r=>r.n).sort((a,b)=>a.p-b.p).slice(0,3);
+  $("weak").innerHTML=weak.length?`<mark>Focus next</mark> ${weak.map(w=>esc(w.t)+" ("+w.p+"%)").join(", ")}`:`<span class="muted">No marked answers yet for ${esc(S.short)}.</span>`;
+  $("days").innerHTML=Object.entries(hist).sort((a,b)=>b[0].localeCompare(a[0])).slice(0,14).map(([d,xs])=>{const g=xs.reduce((s,a)=>s+(a.g||0),0),m=xs.reduce((s,a)=>s+a.m,0);return `<div><b>${g}/${m}</b> · ${esc(d)}</div>`}).join("")||`<div class="muted">No days yet.</div>`}
+
+/* ---------- Syllabus ---------- */
+function drawSyl(){const S=SUBJ[subj];
+  $("syl").innerHTML=`<h2>${esc(S.board)}</h2><p class="muted" style="margin-top:0">${esc(S.note)}</p><h3>Exams</h3><table><thead><tr><th>Paper</th><th>Time</th><th class="n">Marks</th><th class="n">Weight</th></tr></thead><tbody>${S.papers.map(p=>`<tr><td>${esc(p[0])}</td><td style="white-space:nowrap">${esc(p[1])}</td><td class="n">${esc(p[2])}</td><td class="n">${esc(p[3])}</td></tr>`).join("")}</tbody></table><h3 style="margin-top:16px">Topics</h3><ol class="tp">${S.topics.map(t=>`<li>${esc(t)}</li>`).join("")}</ol>`}
+
+/* ---------- start ---------- */
+drawSubjs();showTab(tab);
+fetch("data/index.json",{cache:"no-store"}).then(r=>r.json()).then(async ix=>{
+  const dates=(ix.dates||[]).slice().sort();
+  ALL=(await Promise.all(dates.map(d=>fetch(`data/daily/${d}.json`).then(r=>r.ok?r.json():null).catch(()=>null)))).filter(Boolean);
+  D=ALL[ALL.length-1];
+  if(!D){$("d-sub").textContent="No questions yet.";return}
+  drawToday();if(tab==="review")drawReview();
+}).catch(()=>{$("d-sub").textContent="Could not load today's questions. Check the internet and pull down to refresh."});
+}
+</script>
+</body>
+</html>

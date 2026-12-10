@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-11",
+ "dateLabel": "Friday 11 December 2026",
+ "minutes": 25,
+ "subjects": [
+  "Physics 0625",
+  "Computer Science 0478"
+ ],
+ "questions": [
+  {
+   "subject": "Physics 0625",
+   "topic": "Motion, forces and energy",
+   "marks": 1,
+   "q": "Which quantity is a vector?",
+   "options": [
+    "mass",
+    "speed",
+    "velocity",
+    "energy"
+   ],
+   "answer": 2,
+   "scheme": "Velocity has both size and direction. Mass, speed and energy have size only (scalars).",
+   "explain_en": "A vector has a size AND a direction. Velocity tells you how fast and which way (e.g. 20 m/s north). Mass, speed and energy only have a size, so they are scalars. Trap: speed and velocity sound similar, but only velocity includes direction.",
+   "explain_vi": "Đại lượng vector có cả độ lớn VÀ hướng. Velocity (vận tốc) cho biết nhanh bao nhiêu và đi về hướng nào (ví dụ 20 m/s về phía bắc). Mass, speed, energy chỉ có độ lớn nên là scalar. Bẫy: speed và velocity nghe giống nhau, nhưng chỉ velocity có hướng."
+  },
+  {
+   "subject": "Physics 0625",
+   "topic": "Motion, forces and energy",
+   "marks": 1,
+   "q": "A car travels 150 m in 6.0 s at constant speed. What is its speed?",
+   "options": [
+    "0.040 m/s",
+    "25 m/s",
+    "144 m/s",
+    "900 m/s"
+   ],
+   "answer": 1,
+   "scheme": "speed = distance ÷ time = 150 ÷ 6.0 = 25 m/s.",
+   "explain_en": "Use speed = distance ÷ time. 150 m ÷ 6.0 s = 25 m/s. The wrong options come from multiplying (900) or dividing the wrong way round (0.040). Check: 25 m every second for 6 s gives 150 m. ✓",
+   "explain_vi": "Dùng công thức speed = distance ÷ time. 150 m ÷ 6,0 s = 25 m/s. Các đáp án sai đến từ nhân nhầm (900) hoặc chia ngược (0,040). Thử lại: mỗi giây đi 25 m, 6 giây đi 150 m. ✓"
+  },
+  {
+   "subject": "Physics 0625",
+   "topic": "Motion, forces and energy",
+   "marks": 1,
+   "q": "An object has a mass of 2.0 kg. The gravitational field strength is 9.8 N/kg. What is its weight?",
+   "options": [
+    "0.20 N",
+    "2.0 N",
+    "9.8 N",
+    "19.6 N"
+   ],
+   "answer": 3,
+   "scheme": "W = mg = 2.0 × 9.8 = 19.6 N. Weight is a force, so the unit is newtons.",
+   "explain_en": "Weight is the force of gravity on a mass: W = m × g = 2.0 kg × 9.8 N/kg = 19.6 N. Mass (kg) and weight (N) are different things: mass stays the same everywhere, weight changes with g.",
+   "explain_vi": "Trọng lượng (weight) là lực hấp dẫn tác dụng lên vật: W = m × g = 2,0 kg × 9,8 N/kg = 19,6 N. Khối lượng (kg) và trọng lượng (N) khác nhau: khối lượng không đổi ở mọi nơi, trọng lượng thay đổi theo g."
+  },
+  {
+   "subject": "Physics 0625",
+   "topic": "Motion, forces and energy",
+   "marks": 3,
+   "q": "A small irregular stone has a mass of 60 g.\n(a) Describe how to find the volume of the stone using a measuring cylinder and water. [1]\n(b) The volume is 24 cm³. Calculate the density of the stone. [2]",
+   "scheme": "(a) Read the water level, lower the stone in fully, read the new level; volume = difference between the two readings. [1]\n(b) density = mass ÷ volume [1] = 60 ÷ 24 = 2.5 g/cm³ [1] (unit needed).",
+   "explain_en": "(a) This is the displacement method: the stone pushes away its own volume of water. Read the water level before, put the stone in completely, read again; the difference is the stone's volume.\n(b) density = mass ÷ volume = 60 g ÷ 24 cm³ = 2.5 g/cm³. Always write the unit: without it you lose the last mark.",
+   "explain_vi": "(a) Đây là phương pháp chiếm chỗ (displacement): hòn đá đẩy ra một lượng nước bằng đúng thể tích của nó. Đọc mực nước trước, thả đá chìm hẳn, đọc lại; hiệu hai số đo là thể tích hòn đá.\n(b) density = mass ÷ volume = 60 g ÷ 24 cm³ = 2,5 g/cm³. Luôn ghi đơn vị, thiếu đơn vị là mất điểm cuối."
+  },
+  {
+   "subject": "Physics 0625",
+   "topic": "Motion, forces and energy",
+   "marks": 4,
+   "q": "A cyclist starts from rest and accelerates uniformly to 8.0 m/s in 4.0 s. She then rides at a constant 8.0 m/s for a further 6.0 s.\n(a) Calculate her acceleration. [2]\n(b) Calculate the total distance travelled in the 10 s. [2]",
+   "scheme": "(a) a = change in velocity ÷ time = (8.0 − 0) ÷ 4.0 [1] = 2.0 m/s² [1]\n(b) distance = area under speed–time graph: ½ × 4.0 × 8.0 = 16 m, plus 8.0 × 6.0 = 48 m [1]; total = 64 m [1]",
+   "explain_en": "(a) Acceleration = change in velocity ÷ time = (8.0 − 0) ÷ 4.0 = 2.0 m/s². 'From rest' means starting velocity is 0.\n(b) Distance = area under the speed–time graph. First part is a triangle: ½ × 4.0 × 8.0 = 16 m. Second part is a rectangle: 8.0 × 6.0 = 48 m. Total 64 m. Sketching the graph quickly helps you see the two shapes.",
+   "explain_vi": "(a) Gia tốc = độ thay đổi vận tốc ÷ thời gian = (8,0 − 0) ÷ 4,0 = 2,0 m/s². 'From rest' nghĩa là vận tốc ban đầu bằng 0.\n(b) Quãng đường = diện tích dưới đồ thị speed–time. Đoạn đầu là tam giác: ½ × 4,0 × 8,0 = 16 m. Đoạn sau là hình chữ nhật: 8,0 × 6,0 = 48 m. Tổng 64 m. Vẽ nhanh đồ thị sẽ thấy rõ hai hình."
+  },
+  {
+   "subject": "Computer Science 0478",
+   "topic": "Data representation",
+   "marks": 1,
+   "q": "Which 8-bit binary number represents denary 45?",
+   "options": [
+    "00101101",
+    "00110101",
+    "00101011",
+    "01001101"
+   ],
+   "answer": 0,
+   "scheme": "45 = 32 + 8 + 4 + 1 → 00101101.",
+   "explain_en": "Write the place values 128 64 32 16 8 4 2 1. 45 = 32 + 8 + 4 + 1, so put 1 under 32, 8, 4 and 1: 0 0 1 0 1 1 0 1 = 00101101. Check by adding back: 32+8+4+1 = 45. ✓",
+   "explain_vi": "Viết các giá trị hàng 128 64 32 16 8 4 2 1. 45 = 32 + 8 + 4 + 1, nên đặt số 1 dưới 32, 8, 4 và 1: 0 0 1 0 1 1 0 1 = 00101101. Thử lại bằng cách cộng: 32+8+4+1 = 45. ✓"
+  },
+  {
+   "subject": "Computer Science 0478",
+   "topic": "Data representation",
+   "marks": 1,
+   "q": "What is the hexadecimal number 3F in denary?",
+   "options": [
+    "36",
+    "63",
+    "48",
+    "315"
+   ],
+   "answer": 1,
+   "scheme": "3 × 16 + 15 = 48 + 15 = 63.",
+   "explain_en": "In hex, the left digit is worth 16s and the right digit 1s. F = 15. So 3F = 3 × 16 + 15 = 48 + 15 = 63. Option 315 is the trap of reading the digits as '3' and '15' side by side.",
+   "explain_vi": "Trong hệ hex, chữ số bên trái có giá trị hàng 16, bên phải hàng 1. F = 15. Vậy 3F = 3 × 16 + 15 = 48 + 15 = 63. Đáp án 315 là bẫy khi ghép '3' với '15'."
+  },
+  {
+   "subject": "Computer Science 0478",
+   "topic": "Data representation",
+   "marks": 1,
+   "q": "How many bytes are there in 1 KiB?",
+   "options": [
+    "1000",
+    "1024",
+    "8",
+    "8192"
+   ],
+   "answer": 1,
+   "scheme": "1 KiB = 2¹⁰ = 1024 bytes (Cambridge 0478 uses 1024, not 1000).",
+   "explain_en": "Cambridge 0478 uses binary prefixes: 1 KiB = 2¹⁰ = 1024 bytes, 1 MiB = 1024 KiB. 1000 is the decimal kilobyte (kB), which this syllabus does not use for KiB.",
+   "explain_vi": "Đề cương Cambridge 0478 dùng tiền tố nhị phân: 1 KiB = 2¹⁰ = 1024 byte, 1 MiB = 1024 KiB. 1000 là kilobyte thập phân (kB), không dùng cho KiB trong chương trình này."
+  },
+  {
+   "subject": "Computer Science 0478",
+   "topic": "Data representation",
+   "marks": 2,
+   "q": "Perform a logical left shift of two places on the binary number 00010110.\nGive the result and state the effect of the shift on the denary value.",
+   "scheme": "Result: 01011000 [1]\nEffect: the value is multiplied by 4 (22 becomes 88) [1]",
+   "explain_en": "A logical left shift moves every bit left; zeros fill in on the right and bits falling off the left are lost. 00010110 → 00101100 (1 place) → 01011000 (2 places). Each left shift doubles the value, so 2 places multiplies by 2 × 2 = 4: 22 → 88.",
+   "explain_vi": "Dịch trái logic (logical left shift) đẩy mọi bit sang trái; bên phải thêm số 0, bit rơi ra bên trái bị mất. 00010110 → 00101100 (1 lần) → 01011000 (2 lần). Mỗi lần dịch trái giá trị gấp đôi, 2 lần là nhân 4: 22 → 88."
+  },
+  {
+   "subject": "Computer Science 0478",
+   "topic": "Data representation",
+   "marks": 4,
+   "q": "An image is 800 pixels wide and 600 pixels high. It has a colour depth of 16 bits.\nCalculate the file size of the image in kibibytes (KiB). Show your working.",
+   "scheme": "800 × 600 = 480 000 pixels × 16 bits = 7 680 000 bits [1]\n÷ 8 = 960 000 bytes [1]\n÷ 1024 [1]\n= 937.5 KiB [1]",
+   "explain_en": "File size = width × height × colour depth. 800 × 600 = 480 000 pixels; × 16 bits = 7 680 000 bits. Divide by 8 for bytes: 960 000 bytes. Divide by 1024 for KiB: 937.5 KiB. Show every step: each step earns a mark even if the final number is wrong.",
+   "explain_vi": "Kích thước file = rộng × cao × độ sâu màu. 800 × 600 = 480 000 pixel; × 16 bit = 7 680 000 bit. Chia 8 ra byte: 960 000 byte. Chia 1024 ra KiB: 937,5 KiB. Ghi đủ từng bước: mỗi bước đều có điểm kể cả khi kết quả cuối sai."
+  }
+ ]
+}
