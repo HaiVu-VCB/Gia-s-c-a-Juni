@@ -244,5 +244,353 @@
    "explain_en": "File size = sample rate × resolution × seconds = 44 100 × 16 × 10 = 7 056 000 bits. ÷ 8 = 882 000 bytes. ÷ 1024 = 861.3 KiB. Traps: 882.0 divides by 1000 instead of 1024; 6890.6 forgets to divide by 8.",
    "explain_vi": "Kích thước = tần số lấy mẫu × độ phân giải × số giây = 44 100 × 16 × 10 = 7 056 000 bit. ÷ 8 = 882 000 byte. ÷ 1024 = 861,3 KiB. Bẫy: 882,0 là chia 1000 thay vì 1024; 6890,6 là quên chia 8."
   }
+ ],
+ "bonus": [
+  [
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "marks": 1,
+    "q": "On a distance–time graph, the line is horizontal. What does this show?",
+    "options": [
+     "constant speed",
+     "the object is at rest",
+     "the object is accelerating",
+     "the object is slowing down"
+    ],
+    "answer": 1,
+    "scheme": "A horizontal line means distance does not change, so the object is stationary.",
+    "explain_en": "Look at what the graph measures: distance on the y-axis. A horizontal line means the distance stays the same as time passes. If the distance never changes, the object is not moving. So the object is at rest. Trap: on a speed–time graph a horizontal line means constant speed, so always read the axis label first.",
+    "explain_vi": "Xem trục y: đây là distance (quãng đường). Đường nằm ngang nghĩa là quãng đường không đổi theo thời gian. Quãng đường không đổi thì vật không di chuyển. Vậy vật đang đứng yên (at rest). Bẫy: trên speed–time graph, đường ngang lại là tốc độ không đổi, nên luôn đọc tên trục trước."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "marks": 1,
+    "q": "A car travels 150 m in 6.0 s. What is its average speed?",
+    "options": [
+     "9.0 m/s",
+     "25 m/s",
+     "900 m/s",
+     "0.04 m/s"
+    ],
+    "answer": 1,
+    "scheme": "speed = distance ÷ time = 150 ÷ 6.0 = 25 m/s",
+    "explain_en": "Use average speed = distance divided by time. Distance is 150 m and time is 6.0 s. 150 divided by 6.0 is 25. The unit is metres per second, so the answer is 25 m/s. Trap: 900 comes from multiplying instead of dividing.",
+    "explain_vi": "Dùng công thức average speed = distance ÷ time. Quãng đường 150 m, thời gian 6.0 s. 150 chia 6.0 bằng 25. Đơn vị là m/s, nên đáp án là 25 m/s. Bẫy: 900 là do nhân thay vì chia."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "marks": 1,
+    "q": "What is the unit of acceleration?",
+    "options": [
+     "m/s",
+     "m/s²",
+     "kg m/s",
+     "N m"
+    ],
+    "answer": 1,
+    "scheme": "Acceleration = change in velocity ÷ time, so the unit is (m/s) ÷ s = m/s².",
+    "explain_en": "Acceleration is change in velocity divided by time. Velocity is in m/s and time is in s. Dividing m/s by s gives m/s². So the unit of acceleration is metres per second squared. Trap: m/s is the unit of speed, not acceleration.",
+    "explain_vi": "Acceleration (gia tốc) = độ thay đổi vận tốc ÷ thời gian. Vận tốc đo bằng m/s, thời gian đo bằng s. Lấy m/s chia cho s được m/s². Vậy đơn vị gia tốc là m/s². Bẫy: m/s là đơn vị của tốc độ, không phải gia tốc."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "marks": 1,
+    "q": "A box has a force of 12 N to the right and a force of 5 N to the left. What is the resultant force?",
+    "options": [
+     "17 N to the right",
+     "7 N to the left",
+     "7 N to the right",
+     "60 N to the right"
+    ],
+    "answer": 2,
+    "scheme": "Opposite directions: subtract. 12 − 5 = 7 N, in the direction of the larger force (right).",
+    "explain_en": "The two forces act in opposite directions. When forces are opposite, you subtract them. 12 minus 5 is 7 newtons. The resultant points the same way as the bigger force, which is to the right. Trap: adding to get 17 N is only correct when the forces point the same way.",
+    "explain_vi": "Hai lực ngược chiều nhau. Khi ngược chiều thì lấy hiệu. 12 trừ 5 bằng 7 N. Hợp lực (resultant force) cùng chiều với lực lớn hơn, tức là sang phải. Bẫy: cộng thành 17 N chỉ đúng khi hai lực cùng chiều."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "marks": 1,
+    "q": "An object has a mass of 5 kg on Earth. It is taken to the Moon, where g = 1.6 N/kg. What is its mass on the Moon?",
+    "options": [
+     "0.8 kg",
+     "5 kg",
+     "8 kg",
+     "49 kg"
+    ],
+    "answer": 1,
+    "scheme": "Mass is the amount of matter; it does not change with location. Only weight changes.",
+    "explain_en": "Mass measures how much matter is in the object. Moving to the Moon does not add or remove any matter. So the mass stays 5 kg. What changes is the weight, because g is smaller on the Moon. Trap: 8 is the weight in newtons, 5 × 1.6 = 8 N, not the mass.",
+    "explain_vi": "Mass (khối lượng) là lượng vật chất trong vật. Mang lên Mặt Trăng không làm thêm hay bớt vật chất. Vì vậy khối lượng vẫn là 5 kg. Thứ thay đổi là weight (trọng lượng) vì g trên Mặt Trăng nhỏ hơn. Bẫy: 8 là trọng lượng tính bằng N (5 × 1.6 = 8 N), không phải khối lượng."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "marks": 3,
+    "q": "A car accelerates from 4.0 m/s to 22 m/s in 6.0 s. Calculate its acceleration. Give the unit.",
+    "scheme": "change in velocity = 22 − 4.0 = 18 m/s [1]\na = Δv ÷ t = 18 ÷ 6.0 [1]\n= 3.0 m/s² [1]",
+    "explain_en": "First find the change in velocity: final minus initial. 22 minus 4 is 18 metres per second. Acceleration is change in velocity divided by time. 18 divided by 6 is 3. The unit is metres per second squared, so a equals 3.0 m/s². Trap: dividing 22 by 6 forgets that the car was already moving at 4 m/s.",
+    "explain_vi": "Bước 1: tìm độ thay đổi vận tốc, lấy vận tốc sau trừ vận tốc đầu. 22 trừ 4 bằng 18 m/s. Gia tốc bằng độ thay đổi vận tốc chia thời gian. 18 chia 6 bằng 3. Đơn vị là m/s², vậy a = 3.0 m/s². Bẫy: lấy 22 chia 6 là quên rằng xe đã chạy sẵn 4 m/s."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "marks": 1,
+    "q": "How many bits are there in one byte?",
+    "options": [
+     "4",
+     "8",
+     "16",
+     "1024"
+    ],
+    "answer": 1,
+    "scheme": "1 byte = 8 bits. (4 bits = 1 nibble.)",
+    "explain_en": "A bit is a single 0 or 1. Bits are grouped to make bigger units. A group of 8 bits is called a byte. A group of 4 bits is called a nibble. So one byte is 8 bits. Trap: 1024 is the number of bytes in a kibibyte, not bits in a byte.",
+    "explain_vi": "Bit là một chữ số 0 hoặc 1. Các bit được gom lại thành đơn vị lớn hơn. 8 bit gọi là 1 byte. 4 bit gọi là 1 nibble. Vậy 1 byte = 8 bit. Bẫy: 1024 là số byte trong 1 kibibyte, không phải số bit trong 1 byte."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "marks": 1,
+    "q": "What is the denary number 200 in 8-bit binary?",
+    "options": [
+     "11001000",
+     "11000100",
+     "10101000",
+     "11010000"
+    ],
+    "answer": 0,
+    "scheme": "200 = 128 + 64 + 8 → 11001000",
+    "explain_en": "Write the place values: 128, 64, 32, 16, 8, 4, 2, 1. 200 take away 128 leaves 72, so put a 1 under 128. 72 take away 64 leaves 8, so put a 1 under 64. 8 fits exactly, so put a 1 under 8. All other places are 0, giving 11001000. Check: 128 plus 64 plus 8 equals 200.",
+    "explain_vi": "Viết các giá trị vị trí: 128, 64, 32, 16, 8, 4, 2, 1. 200 trừ 128 còn 72, nên đặt 1 ở cột 128. 72 trừ 64 còn 8, đặt 1 ở cột 64. 8 vừa đúng, đặt 1 ở cột 8. Các cột còn lại là 0, được 11001000. Kiểm tra: 128 + 64 + 8 = 200."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "marks": 1,
+    "q": "Which hexadecimal digit represents the denary number 13?",
+    "options": [
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "answer": 2,
+    "scheme": "A=10, B=11, C=12, D=13, E=14, F=15",
+    "explain_en": "Hexadecimal uses 0 to 9, then letters for 10 to 15. A is 10, B is 11, C is 12. D is 13, so the answer is D. E is 14 and F is 15. Trap: counting from B as 10 gives the wrong letter.",
+    "explain_vi": "Hệ hexadecimal dùng 0 đến 9, rồi các chữ cái cho 10 đến 15. A là 10, B là 11, C là 12. D là 13, nên đáp án là D. E là 14 và F là 15. Bẫy: đếm nhầm B là 10 sẽ ra chữ sai."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "marks": 1,
+    "q": "Why do programmers often use hexadecimal instead of binary?",
+    "options": [
+     "Computers process hexadecimal faster",
+     "It is easier for humans to read and write than binary",
+     "It uses less storage space in memory",
+     "It is more secure than binary"
+    ],
+    "answer": 1,
+    "scheme": "Hex is shorter and easier for humans to read; fewer errors. The computer still stores binary.",
+    "explain_en": "Inside the computer, everything is still stored in binary. Hexadecimal is only for humans. One hex digit replaces four binary digits, so numbers are much shorter. Shorter numbers are easier to read and copy, with fewer mistakes. Trap: hex does not make the computer faster or save memory.",
+    "explain_vi": "Bên trong máy tính, mọi thứ vẫn lưu ở dạng binary. Hexadecimal chỉ dành cho con người. Một chữ số hex thay cho bốn chữ số binary, nên số ngắn hơn nhiều. Số ngắn thì dễ đọc, dễ chép và ít sai. Bẫy: hex không làm máy nhanh hơn hay tiết kiệm bộ nhớ."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "marks": 2,
+    "q": "Convert the binary number 10110101 into hexadecimal. Show your working.",
+    "scheme": "Split into nibbles: 1011 and 0101 [1]\n1011 = 11 = B, 0101 = 5 → B5 [1]",
+    "explain_en": "Split the 8 bits into two groups of four, called nibbles: 1011 and 0101. Convert each nibble separately using 8, 4, 2, 1. 1011 is 8 plus 2 plus 1, which is 11, written as B. 0101 is 4 plus 1, which is 5. Put them together: B5. Trap: converting to denary first (181) is allowed but slower and easier to get wrong.",
+    "explain_vi": "Chia 8 bit thành hai nhóm 4 bit (nibble): 1011 và 0101. Đổi từng nhóm bằng các giá trị 8, 4, 2, 1. 1011 = 8 + 2 + 1 = 11, viết là B. 0101 = 4 + 1 = 5. Ghép lại được B5. Bẫy: đổi sang denary trước (181) cũng được nhưng chậm và dễ sai hơn."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "marks": 3,
+    "q": "Explain what is meant by an overflow error when adding two 8-bit binary numbers. Give an example.",
+    "scheme": "The result is too large to be stored in 8 bits / greater than 255 [1]\nThe extra (9th) bit is lost, so the stored result is wrong [1]\nValid example, e.g. 11111111 + 00000001 [1]",
+    "explain_en": "An 8-bit register can only hold numbers up to 255. If the answer of an addition is bigger than 255, it needs a ninth bit. There is no space for that ninth bit, so it is lost. The number left in the register is then wrong. For example, 11111111 plus 00000001 should be 256, but the 8 bits show 00000000. Trap: just saying 'the number is too big' gets only one mark; explain the lost bit too.",
+    "explain_vi": "Thanh ghi 8 bit chỉ chứa được số tối đa 255. Nếu kết quả phép cộng lớn hơn 255 thì cần bit thứ chín. Không có chỗ cho bit thứ chín nên nó bị mất. Số còn lại trong thanh ghi vì vậy bị sai. Ví dụ, 11111111 + 00000001 phải bằng 256, nhưng 8 bit chỉ còn 00000000. Bẫy: chỉ viết 'số quá lớn' thì được 1 điểm; phải giải thích thêm bit bị mất."
+   }
+  ],
+  [
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "marks": 1,
+    "q": "What does the area under a speed–time graph represent?",
+    "options": [
+     "acceleration",
+     "distance travelled",
+     "speed",
+     "force"
+    ],
+    "answer": 1,
+    "scheme": "Area = speed × time = distance travelled.",
+    "explain_en": "Area of a rectangle is height times width. On a speed–time graph, the height is speed and the width is time. Speed times time equals distance. So the area under the line is the distance travelled. Trap: the gradient, not the area, gives acceleration.",
+    "explain_vi": "Diện tích hình chữ nhật = chiều cao × chiều rộng. Trên speed–time graph, chiều cao là tốc độ, chiều rộng là thời gian. Tốc độ × thời gian = quãng đường. Vậy diện tích dưới đường là quãng đường đi được. Bẫy: gradient (độ dốc) mới là gia tốc, không phải diện tích."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "marks": 1,
+    "q": "A car moves in a straight line at a constant velocity. What is the resultant force on it?",
+    "options": [
+     "zero",
+     "equal to its weight",
+     "in the direction of motion",
+     "increasing"
+    ],
+    "answer": 0,
+    "scheme": "Constant velocity → no acceleration → resultant force is zero (forces are balanced).",
+    "explain_en": "Constant velocity means the speed and direction do not change. So the car is not accelerating. A resultant force always causes acceleration. No acceleration means the resultant force is zero. The driving force and the resistive forces are balanced. Trap: a moving object does not need a resultant force to keep moving.",
+    "explain_vi": "Vận tốc không đổi nghĩa là tốc độ và hướng không đổi. Vậy xe không có gia tốc. Hợp lực khác 0 luôn gây ra gia tốc. Không có gia tốc thì hợp lực bằng 0. Lực kéo và lực cản cân bằng nhau. Bẫy: vật đang chuyển động không cần hợp lực để tiếp tục chuyển động."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "marks": 1,
+    "q": "A cyclist speeds up from rest to 12 m/s in 4.0 s. What is the acceleration?",
+    "options": [
+     "48 m/s²",
+     "3.0 m/s²",
+     "0.33 m/s²",
+     "16 m/s²"
+    ],
+    "answer": 1,
+    "scheme": "a = Δv ÷ t = (12 − 0) ÷ 4.0 = 3.0 m/s²",
+    "explain_en": "From rest means the starting speed is 0. The change in velocity is 12 minus 0, which is 12 m/s. Acceleration is change in velocity divided by time. 12 divided by 4 is 3. So the acceleration is 3.0 m/s². Trap: 0.33 comes from dividing time by velocity, the wrong way round.",
+    "explain_vi": "'From rest' nghĩa là vận tốc ban đầu bằng 0. Độ thay đổi vận tốc là 12 − 0 = 12 m/s. Gia tốc = độ thay đổi vận tốc ÷ thời gian. 12 chia 4 bằng 3. Vậy gia tốc là 3.0 m/s². Bẫy: 0.33 là do chia ngược, lấy thời gian chia vận tốc."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "marks": 1,
+    "q": "A student has a mass of 60 kg. The gravitational field strength is 9.8 N/kg. What is the student's weight?",
+    "options": [
+     "6.1 N",
+     "60 N",
+     "588 N",
+     "600 kg"
+    ],
+    "answer": 2,
+    "scheme": "W = mg = 60 × 9.8 = 588 N",
+    "explain_en": "Weight is calculated with W equals m times g. The mass is 60 kg and g is 9.8 N/kg. 60 times 9.8 is 588. Weight is a force, so its unit is newtons. The answer is 588 N. Trap: 600 kg has the wrong unit; weight is never measured in kilograms.",
+    "explain_vi": "Trọng lượng tính bằng W = m × g. Khối lượng 60 kg, g = 9.8 N/kg. 60 × 9.8 = 588. Trọng lượng là một lực nên đơn vị là newton. Đáp án là 588 N. Bẫy: 600 kg sai đơn vị; trọng lượng không bao giờ đo bằng kg."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "marks": 1,
+    "q": "A skydiver falls at terminal velocity. Which statement is correct?",
+    "options": [
+     "Air resistance is greater than weight",
+     "Air resistance is equal to weight",
+     "Weight is zero",
+     "The skydiver's mass decreases"
+    ],
+    "answer": 1,
+    "scheme": "At terminal velocity the forces are balanced: air resistance = weight, so resultant force = 0.",
+    "explain_en": "At first the skydiver speeds up because weight is bigger than air resistance. As speed increases, air resistance increases. Eventually air resistance becomes equal to weight. Then the resultant force is zero and the speed stops changing. That constant top speed is terminal velocity. Trap: weight does not disappear; it is balanced.",
+    "explain_vi": "Lúc đầu người nhảy dù tăng tốc vì trọng lượng lớn hơn lực cản không khí. Tốc độ tăng thì lực cản cũng tăng. Đến lúc lực cản bằng trọng lượng. Khi đó hợp lực bằng 0 và tốc độ không đổi nữa. Tốc độ không đổi đó gọi là terminal velocity. Bẫy: trọng lượng không mất đi; nó chỉ được cân bằng."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "marks": 3,
+    "q": "A runner runs 400 m in 50 s, then walks 200 m in 30 s. Calculate the runner's average speed for the whole journey.",
+    "scheme": "total distance = 600 m [1]\ntotal time = 80 s [1]\naverage speed = 600 ÷ 80 = 7.5 m/s [1]",
+    "explain_en": "Average speed uses the whole journey, not each part separately. Add the distances: 400 plus 200 is 600 metres. Add the times: 50 plus 30 is 80 seconds. Divide total distance by total time: 600 divided by 80 is 7.5. The average speed is 7.5 m/s. Trap: averaging the two speeds, 8 and 6.7, gives the wrong answer because the times are different.",
+    "explain_vi": "Tốc độ trung bình tính cho cả hành trình, không tính riêng từng đoạn. Cộng quãng đường: 400 + 200 = 600 m. Cộng thời gian: 50 + 30 = 80 s. Lấy tổng quãng đường chia tổng thời gian: 600 ÷ 80 = 7.5. Tốc độ trung bình là 7.5 m/s. Bẫy: lấy trung bình hai tốc độ (8 và 6.7) sẽ sai vì thời gian hai đoạn khác nhau."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "marks": 1,
+    "q": "How many different values can be represented using 4 bits?",
+    "options": [
+     "4",
+     "8",
+     "16",
+     "15"
+    ],
+    "answer": 2,
+    "scheme": "2⁴ = 16 different values (0 to 15).",
+    "explain_en": "Each bit has two possible values, 0 or 1. With 4 bits, the number of patterns is 2 times 2 times 2 times 2. That is 2 to the power 4, which is 16. The values go from 0000 to 1111, that is 0 to 15. Trap: 15 is the largest value, but there are 16 values because 0 counts too.",
+    "explain_vi": "Mỗi bit có hai giá trị, 0 hoặc 1. Với 4 bit, số tổ hợp là 2 × 2 × 2 × 2. Tức là 2 mũ 4, bằng 16. Các giá trị chạy từ 0000 đến 1111, tức 0 đến 15. Bẫy: 15 là giá trị lớn nhất, nhưng có 16 giá trị vì tính cả số 0."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "marks": 1,
+    "q": "What is the hexadecimal number 2A in denary?",
+    "options": [
+     "42",
+     "210",
+     "32",
+     "26"
+    ],
+    "answer": 0,
+    "scheme": "2A = 2 × 16 + 10 = 42",
+    "explain_en": "Hexadecimal place values are 16 and 1. The 2 is in the sixteens column, so it is worth 2 times 16, which is 32. A means 10, in the ones column. 32 plus 10 is 42. Trap: 210 comes from just writing 2 and 10 side by side.",
+    "explain_vi": "Giá trị vị trí của hex là 16 và 1. Số 2 ở cột 16, nên bằng 2 × 16 = 32. A nghĩa là 10, ở cột đơn vị. 32 + 10 = 42. Bẫy: 210 là do viết 2 và 10 cạnh nhau."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "marks": 1,
+    "q": "How many kibibytes (KiB) are there in one mebibyte (MiB)?",
+    "options": [
+     "1000",
+     "1024",
+     "8",
+     "100"
+    ],
+    "answer": 1,
+    "scheme": "1 MiB = 1024 KiB (binary prefixes use powers of 2).",
+    "explain_en": "Units with 'bi' in the name, like kibi and mebi, use powers of 2. Each step up is 2 to the power 10, which is 1024. So 1 KiB is 1024 bytes, and 1 MiB is 1024 KiB. The answer is 1024. Trap: 1000 is used for kilobyte and megabyte, the denary units.",
+    "explain_vi": "Các đơn vị có chữ 'bi' như kibi, mebi dùng lũy thừa của 2. Mỗi bậc lớn hơn gấp 2 mũ 10, tức 1024 lần. Vậy 1 KiB = 1024 byte, và 1 MiB = 1024 KiB. Đáp án là 1024. Bẫy: 1000 dùng cho kilobyte và megabyte (đơn vị thập phân)."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "marks": 1,
+    "q": "The 8-bit binary number 00010110 is shifted two places to the left (logical shift). What is the result?",
+    "options": [
+     "01011000",
+     "00000101",
+     "00101100",
+     "10110000"
+    ],
+    "answer": 0,
+    "scheme": "Each bit moves 2 places left, zeros fill on the right: 01011000 (22 × 4 = 88).",
+    "explain_en": "In a logical left shift, every bit moves to the left. Here each bit moves two places. The empty places on the right are filled with zeros. 00010110 becomes 01011000. Each left shift doubles the number, so two shifts multiply by 4: 22 becomes 88. Trap: 00101100 is only a one-place shift.",
+    "explain_vi": "Trong logical left shift, mọi bit dịch sang trái. Ở đây mỗi bit dịch hai chỗ. Các chỗ trống bên phải điền số 0. 00010110 thành 01011000. Mỗi lần dịch trái nhân đôi số, nên dịch hai lần là nhân 4: 22 thành 88. Bẫy: 00101100 mới chỉ dịch một chỗ."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "marks": 2,
+    "q": "Convert the denary number 156 into hexadecimal. Show your working.",
+    "scheme": "156 ÷ 16 = 9 remainder 12 [1]\n12 = C → 9C [1]",
+    "explain_en": "Divide 156 by 16 to find the sixteens. 16 goes into 156 nine times, because 9 times 16 is 144. The remainder is 156 minus 144, which is 12. 12 in hexadecimal is C. So the answer is 9C. Trap: writing 912 instead of 9C, because every remainder from 10 to 15 must be a letter.",
+    "explain_vi": "Chia 156 cho 16 để tìm số hàng 16. 16 vào 156 được 9 lần vì 9 × 16 = 144. Số dư là 156 − 144 = 12. 12 trong hex là C. Vậy đáp án là 9C. Bẫy: viết 912 thay vì 9C; số dư từ 10 đến 15 phải viết bằng chữ cái."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "marks": 3,
+    "q": "State three uses of hexadecimal in computer science.",
+    "scheme": "Any three [1 each], e.g.:\nHTML / CSS colour codes (#FF0000)\nMAC addresses\nError codes / memory dumps\nIPv6 addresses\nAssembly code / memory addresses\nURLs (e.g. %20)",
+    "explain_en": "This question wants three different places where hex is really used. One: colour codes in web pages, like hash FF0000 for red. Two: MAC addresses, which identify a network card. Three: error codes and memory dumps, used when debugging. Others are IPv6 addresses and memory addresses. Trap: 'to save memory' is not a use and gets no mark.",
+    "explain_vi": "Câu này cần ba nơi thực sự dùng hex. Một: mã màu trong trang web, như #FF0000 là màu đỏ. Hai: MAC address, dùng để nhận diện card mạng. Ba: error code và memory dump, dùng khi gỡ lỗi. Ngoài ra còn IPv6 address và memory address. Bẫy: 'để tiết kiệm bộ nhớ' không phải là ứng dụng, không được điểm."
+   }
+  ]
  ]
 }
