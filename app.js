@@ -78,7 +78,7 @@ function drawToday(){
   const head=`<div class="card" style="margin-top:6px"><div class="qh"><div><p class="muted" style="margin:0">${esc(fmtDate(TODAY.date))}</p><h2 style="margin:0">Today's ${N}</h2></div><label class="muted">Explain in <select id="lang"><option>English</option><option>Tiếng Việt</option></select></label></div><p class="muted" style="margin:6px 0 0">${esc(TODAY.subjects.join(" · "))} · ${mc} multiple choice + ${N-mc} written${revN?` · ${revN} mistake${revN>1?"s":""} coming back`:""}${hardN?` · ${hardN} harder question${hardN>1?"s":""} for topics you're good at`:""}</p></div>`;
   let body="";
   if(S.phase==="ready"){
-    body=`<div class="card ready"><p style="margin-top:0">No time limit. The time you spend on each question is recorded. One question at a time; you can't go back.</p><button class="primary big-btn" id="go">I'm ready – Sẵn sàng nhé!</button></div>`;
+    body=`<div class="card ready"><p class="cheer">${esc(pick(CHEER.hello,"h"))}${streak()>=2?` <br>🔥 ${streak()}-day streak – keep it alive!`:""}</p><p style="margin-top:0">No time limit. The time you spend on each question is recorded. One question at a time; you can't go back.</p><button class="primary big-btn" id="go">I'm ready – Sẵn sàng nhé!</button></div>`;
   }else if(S.phase==="test"){
     const it=S.items[S.idx],q=qOf(it);
     body=`<div class="card"><div class="qh"><span><b>Question ${S.idx+1} of ${N}</b> <span class="muted">· ${esc(q.subject)} · ${esc(q.topic)}</span></span><span class="mk">[${q.marks}]</span></div>
@@ -86,7 +86,7 @@ function drawToday(){
       <div class="qtext">${esc(q.q)}</div>
       ${q.options?`<div class="opts" id="opts">${q.options.map((o,j)=>`<label><input type="radio" name="cur" value="${j}"><span><b>${"ABCD"[j]}</b> ${esc(o)}</span></label>`).join("")}</div>`
         :`<textarea id="wans" placeholder="Write your answer…" aria-label="Your answer"></textarea><div class="row" style="margin-top:10px"><button class="primary" id="wnext">${S.idx+1<N?"Next question":"Finish"}</button></div>`}
-      <div class="bar" style="margin-top:14px;height:6px"><i style="width:${Math.round(S.idx/N*100)}%"></i></div></div>`;
+      ${S.idx>0&&S.idx%3===0?`<p class="cheer small">${esc(pick(CHEER.during,"d"+S.idx))}</p>`:""}<div class="bar" style="margin-top:14px;height:6px"><i style="width:${Math.round(S.idx/N*100)}%"></i></div></div>`;
   }else if(S.phase==="self"){
     const ws=S.items.map((it,i)=>({it,i,q:qOf(it)})).filter(x=>!x.q.options);
     body=`<div class="card"><h2>Mark your written answers</h2><p class="muted" style="margin-top:0">Multiple choice is already marked. Compare your answer with the mark scheme and tap the marks you really earned.</p></div>`+
@@ -95,8 +95,9 @@ function drawToday(){
   }else{ // result
     const r=RES()[TODAY.date];const wrong=S.items.map((it,i)=>({it,i,q:qOf(it)})).filter(x=>r.items[x.i].g<x.q.marks);
     const left=wrong.length-S.rv;
-    body=`<div class="card"><p class="muted" style="margin:0">Today's score</p><p class="big" style="margin:0">${r.score} / ${r.max}</p><p style="margin:4px 0 0"><mark>${r.pts} points</mark> added to this week</p><p class="muted">Total time ${fmtMs(r.items.reduce((a,x)=>a+x.ms,0))}</p>
-      ${left>0?`<button class="primary big-btn" id="startrev">Watch the explanations (${left} left)</button><p class="muted">You must watch every explanation for your mistakes to finish today.</p>`:`<p>✅ ${wrong.length?"All explanations watched. ":""}Today is complete. Great work!</p><button id="d-copy">Copy my score for Mum</button> <span id="d-copied" class="muted" aria-live="polite"></span>`}</div>
+    const cm=r.pts>=90?CHEER.top:r.pts>=70?CHEER.good:r.pts>=40?CHEER.ok:CHEER.low;
+    body=`<div class="card"><p class="cheer">${esc(pick(cm,"r"))}</p><p class="muted" style="margin:0">Today's score</p><p class="big" style="margin:0">${r.score} / ${r.max}</p><p style="margin:4px 0 0"><mark>${r.pts} points</mark> added to this week · 💰 ${vndOf(r.pts)} earned today${streak()>=2?` · 🔥 ${streak()}-day streak`:""}</p><p class="muted">Total time ${fmtMs(r.items.reduce((a,x)=>a+x.ms,0))}</p>
+      ${left>0?`<button class="primary big-btn" id="startrev">Watch the explanations (${left} left)</button><p class="muted">You must watch every explanation for your mistakes to finish today.</p>`:`<p class="cheer">✅ ${esc(pick(CHEER.done,"x"))}</p><button id="d-copy">Copy my score for Mum</button> <span id="d-copied" class="muted" aria-live="polite"></span>`}</div>
       <div class="card"><h3>Question by question</h3><table><thead><tr><th>#</th><th>Topic</th><th class="n">Mark</th><th class="n">Time</th></tr></thead><tbody>${S.items.map((it,i)=>{const q=qOf(it),x=r.items[i];return `<tr><td>${i+1}${it.rev?" ↺":""}</td><td>${esc(q.topic)}<br><span class="muted">${esc(q.subject)}</span></td><td class="n ${x.g<q.marks?"bad":"good"}">${x.g}/${q.marks}</td><td class="n">${fmtMs(x.ms)}</td></tr>`}).join("")}</tbody></table></div>`;
   }
   box.innerHTML=head+body;
@@ -135,6 +136,21 @@ function grade(){
   S.phase="result";S.rv=0;saveS();drawToday();window.scrollTo(0,0);syncAll();
 }
 
+
+
+/* ---------- encouragement ---------- */
+const CHEER={
+  hello:["Hi Juni! 🌟 Your brain is ready to grow today.","Good to see you, Juni! 💪 Let's earn some points.","Juni time! ☀️ Small steps every day make big results.","Welcome back, superstar! 🚀 Today's questions are waiting.","Chào Juni! 🌈 Cùng chinh phục 12 câu hôm nay nhé!","You've got this, Juni! 🎯 One question at a time."],
+  during:["Nice focus! Keep going 👍","You're doing great! 💫","Steady and smart – keep it up! 🧠","Cố lên Juni! 💪","Halfway hero! 🦸‍♀️","Every question makes you stronger 🌱","Take a breath, you're on a roll 🌊","Almost there – finish strong! 🏁"],
+  top:["WOW! 🏆 Brilliant work, Juni – you're on fire!","Outstanding! 🌟 Mum is going to be so proud.","Superstar score! 🎉 Giỏi quá Juni ơi!"],
+  good:["Great job, Juni! 🎉 Solid work today.","Really good! 💪 A few fixes and you'll be at the top.","Well done! 🌟 Your hard work is paying off."],
+  ok:["Good effort, Juni! 👏 Watch the explanations – tomorrow will be even better.","Nice try! 🌱 Every mistake is a lesson your brain keeps.","Keep going! 💪 You're learning more than you think."],
+  low:["Tough one today – and that's OK! 🤗 Mistakes are how brains grow.","Don't worry, Juni! 🌈 The explanations will make it click.","Hard topics take time. 💪 You showed up, and that counts!"],
+  done:["All explanations watched! 🧠✨ Your brain just got stronger.","Done for today! 🎉 Mistakes fixed = points tomorrow.","Brilliant – you finished everything! 🌟 Have a great rest of the day."]
+};
+const pick=(arr,salt)=>arr[Math.abs(hash((TODAY?TODAY.date:"")+(salt||"")))%arr.length];
+function streak(){const R=RES();let d=todayISO(),n=0;if(!R[d])d=addDays(d,-1);while(R[d]){n++;d=addDays(d,-1)}return n}
+function vndOf(p){return Math.round(p*(REWARDS.vnd_per_point||100)).toLocaleString("vi-VN")+" đ"}
 
 /* ---------- send results to Mum's Google Sheet ---------- */
 let CFG={};
@@ -221,7 +237,8 @@ function drawWeek(){
   $("w-range").textContent=`${fmtDate(mon,{day:"numeric",month:"short"})} – ${fmtDate(addDays(mon,6),{day:"numeric",month:"short"})}`;
   $("w-days").innerHTML=days.map(x=>`<div class="prow" style="grid-template-columns:5.5em minmax(0,1fr) 4.2em"><span>${esc(fmtDate(x.d,{weekday:"short",day:"numeric"}))}</span><div class="bar"><i style="width:${x.pts}%;background:${x.pts>=80?"var(--good)":x.pts>=50?"var(--acc)":"var(--bad)"}"></i></div><span class="num">${x.future?"–":x.pts}${x.r&&!x.r.reviewed?" ⚠":""}</span></div>`).join("");
   $("w-total").textContent=`${total} / 700`;$("w-avg").textContent=`${Math.round(total/7)} / 100`;
-  $("w-tier").innerHTML=`Reward so far: <mark>${vnd(total)}</mark> <span class="muted">(100 points = ${vnd(100)})</span>`;
+  const left=700-total,openDays=days.filter(x=>!x.r&&x.d>=todayISO()&&x.d>="2026-12-11").length;
+  $("w-tier").innerHTML=`Reward so far: <mark>${vnd(total)}</mark> <span class="muted">(100 points = ${vnd(100)})</span>`+(openDays?`<p class="cheer small">💰 You can still earn up to ${vnd(openDays*100)} this week – keep going, Juni!${streak()>=2?` 🔥 ${streak()}-day streak!`:""}</p>`:`<p class="cheer small">🎉 Week finished – well done, Juni!</p>`);
   $("w-rewards").innerHTML=`<tr class="now"><td><b>This week: ${total}</b></td><td class="n"><b>${vnd(total)}</b></td></tr>`+(REWARDS.examples||[]).map(x=>`<tr><td>${x} points</td><td class="n">${vnd(x)}</td></tr>`).join("");
   $("w-eval").innerHTML=evaluate(days,elapsed,done,total);
   const R=RES();const weeks={};Object.keys(R).forEach(d=>{const m=mondayOf(d);if(m!==mon)weeks[m]=(weeks[m]||0)+R[d].pts});
