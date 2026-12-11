@@ -132,8 +132,30 @@ function grade(){
   const W=WRONG();
   items.forEach(x=>{if(x.g<x.m){const w=W[x.id]||{tries:0,from:TODAY.date};w.tries++;w.due=addDays(TODAY.date,x.rev?3:3+hash(x.id)%3);W[x.id]=w}else if(x.rev)delete W[x.id]});
   st.set("juni-wrong",W);
-  S.phase="result";S.rv=0;saveS();drawToday();window.scrollTo(0,0);
+  S.phase="result";S.rv=0;saveS();drawToday();window.scrollTo(0,0);syncAll();
 }
+
+
+/* ---------- send results to Mum's Google Sheet ---------- */
+let CFG={};
+function payload(date,r){
+  const S2=st.get("juni-session-"+date,null)||{items:[],ans:{}};
+  const items=r.items.map((x,i)=>{const it=S2.items[i];const q=POOL[x.id]||{};const a=S2.ans?S2.ans[i]:null;
+    let ans=a;if(q.options&&a!=null&&a!==""){const qq=it?qOf(it):q;ans=(qq&&qq.options?qq.options[a]:a)}
+    return{id:x.id,subject:q.subject||x.s,topic:x.t,type:q.options?"MCQ":"Written",m:x.m,g:x.g,ms:x.ms,rev:x.rev,hard:x.hard,a:ans}});
+  const set=SETS.find(z=>z.date===date);
+  return{key:CFG.key,date,subjects:set?set.subjects.join(" + "):"",score:r.score,max:r.max,pts:r.pts,secs:Math.round(r.items.reduce((a,x)=>a+x.ms,0)/1000),n:r.items.length,wrong:r.items.filter(x=>x.g<x.m).length,reviewed:!!r.reviewed,items};
+}
+function syncAll(){
+  if(!CFG.url||!navigator.onLine)return;
+  const R=RES();
+  Object.entries(R).forEach(([date,r])=>{
+    const tag=r.reviewed?"r":"g";if(r.sent===tag)return;
+    fetch(CFG.url,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload(date,r))})
+      .then(()=>{const R2=RES();if(R2[date]){R2[date].sent=tag;st.set("juni-results",R2)}}).catch(()=>{});
+  });
+}
+window.addEventListener("online",()=>syncAll());
 
 /* ---------- explanation player (no skipping) ---------- */
 let PL=null;
@@ -186,7 +208,7 @@ $("pl-next").onclick=()=>{
   if(PL.k<PL.list.length){openItem();return}
   try{speechSynthesis.cancel()}catch(e){}
   const R=RES();if(R[TODAY.date]){R[TODAY.date].reviewed=true;st.set("juni-results",R)}
-  $("player").hidden=true;document.body.style.overflow="";drawToday();
+  $("player").hidden=true;document.body.style.overflow="";drawToday();syncAll();
 };
 document.addEventListener("visibilitychange",()=>{if(document.hidden&&!$("player").hidden){try{speechSynthesis.cancel()}catch(e){}}else if(!document.hidden&&!$("player").hidden)playStep()});
 
@@ -259,7 +281,9 @@ try{speechSynthesis.getVoices()}catch(e){}
 Promise.all([
   fetch("data/index.json",{cache:"no-store"}).then(r=>r.json()),
   fetch("data/rewards.json",{cache:"no-store"}).then(r=>r.json()).catch(()=>({tiers:[]})),
-]).then(async([ix,rw])=>{
+  fetch("data/config.json",{cache:"no-store"}).then(r=>r.json()).catch(()=>({})),
+]).then(async([ix,rw,cf])=>{
+  CFG=cf||{};
   REWARDS=rw;
   const today=todayISO();
   const dates=(ix.dates||[]).filter(d=>d<=today).sort();
@@ -267,5 +291,6 @@ Promise.all([
   SETS.forEach(s=>{s.questions.forEach((q,i)=>POOL[s.date+"-q"+(i+1)]=q);(s.hard||[]).forEach((q,i)=>POOL[s.date+"-h"+(i+1)]=q)});
   TODAY=SETS[SETS.length-1]||null;
   if(tab==="today")drawToday();else showTab(tab);
+  syncAll();
 }).catch(()=>{$("today").innerHTML=`<div class="card">Could not load the questions. Check the internet and refresh.</div>`});
 }
