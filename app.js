@@ -19,12 +19,29 @@ let subj=st.get("juni-subj","cs");if(!SUBJ[subj])subj="cs";
 let tab=st.get("juni-tab","today");
 let lang=st.get("juni-lang","English");
 let SETS=[],POOL={},TODAY=null,REWARDS={vnd_per_point:100,examples:[2100,1800,1500,1200,900,600,300,0]};
-const DAYMAX=300,WEEKMAX=2100,BONUS_PTS=50,PRAC_MAX=100,PRAC_N=10;
+// internal "points": 1 point = 100 đ. Level 1 = 500 đ, level 2 = 1.000 đ, level 3 = 2.000 đ; repeated questions earn half.
+const LVP={1:5,2:10,3:20},MAXP=10,PAPER_N=15,DAYMAX=MAXP*175,WEEKMAX=DAYMAX*7,PRAC_MAX=0,PRAC_N=10;
+const lvOf=(q,id)=>q.level||(id&&id.includes("-h")?3:q.options?1:2);
+const itemPts=(lv,g,m,rep)=>LVP[lv]*(m?g/m:0)*(rep?0.5:1);
 const allItems=r=>r?[...r.items,...((r.bonus||[]).filter(Boolean).flatMap(b=>b.items))]:[];
 const dayPts=r=>r?r.pts+(r.bonus||[]).filter(Boolean).reduce((a,b)=>a+b.pts,0)+((r.practice&&r.practice.pts)||0):0;
+const nPapers=()=>Math.min(MAXP,1+(TODAY.bonus||[]).length+(Object.keys(POOL).length>=PAPER_N?MAXP:0));
 let P=0; // 0 = main paper, 1 = Bonus 1, 2 = Bonus 2
 const PKEY=()=>"juni-paper-"+TODAY.date;
-function CUR(){if(!P)return TODAY;return{date:TODAY.date,subjects:TODAY.subjects,questions:(TODAY.bonus||[])[P-1]||[],hard:[],pfx:"-b"+P}}
+function CUR(){if(!P)return TODAY;const nb=(TODAY.bonus||[]).length;if(P<=nb)return{date:TODAY.date,subjects:TODAY.subjects,questions:TODAY.bonus[P-1]||[],hard:[],pfx:"-b"+P};return{date:TODAY.date,subjects:["Mixed revision"],bank:true,pfx:"-b"+P}}
+/* papers after the new ones: mixed from questions Juni has already seen (mistakes first), 5 per level, answers shuffled, half money */
+function bankIds(){const R=RES();const seen=new Set(Object.values(R).flatMap(allItems).map(x=>x.id));return Object.keys(POOL).filter(id=>seen.has(id))}
+function bankCount(){const n=bankIds().length;return n>=PAPER_N?MAXP:0}
+function bankPaper(seed){
+  const R=RES(),W=WRONG();const wrong=new Set([...Object.keys(W),...Object.values(R).flatMap(allItems).filter(x=>x.g<x.m).map(x=>x.id)]);
+  const r0=R[TODAY.date];const used=new Set((r0?(r0.bonus||[]).filter(Boolean).flatMap(r=>r.items).filter(x=>x.rep):[]).map(x=>x.id));
+  const ids=bankIds().filter(id=>!used.has(id));
+  const rnd=a=>a.map(id=>[(id.slice(0,10)<TODAY.date?0:1e10)+hash(id+seed),id]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]); // older questions first
+  const out=[];[1,2,3].forEach(lv=>{const c=ids.filter(id=>lvOf(POOL[id],id)===lv);const w=rnd(c.filter(id=>wrong.has(id))),o=rnd(c.filter(id=>!wrong.has(id)));out.push(...[...w,...o].slice(0,5))});
+  if(out.length<PAPER_N){const rest=rnd(ids.filter(id=>!out.includes(id)));out.push(...rest.slice(0,PAPER_N-out.length))}
+  out.sort((a,b)=>lvOf(POOL[a],a)-lvOf(POOL[b],b));
+  return out.map(id=>({id,rep:true,perm:POOL[id].options?shuffle(POOL[id].options.length,hash(id+seed)):null}));
+}
 function curRes(R){R=R||RES();const r=R[TODAY.date];if(!P)return r;return r&&r.bonus?r.bonus[P-1]:null}
 function setRes(R,obj){if(!P){const old=R[TODAY.date];if(old&&old.bonus)obj.bonus=old.bonus;R[TODAY.date]=obj}else{const r=R[TODAY.date];r.bonus=r.bonus||[];r.bonus[P-1]=obj}}
 const RES=()=>st.get("juni-results",{});           // date -> {items:[{id,s,t,m,g,ms,rev}],score,max,pts,reviewed}
@@ -54,6 +71,7 @@ function mastered(s,t,onDate){
 /* ---------- build today's paper ---------- */
 function shuffle(n,seed){const a=[...Array(n).keys()];let h=seed||1;for(let i=n-1;i>0;i--){h=(h*1103515245+12345)&0x7fffffff;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]]}if(a.every((v,i)=>v===i)&&n>1)a.push(a.shift());return a}
 function buildPaper(set){
+  if(set.bank)return bankPaper(TODAY.date+set.pfx);
   const used=new Set();const items=[];
   set.questions.forEach((q,i)=>{
     let id=set.date+(set.pfx||"")+"-q"+(i+1),hard=false;
@@ -66,8 +84,8 @@ function buildPaper(set){
   });
   if(set.pfx)return items;
   const W=WRONG();const today=set.date;
-  const due=Object.entries(W).filter(([id,w])=>w.due<=today&&POOL[id]).sort((a,b)=>a[1].due.localeCompare(b[1].due)).slice(0,Math.max(0,15-items.length));
-  for(const [id] of due){const q=POOL[id];items.push({id,rev:true,perm:q.options?shuffle(q.options.length,hash(id+today)):null})}
+  const due=Object.entries(W).filter(([id,w])=>w.due<=today&&POOL[id]).sort((a,b)=>a[1].due.localeCompare(b[1].due)).slice(0,5);
+  for(const [id] of due){const q=POOL[id];items.push({id,rev:true,rep:true,perm:q.options?shuffle(q.options.length,hash(id+today)):null})}
   return items;
 }
 function qOf(it){const q=POOL[it.id];if(!q||!it.perm)return q;return{...q,options:it.perm.map(j=>q.options[j]),answer:it.perm.indexOf(q.answer)}}
@@ -84,11 +102,11 @@ function drawToday(){
   if(!TODAY){box.innerHTML=`<div class="card muted">Loading today's questions…</div>`;return}
   if(!S)loadSession();
   const N=S.items.length,mc=S.items.filter(it=>qOf(it).options).length,revN=S.items.filter(it=>it.rev).length,hardN=S.items.filter(it=>it.hard).length;
-  const head=`<div class="card" style="margin-top:6px"><div class="qh"><div><p class="muted" style="margin:0">${esc(fmtDate(TODAY.date))}</p><h2 style="margin:0">${P?`⭐ Bonus ${P} · ${N} questions`:`Today's ${N}`}</h2></div><label class="muted">Explain in <select id="lang"><option>English</option><option>Tiếng Việt</option></select></label></div><p class="muted" style="margin:6px 0 0">${P?`Up to +${BONUS_PTS} extra points · `:""}${esc(TODAY.subjects.join(" · "))} · ${mc} multiple choice + ${N-mc} written${revN?` · ${revN} mistake${revN>1?"s":""} coming back`:""}${hardN?` · ${hardN} harder question${hardN>1?"s":""} for topics you're good at`:""}</p></div>`;
+  const head=`<div class="card" style="margin-top:6px"><div class="qh"><div><p class="muted" style="margin:0">${esc(fmtDate(TODAY.date))}</p><h2 style="margin:0">${`Paper ${P+1} of ${nPapers()}`}</h2></div><label class="muted">Explain in <select id="lang"><option>English</option><option>Tiếng Việt</option></select></label></div><p class="muted" style="margin:6px 0 0">${`Up to ${vnd(S.items.reduce((a,it)=>{const q=POOL[it.id];return a+itemPts(lvOf(q,it.id),1,1,it.rep)},0))} · `}${esc(TODAY.subjects.join(" · "))} · ${mc} multiple choice + ${N-mc} written${revN?` · ${revN} mistake${revN>1?"s":""} coming back`:""}${hardN?` · ${hardN} harder question${hardN>1?"s":""} for topics you're good at`:""}</p></div>`;
   let body="";
   if(PR){box.innerHTML=practiceView();return}
   if(S.phase==="ready"){
-    body=`<div class="card ready"><p class="cheer">${esc(P?pick(["⭐ Bonus round! Every right answer = extra money 💰","⭐ Wow, a bonus round – you're a hard worker, Juni! 💪","⭐ Extra points time! Take it slow and steady 🎯"],"bh"+P):pick(CHEER.hello,"h"))}${streak()>=2?` <br>🔥 ${streak()}-day streak – keep it alive!`:""}</p><p style="margin-top:0">No time limit. The time you spend on each question is recorded. One question at a time. You can go back to check, then press Submit at the end.</p><button class="primary big-btn" id="go">I'm ready – Sẵn sàng nhé!</button></div>`;
+    body=`<div class="card ready"><p class="cheer">${esc(P?pick(["⭐ Another paper – every right answer = money 💰","⭐ Wow, you're a hard worker, Juni! 💪","⭐ More money time! Take it slow and steady 🎯"],"bh"+P):pick(CHEER.hello,"h"))}${streak()>=2?` <br>🔥 ${streak()}-day streak – keep it alive!`:""}</p><p style="margin-top:0">No time limit. The time you spend on each question is recorded. One question at a time. You can go back to check, then press Submit at the end.</p><button class="primary big-btn" id="go">I'm ready – Sẵn sàng nhé!</button></div>`;
   }else if(S.phase==="test"&&S.idx>=N){
     const un=S.items.map((it,i)=>i).filter(i=>!answered(i));
     body=`<div class="card"><h2 style="margin-top:0">Check your answers</h2><p class="muted" style="margin-top:0">Tap a question to look again or change your answer. When you're happy, press Submit.</p>
@@ -98,6 +116,7 @@ function drawToday(){
   }else if(S.phase==="test"){
     const it=S.items[S.idx],q=qOf(it),a=S.ans[S.idx];
     body=`<div class="card"><div class="qh"><span><b>Question ${S.idx+1} of ${N}</b> <span class="muted">· ${esc(q.subject)} · ${esc(q.topic)}</span></span><span class="mk">[${q.marks}]</span></div>
+      <p class="lvl lv${lvOf(POOL[it.id],it.id)}">Level ${lvOf(POOL[it.id],it.id)} · ${vnd(itemPts(lvOf(POOL[it.id],it.id),1,1,it.rep))}${it.rep?" (repeat)":""}</p>
       ${it.rev?`<p class="tag">Mistake from ${esc(it.id.slice(0,10))} – try again</p>`:""}${it.hard?`<p class="tag">Harder question</p>`:""}
       <div class="qtext">${esc(q.q)}</div>
       ${q.options?`<div class="opts" id="opts">${q.options.map((o,j)=>`<label><input type="radio" name="cur" value="${j}" ${a===j?"checked":""}><span><b>${"ABCD"[j]}</b> ${esc(o)}</span></label>`).join("")}</div>`
@@ -113,10 +132,10 @@ function drawToday(){
   }else{ // result
     const r=curRes();const wrong=S.items.map((it,i)=>({it,i,q:qOf(it)})).filter(x=>r.items[x.i].g<x.q.marks);
     const left=wrong.length-S.rv;
-    const pc=r.score/r.max*100,cm=pc>=90?CHEER.top:pc>=70?CHEER.good:pc>=40?CHEER.ok:CHEER.low,nb=(TODAY.bonus||[]).length,dp=dayPts(RES()[TODAY.date]);
-    body=`<div class="card"><p class="cheer">${esc(pick(cm,"r"))}</p><p class="muted" style="margin:0">${P?`Bonus ${P} score`:"Today's score"}</p><p class="big" style="margin:0">${r.score} / ${r.max}</p><p style="margin:4px 0 0"><mark>+${r.pts} points</mark> · 💰 today so far: ${dp} points = ${vndOf(dp)}${streak()>=2?` · 🔥 ${streak()}-day streak`:""}</p><p class="muted">Total time ${fmtMs(r.items.reduce((a,x)=>a+x.ms,0))}</p>
-      ${left>0?`<button class="primary big-btn" id="startrev">Watch the explanations (${left} left)</button><p class="muted">You must watch every explanation for your mistakes to finish today.</p>`:`<p class="cheer">✅ ${esc(pick(CHEER.done,"x"))}</p>${P<nb&&(TODAY.bonus[P]||[]).length?`<button class="primary big-btn" id="nextbonus">⭐ Start Bonus ${P+1} (+${BONUS_PTS} points)</button><p class="muted">Want more points? Try a bonus round!</p>`:P?`<p class="cheer small">🏆 You finished every bonus today – amazing!</p>`:""}${P?`<button id="tomain">Back to today's main score</button> `:""}<button id="d-copy">Copy my score for Mum</button> <span id="d-copied" class="muted" aria-live="polite"></span>`}</div>
-      <div class="card"><h3>Question by question</h3><table><thead><tr><th>#</th><th>Topic</th><th class="n">Mark</th><th class="n">Time</th></tr></thead><tbody>${S.items.map((it,i)=>{const q=qOf(it),x=r.items[i];return `<tr><td>${i+1}${it.rev?" ↺":""}</td><td>${esc(q.topic)}<br><span class="muted">${esc(q.subject)}</span></td><td class="n ${x.g<q.marks?"bad":"good"}">${x.g}/${q.marks}</td><td class="n">${fmtMs(x.ms)}</td></tr>`}).join("")}</tbody></table></div>`;
+    const pc=r.score/r.max*100,cm=pc>=90?CHEER.top:pc>=70?CHEER.good:pc>=40?CHEER.ok:CHEER.low,nb=nPapers()-1,dp=dayPts(RES()[TODAY.date]);
+    body=`<div class="card"><p class="cheer">${esc(pick(cm,"r"))}</p><p class="muted" style="margin:0">Paper ${P+1} score</p><p class="big" style="margin:0">${r.score} / ${r.max}</p><p style="margin:4px 0 0"><mark>+${vnd(r.pts)}</mark> earned · 💰 today so far: ${vnd(dp)}${streak()>=2?` · 🔥 ${streak()}-day streak`:""}</p><p class="muted">Total time ${fmtMs(r.items.reduce((a,x)=>a+x.ms,0))}</p>
+      ${left>0?`<button class="primary big-btn" id="startrev">Watch the explanations (${left} left)</button><p class="muted">You must watch every explanation for your mistakes to finish today.</p>`:`<p class="cheer">✅ ${esc(pick(CHEER.done,"x"))}</p>${P<nb&&(P<(TODAY.bonus||[]).length||bankIds().length>=PAPER_N)?`<button class="primary big-btn" id="nextbonus">⭐ Start paper ${P+2} of ${nb+1}</button><p class="muted">Want to earn more? Up to ${MAXP} papers a day!</p>`:P?`<p class="cheer small">🏆 You finished all ${nb+1} papers today – amazing!</p>`:""}${P?`<button id="tomain">Back to today's main score</button> `:""}<button id="d-copy">Copy my score for Mum</button> <span id="d-copied" class="muted" aria-live="polite"></span>`}</div>
+      <div class="card"><h3>Question by question</h3><table><thead><tr><th>#</th><th>Topic</th><th class="n">Mark</th><th class="n">Money</th><th class="n">Time</th></tr></thead><tbody>${S.items.map((it,i)=>{const q=qOf(it),x=r.items[i];return `<tr><td>${i+1}${it.rev?" ↺":""}</td><td>${esc(q.topic)}<br><span class="muted">${esc(q.subject)}</span></td><td class="n ${x.g<q.marks?"bad":"good"}">${x.g}/${q.marks}</td><td class="n">${x.p!=null?vnd(x.p):""}</td><td class="n">${fmtMs(x.ms)}</td></tr>`}).join("")}</tbody></table></div>`;
   }
   if(S.phase==="result"){const r0=RES()[TODAY.date],cr=curRes();if(r0&&r0.reviewed&&cr&&cr.reviewed)body+=practiceCard()}
   box.innerHTML=head+body;
@@ -158,9 +177,9 @@ function goQ(i){
   leaveQ();S.idx=Math.max(0,Math.min(S.items.length,i));saveS();drawToday();window.scrollTo(0,0);
 }
 function grade(){
-  const items=S.items.map((it,i)=>{const q=qOf(it);const g=q.options?(S.ans[i]===q.answer?q.marks:0):(S.self[i]??0);return{id:it.id,s:byCode(q.subject),t:q.topic,m:q.marks,g,ms:S.ms[i]||0,rev:!!it.rev,hard:!!it.hard}});
+  const items=S.items.map((it,i)=>{const q=qOf(it);const g=q.options?(S.ans[i]===q.answer?q.marks:0):(S.self[i]??0);const lv=lvOf(POOL[it.id],it.id);return{id:it.id,s:byCode(q.subject),t:q.topic,m:q.marks,g,ms:S.ms[i]||0,rev:!!it.rev,hard:!!it.hard,lv,rep:!!it.rep,p:itemPts(lv,g,q.marks,it.rep)}});
   const score=items.reduce((a,x)=>a+x.g,0),max=items.reduce((a,x)=>a+x.m,0);
-  const R=RES();setRes(R,{items,score,max,pts:Math.round(score/max*(P?BONUS_PTS:100)),reviewed:false,at:Date.now()});st.set("juni-results",R);
+  const R=RES();setRes(R,{items,score,max,pts:Math.round(items.reduce((a,x)=>a+x.p,0)*100)/100,reviewed:false,at:Date.now()});st.set("juni-results",R);
   const W=WRONG();
   items.forEach(x=>{if(x.g<x.m){const w=W[x.id]||{tries:0,from:TODAY.date};w.tries++;w.due=addDays(TODAY.date,x.rev?3:3+hash(x.id)%3);W[x.id]=w}else if(x.rev)delete W[x.id]});
   st.set("juni-wrong",W);
@@ -189,9 +208,9 @@ let PR=null;
 function pracState(){const r=RES()[TODAY.date];return (r&&r.practice)||{pts:0,n:0,correct:0,rounds:0}}
 function practiceCard(){
   const ps=pracState(),left=PRAC_MAX-ps.pts;
-  return `<div class="card prac"><h2 style="margin-top:0">🎯 Practice more</h2><p style="margin-top:0">Up to ${PRAC_N} quick questions from what you've learnt – mostly ones you found tricky. <b>+1 point</b> for every right answer.</p>
-    <p class="muted">Today: <b>${ps.pts} / ${PRAC_MAX}</b> practice points · ${ps.rounds} round${ps.rounds===1?"":"s"} done</p>
-    ${left>0?`<button class="primary big-btn" id="pstart">Start a round 🚀</button>`:`<p class="cheer small">🏆 You've earned all ${PRAC_MAX} practice points today – incredible! You can still practise for fun tomorrow.</p>`}</div>`;
+  return `<div class="card prac"><h2 style="margin-top:0">🎯 Practice more</h2><p style="margin-top:0">Up to ${PRAC_N} quick questions from what you've learnt – mostly ones you found tricky. <b>No money</b> – just for fun and to get better at your weak spots.</p>
+    <p class="muted">Today: ${ps.correct} right answers · ${ps.rounds} round${ps.rounds===1?"":"s"} done</p>
+    <button class="primary big-btn" id="pstart">Start a round 🚀</button></div>`;
 }
 function startPractice(){
   const today=TODAY.date,W=WRONG(),R=RES();
@@ -219,16 +238,16 @@ function practiceView(){
   const ps=pracState();
   if(PR.done){const N=PR.items.length;const pc=PR.correct/N;
     return `<div class="card prac"><p class="cheer">${pc>=0.9?"🏆 Perfect practice!":pc>=0.7?"🎉 Great round, Juni!":pc>=0.4?"👏 Nice effort!":"🌱 Good try – practice makes progress!"}</p>
-      <p class="big" style="margin:0">${PR.correct} / ${N}</p><p><mark>+${PR.earned} points</mark> · practice today ${ps.pts}/${PRAC_MAX} · 💰 today so far ${vndOf(dayPts(RES()[TODAY.date]))}</p>
-      <div class="row navrow">${ps.pts<PRAC_MAX?`<button class="primary" id="pstart">Another round 🚀</button>`:""}<button id="pend">Finish</button></div></div>`}
+      <p class="big" style="margin:0">${PR.correct} / ${N}</p><p>⭐ ${ps.correct} right answers in practice today · 💰 papers today ${vnd(dayPts(RES()[TODAY.date]))}</p>
+      <div class="row navrow"><button class="primary" id="pstart">Another round 🚀</button><button id="pend">Finish</button></div></div>`}
   const it=PR.items[PR.i],q=qOf(it),ch=PR.chosen;
-  const fb=ch==null?"":ch===q.answer?`<div class="fb ok">✅ ${esc(pick(["Correct!","Nailed it!","Yes! +1 point","Brilliant!","Chính xác!"],it.id))}</div>`:`<div class="fb no">❌ Not quite. The answer is <strong>${"ABCD"[q.answer]}</strong>.<div style="margin-top:6px">${esc(exp(q)||q.scheme)}</div></div>`;
+  const fb=ch==null?"":ch===q.answer?`<div class="fb ok">✅ ${esc(pick(["Correct!","Nailed it!","Yes!","Brilliant!","Chính xác!"],it.id))}</div>`:`<div class="fb no">❌ Not quite. The answer is <strong>${"ABCD"[q.answer]}</strong>.<div style="margin-top:6px">${esc(exp(q)||q.scheme)}</div></div>`;
   return `<div class="card prac"><div class="qh"><span><b>🎯 Practice ${PR.i+1} of ${PR.items.length}</b> <span class="muted">· ${esc(q.subject)} · ${esc(q.topic)}</span></span><span class="mk">+1</span></div>
     <div class="bar" style="margin:8px 0;height:8px"><i style="width:${Math.round(PR.i/PR.items.length*100)}%;background:var(--good)"></i></div>
     <div class="qtext">${esc(q.q)}</div>
     <div class="opts">${q.options.map((o,j)=>`<label class="${ch==null?"":j===q.answer?"ok":j===ch?"no":""}" data-po="${j}"><input type="radio" name="pq" ${ch===j?"checked":""} ${ch!=null?"disabled":""}><span><b>${"ABCD"[j]}</b> ${esc(o)}</span></label>`).join("")}</div>
     ${fb}${ch!=null?`<div class="row navrow"><button class="primary" id="pnext">${PR.i+1<PR.items.length?"Continue →":"See my result"}</button></div>`:""}
-    <p class="muted" style="margin-bottom:0">Practice today: ${ps.pts}/${PRAC_MAX} points · <button class="linkbtn" id="pend">stop</button></p></div>`;
+    <p class="muted" style="margin-bottom:0">Practice today: ${ps.correct} right · <button class="linkbtn" id="pend">stop</button></p></div>`;
 }
 
 /* ---------- send results to Mum's Google Sheet ---------- */
@@ -237,15 +256,15 @@ function payload(date,r,sfx){
   sfx=sfx||"";const S2=st.get("juni-session-"+date+sfx,null)||{items:[],ans:{}};
   const items=r.items.map((x,i)=>{const it=S2.items[i];const q=POOL[x.id]||{};const a=S2.ans?S2.ans[i]:null;
     let ans=a;if(q.options&&a!=null&&a!==""){const qq=it?qOf(it):q;ans=(qq&&qq.options?qq.options[a]:a)}
-    return{id:x.id,subject:q.subject||x.s,topic:x.t,type:q.options?"MCQ":"Written",m:x.m,g:x.g,ms:x.ms,rev:x.rev,hard:x.hard,a:ans}});
+    return{id:x.id,subject:q.subject||x.s,topic:x.t,type:(q.options?"MCQ":"Written")+" L"+(x.lv||lvOf(q,x.id))+(x.rep?" repeat":""),m:x.m,g:x.g,ms:x.ms,rev:x.rev,hard:x.hard,a:ans}});
   const set=SETS.find(z=>z.date===date);
-  return{key:CFG.key,date:date+sfx,subjects:(sfx?"Bonus "+sfx.slice(2)+": ":"")+(set?set.subjects.join(" + "):""),score:r.score,max:r.max,pts:r.pts,secs:Math.round(r.items.reduce((a,x)=>a+x.ms,0)/1000),n:r.items.length,wrong:r.items.filter(x=>x.g<x.m).length,reviewed:!!r.reviewed,items};
+  return{key:CFG.key,date:date+sfx,subjects:"Paper "+(sfx?+sfx.slice(2)+1:1)+": "+(set?set.subjects.join(" + "):""),score:r.score,max:r.max,pts:Math.round(r.pts*100),secs:Math.round(r.items.reduce((a,x)=>a+x.ms,0)/1000),n:r.items.length,wrong:r.items.filter(x=>x.g<x.m).length,reviewed:!!r.reviewed,items};
 }
 function syncAll(){
   if(!CFG.url||!navigator.onLine)return;
   const R=RES();
   Object.entries(R).forEach(([date,r0])=>{
-    const pr=r0.practice;if(pr&&pr.n&&pr.sent!==pr.n){fetch(CFG.url,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({key:CFG.key,date:date+"-practice",subjects:"Practice ("+pr.rounds+" rounds)",score:pr.correct,max:pr.n,pts:pr.pts,secs:0,n:pr.n,wrong:pr.n-pr.correct,reviewed:true,items:[]})}).then(()=>{const R2=RES();if(R2[date]&&R2[date].practice){R2[date].practice.sent=pr.n;st.set("juni-results",R2)}}).catch(()=>{})}
+    const pr=r0.practice;if(pr&&pr.n&&pr.sent!==pr.n){fetch(CFG.url,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({key:CFG.key,date:date+"-practice",subjects:"Practice, no money ("+pr.rounds+" rounds)",score:pr.correct,max:pr.n,pts:pr.pts,secs:0,n:pr.n,wrong:pr.n-pr.correct,reviewed:true,items:[]})}).then(()=>{const R2=RES();if(R2[date]&&R2[date].practice){R2[date].practice.sent=pr.n;st.set("juni-results",R2)}}).catch(()=>{})}
     [[r0,""],...(r0.bonus||[]).map((b,i)=>[b,"-b"+(i+1)])].forEach(([r,sfx],k)=>{
       if(!r)return;const tag=r.reviewed?"r":"g";if(r.sent===tag)return;
       fetch(CFG.url,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload(date,r,sfx))})
@@ -317,14 +336,14 @@ function drawWeek(){
   const today=todayISO(),mon=mondayOf(today),days=weekData(mon);
   const total=days.reduce((a,x)=>a+x.pts,0),done=days.filter(x=>x.r).length,elapsed=days.filter(x=>!x.future).length;
   $("w-range").textContent=`${fmtDate(mon,{day:"numeric",month:"short"})} – ${fmtDate(addDays(mon,6),{day:"numeric",month:"short"})}`;
-  $("w-days").innerHTML=days.map(x=>`<div class="prow" style="grid-template-columns:5.5em minmax(0,1fr) 4.2em"><span>${esc(fmtDate(x.d,{weekday:"short",day:"numeric"}))}</span><div class="bar"><i style="width:${Math.min(100,x.pts/DAYMAX*100)}%;background:${x.r&&x.r.pts>=80?"var(--good)":x.pts>=50?"var(--acc)":"var(--bad)"}"></i></div><span class="num">${x.future?"–":x.pts}${x.r&&!x.r.reviewed?" ⚠":""}</span></div>`).join("");
-  $("w-total").textContent=`${total} / ${WEEKMAX}`;$("w-avg").textContent=`${Math.round(total/7)} / ${DAYMAX}`;
+  $("w-days").innerHTML=days.map(x=>`<div class="prow" style="grid-template-columns:5.5em minmax(0,1fr) 4.2em"><span>${esc(fmtDate(x.d,{weekday:"short",day:"numeric"}))}</span><div class="bar"><i style="width:${Math.min(100,x.pts/DAYMAX*100)}%;background:${x.r&&x.r.pts>=80?"var(--good)":x.pts>=50?"var(--acc)":"var(--bad)"}"></i></div><span class="num">${x.future?"–":x.pts?(Math.round(x.pts/10)/10).toLocaleString("vi-VN")+"k":"0"}${x.r&&!x.r.reviewed?" ⚠":""}</span></div>`).join("");
+  $("w-total").textContent=vnd(total);$("w-avg").textContent=vnd(total/7);
   const left=WEEKMAX-total,openDays=days.filter(x=>!x.r&&x.d>=todayISO()&&x.d>="2026-12-11").length;
-  $("w-tier").innerHTML=`Reward so far: <mark>${vnd(total)}</mark> <span class="muted">(100 points = ${vnd(100)})</span>`+(openDays?`<p class="cheer small">💰 You can still earn up to ${vnd(openDays*DAYMAX)} this week – keep going, Juni!${streak()>=2?` 🔥 ${streak()}-day streak!`:""}</p>`:`<p class="cheer small">🎉 Week finished – well done, Juni!</p>`);
-  $("w-rewards").innerHTML=`<tr class="now"><td><b>This week: ${total}</b></td><td class="n"><b>${vnd(total)}</b></td></tr>`+(REWARDS.examples||[]).map(x=>`<tr><td>${x} points</td><td class="n">${vnd(x)}</td></tr>`).join("");
+  $("w-tier").innerHTML=`Reward so far: <mark>${vnd(total)}</mark>`+(openDays?`<p class="cheer small">💰 You can still earn up to ${vnd(openDays*DAYMAX)} this week – keep going, Juni!${streak()>=2?` 🔥 ${streak()}-day streak!`:""}</p>`:`<p class="cheer small">🎉 Week finished – well done, Juni!</p>`);
+  $("w-rewards").innerHTML=`<tr><td>Level 1 question (5 per paper)</td><td class="n">${vnd(5)}</td></tr><tr><td>Level 2 question (5 per paper)</td><td class="n">${vnd(10)}</td></tr><tr><td>Level 3 question (5 per paper)</td><td class="n">${vnd(20)}</td></tr><tr><td>Repeated question</td><td class="n">half</td></tr><tr><td>One full paper</td><td class="n">${vnd(175)}</td></tr><tr><td>Max a day (${MAXP} papers)</td><td class="n">${vnd(DAYMAX)}</td></tr><tr class="now"><td><b>This week so far</b></td><td class="n"><b>${vnd(total)}</b></td></tr>`;
   $("w-eval").innerHTML=evaluate(days,elapsed,done,total);
   const R=RES();const weeks={};Object.keys(R).forEach(d=>{const m=mondayOf(d);if(m!==mon)weeks[m]=(weeks[m]||0)+dayPts(R[d])});
-  $("w-hist").innerHTML=Object.entries(weeks).sort((a,b)=>b[0].localeCompare(a[0])).map(([m,p])=>{return `<div><b>${p}/${WEEKMAX}</b> · week of ${esc(fmtDate(m,{day:"numeric",month:"short"}))} · ${vnd(p)}</div>`}).join("")||`<div class="muted">No earlier weeks yet.</div>`;
+  $("w-hist").innerHTML=Object.entries(weeks).sort((a,b)=>b[0].localeCompare(a[0])).map(([m,p])=>{return `<div><b>${vnd(p)}</b> · week of ${esc(fmtDate(m,{day:"numeric",month:"short"}))} </div>`}).join("")||`<div class="muted">No earlier weeks yet.</div>`;
 }
 function evaluate(days,elapsed,done,total){
   const items=days.filter(x=>x.r).flatMap(x=>allItems(x.r));
@@ -342,13 +361,13 @@ function evaluate(days,elapsed,done,total){
   const strong=tops.filter(x=>x.p>=80).slice(-2);if(strong.length)L.push(`<li>Strong: ${strong.map(x=>`${esc(x.key)} (${x.p}%)`).join(", ")}.</li>`);
   if(avgT)L.push(`<li>Average time per multiple-choice question: <b>${fmtMs(avgT)}</b>.</li>`);
   if(revs.length)L.push(`<li>Mistakes that came back: fixed ${fixed} of ${revs.length}.</li>`);
-  const msg=total>=1000?"Excellent week – keep it up!":acc>=70?"Good work. Doing every day is the easiest way to add points.":"Keep going: watch the explanations carefully and the mistakes will come back easier.";
+  const msg=total>=3500?"Excellent week – keep it up!":acc>=70?"Good work. Doing every day is the easiest way to add points.":"Keep going: watch the explanations carefully and the mistakes will come back easier.";
   return `<ul>${L.join("")}</ul><p><mark>Coach</mark> ${msg}</p>`;
 }
 function weekReport(){const today=todayISO(),mon=mondayOf(today),days=weekData(mon);const total=days.reduce((a,x)=>a+x.pts,0);
-  return `Juni – week of ${mon}: ${total}/${WEEKMAX} (avg ${Math.round(total/7)}/${DAYMAX}) – reward ${vnd(total)}\n`+days.filter(x=>!x.future).map(x=>`${x.d}: ${x.r?x.pts+" pts (main "+x.r.score+"/"+x.r.max+((x.r.bonus||[]).filter(Boolean).map((b,i)=>", bonus "+(i+1)+" "+b.score+"/"+b.max).join(""))+(x.r.practice&&x.r.practice.pts?", practice +"+x.r.practice.pts:"")+")":"not done – 0"}`).join("\n")}
+  return `Juni – week of ${mon}: reward ${vnd(total)} (avg ${vnd(total/7)} a day)\n`+days.filter(x=>!x.future).map(x=>`${x.d}: ${x.r?vnd(x.pts)+" (paper 1 "+x.r.score+"/"+x.r.max+((x.r.bonus||[]).filter(Boolean).map((b,i)=>", paper "+(i+2)+" "+b.score+"/"+b.max).join(""))+(x.r.practice&&x.r.practice.pts?", practice +"+x.r.practice.pts:"")+")":"not done – 0"}`).join("\n")}
 function dayReport(){const r=RES()[TODAY.date];const per={};allItems(r).forEach(x=>{const k=SUBJ[x.s].short;per[k]=per[k]||[0,0];per[k][0]+=x.g;per[k][1]+=x.m});
-  return `Juni – ${TODAY.date}: ${dayPts(r)} points (main ${r.score}/${r.max}${(r.bonus||[]).filter(Boolean).map((b,i)=>`, bonus ${i+1}: ${b.score}/${b.max}`).join("")}${r.practice&&r.practice.pts?`, practice +${r.practice.pts}`:""}) = ${vndOf(dayPts(r))}, time ${fmtMs(allItems(r).reduce((a,x)=>a+x.ms,0))}\n`+Object.entries(per).map(([k,v])=>`${k}: ${v[0]}/${v[1]}`).join("\n")}
+  return `Juni – ${TODAY.date}: ${vnd(dayPts(r))} (paper 1: ${r.score}/${r.max}${(r.bonus||[]).filter(Boolean).map((b,i)=>`, paper ${i+2}: ${b.score}/${b.max}`).join("")}${r.practice&&r.practice.pts?`, practice +${r.practice.pts}`:""}), time ${fmtMs(allItems(r).reduce((a,x)=>a+x.ms,0))}\n`+Object.entries(per).map(([k,v])=>`${k}: ${v[0]}/${v[1]}`).join("\n")}
 async function copy(txt,where){try{await navigator.clipboard.writeText(txt);$(where).textContent="Copied – paste it to Mum."}catch(e){$(where).textContent=txt}}
 $("w-copy").onclick=()=>copy(weekReport(),"w-copied");
 
@@ -387,7 +406,7 @@ Promise.all([
   const today=todayISO();
   const dates=(ix.dates||[]).filter(d=>d<=today).sort();
   SETS=(await Promise.all(dates.map(d=>fetch(`data/daily/${d}.json`).then(r=>r.ok?r.json():null).catch(()=>null)))).filter(Boolean);
-  SETS.forEach(s=>{s.questions.forEach((q,i)=>POOL[s.date+"-q"+(i+1)]=q);(s.hard||[]).forEach((q,i)=>POOL[s.date+"-h"+(i+1)]=q);(s.bonus||[]).forEach((b,k)=>b.forEach((q,i)=>POOL[s.date+"-b"+(k+1)+"-q"+(i+1)]=q))});
+  SETS.forEach(s=>{if(s.papers){s.questions=s.papers[0];s.bonus=s.papers.slice(1)}s.questions.forEach((q,i)=>POOL[s.date+"-q"+(i+1)]=q);(s.hard||[]).forEach((q,i)=>POOL[s.date+"-h"+(i+1)]=q);(s.bonus||[]).forEach((b,k)=>b.forEach((q,i)=>POOL[s.date+"-b"+(k+1)+"-q"+(i+1)]=q))});
   TODAY=SETS[SETS.length-1]||null;
   if(TODAY){P=+st.get(PKEY(),0)||0;const r0=RES()[TODAY.date];if(P&&!(r0&&r0.reviewed))P=0}
   if(tab==="today")drawToday();else showTab(tab);
