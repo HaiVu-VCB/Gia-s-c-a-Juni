@@ -2,7 +2,7 @@
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const st={get:(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const st={get:(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}try{window.JUNI_CLOUD&&window.JUNI_CLOUD.touch(k)}catch(e){}}};
 const {SUBJ,ORDER,byCode}=window.JUNI;
 
 /* ---------- dates (Vietnam time) ---------- */
@@ -464,6 +464,7 @@ function dayReport(){const r=RES()[TODAY.date];const per={};allItems(r).forEach(
   return `Juni – ${TODAY.date}: main ${r.score}/${r.max}${(r.bonus||[]).filter(b=>b&&b.items&&b.items.length).map((b,i)=>`, review ${i+1}: ${b.score}/${b.max}`).join("")}${r.wk?`, weekly test ${r.wk.score}/${r.wk.max}`:""}, time ${fmtMs(allItems(r).reduce((a,x)=>a+x.ms,0))}. Rewards this week: ${VND(wr.total)}\n`+Object.entries(per).map(([k,v])=>`${k}: ${v[0]}/${v[1]}`).join("\n")}
 async function copy(txt,where){try{await navigator.clipboard.writeText(txt);$(where).textContent="Copied – paste it to Mum."}catch(e){$(where).textContent=txt}}
 $("w-copy").onclick=()=>copy(weekReport(),"w-copied");
+if($("signout"))$("signout").onclick=()=>{if(window.JUNI_CLOUD&&window.JUNI_CLOUD.enabled)window.JUNI_CLOUD.signOut()};
 
 /* ---------- review tab ---------- */
 let rTopic="";
@@ -492,11 +493,12 @@ function drawSyl(){const S0=SUBJ[subj];
 /* ---------- start ---------- */
 drawSubjs();showTab(tab);
 try{speechSynthesis.getVoices()}catch(e){}
-Promise.all([
+(window.JUNI_CLOUD?window.JUNI_CLOUD.ready:Promise.resolve()).then(()=>Promise.all([
   fetch("data/index.json",{cache:"no-store"}).then(r=>r.json()),
   fetch("data/rewards.json",{cache:"no-store"}).then(r=>r.json()).catch(()=>({tiers:[]})),
   fetch("data/config.json",{cache:"no-store"}).then(r=>r.json()).catch(()=>({})),
-]).then(async([ix,rw,cf])=>{
+])).then(async([ix,rw,cf])=>{
+  subj=st.get("juni-subj",subj);lang=st.get("juni-lang",lang);
   CFG=cf||{};
   REWARDS=rw;
   const today=todayISO();

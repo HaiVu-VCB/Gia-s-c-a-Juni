@@ -131,6 +131,7 @@ ul{padding-left:20px}
   <div class="card" id="w-teach"></div>
   <div class="card"><h3>Earlier weeks</h3><div id="w-hist" class="hist"></div></div>
   <div class="card"><button id="w-copy">Copy this week's report for Mum</button> <span id="w-copied" class="muted" aria-live="polite"></span></div>
+  <div class="card"><p class="muted" style="margin:0"><span id="cloud-status">☁️ Saved on this phone</span> <span id="cloud-who"></span></p><button id="signout" class="linkbtn">Sign out</button></div>
 </section>
 
 <section id="p-review" hidden>
@@ -163,6 +164,21 @@ ul{padding-left:20px}
   <button role="tab" id="t-syllabus" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M5 4h10l4 4v12H5z"/><path d="M9 12h6M9 16h6"/></svg>Syllabus</button>
 </nav>
 
+<div id="login" class="player" hidden role="dialog" aria-modal="true" aria-labelledby="li-title">
+  <form class="pl-box" id="li-form" autocomplete="on">
+    <h2 id="li-title" style="margin:0 0 4px">Gia sư của <mark>Juni</mark></h2>
+    <p class="muted" style="margin:0 0 12px">Sign in to keep your scores and rewards safe.</p>
+    <label>Email<input id="li-email" type="email" autocomplete="username" required style="width:100%;margin:4px 0 10px"></label>
+    <label>Password<input id="li-pass" type="password" autocomplete="current-password" required style="width:100%;margin:4px 0 12px"></label>
+    <button class="primary big-btn" id="li-go" type="submit">Sign in</button>
+    <p id="li-msg" class="muted" aria-live="polite" style="margin:8px 0 0"></p>
+  </form>
+</div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="cloud.js"></script>
 <script src="subjects.js"></script>
 <script src="app.js"></script>
 </body>
