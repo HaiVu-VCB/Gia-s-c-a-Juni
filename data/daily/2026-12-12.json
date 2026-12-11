@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-12",
+ "subjects": [
+  "Chemistry 0620",
+  "Business (Edexcel 4BS1)"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Chemistry 0620",
+    "topic": "States of matter",
+    "level": 1,
+    "marks": 1,
+    "q": "In which state are the particles closely packed in a regular arrangement?",
+    "options": [
+     "gas",
+     "liquid",
+     "solid",
+     "all three states"
+    ],
+    "answer": 2,
+    "scheme": "Solid: particles touching, in a regular (lattice) arrangement, vibrating about fixed positions.",
+    "explain_en": "Think about how particles are arranged in each state. In a solid, particles touch each other and sit in neat, regular rows. In a liquid they also touch, but the arrangement is irregular. In a gas the particles are far apart and random. Trap: liquids are close together too, but not regular.",
+    "explain_vi": "Hãy nghĩ về cách sắp xếp hạt ở mỗi trạng thái. Ở chất rắn, các hạt chạm nhau và xếp thành hàng đều đặn. Ở chất lỏng, các hạt cũng chạm nhau nhưng sắp xếp không đều. Ở chất khí, các hạt ở xa nhau và hỗn loạn. Bẫy: chất lỏng cũng có hạt gần nhau, nhưng không đều đặn (regular)."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "States of matter",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the change from a gas to a liquid called?",
+    "options": [
+     "melting",
+     "condensation",
+     "evaporation",
+     "sublimation"
+    ],
+    "answer": 1,
+    "scheme": "Gas → liquid = condensation.",
+    "explain_en": "Match each word to its change. Melting is solid to liquid. Evaporation and boiling are liquid to gas. Condensation is the reverse: gas to liquid, like water drops on a cold window. Trap: sublimation is solid straight to gas.",
+    "explain_vi": "Ghép mỗi từ với sự chuyển thể. Melting là rắn sang lỏng. Evaporation và boiling là lỏng sang khí. Condensation là ngược lại: khí sang lỏng, như giọt nước đọng trên cửa kính lạnh. Bẫy: sublimation là rắn chuyển thẳng sang khí."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 1,
+    "marks": 1,
+    "q": "Which of these is a factor of production?",
+    "options": [
+     "profit",
+     "enterprise",
+     "sales revenue",
+     "a customer"
+    ],
+    "answer": 1,
+    "scheme": "Factors of production: land, labour, capital, enterprise.",
+    "explain_en": "Factors of production are the resources a business uses to make goods and services. There are four: land, labour, capital and enterprise. Enterprise is the skill of the person who takes the risk and brings the other factors together. Profit and revenue are results of business activity, not inputs. Trap: a customer buys the product; they are not used to make it.",
+    "explain_vi": "Factors of production là các nguồn lực doanh nghiệp dùng để tạo ra hàng hóa và dịch vụ. Có bốn yếu tố: land, labour, capital và enterprise. Enterprise là kỹ năng của người dám chấp nhận rủi ro và kết hợp các yếu tố khác. Profit và revenue là kết quả, không phải đầu vào. Bẫy: khách hàng mua sản phẩm, không phải yếu tố để làm ra sản phẩm."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 1,
+    "marks": 1,
+    "q": "A farm grows rice. Which sector of the economy is it in?",
+    "options": [
+     "tertiary",
+     "secondary",
+     "primary",
+     "public"
+    ],
+    "answer": 2,
+    "scheme": "Primary sector: extracting or growing natural resources (farming, fishing, mining).",
+    "explain_en": "The primary sector takes resources from nature, like farming, fishing and mining. The secondary sector turns raw materials into products, like a factory making rice noodles. The tertiary sector provides services, like a shop or a bank. Growing rice is taking from nature, so it is primary. Trap: 'public sector' is about who owns a business, not what it does.",
+    "explain_vi": "Khu vực primary khai thác tài nguyên từ thiên nhiên như trồng trọt, đánh bắt cá, khai khoáng. Khu vực secondary biến nguyên liệu thành sản phẩm, như nhà máy làm bún gạo. Khu vực tertiary cung cấp dịch vụ, như cửa hàng hay ngân hàng. Trồng lúa là lấy từ thiên nhiên nên thuộc primary. Bẫy: 'public sector' nói về ai sở hữu doanh nghiệp, không phải doanh nghiệp làm gì."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "States of matter",
+    "level": 1,
+    "marks": 1,
+    "q": "Which statement describes diffusion?",
+    "options": [
+     "particles move from low to high concentration",
+     "particles move from high to low concentration",
+     "it only happens in solids",
+     "particles stop moving when they mix"
+    ],
+    "answer": 1,
+    "scheme": "Diffusion: net movement of particles from a region of higher concentration to lower concentration, due to their random motion.",
+    "explain_en": "Particles in liquids and gases move randomly all the time. Because of this, they spread out from where there are many of them to where there are few. That is diffusion: from high concentration to low concentration. It is fastest in gases, slower in liquids, and almost does not happen in solids. Trap: particles never stop moving, even after mixing.",
+    "explain_vi": "Các hạt trong chất lỏng và chất khí luôn chuyển động hỗn loạn. Vì vậy chúng lan ra từ nơi có nhiều hạt đến nơi có ít hạt. Đó là diffusion: từ nồng độ cao đến nồng độ thấp. Khuếch tán nhanh nhất ở chất khí, chậm hơn ở chất lỏng, và gần như không xảy ra ở chất rắn. Bẫy: các hạt không bao giờ ngừng chuyển động, kể cả sau khi đã trộn đều."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "States of matter",
+    "level": 2,
+    "marks": 1,
+    "q": "Why does a gas exert a pressure on the walls of its container?",
+    "options": [
+     "the particles are attracted to the walls",
+     "the particles collide with the walls",
+     "the particles expand when they touch the walls",
+     "the particles are heavier near the walls"
+    ],
+    "answer": 1,
+    "scheme": "Gas particles move randomly and collide with the walls; each collision pushes on the wall, giving pressure.",
+    "explain_en": "Gas particles move fast in all directions. They keep hitting the walls of the container. Each hit pushes a tiny force on the wall. Billions of hits every second add up to the gas pressure. Trap: particles themselves never expand; only the space between them changes.",
+    "explain_vi": "Các hạt khí chuyển động nhanh theo mọi hướng. Chúng liên tục va vào thành bình. Mỗi lần va chạm tạo một lực nhỏ đẩy lên thành bình. Hàng tỉ lần va chạm mỗi giây cộng lại thành áp suất khí. Bẫy: bản thân các hạt không bao giờ to ra; chỉ khoảng cách giữa chúng thay đổi."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 2,
+    "marks": 1,
+    "q": "A café owner has $5,000. She buys a new coffee machine instead of a delivery scooter. What is the opportunity cost?",
+    "options": [
+     "the coffee machine",
+     "the delivery scooter",
+     "the $5,000",
+     "the profit from selling coffee"
+    ],
+    "answer": 1,
+    "scheme": "Opportunity cost = the next best alternative given up (the scooter).",
+    "explain_en": "Opportunity cost is the next best choice you give up when you make a decision. The owner could buy only one thing with her $5,000. She chose the coffee machine. So what she gave up, the delivery scooter, is the opportunity cost. Trap: the money spent is not the opportunity cost; the option lost is.",
+    "explain_vi": "Opportunity cost là lựa chọn tốt nhất tiếp theo mà ta phải bỏ qua khi quyết định. Chủ quán chỉ mua được một thứ với 5.000 đô. Cô ấy chọn máy pha cà phê. Vậy thứ bị bỏ qua, chiếc xe giao hàng, là opportunity cost. Bẫy: số tiền đã tiêu không phải opportunity cost; lựa chọn bị mất mới là nó."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "States of matter",
+    "level": 2,
+    "marks": 1,
+    "q": "A substance melts at −7 °C and boils at 59 °C. What is its state at 25 °C?",
+    "options": [
+     "solid",
+     "liquid",
+     "gas",
+     "solid and gas"
+    ],
+    "answer": 1,
+    "scheme": "25 °C is between the melting point and the boiling point, so it is a liquid.",
+    "explain_en": "Put the temperatures on a number line. Below −7 °C the substance is solid. Between −7 °C and 59 °C it is liquid. Above 59 °C it is gas. 25 °C is between −7 and 59, so it is a liquid. Trap: a negative melting point does not mean it is a gas.",
+    "explain_vi": "Đặt các nhiệt độ lên trục số. Dưới −7 °C chất ở thể rắn. Từ −7 °C đến 59 °C là thể lỏng. Trên 59 °C là thể khí. 25 °C nằm giữa −7 và 59 nên chất ở thể lỏng. Bẫy: nhiệt độ nóng chảy âm không có nghĩa là chất ở thể khí."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 2,
+    "marks": 1,
+    "q": "Which stakeholder group is most likely to want a business to pay higher wages?",
+    "options": [
+     "shareholders",
+     "customers",
+     "employees",
+     "government"
+    ],
+    "answer": 2,
+    "scheme": "Employees benefit directly from higher wages.",
+    "explain_en": "A stakeholder is any group affected by a business. Each group wants different things. Employees want good pay and job security, so they want higher wages. Shareholders may prefer lower costs so profits and dividends are higher. Trap: the question asks who wants it most, so choose the group who gains directly.",
+    "explain_vi": "Stakeholder là bất kỳ nhóm nào bị ảnh hưởng bởi doanh nghiệp. Mỗi nhóm muốn những điều khác nhau. Nhân viên muốn lương tốt và việc làm ổn định, nên họ muốn lương cao hơn. Cổ đông có thể thích chi phí thấp để lợi nhuận và cổ tức cao hơn. Bẫy: câu hỏi hỏi ai muốn nhất, nên chọn nhóm được lợi trực tiếp."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 2,
+    "marks": 3,
+    "q": "Linh runs a small bakery in Hanoi as a sole trader. She borrowed money to buy new ovens.\nExplain one disadvantage to Linh of being a sole trader.",
+    "scheme": "Unlimited liability [1]\nLinh is personally responsible for all the bakery's debts, so her own possessions (e.g. house, savings) could be taken [1]\nContext: if the bakery cannot repay the loan for the ovens [1]\n(Other valid: hard to raise finance / long hours, no one to share workload – with development and context)",
+    "explain_en": "A sole trader owns the business alone. One big disadvantage is unlimited liability. This means the owner and the business are legally the same. If the bakery cannot repay the loan for the ovens, Linh must pay from her own money. She could even lose her house. For 3 marks, give the point, explain it, and link it to Linh's bakery.",
+    "explain_vi": "Sole trader là người sở hữu doanh nghiệp một mình. Một nhược điểm lớn là unlimited liability. Nghĩa là về pháp lý, chủ và doanh nghiệp là một. Nếu tiệm bánh không trả được khoản vay mua lò, Linh phải trả bằng tiền riêng. Cô ấy thậm chí có thể mất nhà. Để được 3 điểm: nêu ý, giải thích, và gắn với tiệm bánh của Linh."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "States of matter",
+    "level": 3,
+    "marks": 1,
+    "q": "During boiling, the temperature of a liquid stays constant even though it is still being heated. Why?",
+    "options": [
+     "the energy is used to overcome the forces of attraction between particles",
+     "the particles stop moving",
+     "the heat escapes to the air",
+     "the particles become bigger"
+    ],
+    "answer": 0,
+    "scheme": "Energy supplied is used to break/overcome intermolecular forces (not to raise kinetic energy), so temperature is constant.",
+    "explain_en": "Temperature measures the average kinetic energy of the particles. While boiling, the energy put in does not make particles move faster. Instead it is used to pull particles apart against the forces of attraction. That is why the heating curve has a flat part. Once all the liquid has become gas, the temperature rises again. Trap: particles never stop moving, and they never get bigger.",
+    "explain_vi": "Nhiệt độ đo động năng trung bình của các hạt. Trong lúc sôi, năng lượng cung cấp không làm hạt chuyển động nhanh hơn. Thay vào đó, nó dùng để kéo các hạt ra xa nhau, thắng lực hút giữa chúng. Vì vậy đường đun nóng có đoạn nằm ngang. Khi chất lỏng đã thành khí hết, nhiệt độ lại tăng. Bẫy: hạt không bao giờ ngừng chuyển động và cũng không to ra."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "States of matter",
+    "level": 3,
+    "marks": 1,
+    "q": "Ammonia gas (Mr = 17) and hydrogen chloride gas (Mr = 36.5) are released at opposite ends of a long tube. A white ring forms where they meet. Where does it form, and why?",
+    "options": [
+     "in the middle, because both gases move at the same speed",
+     "nearer the hydrogen chloride end, because ammonia has a lower Mr and diffuses faster",
+     "nearer the ammonia end, because ammonia is lighter",
+     "nearer the hydrogen chloride end, because hydrogen chloride diffuses faster"
+    ],
+    "answer": 1,
+    "scheme": "Lower Mr → faster diffusion. NH₃ travels further, so the ring forms nearer the HCl end.",
+    "explain_en": "At the same temperature, lighter particles move faster. Ammonia has Mr 17, which is less than half of hydrogen chloride's 36.5. So ammonia diffuses faster and travels further along the tube. The gases meet closer to where the slower gas started: the hydrogen chloride end. Trap: 'lighter' is right, but the ring is far from the lighter gas, not near it.",
+    "explain_vi": "Ở cùng nhiệt độ, hạt nhẹ hơn chuyển động nhanh hơn. Ammonia có Mr 17, nhỏ hơn một nửa so với 36,5 của hydrogen chloride. Vì vậy ammonia khuếch tán nhanh hơn và đi được xa hơn trong ống. Hai khí gặp nhau gần đầu của khí chậm hơn: đầu hydrogen chloride. Bẫy: 'nhẹ hơn' là đúng, nhưng vòng trắng ở xa đầu khí nhẹ, không phải gần nó."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 3,
+    "marks": 1,
+    "q": "A business that makes furniture opens its own shop to sell the furniture to the public. Which sectors does it now operate in?",
+    "options": [
+     "primary and secondary",
+     "secondary and tertiary",
+     "primary only",
+     "tertiary only"
+    ],
+    "answer": 1,
+    "scheme": "Making furniture = secondary (manufacturing); selling in a shop = tertiary (service).",
+    "explain_en": "First classify each activity separately. Making furniture changes raw wood into a product, so it is secondary. Selling to the public in a shop is a service, so it is tertiary. The business does both, so it is in the secondary and tertiary sectors. Trap: it does not grow trees, so it is not in the primary sector.",
+    "explain_vi": "Trước tiên, phân loại từng hoạt động. Làm đồ gỗ biến gỗ thô thành sản phẩm nên thuộc secondary. Bán cho người dân tại cửa hàng là dịch vụ nên thuộc tertiary. Doanh nghiệp làm cả hai, nên ở cả secondary và tertiary. Bẫy: doanh nghiệp không trồng cây nên không thuộc primary."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "States of matter",
+    "level": 3,
+    "marks": 3,
+    "q": "A balloon is taken from a cold room into a warm room. It gets bigger.\nExplain why, using the kinetic particle theory.",
+    "scheme": "Gas particles gain (kinetic) energy / move faster [1]\nThey collide with the inside of the balloon more often and with more force [1]\nSo the pressure inside increases and the balloon stretches / volume increases [1]",
+    "explain_en": "Start with what heating does to particles. In the warm room, the gas particles gain kinetic energy and move faster. Faster particles hit the inside wall of the balloon more often and harder. This increases the pressure inside. The rubber stretches until the pressure balances, so the balloon gets bigger. Trap: do not say the particles themselves expand; the space between them grows.",
+    "explain_vi": "Bắt đầu từ việc làm nóng tác động đến hạt. Trong phòng ấm, các hạt khí nhận thêm động năng và chuyển động nhanh hơn. Hạt nhanh hơn va vào thành trong của bóng thường xuyên hơn và mạnh hơn. Điều này làm áp suất bên trong tăng. Vỏ cao su giãn ra cho đến khi áp suất cân bằng, nên bóng to lên. Bẫy: đừng nói bản thân các hạt nở ra; khoảng cách giữa chúng mới tăng."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 3,
+    "marks": 4,
+    "q": "TechFix is a mobile phone repair shop owned by three partners. It employs four workers and buys parts from a local supplier.\nIdentify two stakeholders of TechFix. For each one, explain how it would be affected if TechFix closed.",
+    "scheme": "Stakeholder 1 identified, e.g. employees [1]\nEffect explained, e.g. the four workers lose their jobs and income [1]\nStakeholder 2 identified, e.g. supplier [1]\nEffect explained, e.g. the local supplier loses a customer, so its sales and revenue fall [1]\n(Also: owners/partners lose their investment; customers must find another repair shop; local community/government loses jobs and tax)",
+    "explain_en": "This question has 4 marks: 2 for naming stakeholders and 2 for explaining effects. Use the case: it mentions partners, workers and a supplier. For the workers: they would lose their jobs and their income. For the supplier: it would lose a customer, so its sales would fall. Always say who, then what happens to them. Trap: writing 'they would be sad' gets no mark; give an economic effect.",
+    "explain_vi": "Câu này 4 điểm: 2 điểm cho việc nêu stakeholder và 2 điểm cho giải thích ảnh hưởng. Hãy dùng tình huống: có các partner, công nhân và nhà cung cấp. Với công nhân: họ mất việc và mất thu nhập. Với nhà cung cấp: họ mất một khách hàng nên doanh số giảm. Luôn nói ai, rồi điều gì xảy ra với họ. Bẫy: viết 'họ sẽ buồn' không được điểm; phải nêu ảnh hưởng về kinh tế."
+   }
+  ],
+  [
+   {
+    "subject": "Chemistry 0620",
+    "topic": "States of matter",
+    "level": 1,
+    "marks": 1,
+    "q": "In which state do the particles move quickly and freely in all directions?",
+    "options": [
+     "solid",
+     "liquid",
+     "gas",
+     "none of them"
+    ],
+    "answer": 2,
+    "scheme": "Gas: particles far apart, random, moving quickly in all directions.",
+    "explain_en": "Compare how particles move in each state. In a solid they only vibrate in place. In a liquid they slide past each other. In a gas they are far apart and move quickly and freely in every direction. So the answer is gas. Trap: liquid particles move, but they stay close together.",
+    "explain_vi": "So sánh cách các hạt chuyển động ở mỗi trạng thái. Ở chất rắn, hạt chỉ dao động tại chỗ. Ở chất lỏng, hạt trượt qua nhau. Ở chất khí, hạt ở xa nhau và chuyển động nhanh, tự do theo mọi hướng. Vậy đáp án là chất khí. Bẫy: hạt chất lỏng cũng chuyển động, nhưng vẫn ở gần nhau."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the most likely main objective of a brand-new small business?",
+    "options": [
+     "survival",
+     "paying tax",
+     "hiring a manager",
+     "buying shares in other companies"
+    ],
+    "answer": 0,
+    "scheme": "New businesses usually aim first to survive (cover costs and stay open).",
+    "explain_en": "An objective is a goal a business wants to achieve. In the first months, a new business has few customers and many costs. Its first goal is to survive: to stay open and cover its costs. Later it can aim for profit or growth. Trap: paying tax is a duty, not an objective.",
+    "explain_vi": "Objective là mục tiêu doanh nghiệp muốn đạt được. Trong những tháng đầu, doanh nghiệp mới có ít khách và nhiều chi phí. Mục tiêu đầu tiên là survival: tồn tại, mở cửa được và bù đủ chi phí. Sau đó mới hướng tới lợi nhuận hay tăng trưởng. Bẫy: nộp thuế là nghĩa vụ, không phải mục tiêu."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "States of matter",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the melting point of a substance?",
+    "options": [
+     "the temperature at which a liquid turns into a gas",
+     "the temperature at which a solid turns into a liquid",
+     "the temperature at which a gas turns into a liquid",
+     "the temperature at which a gas turns into a solid"
+    ],
+    "answer": 1,
+    "scheme": "Melting point: temperature at which a solid turns into a liquid.",
+    "explain_en": "Melting means a solid turning into a liquid, like ice becoming water. The melting point is the temperature where this happens. For pure water it is 0 °C. The temperature where a liquid turns into a gas is the boiling point. Trap: do not mix up melting point and boiling point.",
+    "explain_vi": "Melting là chất rắn chuyển thành chất lỏng, như đá thành nước. Melting point là nhiệt độ xảy ra điều đó. Với nước tinh khiết là 0 °C. Nhiệt độ chất lỏng chuyển thành khí là boiling point. Bẫy: đừng nhầm melting point với boiling point."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 1,
+    "marks": 1,
+    "q": "Who owns a public limited company (plc)?",
+    "options": [
+     "the government",
+     "one single owner",
+     "its shareholders",
+     "its customers"
+    ],
+    "answer": 2,
+    "scheme": "A plc is owned by shareholders; its shares can be bought by the public on the stock exchange.",
+    "explain_en": "A plc sells shares to the public, often on a stock exchange. Anyone who buys shares becomes a part-owner, called a shareholder. So a plc is owned by its shareholders. Trap: 'public' does not mean the government owns it; government-owned organisations are in the public sector.",
+    "explain_vi": "Plc bán cổ phần cho công chúng, thường trên sàn chứng khoán. Ai mua cổ phần sẽ thành người đồng sở hữu, gọi là shareholder. Vậy plc thuộc sở hữu của các cổ đông. Bẫy: 'public' không có nghĩa là nhà nước sở hữu; tổ chức của nhà nước thuộc public sector."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "States of matter",
+    "level": 1,
+    "marks": 1,
+    "q": "Someone opens a bottle of perfume in one corner of a room. Soon people across the room can smell it. Which process causes this?",
+    "options": [
+     "condensation",
+     "diffusion",
+     "freezing",
+     "filtration"
+    ],
+    "answer": 1,
+    "scheme": "Diffusion: perfume particles spread through the air from high to low concentration.",
+    "explain_en": "Perfume evaporates into a gas near the bottle. There are many perfume particles there and few across the room. The particles move randomly and spread out from high to low concentration. This spreading is called diffusion. Trap: you do not need wind for diffusion; random motion is enough.",
+    "explain_vi": "Nước hoa bay hơi thành khí ở gần chai. Ở đó có nhiều hạt nước hoa, còn phía bên kia phòng có ít. Các hạt chuyển động hỗn loạn và lan ra từ nồng độ cao đến nồng độ thấp. Sự lan ra này gọi là diffusion. Bẫy: khuếch tán không cần gió; chỉ chuyển động hỗn loạn là đủ."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "States of matter",
+    "level": 2,
+    "marks": 1,
+    "q": "A gas is in a syringe. The plunger can move freely, so the pressure stays the same. The gas is heated. What happens to its volume?",
+    "options": [
+     "it decreases",
+     "it stays the same",
+     "it increases",
+     "it becomes zero"
+    ],
+    "answer": 2,
+    "scheme": "At constant pressure, heating a gas increases its volume.",
+    "explain_en": "Heating gives the gas particles more kinetic energy, so they move faster. They hit the plunger harder and more often. Because the plunger can move, it is pushed out. The gas spreads into a larger space, so its volume increases. Trap: the volume would stay the same only if the plunger were fixed; then the pressure would rise instead.",
+    "explain_vi": "Đun nóng cho các hạt khí thêm động năng nên chúng chuyển động nhanh hơn. Chúng va vào pít-tông mạnh hơn và thường xuyên hơn. Vì pít-tông di chuyển được nên bị đẩy ra. Khí chiếm không gian lớn hơn, nên thể tích tăng. Bẫy: thể tích chỉ giữ nguyên nếu pít-tông bị giữ cố định; khi đó áp suất sẽ tăng."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 2,
+    "marks": 1,
+    "q": "What does specialisation mean in business?",
+    "options": [
+     "each worker does many different tasks",
+     "each worker concentrates on one task they are good at",
+     "a business makes many different products",
+     "a business sells its products abroad"
+    ],
+    "answer": 1,
+    "scheme": "Specialisation: concentrating on a particular task/product, e.g. division of labour.",
+    "explain_en": "Specialisation means focusing on what you do best. In a car factory, one worker might only fit wheels all day. Doing one task again and again makes workers faster and more skilled. This raises output and efficiency. Trap: making many different products is diversification, the opposite idea.",
+    "explain_vi": "Specialisation nghĩa là tập trung vào việc mình làm tốt nhất. Trong nhà máy ô tô, một công nhân có thể chỉ lắp bánh xe cả ngày. Làm đi làm lại một việc giúp công nhân nhanh và giỏi hơn. Điều này tăng sản lượng và hiệu quả. Bẫy: làm nhiều sản phẩm khác nhau là diversification, ý ngược lại."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "States of matter",
+    "level": 2,
+    "marks": 1,
+    "q": "Which change of state gives out (releases) energy to the surroundings?",
+    "options": [
+     "melting",
+     "boiling",
+     "freezing",
+     "evaporation"
+    ],
+    "answer": 2,
+    "scheme": "Freezing (liquid → solid) releases energy as attractive forces form; melting, boiling, evaporation absorb energy.",
+    "explain_en": "To separate particles you must put energy in. Melting, boiling and evaporation all separate particles, so they take energy in. Freezing is the reverse: particles come closer and forces of attraction form. When forces form, energy is given out. So freezing releases energy. Trap: 'freezing' sounds cold, but it actually gives out heat.",
+    "explain_vi": "Muốn tách các hạt ra xa thì phải cung cấp năng lượng. Melting, boiling và evaporation đều tách hạt ra, nên chúng thu năng lượng. Freezing thì ngược lại: các hạt lại gần nhau và lực hút hình thành. Khi lực hút hình thành, năng lượng được giải phóng. Vậy freezing tỏa năng lượng. Bẫy: 'đông đặc' nghe lạnh, nhưng thực ra nó tỏa nhiệt."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 2,
+    "marks": 1,
+    "q": "What is the main purpose of business activity?",
+    "options": [
+     "to pay taxes to the government",
+     "to give jobs to the owner's family",
+     "to produce goods and services that meet people's needs and wants",
+     "to keep money safe in a bank"
+    ],
+    "answer": 2,
+    "scheme": "Businesses combine factors of production to provide goods and services that satisfy needs and wants.",
+    "explain_en": "People have needs, like food and shelter, and wants, like phones and holidays. Businesses use land, labour, capital and enterprise to make goods and services. Selling them to customers meets those needs and wants. In return, the business earns revenue and hopefully profit. Trap: jobs and taxes are results of business activity, not its main purpose.",
+    "explain_vi": "Con người có needs như thức ăn, chỗ ở, và wants như điện thoại, du lịch. Doanh nghiệp dùng land, labour, capital và enterprise để làm ra hàng hóa và dịch vụ. Bán cho khách hàng là đáp ứng needs và wants đó. Đổi lại, doanh nghiệp có doanh thu và hy vọng có lợi nhuận. Bẫy: việc làm và thuế là kết quả, không phải mục đích chính."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "States of matter",
+    "level": 2,
+    "marks": 3,
+    "q": "Describe the differences between the particles in a liquid and the particles in a gas. Write about their arrangement and their motion.",
+    "scheme": "Liquid particles are close together / touching; gas particles are far apart [1]\nLiquid particles are randomly/irregularly arranged; gas particles are random (and spread out to fill the container) [1]\nLiquid particles slide past each other (move slowly); gas particles move quickly in all directions [1]",
+    "explain_en": "This question wants two things: arrangement and motion. For arrangement: liquid particles touch each other, but gas particles are far apart. Both are random, but gas spreads out to fill its container. For motion: liquid particles slide past each other, while gas particles move fast in all directions. Always compare both states in the same sentence. Trap: saying only 'gas particles are faster' gets one mark at most.",
+    "explain_vi": "Câu này cần hai thứ: arrangement (sắp xếp) và motion (chuyển động). Về sắp xếp: hạt chất lỏng chạm nhau, còn hạt khí ở xa nhau. Cả hai đều hỗn loạn, nhưng khí lan ra lấp đầy bình chứa. Về chuyển động: hạt lỏng trượt qua nhau, còn hạt khí chuyển động nhanh theo mọi hướng. Luôn so sánh hai trạng thái trong cùng một câu. Bẫy: chỉ viết 'hạt khí nhanh hơn' thì tối đa được 1 điểm."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "States of matter",
+    "level": 3,
+    "marks": 1,
+    "q": "Four gases are at the same temperature. Which one diffuses fastest?",
+    "options": [
+     "carbon dioxide (Mr = 44)",
+     "chlorine (Mr = 71)",
+     "helium (Mr = 4)",
+     "oxygen (Mr = 32)"
+    ],
+    "answer": 2,
+    "scheme": "Lowest Mr → fastest diffusion: helium.",
+    "explain_en": "At the same temperature, all gas particles have the same average kinetic energy. Kinetic energy depends on mass and speed. So lighter particles must move faster to have the same energy. Helium has the smallest Mr, 4, so it moves and diffuses fastest. Trap: chlorine has the biggest number, so it is the slowest, not the fastest.",
+    "explain_vi": "Ở cùng nhiệt độ, mọi hạt khí có cùng động năng trung bình. Động năng phụ thuộc vào khối lượng và tốc độ. Vì vậy hạt nhẹ hơn phải chuyển động nhanh hơn để có cùng năng lượng. Helium có Mr nhỏ nhất là 4, nên chuyển động và khuếch tán nhanh nhất. Bẫy: chlorine có số lớn nhất nên chậm nhất, không phải nhanh nhất."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 3,
+    "marks": 1,
+    "q": "Mai is a sole trader with one clothes shop. She wants to open three more shops, but the bank will not lend her enough money. Which change would best help her?",
+    "options": [
+     "stay a sole trader and work longer hours",
+     "become a private limited company and sell shares to friends and family",
+     "become a public sector organisation",
+     "close the shop and start again"
+    ],
+    "answer": 1,
+    "scheme": "Ltd: can raise capital by selling shares (privately) and owners gain limited liability.",
+    "explain_en": "Mai's problem is raising finance to grow. As a private limited company, she can sell shares to people she chooses, like friends and family. This brings in new capital without a bank loan. She would also gain limited liability, so her personal possessions are safer. Trap: only the government runs public sector organisations, so Mai cannot simply become one.",
+    "explain_vi": "Vấn đề của Mai là huy động vốn để mở rộng. Nếu thành private limited company, cô có thể bán cổ phần cho người mình chọn, như bạn bè và gia đình. Việc này mang lại vốn mới mà không cần vay ngân hàng. Cô còn có limited liability, nên tài sản riêng an toàn hơn. Bẫy: chỉ nhà nước điều hành tổ chức public sector, nên Mai không thể tự trở thành một tổ chức như vậy."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "States of matter",
+    "level": 3,
+    "marks": 1,
+    "q": "A cooling curve for a hot liquid has a flat (horizontal) section. What is happening during this flat section?",
+    "options": [
+     "the liquid is boiling",
+     "the substance is freezing and releasing energy",
+     "the particles have stopped moving",
+     "the thermometer has stopped working"
+    ],
+    "answer": 1,
+    "scheme": "Flat section on cooling = freezing; energy released as bonds/forces form keeps temperature constant.",
+    "explain_en": "On a cooling curve, the temperature falls as the liquid loses energy. At the freezing point, particles start to form forces of attraction and fix into a solid. Forming these forces gives out energy. This energy balances the energy lost, so the temperature stays the same for a while. That flat section is freezing. Trap: boiling happens when heating, not cooling.",
+    "explain_vi": "Trên đường làm lạnh, nhiệt độ giảm khi chất lỏng mất năng lượng. Ở điểm đông đặc, các hạt bắt đầu tạo lực hút và cố định lại thành chất rắn. Tạo lực hút thì tỏa năng lượng. Năng lượng này bù cho phần bị mất, nên nhiệt độ giữ nguyên một lúc. Đoạn nằm ngang đó là đông đặc. Bẫy: sôi xảy ra khi đun nóng, không phải khi làm lạnh."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "States of matter",
+    "level": 3,
+    "marks": 4,
+    "q": "A student puts one purple crystal of potassium manganate(VII) into a beaker of cold water and another into a beaker of hot water. She does not stir either beaker.\nPredict in which beaker the purple colour spreads faster, and explain why.",
+    "scheme": "Prediction: in the hot water [1]\nParticles have more kinetic energy / move faster at higher temperature [1]\nDiffusion: particles spread from high concentration (near crystal) to low concentration [1]\nSo particles spread / mix faster and the colour spreads through the water sooner [1]",
+    "explain_en": "First make a clear prediction: the colour spreads faster in hot water. Then explain with particles. In hot water, the particles have more kinetic energy and move faster. The purple particles spread from where there are many, near the crystal, to where there are few. Faster particles mean faster diffusion, so the colour spreads sooner. Trap: do not say the crystal 'melts'; it dissolves and then diffuses.",
+    "explain_vi": "Trước hết, dự đoán rõ ràng: màu lan nhanh hơn trong nước nóng. Sau đó giải thích bằng hạt. Trong nước nóng, các hạt có nhiều động năng hơn và chuyển động nhanh hơn. Các hạt màu tím lan từ nơi có nhiều hạt, gần tinh thể, đến nơi có ít hạt. Hạt nhanh hơn thì khuếch tán nhanh hơn, nên màu lan sớm hơn. Bẫy: đừng nói tinh thể 'nóng chảy'; nó hòa tan rồi khuếch tán."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 3,
+    "marks": 3,
+    "q": "FreshFarm is a company that runs a large chicken farm near a village. The owners want to cut costs to increase profit. The local community wants less noise and smell.\nExplain one possible conflict between two stakeholder groups of FreshFarm.",
+    "scheme": "Conflict identified, e.g. owners/shareholders want higher profit, local community wants less pollution [1]\nDevelopment: reducing noise and smell (e.g. new equipment, moving sheds) increases costs [1]\nDevelopment: higher costs reduce profit / lower dividends, so the owners may not want to do it, while residents' quality of life suffers [1]",
+    "explain_en": "A conflict happens when two stakeholders want things that cannot both happen. Here the owners want lower costs and higher profit. The community wants less noise and smell. Reducing pollution, for example with better ventilation, costs money. That extra cost would reduce FreshFarm's profit, so the two groups pull in opposite directions. For 3 marks: state the conflict, then explain why it happens, step by step.",
+    "explain_vi": "Xung đột xảy ra khi hai stakeholder muốn những điều không thể cùng đạt được. Ở đây chủ sở hữu muốn giảm chi phí và tăng lợi nhuận. Cộng đồng muốn bớt tiếng ồn và mùi. Giảm ô nhiễm, ví dụ lắp hệ thống thông gió tốt hơn, sẽ tốn tiền. Chi phí thêm đó làm giảm lợi nhuận của FreshFarm, nên hai nhóm kéo về hai hướng ngược nhau. Để được 3 điểm: nêu xung đột, rồi giải thích từng bước vì sao nó xảy ra."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Chemistry 0620",
+   "title": "Can a solid turn straight into a gas?",
+   "text": "Yes! Solid carbon dioxide, called dry ice, is so cold (−78 °C) that it never melts at normal pressure. Instead it turns straight from solid into gas: this is called sublimation. Concerts use it to make thick white 'fog' on stage. The fog is not the CO₂ itself (that is invisible) but tiny water droplets from the air that condense in the cold.",
+   "think": "A wet T-shirt dries in the sun even though it never gets to 100 °C. How can water turn into a gas without boiling?"
+  },
+  {
+   "subject": "Business (Edexcel 4BS1)",
+   "title": "The business that lasted 1,400 years",
+   "text": "The oldest known company in the world, Kongō Gumi, was a Japanese construction business that built temples. It was started in the year 578 and was run by the same family for over 40 generations. It kept going for more than 1,400 years, until it became part of a bigger company in 2006. Its secret? It focused on doing one thing very well and kept its skilled workers.",
+   "think": "If you started a business that you wanted to survive for 100 years, what would its most important objective be: profit, growth, or something else? Why?"
+  }
+ ]
+}
