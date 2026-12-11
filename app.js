@@ -18,10 +18,10 @@ const fmtMs=ms=>{const s=Math.round(ms/1000);return s<60?s+" s":Math.floor(s/60)
 let subj=st.get("juni-subj","cs");if(!SUBJ[subj])subj="cs";
 let tab=st.get("juni-tab","today");
 let lang=st.get("juni-lang","English");
-let SETS=[],POOL={},TODAY=null,REWARDS={vnd_per_point:100,examples:[1400,1200,1000,800,600,400,200,0]};
-const DAYMAX=200,WEEKMAX=1400,BONUS_PTS=50;
+let SETS=[],POOL={},TODAY=null,REWARDS={vnd_per_point:100,examples:[2100,1800,1500,1200,900,600,300,0]};
+const DAYMAX=300,WEEKMAX=2100,BONUS_PTS=50,PRAC_MAX=100,PRAC_N=10;
 const allItems=r=>r?[...r.items,...((r.bonus||[]).filter(Boolean).flatMap(b=>b.items))]:[];
-const dayPts=r=>r?r.pts+(r.bonus||[]).filter(Boolean).reduce((a,b)=>a+b.pts,0):0;
+const dayPts=r=>r?r.pts+(r.bonus||[]).filter(Boolean).reduce((a,b)=>a+b.pts,0)+((r.practice&&r.practice.pts)||0):0;
 let P=0; // 0 = main paper, 1 = Bonus 1, 2 = Bonus 2
 const PKEY=()=>"juni-paper-"+TODAY.date;
 function CUR(){if(!P)return TODAY;return{date:TODAY.date,subjects:TODAY.subjects,questions:(TODAY.bonus||[])[P-1]||[],hard:[],pfx:"-b"+P}}
@@ -86,6 +86,7 @@ function drawToday(){
   const N=S.items.length,mc=S.items.filter(it=>qOf(it).options).length,revN=S.items.filter(it=>it.rev).length,hardN=S.items.filter(it=>it.hard).length;
   const head=`<div class="card" style="margin-top:6px"><div class="qh"><div><p class="muted" style="margin:0">${esc(fmtDate(TODAY.date))}</p><h2 style="margin:0">${P?`⭐ Bonus ${P} · ${N} questions`:`Today's ${N}`}</h2></div><label class="muted">Explain in <select id="lang"><option>English</option><option>Tiếng Việt</option></select></label></div><p class="muted" style="margin:6px 0 0">${P?`Up to +${BONUS_PTS} extra points · `:""}${esc(TODAY.subjects.join(" · "))} · ${mc} multiple choice + ${N-mc} written${revN?` · ${revN} mistake${revN>1?"s":""} coming back`:""}${hardN?` · ${hardN} harder question${hardN>1?"s":""} for topics you're good at`:""}</p></div>`;
   let body="";
+  if(PR){box.innerHTML=practiceView();return}
   if(S.phase==="ready"){
     body=`<div class="card ready"><p class="cheer">${esc(P?pick(["⭐ Bonus round! Every right answer = extra money 💰","⭐ Wow, a bonus round – you're a hard worker, Juni! 💪","⭐ Extra points time! Take it slow and steady 🎯"],"bh"+P):pick(CHEER.hello,"h"))}${streak()>=2?` <br>🔥 ${streak()}-day streak – keep it alive!`:""}</p><p style="margin-top:0">No time limit. The time you spend on each question is recorded. One question at a time. You can go back to check, then press Submit at the end.</p><button class="primary big-btn" id="go">I'm ready – Sẵn sàng nhé!</button></div>`;
   }else if(S.phase==="test"&&S.idx>=N){
@@ -117,6 +118,7 @@ function drawToday(){
       ${left>0?`<button class="primary big-btn" id="startrev">Watch the explanations (${left} left)</button><p class="muted">You must watch every explanation for your mistakes to finish today.</p>`:`<p class="cheer">✅ ${esc(pick(CHEER.done,"x"))}</p>${P<nb&&(TODAY.bonus[P]||[]).length?`<button class="primary big-btn" id="nextbonus">⭐ Start Bonus ${P+1} (+${BONUS_PTS} points)</button><p class="muted">Want more points? Try a bonus round!</p>`:P?`<p class="cheer small">🏆 You finished every bonus today – amazing!</p>`:""}${P?`<button id="tomain">Back to today's main score</button> `:""}<button id="d-copy">Copy my score for Mum</button> <span id="d-copied" class="muted" aria-live="polite"></span>`}</div>
       <div class="card"><h3>Question by question</h3><table><thead><tr><th>#</th><th>Topic</th><th class="n">Mark</th><th class="n">Time</th></tr></thead><tbody>${S.items.map((it,i)=>{const q=qOf(it),x=r.items[i];return `<tr><td>${i+1}${it.rev?" ↺":""}</td><td>${esc(q.topic)}<br><span class="muted">${esc(q.subject)}</span></td><td class="n ${x.g<q.marks?"bad":"good"}">${x.g}/${q.marks}</td><td class="n">${fmtMs(x.ms)}</td></tr>`}).join("")}</tbody></table></div>`;
   }
+  if(S.phase==="result"){const r0=RES()[TODAY.date],cr=curRes();if(r0&&r0.reviewed&&cr&&cr.reviewed)body+=practiceCard()}
   box.innerHTML=head+body;
   $("lang").value=lang;
   if(S.phase==="test")shownAt=performance.now();
@@ -141,6 +143,10 @@ $("today").addEventListener("click",e=>{
   if(t.id==="d-copy"){copy(dayReport(),"d-copied")}
   if(t.id==="nextbonus"){P=P+1;st.set(PKEY(),P);S=null;drawToday();window.scrollTo(0,0)}
   if(t.id==="tomain"){P=0;S=null;drawToday();window.scrollTo(0,0)}
+  if(t.id==="pstart"){startPractice();return}
+  if(t.id==="pnext"){PR.i++;PR.chosen=null;if(PR.i>=PR.items.length)PR.done=true;drawToday();window.scrollTo(0,0);return}
+  if(t.id==="pend"){PR=null;drawToday();window.scrollTo(0,0);syncAll();return}
+  const po=t.closest("[data-po]");if(po&&PR&&PR.chosen==null){practiceAnswer(+po.dataset.po);return}
 });
 function answered(i){const v=S.ans[i];return v!=null&&v!==""}
 function leaveQ(){
@@ -177,6 +183,54 @@ const pick=(arr,salt)=>arr[Math.abs(hash((TODAY?TODAY.date:"")+(salt||"")))%arr.
 function streak(){const R=RES();let d=todayISO(),n=0;if(!R[d])d=addDays(d,-1);while(R[d]){n++;d=addDays(d,-1)}return n}
 function vndOf(p){return Math.round(p*(REWARDS.vnd_per_point||100)).toLocaleString("vi-VN")+" đ"}
 
+
+/* ---------- practice more (Duolingo style) ---------- */
+let PR=null;
+function pracState(){const r=RES()[TODAY.date];return (r&&r.practice)||{pts:0,n:0,correct:0,rounds:0}}
+function practiceCard(){
+  const ps=pracState(),left=PRAC_MAX-ps.pts;
+  return `<div class="card prac"><h2 style="margin-top:0">🎯 Practice more</h2><p style="margin-top:0">Up to ${PRAC_N} quick questions from what you've learnt – mostly ones you found tricky. <b>+1 point</b> for every right answer.</p>
+    <p class="muted">Today: <b>${ps.pts} / ${PRAC_MAX}</b> practice points · ${ps.rounds} round${ps.rounds===1?"":"s"} done</p>
+    ${left>0?`<button class="primary big-btn" id="pstart">Start a round 🚀</button>`:`<p class="cheer small">🏆 You've earned all ${PRAC_MAX} practice points today – incredible! You can still practise for fun tomorrow.</p>`}</div>`;
+}
+function startPractice(){
+  const today=TODAY.date,W=WRONG(),R=RES();
+  const seen=new Set(Object.values(R).flatMap(allItems).map(x=>x.id));
+  const wrongIds=new Set([...Object.keys(W),...Object.values(R).flatMap(allItems).filter(x=>x.g<x.m).map(x=>x.id)]);
+  const pool=Object.entries(POOL).filter(([id,q])=>q.options&&id.slice(0,10)<=today&&seen.has(id));
+  const seed=Date.now();
+  const rnd=a=>a.map(x=>[hash(x[0]+seed),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
+  const weak=rnd(pool.filter(([id])=>wrongIds.has(id))),rest=rnd(pool.filter(([id])=>!wrongIds.has(id)));
+  const pickN=[...weak.slice(0,6),...rest].slice(0,PRAC_N);
+  if(pickN.length<PRAC_N)pickN.push(...weak.slice(6,6+PRAC_N-pickN.length));
+  if(!pickN.length)return;
+  PR={items:rnd(pickN).map(([id,q])=>({id,perm:shuffle(q.options.length,hash(id+seed))})),i:0,chosen:null,correct:0,earned:0,done:false};
+  const R2=RES();const r=R2[today];r.practice=pracState();r.practice.rounds++;st.set("juni-results",R2);
+  drawToday();window.scrollTo(0,0);
+}
+function practiceAnswer(j){
+  const it=PR.items[PR.i],q=qOf(it);PR.chosen=j;const ok=j===q.answer;
+  const R=RES(),r=R[TODAY.date];r.practice=r.practice||{pts:0,n:0,correct:0,rounds:1};r.practice.n++;
+  if(ok){PR.correct++;r.practice.correct++;if(r.practice.pts<PRAC_MAX){r.practice.pts++;PR.earned++}}
+  else{const W=WRONG();if(!W[it.id]){W[it.id]={tries:1,from:TODAY.date,due:addDays(TODAY.date,3)};st.set("juni-wrong",W)}}
+  r.practice.sent=null;st.set("juni-results",R);drawToday();
+}
+function practiceView(){
+  const ps=pracState();
+  if(PR.done){const N=PR.items.length;const pc=PR.correct/N;
+    return `<div class="card prac"><p class="cheer">${pc>=0.9?"🏆 Perfect practice!":pc>=0.7?"🎉 Great round, Juni!":pc>=0.4?"👏 Nice effort!":"🌱 Good try – practice makes progress!"}</p>
+      <p class="big" style="margin:0">${PR.correct} / ${N}</p><p><mark>+${PR.earned} points</mark> · practice today ${ps.pts}/${PRAC_MAX} · 💰 today so far ${vndOf(dayPts(RES()[TODAY.date]))}</p>
+      <div class="row navrow">${ps.pts<PRAC_MAX?`<button class="primary" id="pstart">Another round 🚀</button>`:""}<button id="pend">Finish</button></div></div>`}
+  const it=PR.items[PR.i],q=qOf(it),ch=PR.chosen;
+  const fb=ch==null?"":ch===q.answer?`<div class="fb ok">✅ ${esc(pick(["Correct!","Nailed it!","Yes! +1 point","Brilliant!","Chính xác!"],it.id))}</div>`:`<div class="fb no">❌ Not quite. The answer is <strong>${"ABCD"[q.answer]}</strong>.<div style="margin-top:6px">${esc(exp(q)||q.scheme)}</div></div>`;
+  return `<div class="card prac"><div class="qh"><span><b>🎯 Practice ${PR.i+1} of ${PR.items.length}</b> <span class="muted">· ${esc(q.subject)} · ${esc(q.topic)}</span></span><span class="mk">+1</span></div>
+    <div class="bar" style="margin:8px 0;height:8px"><i style="width:${Math.round(PR.i/PR.items.length*100)}%;background:var(--good)"></i></div>
+    <div class="qtext">${esc(q.q)}</div>
+    <div class="opts">${q.options.map((o,j)=>`<label class="${ch==null?"":j===q.answer?"ok":j===ch?"no":""}" data-po="${j}"><input type="radio" name="pq" ${ch===j?"checked":""} ${ch!=null?"disabled":""}><span><b>${"ABCD"[j]}</b> ${esc(o)}</span></label>`).join("")}</div>
+    ${fb}${ch!=null?`<div class="row navrow"><button class="primary" id="pnext">${PR.i+1<PR.items.length?"Continue →":"See my result"}</button></div>`:""}
+    <p class="muted" style="margin-bottom:0">Practice today: ${ps.pts}/${PRAC_MAX} points · <button class="linkbtn" id="pend">stop</button></p></div>`;
+}
+
 /* ---------- send results to Mum's Google Sheet ---------- */
 let CFG={};
 function payload(date,r,sfx){
@@ -191,6 +245,7 @@ function syncAll(){
   if(!CFG.url||!navigator.onLine)return;
   const R=RES();
   Object.entries(R).forEach(([date,r0])=>{
+    const pr=r0.practice;if(pr&&pr.n&&pr.sent!==pr.n){fetch(CFG.url,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({key:CFG.key,date:date+"-practice",subjects:"Practice ("+pr.rounds+" rounds)",score:pr.correct,max:pr.n,pts:pr.pts,secs:0,n:pr.n,wrong:pr.n-pr.correct,reviewed:true,items:[]})}).then(()=>{const R2=RES();if(R2[date]&&R2[date].practice){R2[date].practice.sent=pr.n;st.set("juni-results",R2)}}).catch(()=>{})}
     [[r0,""],...(r0.bonus||[]).map((b,i)=>[b,"-b"+(i+1)])].forEach(([r,sfx],k)=>{
       if(!r)return;const tag=r.reviewed?"r":"g";if(r.sent===tag)return;
       fetch(CFG.url,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload(date,r,sfx))})
@@ -291,9 +346,9 @@ function evaluate(days,elapsed,done,total){
   return `<ul>${L.join("")}</ul><p><mark>Coach</mark> ${msg}</p>`;
 }
 function weekReport(){const today=todayISO(),mon=mondayOf(today),days=weekData(mon);const total=days.reduce((a,x)=>a+x.pts,0);
-  return `Juni – week of ${mon}: ${total}/${WEEKMAX} (avg ${Math.round(total/7)}/${DAYMAX}) – reward ${vnd(total)}\n`+days.filter(x=>!x.future).map(x=>`${x.d}: ${x.r?x.pts+" pts (main "+x.r.score+"/"+x.r.max+((x.r.bonus||[]).filter(Boolean).map((b,i)=>", bonus "+(i+1)+" "+b.score+"/"+b.max).join(""))+")":"not done – 0"}`).join("\n")}
+  return `Juni – week of ${mon}: ${total}/${WEEKMAX} (avg ${Math.round(total/7)}/${DAYMAX}) – reward ${vnd(total)}\n`+days.filter(x=>!x.future).map(x=>`${x.d}: ${x.r?x.pts+" pts (main "+x.r.score+"/"+x.r.max+((x.r.bonus||[]).filter(Boolean).map((b,i)=>", bonus "+(i+1)+" "+b.score+"/"+b.max).join(""))+(x.r.practice&&x.r.practice.pts?", practice +"+x.r.practice.pts:"")+")":"not done – 0"}`).join("\n")}
 function dayReport(){const r=RES()[TODAY.date];const per={};allItems(r).forEach(x=>{const k=SUBJ[x.s].short;per[k]=per[k]||[0,0];per[k][0]+=x.g;per[k][1]+=x.m});
-  return `Juni – ${TODAY.date}: ${dayPts(r)} points (main ${r.score}/${r.max}${(r.bonus||[]).filter(Boolean).map((b,i)=>`, bonus ${i+1}: ${b.score}/${b.max}`).join("")}) = ${vndOf(dayPts(r))}, time ${fmtMs(allItems(r).reduce((a,x)=>a+x.ms,0))}\n`+Object.entries(per).map(([k,v])=>`${k}: ${v[0]}/${v[1]}`).join("\n")}
+  return `Juni – ${TODAY.date}: ${dayPts(r)} points (main ${r.score}/${r.max}${(r.bonus||[]).filter(Boolean).map((b,i)=>`, bonus ${i+1}: ${b.score}/${b.max}`).join("")}${r.practice&&r.practice.pts?`, practice +${r.practice.pts}`:""}) = ${vndOf(dayPts(r))}, time ${fmtMs(allItems(r).reduce((a,x)=>a+x.ms,0))}\n`+Object.entries(per).map(([k,v])=>`${k}: ${v[0]}/${v[1]}`).join("\n")}
 async function copy(txt,where){try{await navigator.clipboard.writeText(txt);$(where).textContent="Copied – paste it to Mum."}catch(e){$(where).textContent=txt}}
 $("w-copy").onclick=()=>copy(weekReport(),"w-copied");
 

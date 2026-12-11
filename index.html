@@ -89,6 +89,8 @@ nav.tabbar button[aria-selected=true] svg{background:var(--hi);color:var(--hiInk
 .dots{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.dots button{min-width:34px;height:34px;padding:0;border-radius:50%;font-size:13px}
 .dots button.done{background:var(--hi);color:var(--hiInk);border-color:transparent}.dots button.cur{outline:2px solid var(--ink,#1b2440)}
 .chk{display:grid;gap:6px}.chkrow{display:flex;gap:10px;text-align:left;align-items:flex-start;width:100%;font-weight:400}.chkrow.todo{border-color:var(--bad)}
+.fb{margin-top:10px;padding:10px 12px;border-radius:10px;font-size:15px}.fb.ok{background:#e3f6e8;color:#14532d;font-weight:700}.fb.no{background:#fde8e8;color:#7f1d1d}
+.linkbtn{border:0;background:none;padding:0;text-decoration:underline;color:inherit;font:inherit;min-height:0}
 .tag{display:inline-block;margin:6px 0 0;font-size:13px;font-weight:600;background:var(--hi);color:var(--hiInk);border-radius:6px;padding:0 8px}
 .big-btn{min-height:56px;font-size:18px;width:100%}
 .ready{text-align:left}
@@ -120,7 +122,7 @@ ul{padding-left:20px}
     <div id="w-tier" style="margin-top:10px"></div>
   </div>
   <div class="card"><h2>Weekly review</h2><div id="w-eval"></div></div>
-  <div class="card"><h2>Rewards</h2><p class="muted" style="margin-top:0">Each day: main paper up to 100 points + Bonus 1 and Bonus 2 up to 50 points each = 200 points. A day not done counts as 0. Maximum 1,400 a week. 100 points = 10.000 đ, so a perfect week = 140.000 đ.</p><table><thead><tr><th>Week total</th><th class="n">Reward</th></tr></thead><tbody id="w-rewards"></tbody></table></div>
+  <div class="card"><h2>Rewards</h2><p class="muted" style="margin-top:0">Each day: main paper up to 100 points + Bonus 1 and Bonus 2 up to 50 points each + Practice more up to 100 points = 300 points. A day not done counts as 0. Maximum 2,100 a week. 100 points = 10.000 đ, so a perfect week = 210.000 đ.</p><table><thead><tr><th>Week total</th><th class="n">Reward</th></tr></thead><tbody id="w-rewards"></tbody></table></div>
   <div class="card"><h3>Earlier weeks</h3><div id="w-hist" class="hist"></div></div>
   <div class="card"><button id="w-copy">Copy this week's report for Mum</button> <span id="w-copied" class="muted" aria-live="polite"></span></div>
 </section>
