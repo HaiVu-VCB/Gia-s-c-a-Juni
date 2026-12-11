@@ -87,15 +87,23 @@ function drawToday(){
   const head=`<div class="card" style="margin-top:6px"><div class="qh"><div><p class="muted" style="margin:0">${esc(fmtDate(TODAY.date))}</p><h2 style="margin:0">${P?`⭐ Bonus ${P} · ${N} questions`:`Today's ${N}`}</h2></div><label class="muted">Explain in <select id="lang"><option>English</option><option>Tiếng Việt</option></select></label></div><p class="muted" style="margin:6px 0 0">${P?`Up to +${BONUS_PTS} extra points · `:""}${esc(TODAY.subjects.join(" · "))} · ${mc} multiple choice + ${N-mc} written${revN?` · ${revN} mistake${revN>1?"s":""} coming back`:""}${hardN?` · ${hardN} harder question${hardN>1?"s":""} for topics you're good at`:""}</p></div>`;
   let body="";
   if(S.phase==="ready"){
-    body=`<div class="card ready"><p class="cheer">${esc(P?pick(["⭐ Bonus round! Every right answer = extra money 💰","⭐ Wow, a bonus round – you're a hard worker, Juni! 💪","⭐ Extra points time! Take it slow and steady 🎯"],"bh"+P):pick(CHEER.hello,"h"))}${streak()>=2?` <br>🔥 ${streak()}-day streak – keep it alive!`:""}</p><p style="margin-top:0">No time limit. The time you spend on each question is recorded. One question at a time; you can't go back.</p><button class="primary big-btn" id="go">I'm ready – Sẵn sàng nhé!</button></div>`;
+    body=`<div class="card ready"><p class="cheer">${esc(P?pick(["⭐ Bonus round! Every right answer = extra money 💰","⭐ Wow, a bonus round – you're a hard worker, Juni! 💪","⭐ Extra points time! Take it slow and steady 🎯"],"bh"+P):pick(CHEER.hello,"h"))}${streak()>=2?` <br>🔥 ${streak()}-day streak – keep it alive!`:""}</p><p style="margin-top:0">No time limit. The time you spend on each question is recorded. One question at a time. You can go back to check, then press Submit at the end.</p><button class="primary big-btn" id="go">I'm ready – Sẵn sàng nhé!</button></div>`;
+  }else if(S.phase==="test"&&S.idx>=N){
+    const un=S.items.map((it,i)=>i).filter(i=>!answered(i));
+    body=`<div class="card"><h2 style="margin-top:0">Check your answers</h2><p class="muted" style="margin-top:0">Tap a question to look again or change your answer. When you're happy, press Submit.</p>
+      <div class="chk">${S.items.map((it,i)=>{const q=qOf(it);const a=S.ans[i];const txt=!answered(i)?"Not answered":q.options?`${"ABCD"[a]} – ${q.options[a]}`:String(a).slice(0,60);return `<button class="chkrow ${answered(i)?"":"todo"}" data-go="${i}"><b>${i+1}</b><span>${esc(q.q.slice(0,70))}${q.q.length>70?"…":""}<br><span class="muted">${esc(txt)}</span></span></button>`}).join("")}</div>
+      ${un.length?`<p class="bad">⚠ ${un.length} question${un.length>1?"s":""} not answered yet.</p>`:`<p class="cheer small">All answered – great! 🎉</p>`}
+      <div class="row navrow"><button id="qback">← Back</button><button class="primary" id="submit">Submit ✔</button></div></div>`;
   }else if(S.phase==="test"){
-    const it=S.items[S.idx],q=qOf(it);
+    const it=S.items[S.idx],q=qOf(it),a=S.ans[S.idx];
     body=`<div class="card"><div class="qh"><span><b>Question ${S.idx+1} of ${N}</b> <span class="muted">· ${esc(q.subject)} · ${esc(q.topic)}</span></span><span class="mk">[${q.marks}]</span></div>
       ${it.rev?`<p class="tag">Mistake from ${esc(it.id.slice(0,10))} – try again</p>`:""}${it.hard?`<p class="tag">Harder question</p>`:""}
       <div class="qtext">${esc(q.q)}</div>
-      ${q.options?`<div class="opts" id="opts">${q.options.map((o,j)=>`<label><input type="radio" name="cur" value="${j}"><span><b>${"ABCD"[j]}</b> ${esc(o)}</span></label>`).join("")}</div>`
-        :`<textarea id="wans" placeholder="Write your answer…" aria-label="Your answer"></textarea><div class="row" style="margin-top:10px"><button class="primary" id="wnext">${S.idx+1<N?"Next question":"Finish"}</button></div>`}
-      ${S.idx>0&&S.idx%3===0?`<p class="cheer small">${esc(pick(CHEER.during,"d"+S.idx))}</p>`:""}<div class="bar" style="margin-top:14px;height:6px"><i style="width:${Math.round(S.idx/N*100)}%"></i></div></div>`;
+      ${q.options?`<div class="opts" id="opts">${q.options.map((o,j)=>`<label><input type="radio" name="cur" value="${j}" ${a===j?"checked":""}><span><b>${"ABCD"[j]}</b> ${esc(o)}</span></label>`).join("")}</div>`
+        :`<textarea id="wans" placeholder="Write your answer…" aria-label="Your answer">${esc(a||"")}</textarea>`}
+      <div class="row navrow"><button id="qback" ${S.idx===0?"disabled":""}>← Back</button><button class="primary" id="qnext">${S.idx+1<N?"Next →":"Check answers"}</button></div>
+      <div class="dots">${S.items.map((x,i)=>`<button data-go="${i}" class="${i===S.idx?"cur":answered(i)?"done":""}" aria-label="Question ${i+1}">${i+1}</button>`).join("")}</div>
+      ${S.idx>0&&S.idx%3===0?`<p class="cheer small">${esc(pick(CHEER.during,"d"+S.idx))}</p>`:""}<div class="bar" style="margin-top:14px;height:6px"><i style="width:${Math.round(S.items.filter((x,i)=>answered(i)).length/N*100)}%"></i></div></div>`;
   }else if(S.phase==="self"){
     const ws=S.items.map((it,i)=>({it,i,q:qOf(it)})).filter(x=>!x.q.options);
     body=`<div class="card"><h2>Mark your written answers</h2><p class="muted" style="margin-top:0">Multiple choice is already marked. Compare your answer with the mark scheme and tap the marks you really earned.</p></div>`+
@@ -112,16 +120,21 @@ function drawToday(){
   box.innerHTML=head+body;
   $("lang").value=lang;
   if(S.phase==="test")shownAt=performance.now();
+  const wa=$("wans");if(wa)wa.addEventListener("input",()=>{S.ans[S.idx]=wa.value;saveS()});
 }
 $("today").addEventListener("change",e=>{
   if(e.target.id==="lang"){lang=e.target.value;st.set("juni-lang",lang);return}
   const r=e.target.closest("#opts input");if(!r||S.phase!=="test")return;
-  record(+r.value);
+  const first=!answered(S.idx);S.ans[S.idx]=+r.value;saveS();
+  if(first){const at=S.idx;setTimeout(()=>{if(S.idx===at&&S.phase==="test")goQ(S.idx+1)},350)}
 });
 $("today").addEventListener("click",e=>{
   const t=e.target;
   if(t.id==="go"){S.phase="test";S.idx=0;saveS();drawToday();window.scrollTo(0,0);return}
-  if(t.id==="wnext"){record($("wans").value);return}
+  if(t.id==="qnext"){goQ(S.idx+1);return}
+  if(t.id==="qback"){goQ(S.idx-1);return}
+  const gq=t.closest("[data-go]");if(gq&&S.phase==="test"){goQ(+gq.dataset.go);return}
+  if(t.id==="submit"){leaveQ();S.phase=S.items.some(it=>!qOf(it).options)?"self":"result";saveS();if(S.phase==="result")grade();else drawToday();window.scrollTo(0,0);return}
   const sm=t.closest("[data-sm]");if(sm){S.self[+sm.dataset.sm]=+sm.dataset.m;saveS();drawToday();return}
   if(t.id==="selfdone"){grade();return}
   if(t.id==="startrev"){startReview();return}
@@ -129,13 +142,14 @@ $("today").addEventListener("click",e=>{
   if(t.id==="nextbonus"){P=P+1;st.set(PKEY(),P);S=null;drawToday();window.scrollTo(0,0)}
   if(t.id==="tomain"){P=0;S=null;drawToday();window.scrollTo(0,0)}
 });
-function record(v){
-  const ms=Math.max(0,Math.round(performance.now()-shownAt));
-  S.ans[S.idx]=v;S.ms[S.idx]=(S.ms[S.idx]||0)+ms;
-  document.querySelectorAll("#opts input,#wans,#wnext").forEach(x=>x.disabled=true);
-  S.idx++;
-  if(S.idx>=S.items.length){S.phase=S.items.some(it=>!qOf(it).options)?"self":"result";saveS();if(S.phase==="result")grade();else drawToday();window.scrollTo(0,0);return}
-  saveS();setTimeout(()=>{drawToday();window.scrollTo(0,0)},250);
+function answered(i){const v=S.ans[i];return v!=null&&v!==""}
+function leaveQ(){
+  if(S.phase!=="test"||S.idx>=S.items.length)return;
+  const ms=Math.max(0,Math.round(performance.now()-shownAt));S.ms[S.idx]=(S.ms[S.idx]||0)+ms;
+  const w=$("wans");if(w)S.ans[S.idx]=w.value;
+}
+function goQ(i){
+  leaveQ();S.idx=Math.max(0,Math.min(S.items.length,i));saveS();drawToday();window.scrollTo(0,0);
 }
 function grade(){
   const items=S.items.map((it,i)=>{const q=qOf(it);const g=q.options?(S.ans[i]===q.answer?q.marks:0):(S.self[i]??0);return{id:it.id,s:byCode(q.subject),t:q.topic,m:q.marks,g,ms:S.ms[i]||0,rev:!!it.rev,hard:!!it.hard}});
