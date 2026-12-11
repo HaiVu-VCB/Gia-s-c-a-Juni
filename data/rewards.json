@@ -1,1 +1,11 @@
-{"vnd_per_point":100,"note":"1 point = 100 VND. Level 1 = 5 points (500 VND), level 2 = 10 (1,000), level 3 = 20 (2,000); repeats half; up to 10 papers a day","examples":[]}
+{
+ "vnd_per_point": 100,
+ "rewards": {
+  "day": 2000,
+  "fix": 1000,
+  "master": 20000,
+  "weekly": 30000,
+  "cap": 70000
+ },
+ "note": "VND. day = main paper done + explanations + why-notes; fix = old mistake now right; master = topic >=80% on 3 days; weekly = weekly test x % correct; cap = weekly limit"
+}

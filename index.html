@@ -92,6 +92,9 @@ nav.tabbar button[aria-selected=true] svg{background:var(--hi);color:var(--hiInk
 .fb{margin-top:10px;padding:10px 12px;border-radius:10px;font-size:15px}.fb.ok{background:#e3f6e8;color:#14532d;font-weight:700}.fb.no{background:#fde8e8;color:#7f1d1d}
 .linkbtn{border:0;background:none;padding:0;text-decoration:underline;color:inherit;font:inherit;min-height:0}
 .lvl{display:inline-block;margin:6px 0 0;font-size:13px;font-weight:700;border-radius:6px;padding:1px 8px}.lv1{background:#e3f6e8;color:#14532d}.lv2{background:#fff3d6;color:#7a4b00}.lv3{background:#fde8e8;color:#7f1d1d}
+.goalf{display:grid;gap:8px;margin-bottom:10px}.goalf label{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.curious{background:#f3f0ff;border-color:#ddd6fe}
+#pl-why{width:100%;margin-top:6px}
 .tag{display:inline-block;margin:6px 0 0;font-size:13px;font-weight:600;background:var(--hi);color:var(--hiInk);border-radius:6px;padding:0 8px}
 .big-btn{min-height:56px;font-size:18px;width:100%}
 .ready{text-align:left}
@@ -119,16 +122,19 @@ ul{padding-left:20px}
 <section id="p-week" hidden>
   <div class="card"><div class="qh"><h2 style="margin:0">This week</h2><span class="muted" id="w-range"></span></div>
     <div id="w-days" style="margin-top:10px"></div>
-    <div class="wk-total"><div><span class="muted">Week total</span><p class="big" id="w-total" style="margin:0"></p></div><div><span class="muted">Daily average</span><p class="big" id="w-avg" style="margin:0"></p></div></div>
+    <div class="wk-total"><div><span class="muted">Rewards this week</span><p class="big" id="w-total" style="margin:0"></p></div><div><span class="muted">Days studied</span><p class="big" id="w-avg" style="margin:0"></p></div></div>
     <div id="w-tier" style="margin-top:10px"></div>
   </div>
   <div class="card"><h2>Weekly review</h2><div id="w-eval"></div></div>
-  <div class="card"><h2>Rewards</h2><p class="muted" style="margin-top:0">Each paper has 15 questions: 5 at Level 1 (500 đ each), 5 at Level 2 (1.000 đ each), 5 at Level 3 (2.000 đ each), so one paper is worth up to 17.500 đ. Written answers earn money for the marks you got. Questions you have seen before (mistakes coming back, mixed papers) earn half. Up to 10 papers a day. A day not done earns 0.</p><table><thead><tr><th>What</th><th class="n">Money</th></tr></thead><tbody id="w-rewards"></tbody></table></div>
+  <div class="card"><h2>🏅 Rewards</h2><p class="muted" style="margin-top:0">You are rewarded for understanding and steady work, not for the number of questions.</p><table><thead><tr><th>What</th><th class="n">Times</th><th class="n">Money</th></tr></thead><tbody id="w-rewards"></tbody></table></div>
+  <div class="card" id="w-goal"></div>
+  <div class="card" id="w-teach"></div>
   <div class="card"><h3>Earlier weeks</h3><div id="w-hist" class="hist"></div></div>
   <div class="card"><button id="w-copy">Copy this week's report for Mum</button> <span id="w-copied" class="muted" aria-live="polite"></span></div>
 </section>
 
 <section id="p-review" hidden>
+  <div class="card"><h2>🤔 Curiosity corner</h2><div id="r-cur"></div></div>
   <div class="card"><h2>Mistakes by topic</h2><p class="muted" style="margin-top:0">Wrong answers come back in Today's set 3–5 days later, with the options in a new order.</p><div id="m-stats"></div></div>
   <div class="card"><h2>Past questions</h2><div class="row"><select id="r-topic" aria-label="Topic"></select></div></div>
   <div id="r-list"></div>
@@ -144,6 +150,7 @@ ul{padding-left:20px}
     <h2 id="pl-title" style="margin:4px 0 6px"></h2>
     <div id="pl-q" class="pl-q"></div>
     <div id="pl-step" class="pl-step" aria-live="polite"></div>
+    <div id="pl-whybox" hidden style="margin-top:10px"><label for="pl-why"><b>Why did I get it wrong?</b> <span class="muted">Write 1–2 sentences in your own words.</span></label><textarea id="pl-why" rows="3" placeholder="e.g. I divided instead of multiplied, because…"></textarea><p class="muted" id="pl-whyhint" style="margin:4px 0 0">Write at least a short sentence to continue.</p></div>
     <div class="bar" style="margin:12px 0"><i id="pl-bar" style="width:0"></i></div>
     <div class="row" style="justify-content:space-between"><span class="muted" id="pl-dots"></span><span class="row"><button id="pl-replay">Replay</button><button class="primary" id="pl-next" disabled>Next</button></span></div>
   </div>

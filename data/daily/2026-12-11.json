@@ -592,5 +592,19 @@
     "explain_vi": "Câu này cần ba nơi thực sự dùng hex. Một: mã màu trong trang web, như #FF0000 là màu đỏ. Hai: MAC address, dùng để nhận diện card mạng. Ba: error code và memory dump, dùng khi gỡ lỗi. Ngoài ra còn IPv6 address và memory address. Bẫy: 'để tiết kiệm bộ nhớ' không phải là ứng dụng, không được điểm."
    }
   ]
+ ],
+ "curious": [
+  {
+   "subject": "Physics 0625",
+   "title": "Why does a feather fall slowly but a hammer falls fast?",
+   "text": "On Earth, air resistance pushes up on falling things. A feather has a big surface and tiny weight, so air resistance quickly balances its weight and it reaches a very low terminal velocity. In 1971 astronaut David Scott dropped a hammer and a feather on the Moon, where there is no air. They hit the ground at exactly the same time!",
+   "think": "If there were no air on Earth, what would happen to raindrops falling from a cloud 2 km up? Would that be good or bad for us?"
+  },
+  {
+   "subject": "Computer Science 0478",
+   "title": "Why is a colour written like #FF8800?",
+   "text": "Every colour on your phone screen is a mix of red, green and blue light. Each one gets a number from 0 to 255, which fits in one byte. Written in hexadecimal, 255 is FF, so #FF8800 means full red, half green and no blue: orange! Your screen shows over 16 million different colours this way (256 × 256 × 256).",
+   "think": "What colour do you think #000000 is? And #FFFFFF? Try to explain why."
+  }
  ]
 }
