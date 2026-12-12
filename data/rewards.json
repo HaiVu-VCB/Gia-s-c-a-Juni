@@ -1,11 +1,16 @@
 {
  "vnd_per_point": 100,
  "rewards": {
-  "day": 2000,
-  "fix": 1000,
-  "master": 20000,
-  "weekly": 30000,
-  "cap": 70000
+  "day": 10000,
+  "fix": 2000,
+  "fixMax": 40000,
+  "master": 30000,
+  "masterMax": 60000,
+  "weekly": 25000,
+  "teach": 15000,
+  "goal": 15000,
+  "cap": 250000
  },
- "note": "VND. day = main paper done + explanations + why-notes; fix = old mistake now right; master = topic >=80% on 3 days; weekly = weekly test x % correct; cap = weekly limit"
+ "mum_pin_sha256": "7195ddcf3c1b44a1562d138fe9e5b4faf9dad99d457e897cd7deced02ca4db12",
+ "note": "VND per week. day = main paper done + explanations + why-notes (10k/day); fix = old mistake now right (2k each, max fixMax/week); master = topic >=80% on 3 days (30k each, max masterMax/week); weekly = each weekend test (Sat and Sun) x % correct; teach = Teach Mum confirmed by Mum's PIN; goal = weekly goal approved by Mum and 100% reached; cap = weekly limit"
 }

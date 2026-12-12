@@ -22,7 +22,9 @@ let SETS=[],POOL={},TODAY=null,REWARDS={vnd_per_point:100,examples:[2100,1800,15
 // internal "points": 1 point = 100 đ. Level 1 = 500 đ, level 2 = 1.000 đ, level 3 = 2.000 đ; repeated questions earn half.
 // v3 (chị, 11/12 tối): 1 main paper + up to 4 review papers a day; rewards for understanding, not quantity.
 const MAXP=5,PAPER_N=15,WK_N=20,PRAC_MAX=0,PRAC_N=10,WKP=9;
-let REW={day:2000,fix:1000,master:20000,weekly:30000,cap:70000};
+let REW={day:10000,fix:2000,fixMax:40000,master:30000,masterMax:60000,weekly:25000,teach:15000,goal:15000,cap:250000},MUMPIN="";
+async function mumOK(pin){if(!MUMPIN)return false;const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode("juni-mum:"+String(pin).trim()));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")===MUMPIN}
+function askMum(msg,cb){const pin=prompt(msg+"\n\nMum: enter your PIN");if(pin==null)return;mumOK(pin).then(ok=>ok?cb():alert("That PIN is not right."))}
 const VND=n=>Math.round(n).toLocaleString("vi-VN")+" đ";
 const isWeekend=d=>{const w=new Date(toUTC(d)).getUTCDay();return w===0||w===6};
 const lvOf=(q,id)=>q.level||(id&&id.includes("-h")?3:q.options?1:2);
@@ -37,13 +39,15 @@ function weeklyPaper(){
   const R=RES(),mon=mondayOf(TODAY.date),W=WRONG();
   const ids=[...new Set(Object.keys(R).filter(d=>d>=mon&&d<=TODAY.date).flatMap(d=>allItems(R[d])).map(x=>x.id))].filter(id=>POOL[id]);
   const wrong=new Set([...Object.keys(W),...Object.keys(R).filter(d=>d>=mon).flatMap(d=>allItems(R[d])).filter(x=>x.g<x.m).map(x=>x.id)]);
-  const seed="wk"+mon;const rnd=a=>a.map(id=>[hash(id+seed),id]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
-  let pickIds=[...rnd(ids.filter(id=>wrong.has(id))).slice(0,10),...rnd(ids.filter(id=>!wrong.has(id)))].slice(0,WK_N);
+  const seed="wk"+TODAY.date;const prevWk=new Set(Object.keys(R).filter(d=>d>=mon&&d<TODAY.date&&R[d].wk).flatMap(d=>R[d].wk.items.map(x=>x.id)));const rnd=a=>a.map(id=>[hash(id+seed),id]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+  const fresh=a=>[...a.filter(id=>!prevWk.has(id)),...a.filter(id=>prevWk.has(id))];
+  let pickIds=[...fresh(rnd(ids.filter(id=>wrong.has(id)))).slice(0,10),...fresh(rnd(ids.filter(id=>!wrong.has(id))))].slice(0,WK_N);
   if(pickIds.length<WK_N)pickIds=pickIds.concat(rnd(bankIds().filter(id=>!pickIds.includes(id))).slice(0,WK_N-pickIds.length));
   pickIds.sort((a,b)=>lvOf(POOL[a],a)-lvOf(POOL[b],b));
   return pickIds.map(id=>({id,rep:true,perm:POOL[id].options?shuffle(POOL[id].options.length,hash(id+seed)):null}));
 }
-function weeklyDone(mon){const R=RES();return Object.keys(R).some(d=>d>=mon&&d<=addDays(mon,6)&&R[d].wk)}
+function weeklyDone(d){const r=RES()[d];return!!(r&&r.wk)}
+function weekTests(mon){const R=RES();return Object.keys(R).filter(d=>d>=mon&&d<=addDays(mon,6)&&R[d].wk).sort().map(d=>({d,w:R[d].wk}))}
 function bankCount(){const n=bankIds().length;return n>=PAPER_N?MAXP:0}
 function bankPaper(seed){
   const R=RES(),W=WRONG();const wrong=new Set([...Object.keys(W),...Object.values(R).flatMap(allItems).filter(x=>x.g<x.m).map(x=>x.id)]);
@@ -371,21 +375,24 @@ function rewardEvents(){
   });return ev}
 function weekRewards(mon){
   const end=addDays(mon,6);const ev=rewardEvents().filter(e=>e.d>=mon&&e.d<=end);
-  const sum=k=>ev.filter(e=>e.k===k).reduce((a,e)=>a+e.v,0),n=k=>ev.filter(e=>e.k===k).length;
-  const raw=ev.reduce((a,e)=>a+e.v,0);
-  return{ev,raw,total:Math.min(REW.cap,raw),day:[n("day"),sum("day")],fix:[n("fix"),sum("fix")],master:[n("master"),sum("master")],weekly:[n("weekly"),sum("weekly")],topics:ev.filter(e=>e.k==="master").map(e=>e.topic)}}
+  const t=st.get(TKEY(mon),null);if(t&&t.mum)ev.push({d:t.date||mon,k:"teach",v:REW.teach});
+  const gp=goalProgress(mon,true);if(gp&&gp.g.mum&&gp.pct>=100)ev.push({d:mon,k:"goal",v:REW.goal});
+  const MAX={fix:REW.fixMax,master:REW.masterMax};
+  const sum=k=>Math.min(MAX[k]||Infinity,ev.filter(e=>e.k===k).reduce((a,e)=>a+e.v,0)),n=k=>ev.filter(e=>e.k===k).length;
+  const raw=["day","fix","master","weekly","teach","goal"].reduce((a,k)=>a+sum(k),0);
+  return{ev,raw,total:Math.min(REW.cap,raw),day:[n("day"),sum("day")],fix:[n("fix"),sum("fix")],master:[n("master"),sum("master")],weekly:[n("weekly"),sum("weekly")],teach:[n("teach"),sum("teach")],goal:[n("goal"),sum("goal")],topics:ev.filter(e=>e.k==="master").map(e=>e.topic)}}
 const topicName=key=>{const [s,t]=key.split("|");return (SUBJ[s]?SUBJ[s].short+": ":"")+t};
 function weeklyBtn(){
   if(!TODAY||P===WKP)return"";const mon=mondayOf(TODAY.date);
-  if(weeklyDone(mon))return"";
+  if(weeklyDone(TODAY.date))return"";
   if(!isWeekend(TODAY.date))return`<p class="muted">📝 The weekly review test opens on Saturday and Sunday.</p>`;
   return`<button class="primary big-btn" id="wkstart">📝 Weekly review test (up to ${VND(REW.weekly)})</button>`;
 }
 function startWeekly(){P=WKP;st.set(PKEY(),P);S=null;PR=null;showTab("today")}
 /* weekly goal */
 const GKEY=mon=>"juni-goal-"+mon;
-function goalProgress(mon){
-  const g=st.get(GKEY(mon),null);if(!g)return null;const days=weekData(mon);const wr=weekRewards(mon);
+function goalProgress(mon,noRw){
+  const g=st.get(GKEY(mon),null);if(!g)return null;const days=weekData(mon);const wr=noRw?{master:[rewardEvents().filter(e=>e.k==="master"&&e.d>=mon&&e.d<=addDays(mon,6)).length]}:weekRewards(mon);
   const items=days.filter(x=>x.r).flatMap(x=>allItems(x.r));const acc=items.length?Math.round(items.reduce((a,x)=>a+x.g,0)/items.reduce((a,x)=>a+x.m,0)*100):0;
   const R=RES();const reviews=Object.keys(R).filter(d=>d>=mon&&d<=addDays(mon,6)).reduce((a,d)=>a+(R[d].bonus||[]).filter(b=>b&&b.items&&b.items.length).length,0);
   const parts=[["Days studied",days.filter(x=>x.r&&x.r.reviewed).length,g.days],["Topics conquered",wr.master[0],g.master],["Accuracy %",acc,g.acc],["Review papers",reviews,g.review]].filter(p=>p[2]>0);
@@ -399,24 +406,26 @@ function drawGoal(mon){
       <div class="goalf"><label>Days I will study ${sel("g-days",[1,2,3,4,5,6,7],g.days)}</label><label>Topics I will conquer ${sel("g-master",[0,1,2,3,4],g.master)}</label><label>Accuracy I aim for (%) ${sel("g-acc",[50,60,70,80,90],g.acc)}</label><label>Review papers I will do ${sel("g-review",[0,1,2,3,5,8,10,15,20],g.review)}</label></div>
       <button class="primary" id="g-save">Save my goal</button>`;return}
   $("w-goal").innerHTML=`<h2 style="margin-top:0">🎯 My goal this week</h2><p style="margin-top:0">${gp.parts.map(p=>`${esc(p[0])}: ${p[2]}`).join(" · ")}</p>
-    <button class="primary" id="g-show">📈 How much of my goal have I reached?</button> <button class="linkbtn" id="g-edit">change goal</button>
+    ${gp.g.mum?`<p class="muted" style="margin-top:0">✅ Mum approved this goal · reach 100% to earn ${VND(REW.goal)}</p>`:`<p class="muted" style="margin-top:0">Ask Mum to approve your goal – then reaching 100% earns ${VND(REW.goal)}. <button class="linkbtn" id="g-mum">Mum approves</button></p>`}<button class="primary" id="g-show">📈 How much of my goal have I reached?</button> <button class="linkbtn" id="g-edit">change goal</button>${gp.g.mum?`<br><span class="muted small">Changing the goal needs Mum to approve it again.</span>`:""}
     <div id="g-res" ${drawGoal.show?"":"hidden"}><p class="big" style="margin:10px 0 4px">${gp.pct}%</p><div class="bar" style="height:10px"><i style="width:${gp.pct}%;background:var(--good)"></i></div>
     <table style="margin-top:8px"><tbody>${gp.parts.map(p=>`<tr><td>${esc(p[0])}</td><td class="n">${p[1]} / ${p[2]}</td><td class="n">${Math.min(100,Math.round(p[1]/p[2]*100))}%</td></tr>`).join("")}</tbody></table>
     <p class="cheer small">${gp.pct>=100?"🏆 Goal reached – you did it, Juni!":gp.pct>=60?"💪 More than halfway – keep going!":"🌱 Every day counts – you can do it!"}</p></div>`;
 }
 $("w-goal").addEventListener("click",e=>{const t=e.target,mon=mondayOf(todayISO());
-  if(t.id==="g-save"){st.set(GKEY(mon),{days:+$("g-days").value,master:+$("g-master").value,acc:+$("g-acc").value,review:+$("g-review").value,at:Date.now()});drawGoal.edit=false;drawGoal(mon)}
+  if(t.id==="g-mum"){askMum("Approve Juni's goal for this week?",()=>{const g=st.get(GKEY(mon),null);if(g){g.mum=true;st.set(GKEY(mon),g);drawWeek()}});return}
+  if(t.id==="g-save"){st.set(GKEY(mon),{days:+$("g-days").value,master:+$("g-master").value,acc:+$("g-acc").value,review:+$("g-review").value,at:Date.now()});drawGoal.edit=false;drawWeek()}
   if(t.id==="g-edit"){drawGoal.edit=true;drawGoal(mon)}
   if(t.id==="g-show"){drawGoal.show=!drawGoal.show;drawGoal(mon)}});
 /* teach Mum */
 const TKEY=mon=>"juni-teach-"+mon;
 function drawTeach(mon){const t=st.get(TKEY(mon),null);
   $("w-teach").innerHTML=`<h2 style="margin-top:0">👩‍🏫 Teach Mum</h2><p style="margin-top:0">At the weekend, teach Mum one topic for 10 minutes – no notes! If you can explain it, you really understand it.</p>`+
-    (t?`<p>✅ You taught Mum: <b>${esc(t.topic)}</b> (${esc(fmtDate(t.date,{weekday:"short",day:"numeric",month:"short"}))}). Great teaching!</p><button class="linkbtn" id="t-undo">change</button>`:
+    (t?`<p>✅ You taught Mum: <b>${esc(t.topic)}</b> (${esc(fmtDate(t.date,{weekday:"short",day:"numeric",month:"short"}))}). Great teaching!</p>${t.mum?`<p class="cheer small">👩 Mum confirmed – ${VND(REW.teach)} earned!</p>`:`<p class="muted">Mum confirms to give ${VND(REW.teach)}. <button class="linkbtn" id="t-mum">Mum confirms</button></p><button class="linkbtn" id="t-undo">change</button>`}`:
     `<label class="muted">Topic I taught<input id="t-topic" type="text" placeholder="e.g. Density" style="width:100%;margin-top:4px"></label><button class="primary" id="t-save" style="margin-top:8px">I taught Mum ✔</button>`)}
 $("w-teach").addEventListener("click",e=>{const mon=mondayOf(todayISO());
-  if(e.target.id==="t-save"){const v=$("t-topic").value.trim();if(v.length<3)return;st.set(TKEY(mon),{topic:v,date:todayISO()});drawTeach(mon)}
-  if(e.target.id==="t-undo"){localStorage.removeItem(TKEY(mon));drawTeach(mon)}});
+  if(e.target.id==="t-save"){const v=$("t-topic").value.trim();if(v.length<3)return;st.set(TKEY(mon),{topic:v,date:todayISO()});drawWeek()}
+  if(e.target.id==="t-mum"){askMum("Did Juni teach you this topic well, for about 10 minutes?",()=>{const t=st.get(TKEY(mon),null);if(t){t.mum=true;st.set(TKEY(mon),t);drawWeek()}});return}
+  if(e.target.id==="t-undo"){localStorage.removeItem(TKEY(mon));drawWeek()}});
 function drawWeek(){
   const today=todayISO(),mon=mondayOf(today),days=weekData(mon);
   const done=days.filter(x=>x.r).length,elapsed=days.filter(x=>!x.future).length,wr=weekRewards(mon);
@@ -424,15 +433,16 @@ function drawWeek(){
   $("w-days").innerHTML=days.map(x=>`<div class="prow" style="grid-template-columns:5.5em minmax(0,1fr) 4.2em"><span>${esc(fmtDate(x.d,{weekday:"short",day:"numeric"}))}</span><div class="bar"><i style="width:${x.pct}%;background:${x.pct>=80?"var(--good)":x.pct>=50?"var(--acc)":"var(--bad)"}"></i></div><span class="num">${x.future?"–":x.r?x.pct+"%":"0"}${x.r&&!x.r.reviewed?" ⚠":""}</span></div>`).join("");
   $("w-total").textContent=VND(wr.total);$("w-avg").textContent=`${days.filter(x=>x.r&&x.r.reviewed).length} / 7`;
   $("w-tier").innerHTML=`<p class="muted" style="margin:0">Weekly limit ${VND(REW.cap)}${wr.raw>REW.cap?" – you reached the top! 🏆":""}${streak()>=2?` · 🔥 ${streak()}-day streak`:""}</p>`+weeklyBtnWeek(mon);
-  $("w-rewards").innerHTML=[["📅 Day studied (main paper + explanations + why I was wrong)",wr.day,REW.day],["🔧 Old mistake now right",wr.fix,REW.fix],["🏆 Topic conquered (80%+ three times)",wr.master,REW.master],["📝 Weekly review test (by % correct)",wr.weekly,REW.weekly]].map(([t,[n,v],each])=>`<tr><td>${t}<br><span class="muted">${t.startsWith("📝")?"up to ":""}${VND(each)}${t.startsWith("📝")?"":" each"}</span></td><td class="n">${n}×</td><td class="n">${VND(v)}</td></tr>`).join("")+`<tr class="now"><td><b>This week</b>${wr.raw>REW.cap?` <span class="muted">(capped)</span>`:""}</td><td></td><td class="n"><b>${VND(wr.total)}</b></td></tr>`+(wr.topics.length?`<tr><td colspan="3" class="muted">Conquered: ${wr.topics.map(k=>esc(topicName(k))).join(", ")}</td></tr>`:"");
+  $("w-rewards").innerHTML=[["📅 Day studied (main paper + explanations + why I was wrong)",wr.day,REW.day],["🔧 Old mistake now right",wr.fix,REW.fix],["🏆 Topic conquered (80%+ three times)",wr.master,REW.master],["📝 Weekend review tests – Sat and Sun (by % correct)",wr.weekly,REW.weekly],["👩‍🏫 Taught Mum (Mum confirms)",wr.teach,REW.teach],["🎯 Reached my goal (Mum approved it)",wr.goal,REW.goal]].map(([t,[n,v],each])=>`<tr><td>${t}<br><span class="muted">${t.startsWith("📝")?"up to ":""}${VND(each)}${t.startsWith("📝")?" each test":t.startsWith("👩")||t.startsWith("🎯")?" once a week":" each"}${t.startsWith("🔧")?` · max ${VND(REW.fixMax)} a week`:t.startsWith("🏆")?` · max ${VND(REW.masterMax)} a week`:""}</span></td><td class="n">${n}×</td><td class="n">${VND(v)}</td></tr>`).join("")+`<tr class="now"><td><b>This week</b>${wr.raw>REW.cap?` <span class="muted">(capped)</span>`:""}</td><td></td><td class="n"><b>${VND(wr.total)}</b></td></tr>`+(wr.topics.length?`<tr><td colspan="3" class="muted">Conquered: ${wr.topics.map(k=>esc(topicName(k))).join(", ")}</td></tr>`:"");
   $("w-eval").innerHTML=evaluate(days,elapsed,done);
   drawGoal(mon);drawTeach(mon);
   const R=RES();const weeks=[...new Set(Object.keys(R).map(mondayOf))].filter(m=>m!==mon&&m>="2026-12-07").sort().reverse();
   $("w-hist").innerHTML=weeks.map(m=>`<div><b>${VND(weekRewards(m).total)}</b> · week of ${esc(fmtDate(m,{day:"numeric",month:"short"}))}</div>`).join("")||`<div class="muted">No earlier weeks yet.</div>`;
 }
-function weeklyBtnWeek(mon){if(weeklyDone(mon)){const R=RES();const d=Object.keys(R).find(d=>d>=mon&&d<=addDays(mon,6)&&R[d].wk);const w=R[d].wk;return`<p>📝 Weekly test done: <b>${w.score}/${w.max}</b> (${Math.round(w.score/w.max*100)}%)</p>`}
-  if(!isWeekend(todayISO()))return`<p class="muted">📝 Weekly review test opens on Saturday and Sunday.</p>`;
-  const r=TODAY&&RES()[TODAY.date];return`<button class="primary big-btn" id="wkstart2">📝 Start the weekly review test</button>`}
+function weeklyBtnWeek(mon){const done=weekTests(mon).map(({d,w})=>`<p>📝 ${esc(fmtDate(d,{weekday:"long"}))} test: <b>${w.score}/${w.max}</b> (${Math.round(w.score/w.max*100)}%)</p>`).join("");const today=todayISO();
+  if(!isWeekend(today))return done+`<p class="muted">📝 Weekend review tests open on Saturday and Sunday (one each day).</p>`;
+  if(weeklyDone(today))return done;
+  return done+`<button class="primary big-btn" id="wkstart2">📝 Start today's weekend review test (up to ${VND(REW.weekly)})</button>`}
 $("w-tier").addEventListener("click",e=>{if(e.target.id==="wkstart2")startWeekly()});
 function evaluate(days,elapsed,done){
   const items=days.filter(x=>x.r).flatMap(x=>allItems(x.r));
@@ -506,7 +516,7 @@ try{speechSynthesis.getVoices()}catch(e){}
   SETS=(await Promise.all(dates.map(d=>fetch(`data/daily/${d}.json`).then(r=>r.ok?r.json():null).catch(()=>null)))).filter(Boolean);
   SETS.forEach(s=>{if(s.papers){s.questions=s.papers[0];s.bonus=s.papers.slice(1)}s.questions.forEach((q,i)=>POOL[s.date+"-q"+(i+1)]=q);(s.hard||[]).forEach((q,i)=>POOL[s.date+"-h"+(i+1)]=q);(s.bonus||[]).forEach((b,k)=>b.forEach((q,i)=>POOL[s.date+"-b"+(k+1)+"-q"+(i+1)]=q))});
   TODAY=SETS[SETS.length-1]||null;
-  CURIOUS=SETS.flatMap(z=>(z.curious||[]).map(c=>({...c,date:z.date})));if(rw&&rw.rewards)REW={...REW,...rw.rewards};
+  CURIOUS=SETS.flatMap(z=>(z.curious||[]).map(c=>({...c,date:z.date})));if(rw&&rw.rewards)REW={...REW,...rw.rewards};if(rw&&rw.mum_pin_sha256)MUMPIN=rw.mum_pin_sha256;
   if(TODAY){P=+st.get(PKEY(),0)||0;const r0=RES()[TODAY.date];if(P&&P!==WKP&&!(r0&&r0.reviewed))P=0;if(P===WKP&&!(r0&&r0.wk)&&!st.get("juni-session-"+TODAY.date+"-wk",null))P=0}
   if(tab==="today")drawToday();else showTab(tab);
   syncAll();
