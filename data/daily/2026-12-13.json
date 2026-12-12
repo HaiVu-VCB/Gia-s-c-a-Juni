@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-13",
+ "subjects": [
+  "Biology 0610",
+  "PE 0413"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 1,
+    "marks": 1,
+    "q": "Which of these is one of the seven characteristics of living organisms?",
+    "options": [
+     "excretion",
+     "photosynthesis",
+     "breathing",
+     "walking"
+    ],
+    "answer": 0,
+    "scheme": "Seven characteristics: movement, respiration, sensitivity, growth, reproduction, excretion, nutrition (MRS GREN).",
+    "explain_en": "Remember MRS GREN: Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion, Nutrition. Excretion is removing waste made by the body's own chemical reactions. Photosynthesis is only one type of nutrition, so it is too narrow. Trap: breathing is not respiration. Respiration is the chemical reaction in cells that releases energy.",
+    "explain_vi": "Hãy nhớ MRS GREN: Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion, Nutrition. Excretion là thải chất thải do chính các phản ứng hóa học trong cơ thể tạo ra. Photosynthesis chỉ là một kiểu nutrition nên quá hẹp. Bẫy: breathing (thở) không phải respiration. Respiration là phản ứng hóa học trong tế bào để giải phóng năng lượng."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Which bone protects the brain?",
+    "options": [
+     "sternum",
+     "pelvis",
+     "scapula",
+     "cranium"
+    ],
+    "answer": 3,
+    "scheme": "Cranium (skull) protects the brain.",
+    "explain_en": "One function of the skeleton is protection of vital organs. The cranium is the skull, a hard case around the brain. The sternum and ribs protect the heart and lungs. The pelvis protects organs in the lower abdomen. Trap: the scapula is the shoulder blade, used for movement of the arm.",
+    "explain_vi": "Một chức năng của bộ xương là bảo vệ các cơ quan quan trọng. Cranium là hộp sọ, lớp vỏ cứng bao quanh não. Sternum và xương sườn bảo vệ tim và phổi. Pelvis bảo vệ các cơ quan ở bụng dưới. Bẫy: scapula là xương bả vai, dùng cho cử động của cánh tay."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 1,
+    "marks": 1,
+    "q": "In the binomial name Panthera leo, what does 'Panthera' show?",
+    "options": [
+     "the family",
+     "the species",
+     "the genus",
+     "the kingdom"
+    ],
+    "answer": 2,
+    "scheme": "Binomial system: first name = genus (capital letter), second name = species.",
+    "explain_en": "Every species gets two Latin names. The first name is the genus and starts with a capital letter. The second name is the species and starts with a small letter. So Panthera is the genus and leo is the species. Lions, tigers and leopards all share the genus Panthera. Trap: the kingdom is a much bigger group and is not in the name.",
+    "explain_vi": "Mỗi loài có hai tên Latin. Tên đầu là genus (chi), viết hoa chữ đầu. Tên sau là species (loài), viết thường. Vậy Panthera là genus, leo là species. Sư tử, hổ và báo hoa mai đều thuộc genus Panthera. Bẫy: kingdom (giới) là nhóm lớn hơn nhiều và không có trong tên."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Which type of joint is the knee?",
+    "options": [
+     "pivot",
+     "hinge",
+     "ball and socket",
+     "fixed"
+    ],
+    "answer": 1,
+    "scheme": "Knee = synovial hinge joint (flexion and extension).",
+    "explain_en": "Think about how the knee moves. It bends and straightens in one plane, like a door hinge. So the knee is a hinge joint. The elbow is a hinge joint too. Trap: the hip is ball and socket, even though it is also in the leg.",
+    "explain_vi": "Hãy nghĩ xem đầu gối cử động thế nào. Nó gập và duỗi theo một mặt phẳng, giống bản lề cửa. Vậy đầu gối là hinge joint (khớp bản lề). Khuỷu tay cũng là hinge joint. Bẫy: khớp háng là ball and socket, dù nó cũng ở chân."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 1,
+    "marks": 1,
+    "q": "An animal has feathers and a beak. Which group of vertebrates does it belong to?",
+    "options": [
+     "amphibians",
+     "reptiles",
+     "mammals",
+     "birds"
+    ],
+    "answer": 3,
+    "scheme": "Feathers and beak are features of birds.",
+    "explain_en": "Each vertebrate group has its own key features. Birds have feathers, a beak and wings, and lay eggs with hard shells. Mammals have fur and mammary glands. Reptiles have dry scales. Trap: some reptiles, like turtles, have a beak-like mouth, but no reptile has feathers.",
+    "explain_vi": "Mỗi nhóm động vật có xương sống có đặc điểm riêng. Chim có lông vũ, mỏ, cánh và đẻ trứng vỏ cứng. Thú (mammals) có lông mao và tuyến sữa. Bò sát có vảy khô. Bẫy: vài loài bò sát như rùa có miệng giống mỏ, nhưng không bò sát nào có lông vũ."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "What is the main job of synovial fluid?",
+    "options": [
+     "to lubricate the joint and reduce friction",
+     "to make red blood cells",
+     "to join bone to bone",
+     "to join muscle to bone"
+    ],
+    "answer": 0,
+    "scheme": "Synovial fluid lubricates the joint, reducing friction.",
+    "explain_en": "A synovial joint is a freely movable joint. The synovial membrane makes synovial fluid, which fills the joint. The fluid works like oil in a machine, so bones move smoothly with less friction. Ligaments join bone to bone, and tendons join muscle to bone. Trap: red blood cells are made in bone marrow, not in the joint.",
+    "explain_vi": "Synovial joint là khớp cử động tự do. Synovial membrane (màng hoạt dịch) tiết ra synovial fluid (dịch khớp) lấp đầy khớp. Dịch này như dầu trong máy, giúp xương chuyển động trơn, giảm ma sát. Ligament nối xương với xương, tendon nối cơ với xương. Bẫy: hồng cầu được tạo ở tủy xương, không phải trong khớp."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 2,
+    "marks": 1,
+    "q": "A small animal has 8 legs, 2 body parts and no antennae. Which group is it in?",
+    "options": [
+     "insects",
+     "arachnids",
+     "crustaceans",
+     "myriapods"
+    ],
+    "answer": 1,
+    "scheme": "Arachnids: 4 pairs of legs, 2 body sections, no antennae.",
+    "explain_en": "All four groups are arthropods, so look at legs, body parts and antennae. Insects have 6 legs, 3 body parts and 1 pair of antennae. Arachnids, like spiders, have 8 legs, 2 body parts and no antennae. Crustaceans have more than 4 pairs of legs and 2 pairs of antennae. Trap: count pairs carefully; 8 legs means 4 pairs.",
+    "explain_vi": "Cả bốn nhóm đều là arthropods (chân khớp), nên hãy xem chân, số phần cơ thể và râu. Insects có 6 chân, 3 phần cơ thể, 1 đôi râu. Arachnids như nhện có 8 chân, 2 phần cơ thể, không có râu. Crustaceans có hơn 4 đôi chân và 2 đôi râu. Bẫy: đếm cặp cho kỹ; 8 chân là 4 đôi."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "A footballer lifts her leg out sideways, away from the middle of her body. Which movement is this?",
+    "options": [
+     "adduction",
+     "abduction",
+     "flexion",
+     "rotation"
+    ],
+    "answer": 1,
+    "scheme": "Abduction = movement away from the midline of the body.",
+    "explain_en": "Imagine a line down the middle of the body: the midline. Abduction moves a limb away from the midline. Adduction brings it back towards the midline. A trick: abduction 'abducts' (takes away) the limb. Trap: flexion is bending at a joint, which makes the angle smaller.",
+    "explain_vi": "Hãy tưởng tượng một đường chia đôi cơ thể: midline (đường giữa). Abduction (dạng) đưa chi ra xa đường giữa. Adduction (khép) đưa chi về gần đường giữa. Mẹo: abduction như 'bắt cóc', mang chi đi xa. Bẫy: flexion là gập khớp, làm góc nhỏ lại."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 2,
+    "marks": 1,
+    "q": "Which feature do ALL fungi share?",
+    "options": [
+     "they photosynthesise",
+     "they are single-celled",
+     "they have no nucleus",
+     "their cells have cell walls that are not made of cellulose"
+    ],
+    "answer": 3,
+    "scheme": "Fungi: eukaryotic (nucleus), cell walls not made of cellulose (chitin), no photosynthesis; most multicellular (yeast single-celled).",
+    "explain_en": "Fungi are not plants, even though mushrooms grow in soil. They cannot photosynthesise; they feed on dead or living material. Their cells have a nucleus and a cell wall, but the wall is not cellulose. Most fungi are multicellular, but yeast is single-celled, so 'single-celled' is not true for all. Trap: 'no nucleus' describes prokaryotes like bacteria.",
+    "explain_vi": "Nấm (fungi) không phải thực vật, dù nấm mọc trong đất. Chúng không quang hợp được; chúng sống nhờ chất hữu cơ chết hoặc sống. Tế bào nấm có nhân và thành tế bào, nhưng thành không làm bằng cellulose. Đa số nấm là đa bào, nhưng nấm men là đơn bào, nên 'đơn bào' không đúng với mọi loài. Bẫy: 'không có nhân' là đặc điểm của prokaryotes như vi khuẩn."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 3,
+    "q": "Describe THREE functions of the skeleton. Give a sporting example for one of them.",
+    "scheme": "Any three from: support/shape [1]; protection of vital organs (e.g. cranium–brain, ribs–heart/lungs) [1]; movement – bones act as levers / attachment for muscles [1]; blood cell production (in bone marrow) [1]; storage of minerals (e.g. calcium) [1]\nMax 3; must include a relevant sporting example for full marks (e.g. a cricket helmet and cranium protect the brain; femur moves when kicking a ball)",
+    "explain_en": "The skeleton has five main functions. It gives support and shape to the body. It protects vital organs, like the cranium protecting the brain when a header is taken in football. It allows movement, because muscles pull on bones like levers. It makes blood cells in the bone marrow and stores minerals such as calcium. For 3 marks, name three different functions and link one to a real sport.",
+    "explain_vi": "Bộ xương có năm chức năng chính. Nó nâng đỡ và tạo hình dáng cho cơ thể. Nó bảo vệ cơ quan quan trọng, như cranium bảo vệ não khi đánh đầu trong bóng đá. Nó giúp cử động, vì cơ kéo xương như đòn bẩy (lever). Nó tạo tế bào máu trong tủy xương và dự trữ khoáng chất như calcium. Để được 3 điểm, nêu ba chức năng khác nhau và gắn một chức năng với một môn thể thao cụ thể."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 3,
+    "marks": 1,
+    "q": "Scientists compare the DNA base sequences of four species. Species A and B have 98% the same sequence; A and C have 85%; A and D have 70%. Which conclusion is best?",
+    "options": [
+     "D is the most closely related to A",
+     "B is the most closely related to A",
+     "C and D must be in the same species",
+     "all four species are in the same genus"
+    ],
+    "answer": 1,
+    "scheme": "More similar DNA base sequences → more recent common ancestor → more closely related. B (98%) is closest to A.",
+    "explain_en": "Species that shared a common ancestor recently have DNA base sequences that are very alike. The more similar the sequence, the more closely related the species. B matches A by 98%, the highest number. So B is most closely related to A, and D is the least related. Trap: the data compares each species only with A, so you cannot say anything about C and D together.",
+    "explain_vi": "Các loài có tổ tiên chung gần đây sẽ có trình tự base DNA rất giống nhau. Trình tự càng giống, hai loài càng có quan hệ gần. B giống A 98%, cao nhất. Vậy B có quan hệ gần A nhất, còn D xa nhất. Bẫy: dữ liệu chỉ so sánh từng loài với A, nên không thể kết luận gì về C và D với nhau."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 1,
+    "q": "A gymnast moves her arm in a large circle at the shoulder. Which statement explains why the shoulder can do this but the elbow cannot?",
+    "options": [
+     "the elbow is a fixed joint",
+     "the shoulder is a ball and socket joint, which allows movement in many planes",
+     "the shoulder is a pivot joint, which only allows rotation",
+     "the shoulder has no ligaments"
+    ],
+    "answer": 1,
+    "scheme": "Ball and socket (shoulder) allows flexion, extension, abduction, adduction, rotation and circumduction; hinge (elbow) only flexion/extension.",
+    "explain_en": "Moving a limb in a big circle is called circumduction. It needs movement in many directions, or planes. A ball and socket joint, like the shoulder, has a round head sitting in a cup, so it can move in all planes. The elbow is a hinge joint, so it only bends and straightens. Trap: the elbow is not fixed; it is a freely movable synovial joint with limited directions.",
+    "explain_vi": "Đưa chi theo một vòng tròn lớn gọi là circumduction. Nó cần cử động theo nhiều hướng (nhiều mặt phẳng). Khớp ball and socket như vai có đầu tròn nằm trong một hõm, nên cử động được mọi mặt phẳng. Khuỷu tay là hinge joint, chỉ gập và duỗi. Bẫy: khuỷu tay không phải khớp bất động; nó là khớp hoạt dịch cử động tự do nhưng ít hướng."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 3,
+    "marks": 1,
+    "q": "A student uses this key. 1a: has legs → go to 2; 1b: no legs → snail. 2a: 6 legs → beetle; 2b: more than 6 legs → go to 3. 3a: 8 legs → spider; 3b: more than 8 legs → woodlouse. An animal with 14 legs reaches which name?",
+    "options": [
+     "snail",
+     "beetle",
+     "spider",
+     "woodlouse"
+    ],
+    "answer": 3,
+    "scheme": "1a (legs) → 2b (>6) → 3b (>8) → woodlouse.",
+    "explain_en": "A dichotomous key gives two choices at each step. Always start at step 1 and follow only the choice that is true. The animal has legs, so go to step 2. It has more than 6 legs, so go to step 3. It has more than 8 legs, so it is the woodlouse. Trap: do not jump straight to the step that looks right; follow every step in order.",
+    "explain_vi": "Dichotomous key (khóa lưỡng phân) cho hai lựa chọn ở mỗi bước. Luôn bắt đầu từ bước 1 và chỉ đi theo lựa chọn đúng. Con vật có chân nên sang bước 2. Nó có hơn 6 chân nên sang bước 3. Nó có hơn 8 chân nên là woodlouse (con mọt ẩm). Bẫy: đừng nhảy thẳng tới bước có vẻ đúng; hãy đi lần lượt từng bước."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 3,
+    "marks": 3,
+    "q": "A newly discovered animal has fur, external ears and feeds its young on milk. It lays eggs.\nA student says it cannot be a mammal because it lays eggs. Evaluate this statement.",
+    "scheme": "Fur/hair, external ears (pinnae) and mammary glands/milk are key features of mammals [1]\nThese features are only found in mammals, so it should be classified as a mammal [1]\nLaying eggs does not rule it out – a few mammals (e.g. platypus/echidna) lay eggs; classification uses shared features, not one feature [1]",
+    "explain_en": "To evaluate, you must weigh up the evidence on both sides. Fur, external ears and milk from mammary glands are features found only in mammals. Laying eggs is unusual for a mammal, but not impossible: the platypus is an egg-laying mammal. Scientists classify using the set of key features, not one feature alone. So the student is wrong; the animal should be classified as a mammal.",
+    "explain_vi": "Để evaluate (đánh giá), em phải cân nhắc bằng chứng của cả hai phía. Lông mao, tai ngoài và sữa từ tuyến sữa là đặc điểm chỉ có ở mammals. Đẻ trứng là bất thường với thú, nhưng không phải không thể: thú mỏ vịt (platypus) là thú đẻ trứng. Các nhà khoa học phân loại dựa vào tập hợp đặc điểm chính, không dựa vào một đặc điểm. Vậy bạn học sinh sai; con vật nên được xếp vào mammals."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 4,
+    "q": "Explain how THREE parts of a synovial joint help a basketball player to land safely and keep playing after jumping.",
+    "scheme": "Articular cartilage [1] absorbs shock on landing / prevents bones rubbing [1]\nSynovial fluid [1] lubricates so the joint moves smoothly with less friction [1]\nLigaments [1] hold bones together, keep the joint stable / prevent dislocation [1]\n(Also: joint capsule – encloses and protects the joint; synovial membrane – secretes synovial fluid)\nMax 4: 1 for naming a part + 1 for its linked function, max 2 parts credited fully",
+    "explain_en": "Name a part and then say how it helps in the jump. Articular cartilage covers the ends of the bones and absorbs shock when the player lands. Synovial fluid lubricates the joint, so the knee bends smoothly with little friction. Ligaments join bone to bone and keep the knee stable, so it does not dislocate. For full marks, always link the function to landing or moving in basketball.",
+    "explain_vi": "Nêu tên một bộ phận rồi nói nó giúp gì khi bật nhảy. Articular cartilage (sụn khớp) bọc đầu xương và giảm chấn khi vận động viên tiếp đất. Synovial fluid bôi trơn khớp nên đầu gối gập trơn tru, ít ma sát. Ligaments nối xương với xương và giữ khớp gối vững, không bị trật khớp. Để được điểm tối đa, luôn gắn chức năng với việc tiếp đất hoặc di chuyển trong bóng rổ."
+   }
+  ],
+  [
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "What joins a muscle to a bone?",
+    "options": [
+     "synovial membrane",
+     "ligament",
+     "tendon",
+     "cartilage"
+    ],
+    "answer": 2,
+    "scheme": "Tendon: muscle to bone. Ligament: bone to bone.",
+    "explain_en": "Tendons and ligaments are both strong, tough tissues. A tendon joins a muscle to a bone, so when the muscle contracts it pulls the bone. A ligament joins bone to bone at a joint. A memory trick: Ligament links bone to bone; Tendon ties muscle to bone. Trap: these two are the most often mixed up in exams.",
+    "explain_vi": "Tendon và ligament đều là mô bền, chắc. Tendon (gân) nối cơ với xương, nên khi cơ co sẽ kéo xương. Ligament (dây chằng) nối xương với xương tại khớp. Mẹo nhớ: Ligament nối xương-xương; Tendon nối cơ-xương. Bẫy: hai từ này là cặp hay bị nhầm nhất trong bài thi."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 1,
+    "marks": 1,
+    "q": "What is a species?",
+    "options": [
+     "all the organisms in a kingdom",
+     "organisms that look exactly the same",
+     "a group of organisms that live in the same place",
+     "a group of organisms that can reproduce to produce fertile offspring"
+    ],
+    "answer": 3,
+    "scheme": "Species: a group of organisms that can reproduce to produce fertile offspring.",
+    "explain_en": "The key test of a species is reproduction. Members of one species can breed together and their offspring can also breed: they are fertile. A horse and a donkey can breed, but the mule they make is infertile. So horses and donkeys are different species. Trap: organisms in one species do not have to look exactly the same; dogs vary a lot.",
+    "explain_vi": "Phép thử quan trọng của species (loài) là sinh sản. Các cá thể cùng loài giao phối được và con của chúng cũng sinh sản được: con có khả năng sinh sản (fertile). Ngựa và lừa giao phối được, nhưng con la sinh ra bị bất thụ. Vậy ngựa và lừa là hai loài khác nhau. Bẫy: cùng loài không có nghĩa là trông giống hệt nhau; chó rất đa dạng."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Which is the longest bone in the body?",
+    "options": [
+     "femur",
+     "radius",
+     "tibia",
+     "humerus"
+    ],
+    "answer": 0,
+    "scheme": "Femur (thigh bone) is the longest bone.",
+    "explain_en": "The femur is the thigh bone, between the hip and the knee. It is the longest and strongest bone in the body. The humerus is in the upper arm. The tibia is the shin bone in the lower leg. Trap: the tibia is long too, but it is shorter than the femur.",
+    "explain_vi": "Femur là xương đùi, nằm giữa hông và đầu gối. Đây là xương dài và chắc nhất cơ thể. Humerus là xương cánh tay trên. Tibia là xương ống chân ở cẳng chân. Bẫy: tibia cũng dài, nhưng ngắn hơn femur."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 1,
+    "marks": 1,
+    "q": "Which group of vertebrates has moist skin with no scales and usually lays eggs in water?",
+    "options": [
+     "fish",
+     "amphibians",
+     "birds",
+     "reptiles"
+    ],
+    "answer": 1,
+    "scheme": "Amphibians: moist skin, no scales, eggs laid in water (e.g. frogs).",
+    "explain_en": "Amphibians, like frogs, live part of their life in water and part on land. They have moist, smooth skin with no scales. They lay soft eggs in water. Reptiles have dry scaly skin and lay eggs with leathery shells on land. Trap: fish also lay eggs in water, but fish have scales.",
+    "explain_vi": "Amphibians (lưỡng cư) như ếch sống một phần đời dưới nước và một phần trên cạn. Chúng có da ẩm, trơn, không có vảy. Chúng đẻ trứng mềm dưới nước. Reptiles có da khô có vảy và đẻ trứng vỏ dai trên cạn. Bẫy: cá cũng đẻ trứng dưới nước, nhưng cá có vảy."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Where are red blood cells made?",
+    "options": [
+     "in the synovial fluid",
+     "in the cartilage",
+     "in the bone marrow",
+     "in the tendons"
+    ],
+    "answer": 2,
+    "scheme": "Red blood cells are produced in the bone marrow (e.g. of the femur, sternum, ribs).",
+    "explain_en": "Blood cell production is one function of the skeleton. Inside some bones there is a soft tissue called bone marrow. Red bone marrow makes red blood cells, white blood cells and platelets. It is found in bones like the femur, ribs and sternum. Trap: cartilage and tendons do not make blood.",
+    "explain_vi": "Tạo tế bào máu là một chức năng của bộ xương. Bên trong một số xương có mô mềm gọi là bone marrow (tủy xương). Tủy đỏ tạo hồng cầu, bạch cầu và tiểu cầu. Nó có trong các xương như femur, xương sườn và sternum. Bẫy: sụn và gân không tạo máu."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 2,
+    "marks": 1,
+    "q": "Which list shows the classification groups from LARGEST to SMALLEST?",
+    "options": [
+     "kingdom, phylum, class, order, family, genus, species",
+     "species, genus, family, order, class, phylum, kingdom",
+     "kingdom, class, phylum, order, genus, family, species",
+     "phylum, kingdom, class, order, family, species, genus"
+    ],
+    "answer": 0,
+    "scheme": "Kingdom → phylum → class → order → family → genus → species.",
+    "explain_en": "Organisms are sorted into groups inside groups. The biggest group is the kingdom, and the smallest is the species. In order: kingdom, phylum, class, order, family, genus, species. A memory trick: 'King Philip Came Over For Good Soup'. Trap: one option has the right groups but backwards, from smallest to largest.",
+    "explain_vi": "Sinh vật được xếp vào các nhóm lồng trong nhau. Nhóm lớn nhất là kingdom, nhỏ nhất là species. Theo thứ tự: kingdom, phylum, class, order, family, genus, species. Mẹo nhớ: 'King Philip Came Over For Good Soup'. Bẫy: có một phương án đúng các nhóm nhưng ngược thứ tự, từ nhỏ đến lớn."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "During the upward phase of a biceps curl, the angle at the elbow gets smaller. What is this movement called?",
+    "options": [
+     "extension",
+     "circumduction",
+     "abduction",
+     "flexion"
+    ],
+    "answer": 3,
+    "scheme": "Flexion = decreasing the angle at a joint.",
+    "explain_en": "Look at what happens to the angle at the joint. Flexion means bending, so the angle gets smaller. Extension means straightening, so the angle gets bigger. In a biceps curl, the hand comes up towards the shoulder and the elbow angle shrinks. So it is flexion. Trap: lowering the weight back down is extension.",
+    "explain_vi": "Hãy xem góc ở khớp thay đổi thế nào. Flexion là gập, góc nhỏ lại. Extension là duỗi, góc lớn ra. Khi cuộn tạ tay (biceps curl), bàn tay đưa lên về phía vai và góc khuỷu tay nhỏ lại. Vậy đó là flexion. Bẫy: hạ tạ xuống lại là extension."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 2,
+    "marks": 1,
+    "q": "Why is a virus NOT placed in any of the five kingdoms?",
+    "options": [
+     "it only lives in animals",
+     "it does not show all the characteristics of living organisms, e.g. it cannot reproduce on its own",
+     "it is too small to see",
+     "it is made of cells with cell walls"
+    ],
+    "answer": 1,
+    "scheme": "Viruses are not cells (protein coat + genetic material) and cannot carry out life processes such as reproduction outside a host cell.",
+    "explain_en": "A virus is just genetic material inside a protein coat. It has no cells, no cytoplasm and no respiration. It can only reproduce inside the cell of another organism. Because it does not show all seven characteristics of life on its own, it is not in any kingdom. Trap: bacteria are also tiny, but they are living cells, so size is not the reason.",
+    "explain_vi": "Virus chỉ là vật chất di truyền nằm trong một lớp vỏ protein. Nó không có tế bào, không có tế bào chất, không hô hấp. Nó chỉ sinh sản được bên trong tế bào của sinh vật khác. Vì tự nó không thể hiện đủ bảy đặc điểm sống, nó không thuộc giới nào. Bẫy: vi khuẩn cũng rất nhỏ nhưng là tế bào sống, nên kích thước không phải lý do."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "Which type of joint is found between the vertebrae of the spine?",
+    "options": [
+     "slightly movable (cartilaginous)",
+     "fixed (fibrous)",
+     "hinge",
+     "ball and socket"
+    ],
+    "answer": 0,
+    "scheme": "Between vertebrae: slightly movable cartilaginous joints (discs of cartilage).",
+    "explain_en": "Joints are grouped by how much they move. Fixed joints, like those in the cranium, do not move. Slightly movable joints, like those between vertebrae, have pads of cartilage and allow a little movement each. Freely movable joints are synovial, like the knee and hip. Trap: the whole spine bends a lot, but only because many small movements add up.",
+    "explain_vi": "Khớp được chia theo mức độ cử động. Khớp bất động như ở cranium không cử động. Khớp bán động như giữa các đốt sống có đĩa sụn và mỗi khớp cử động một chút. Khớp cử động tự do là synovial, như đầu gối và háng. Bẫy: cả cột sống uốn được nhiều, nhưng đó là do nhiều cử động nhỏ cộng lại."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 2,
+    "marks": 3,
+    "q": "Describe THREE features that you could use to identify an insect.",
+    "scheme": "Three body parts (head, thorax, abdomen) [1]\nThree pairs of (jointed) legs / six legs [1]\nOne pair of antennae [1]\n(Also: usually two pairs of wings; exoskeleton; compound eyes) Max 3",
+    "explain_en": "Insects are arthropods, so they have jointed legs and an exoskeleton. Their body has three parts: head, thorax and abdomen. They have three pairs of legs, so six legs in total. They have one pair of antennae, and most have two pairs of wings. Give numbers in your answer: examiners want '3 pairs of legs', not just 'legs'.",
+    "explain_vi": "Insects (côn trùng) là arthropods, nên có chân khớp và bộ xương ngoài. Cơ thể có ba phần: đầu, ngực và bụng. Chúng có ba đôi chân, tức sáu chân. Chúng có một đôi râu, và đa số có hai đôi cánh. Hãy ghi số trong câu trả lời: giám khảo muốn '3 đôi chân', không chỉ 'có chân'."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 1,
+    "q": "A rugby player dislocates his shoulder. Which structure has most likely been stretched or torn?",
+    "options": [
+     "a tendon",
+     "a ligament",
+     "the synovial fluid",
+     "the cranium"
+    ],
+    "answer": 1,
+    "scheme": "Dislocation = bones forced out of position at a joint; ligaments (bone to bone) are stretched/torn.",
+    "explain_en": "A dislocation means the bones at a joint are pushed out of their normal place. Ligaments are what hold bone to bone at a joint. If the bones move apart, the ligaments must stretch or tear. A tendon joins muscle to bone, so it is less directly involved. Trap: the shoulder is very mobile, so it is less stable and dislocates more easily than the hip.",
+    "explain_vi": "Dislocation (trật khớp) nghĩa là các xương ở khớp bị đẩy lệch khỏi vị trí bình thường. Ligament là thứ giữ xương với xương tại khớp. Nếu xương tách ra, ligament phải bị giãn hoặc rách. Tendon nối cơ với xương nên ít liên quan trực tiếp hơn. Bẫy: vai cử động rất linh hoạt nên kém vững và dễ trật hơn khớp háng."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 3,
+    "marks": 1,
+    "q": "A single-celled organism has no nucleus, has circular DNA and a cell wall. Which kingdom is it in?",
+    "options": [
+     "fungi",
+     "prokaryotes",
+     "plants",
+     "protoctists"
+    ],
+    "answer": 1,
+    "scheme": "No nucleus + circular DNA (+ plasmids) = prokaryote (bacteria).",
+    "explain_en": "The biggest clue is 'no nucleus'. Animals, plants, fungi and protoctists all have cells with a nucleus. Only prokaryotes, like bacteria, have no nucleus. Their DNA is a loop of circular DNA, often with small plasmids. Trap: the cell wall makes you think of plants, but bacteria have cell walls too, not made of cellulose.",
+    "explain_vi": "Manh mối lớn nhất là 'không có nhân'. Động vật, thực vật, nấm và protoctists đều có tế bào có nhân. Chỉ prokaryotes như vi khuẩn là không có nhân. DNA của chúng là một vòng tròn (circular DNA), thường kèm các plasmid nhỏ. Bẫy: thành tế bào làm em nghĩ đến thực vật, nhưng vi khuẩn cũng có thành tế bào, không làm bằng cellulose."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 1,
+    "q": "A sprinter's thigh pushes the leg back during each stride. Which pair of bones meets at the joint that straightens during this push?",
+    "options": [
+     "tibia and fibula only",
+     "femur and tibia",
+     "humerus and radius",
+     "scapula and humerus"
+    ],
+    "answer": 1,
+    "scheme": "Knee extension: knee joint is between femur and tibia (patella in front).",
+    "explain_en": "When the sprinter pushes off, the knee straightens: this is extension at the knee. The knee is a hinge joint where the femur (thigh bone) meets the tibia (shin bone). The patella sits in front of the knee and protects it. Humerus and radius meet at the elbow, in the arm. Trap: the fibula is next to the tibia but does not form the main knee joint.",
+    "explain_vi": "Khi chạy nước rút đạp đi, đầu gối duỗi thẳng: đó là extension ở đầu gối. Đầu gối là hinge joint, nơi femur (xương đùi) gặp tibia (xương chày). Patella (xương bánh chè) nằm phía trước và bảo vệ đầu gối. Humerus và radius gặp nhau ở khuỷu tay. Bẫy: fibula nằm cạnh tibia nhưng không tạo nên khớp gối chính."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain why a ball and socket joint is important for a tennis player serving the ball.",
+    "scheme": "The shoulder is a ball and socket joint [1]\nIt allows movement in all planes / a wide range of movement, including rotation and circumduction [1]\nSo the player can swing the racket up, over and around the head to serve with power / reach high [1]",
+    "explain_en": "Start by naming the joint: the shoulder is a ball and socket joint. Its round head sits in a cup, so it can move in every direction. It allows flexion, extension, abduction, adduction, rotation and circumduction. In a serve, the arm moves back, up and over the head in a big arc. This wide range of movement lets the player hit the ball high and hard.",
+    "explain_vi": "Bắt đầu bằng việc nêu tên khớp: vai là khớp ball and socket. Đầu tròn của xương nằm trong một hõm, nên cử động được mọi hướng. Khớp cho phép flexion, extension, abduction, adduction, rotation và circumduction. Khi giao bóng, cánh tay vung ra sau, lên trên và qua đầu thành một vòng lớn. Biên độ cử động rộng này giúp người chơi đánh bóng cao và mạnh."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain why scientists give organisms binomial (Latin) names instead of common names like 'robin'.",
+    "scheme": "Common names differ between countries/languages, or the same name is used for different species (e.g. 'robin' in UK and USA are different birds) [1]\nBinomial name is international/unique – every scientist uses the same name for one species [1]\nThe genus part shows which other species it is closely related to [1]",
+    "explain_en": "Common names cause confusion. The bird called a 'robin' in Britain is a different species from the 'robin' in the USA. People in different countries also use different words for the same animal. A binomial name is unique and used by scientists all over the world. The first part, the genus, also shows which species are closely related.",
+    "explain_vi": "Tên thông thường dễ gây nhầm lẫn. Con chim gọi là 'robin' ở Anh là loài khác với 'robin' ở Mỹ. Người ở các nước khác nhau cũng gọi cùng một con vật bằng những từ khác nhau. Tên binomial là duy nhất và được các nhà khoa học trên toàn thế giới dùng chung. Phần đầu, genus, còn cho biết loài đó có quan hệ gần với những loài nào."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Biology 0610",
+   "title": "The animal scientists thought was a fake",
+   "text": "In 1799, a dried platypus was sent from Australia to scientists in Britain. It had a duck's bill, a beaver's tail, webbed feet and fur. Some scientists were sure someone had sewn different animals together as a joke, and checked for stitches! Later they discovered it lays eggs, yet feeds its babies on milk. The platypus is a real mammal – one of only a few that lay eggs.",
+   "think": "If you found a brand-new animal, which ONE feature would you trust most to decide its group – and why?"
+  },
+  {
+   "subject": "PE 0413",
+   "title": "Babies have more bones than you",
+   "text": "A newborn baby has around 300 bones, but an adult has 206. Many of a baby's bones are partly made of cartilage, and as children grow, some bones fuse together, like the plates of the skull. The skull starts with soft gaps so the head can squeeze a little at birth. Your bones are still growing now, which is one reason teenage athletes are told not to over-train.",
+   "think": "Why might it be useful for a baby's bones to be softer and in more pieces than an adult's?"
+  }
+ ]
+}
