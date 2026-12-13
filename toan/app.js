@@ -12,8 +12,30 @@
   function yesterday() { var d = new Date(Date.now() - 864e5); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
   function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
   var st = load();
-  st.crowns = st.crowns || {}; st.xp = st.xp || 0; st.streak = st.streak || 0;
+  st.crowns = st.crowns || {}; st.xp = st.xp || 0; st.streak = st.streak || 0; st.outbox = st.outbox || []; st.doneAt = st.doneAt || {};
+  if (!st.sid) st.sid = Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
+  var API = window.TOAN_API || '';
+  var INVITE = (location.search.match(/[?&]vao=([A-Za-z0-9]{6})/) || [])[1];
   function save() { localStorage.setItem(KEY, JSON.stringify(st)); }
+  function apiGet(q) { return fetch(API + '?' + Object.keys(q).map(function (k) { return k + '=' + encodeURIComponent(q[k]); }).join('&')).then(function (r) { return r.json(); }); }
+  function apiPost(o) { return fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(o) }).then(function (r) { return r.json(); }); }
+  function flush() {
+    if (!API || !st.cls || !st.outbox.length) return;
+    var items = st.outbox.slice(0, 50);
+    apiPost({ a: 'result', code: st.cls.code, items: items }).then(function (r) {
+      if (r && r.ok) { st.outbox = st.outbox.slice(items.length); if (r.assign) st.cls.assign = r.assign; save(); }
+    }).catch(function () {});
+  }
+  function joinClass(code, done) {
+    apiPost({ a: 'join', code: code.toUpperCase(), sid: st.sid, nick: st.nick || 'Bạn nhỏ' }).then(function (r) {
+      if (r && r.ok) { st.cls = { code: code.toUpperCase(), name: r.name, assign: r.assign || [] }; st.grade = +r.grade; save(); done(null); }
+      else done((r && r.err) || 'Không vào được lớp');
+    }).catch(function () { done('Không kết nối được, thử lại sau nhé.'); });
+  }
+  function refreshClass() {
+    if (!API || !st.cls) return;
+    apiGet({ a: 'info', code: st.cls.code }).then(function (r) { if (r && r.ok) { st.cls.assign = r.assign || []; st.cls.name = r.name; save(); var box = document.getElementById('assignBox'); if (box) box.outerHTML = assignHtml(); bindAssign(); } }).catch(function () {});
+  }
   function dayXp() { return st.day === today() ? (st.dayXp || 0) : 0; }
   function addXp(n) {
     if (st.day !== today()) { st.streak = st.day === yesterday() ? st.streak + 1 : 1; st.day = today(); st.dayXp = 0; }
@@ -28,18 +50,24 @@
   // ---------- Màn chào ----------
   function welcome() {
     var g = st.grade || 0;
+    if (INVITE && API && !g) g = 1;
     app.innerHTML = '<div class="wrap"><div class="big">🦊</div><div class="card"><h1>Chào bạn!</h1>' +
+      (INVITE && API ? '<p class="invite">Bạn được mời vào lớp <b>' + INVITE.toUpperCase() + '</b>. Đặt biệt danh rồi bấm Bắt đầu nhé.</p>' : '') +
       '<p class="mut">Mỗi ngày học vài phút, đi từng bậc từ dễ đến khó. Làm sai thì xem cách giải rồi thử lại.</p>' +
       '<label><b>Biệt danh của bạn</b><input class="txt" id="nick" maxlength="20" placeholder="VD: Sóc Nâu" value="' + esc(st.nick || '') + '"></label>' +
       '<p style="margin:16px 0 0"><b>Bạn học lớp mấy?</b></p><div class="grades">' +
       [1, 2, 3, 4, 5, 6, 7, 8, 9].map(function (n) { return '<button data-g="' + n + '" class="' + (n === g ? 'on' : '') + '">Lớp ' + n + '</button>'; }).join('') +
-      '</div><button class="btn" id="go" ' + (g ? '' : 'disabled') + '>Bắt đầu</button>' +
+      '</div><button class="btn" id="go" ' + (g || (INVITE && API) ? '' : 'disabled') + '>Bắt đầu</button>' +
       '<p class="note">Chỉ dùng biệt danh. App không hỏi tên thật, trường hay số điện thoại, và không gửi dữ liệu đi đâu.</p></div></div>';
     app.querySelectorAll('.grades button').forEach(function (b) {
       b.onclick = function () { g = +b.dataset.g; app.querySelectorAll('.grades button').forEach(function (x) { x.classList.toggle('on', x === b); }); document.getElementById('go').disabled = false; };
     });
     document.getElementById('go').onclick = function () {
-      st.nick = document.getElementById('nick').value.trim() || 'Bạn nhỏ'; st.grade = g; save(); home();
+      st.nick = document.getElementById('nick').value.trim() || 'Bạn nhỏ'; st.grade = g; save();
+      if (INVITE && API && !(st.cls && st.cls.code === INVITE.toUpperCase())) {
+        var b = document.getElementById('go'); b.disabled = true; b.textContent = 'Đang vào lớp…';
+        joinClass(INVITE, function (err) { if (err) { alertBox(err); b.disabled = false; b.textContent = 'Bắt đầu'; } else home(); });
+      } else home();
     };
   }
 
@@ -54,7 +82,8 @@
   function home() {
     var path = T.pathFor(st.grade), html = top() + '<div class="wrap">' +
       '<div class="card" style="padding:14px 16px"><b>Chào ' + esc(st.nick) + '!</b> <span class="mut">Chạm vào bậc đang sáng để học.</span>' +
-      '<div class="tabs"><button class="btn ghost" id="mix">🔀 Ôn tập trộn</button></div></div>';
+      '<div class="tabs"><button class="btn ghost" id="mix">🔀 Ôn tập trộn</button>' + (API && !st.cls ? '<button class="btn ghost" id="joinBtn">🏫 Vào lớp</button>' : '') + installHtml() + '</div></div>' +
+      assignHtml();
     var lastCh = '', nextFound = false, zig = [0, 50, 70, 50, 0, -50, -70, -50], k = 0;
     path.forEach(function (s, i) {
       if (s.ch !== lastCh) {
@@ -73,7 +102,14 @@
     });
     html += '</div><p class="note">Câu hỏi được tạo mới mỗi lần học, theo chủ đề các kì thi Toán tư duy.<br>Bản học thử · dữ liệu chỉ lưu trên máy này.</p></div>';
     app.innerHTML = html; window.scrollTo(0, 0);
-    document.getElementById('chg').onclick = welcome;
+    document.getElementById('chg').onclick = st.cls ? function () { alertBox('Bạn đang ở lớp ' + st.cls.name + ' (lớp ' + st.grade + '). Lớp do thầy cô chọn.'); } : welcome;
+    var jb = document.getElementById('joinBtn'); if (jb) jb.onclick = function () {
+      var code = (prompt('Nhập mã lớp 6 kí tự thầy cô đưa cho bạn:') || '').trim();
+      if (!/^[A-Za-z0-9]{6}$/.test(code)) return;
+      jb.disabled = true; jb.textContent = 'Đang vào…';
+      joinClass(code, function (err) { if (err) { alertBox(err); jb.disabled = false; jb.textContent = '🏫 Vào lớp'; } else home(); });
+    };
+    bindAssign(); bindInstall(); refreshClass(); flush();
     document.getElementById('mix').onclick = function () {
       var open = path.filter(function (s, i) { return UNLOCK_ALL || i === 0 || crowns(path[i - 1].id) > 0; });
       lesson(null, open);
@@ -84,7 +120,27 @@
         lesson(path[+b.dataset.i]);
       };
     });
-    var nx = app.querySelector('.node.next'); if (nx) setTimeout(function () { nx.scrollIntoView({ block: 'center', behavior: 'smooth' }); }, 150);
+    var nx = app.querySelector('.node.next'); if (nx && !app.querySelector('.asg:not(.done)')) setTimeout(function () { nx.scrollIntoView({ block: 'center', behavior: 'smooth' }); }, 150);
+  }
+
+  function assignHtml() {
+    if (!st.cls) return '<div id="assignBox"></div>';
+    var path = T.pathFor(st.grade), list = (st.cls.assign || []).filter(function (a) { return path.some(function (p) { return p.id === a.skill; }); });
+    var h = '<div class="card cls" id="assignBox"><b>🏫 ' + esc(st.cls.name) + '</b>';
+    if (!list.length) h += '<div class="mut" style="font-size:14px">Chưa có bài được giao.</div>';
+    list.forEach(function (a) {
+      var sk = path.filter(function (p) { return p.id === a.skill; })[0], done = (st.doneAt[ck(a.skill)] || 0) >= a.created;
+      h += '<button class="asg' + (done ? ' done' : '') + '" data-s="' + a.skill + '"><span>' + (done ? '✅' : '📌') + ' ' + esc(sk.t) + '</span><small>' + (done ? 'Đã làm' : 'Hạn ' + esc(a.due)) + '</small></button>';
+    });
+    return h + '</div>';
+  }
+  function bindAssign() {
+    var path = T.pathFor(st.grade);
+    app.querySelectorAll('.asg').forEach(function (b) { b.onclick = function () { lesson(path.filter(function (p) { return p.id === b.dataset.s; })[0]); }; });
+  }
+  function alertBox(msg) {
+    var d = document.createElement('div'); d.className = 'toast'; d.textContent = msg; document.body.appendChild(d);
+    setTimeout(function () { d.remove(); }, 3500);
   }
 
   // ---------- Bài học ----------
@@ -137,6 +193,9 @@
       var acc = Math.round(first / total * 100), passed = acc >= 60, before = skill ? crowns(skill.id) : 0, up = false;
       if (skill && passed && before < 3) { st.crowns[ck(skill.id)] = before + 1; up = true; }
       var bonus = acc === 100 ? 5 : 0; addXp(xp + bonus);
+      if (skill) st.doneAt[ck(skill.id)] = Date.now();
+      if (st.cls) { st.outbox.push({ t: Date.now(), sid: st.sid, nick: st.nick, grade: st.grade, skill: skill ? skill.id : 'tron', level: skill ? level : 0, first: first, total: total, xp: xp + bonus }); if (st.outbox.length > 200) st.outbox = st.outbox.slice(-200); }
+      save(); flush();
       var c = skill ? crowns(skill.id) : 0;
       app.innerHTML = '<div class="wrap" style="text-align:center"><div class="big">' + (passed ? (acc === 100 ? '🏆' : '🎉') : '💪') + '</div>' +
         '<h1>' + (passed ? (acc === 100 ? 'Hoàn hảo!' : 'Hoàn thành bài học!') : 'Cố thêm chút nữa!') + '</h1>' +
@@ -157,7 +216,21 @@
     document.body.appendChild(d); setTimeout(function () { d.remove(); }, 2600);
   }
 
+  var installEvt = null;
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); installEvt = e; var b = document.getElementById('inst'); if (b) b.style.display = ''; });
+  function standalone() { return (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone; }
+  function installHtml() { return standalone() ? '' : '<button class="btn ghost" id="inst">📲 Cài app</button>'; }
+  function bindInstall() {
+    var b = document.getElementById('inst'); if (!b) return;
+    b.onclick = function () {
+      if (installEvt) { installEvt.prompt(); installEvt = null; return; }
+      if (/iPhone|iPad|iPod/.test(navigator.userAgent)) alertBox('Trên iPhone: mở bằng Safari, bấm nút Chia sẻ (ô vuông có mũi tên), rồi chọn "Thêm vào MH chính".');
+      else alertBox('Mở menu ⋮ của trình duyệt Chrome, chọn "Cài đặt ứng dụng" hoặc "Thêm vào màn hình chính".');
+    };
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function () {});
+  window.addEventListener('online', flush);
   var m = location.search.match(/[?&]lop=(\d)/);
   if (m && !st.grade) { st.grade = +m[1]; }
-  if (st.grade && st.nick) home(); else welcome();
+  if (st.grade && st.nick && !(INVITE && API && !(st.cls && st.cls.code === INVITE.toUpperCase()))) home(); else welcome();
 })();
