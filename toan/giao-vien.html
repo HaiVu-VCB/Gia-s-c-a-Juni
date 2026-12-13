@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2b7a4b">
+<title>Toán Tư Duy – Trang thầy cô</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  #app{max-width:900px}
+  .tbl{width:100%;border-collapse:collapse;background:#fff;font-size:15px}
+  .tbl th,.tbl td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+  .tbl th{font-size:12px;text-transform:uppercase;color:var(--mut);letter-spacing:.4px;cursor:pointer}
+  .tbl td.n{text-align:right;font-variant-numeric:tabular-nums}
+  .scroll{overflow-x:auto;border:2px solid var(--line);border-radius:14px;margin-top:10px}
+  .warn{color:var(--r);font-weight:700}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .skbar{display:flex;align-items:center;gap:10px;margin:6px 0;font-size:14px}
+  .skbar span:first-child{width:220px;flex:none}
+  .skbar .b{flex:1;height:12px;background:var(--line);border-radius:6px;overflow:hidden}
+  .skbar .b i{display:block;height:100%}
+  .skbar b{width:44px;text-align:right}
+  select.txt{background:#fff}
+  .copy{font-family:ui-monospace,monospace;background:var(--gl);padding:10px;border-radius:10px;word-break:break-all;margin:6px 0}
+  .tabs2{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+  .tabs2 button{border:2px solid var(--line);background:#fff;border-radius:12px;padding:8px 14px;font-weight:700}
+  .tabs2 button.on{border-color:var(--g);background:var(--gl);color:var(--gd)}
+  h3{margin:18px 0 6px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="config.js"></script>
+<script src="gen.js"></script>
+<script src="giao-vien.js"></script>
+</body>
+</html>

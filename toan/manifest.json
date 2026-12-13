@@ -1,0 +1,16 @@
+{
+  "name": "Toán Tư Duy",
+  "short_name": "Toán Tư Duy",
+  "description": "Học Toán tư duy mỗi ngày, lớp 1–9",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7faf8",
+  "theme_color": "#2b7a4b",
+  "lang": "vi",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

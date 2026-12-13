@@ -71,3 +71,9 @@ input.txt{width:100%;font:inherit;padding:14px;border:2px solid var(--line);bord
 .note{font-size:13px;color:var(--mut);text-align:center;margin:18px 0 8px}
 .tabs{display:flex;gap:8px;margin:6px 0 0}
 .tabs .btn{font-size:15px;padding:11px}
+.invite{background:#eaf3fd;color:#1b5fa8;border-radius:12px;padding:10px 12px;font-size:15px}
+.card.cls{margin-top:12px;padding:14px 16px}
+.asg{display:flex;justify-content:space-between;align-items:center;width:100%;border:2px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;margin-top:8px;font-weight:700;text-align:left}
+.asg small{color:var(--r);font-weight:700}
+.asg.done small{color:var(--gd)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#23303b;color:#fff;padding:12px 16px;border-radius:12px;z-index:30;max-width:90%;font-size:15px}
