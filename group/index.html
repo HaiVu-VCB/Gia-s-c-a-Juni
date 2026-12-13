@@ -8,6 +8,9 @@
 <meta name="theme-color" content="#18213d">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Study Squad">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -46,6 +49,9 @@ nav.tabbar button{border:0;background:none;display:grid;justify-items:center;gap
 nav.tabbar button span{font-size:22px;line-height:1}
 nav.tabbar button[aria-selected=true]{color:var(--ink);font-weight:600}
 nav.tabbar button[aria-selected=true] span{background:var(--hi);border-radius:10px;padding:0 10px}
+.seg{display:flex;gap:6px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:4px}.seg button{flex:1;border:0;background:none;min-height:40px}.seg button[aria-selected=true]{background:var(--ink);color:var(--paper);font-weight:600}
+.linkbtn{border:0;padding:0;min-height:0;background:none;text-decoration:underline;color:var(--soft);font-size:14px}
+#toast{position:fixed;left:50%;transform:translateX(-50%);top:max(12px,env(safe-area-inset-top));width:min(92vw,520px);background:var(--ink);color:var(--paper);border-radius:14px;padding:12px 16px;z-index:9;box-shadow:0 8px 30px rgba(0,0,0,.25);cursor:pointer}
 </style>
 </head>
 <body>
@@ -66,6 +72,7 @@ nav.tabbar button[aria-selected=true] span{background:var(--hi);border-radius:10
     <section id="p-board" hidden></section>
   </main>
 </div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
 <nav class="tabbar" id="tabs" role="tablist" aria-label="Sections" hidden>
   <button role="tab" id="t-today" aria-selected="true"><span>📚</span>Today</button>
   <button role="tab" id="t-fix" aria-selected="false"><span>🛠️</span>Fix mistakes</button>
