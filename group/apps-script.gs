@@ -26,6 +26,9 @@ function doPost(e) {
    Các tab Group, Topics, Push, Messages tự tạo.
    Thông báo điện thoại: Project Settings > Script properties, thêm FCM_PROJECT_ID, FCM_CLIENT_EMAIL, FCM_PRIVATE_KEY
    (lấy từ Firebase > Project settings > Service accounts > Generate new private key). Rồi chạy hàm setup() một lần. */
+const MH = ["Nick", "Code", "Active", "Group", "Avatar", "Likes", "Joined"];
+const AVATARS = ["🦊","🐼","🐯","🐨","🦁","🐸","🐵","🦄","🐙","🦉","🐬","🐝","🌟","🚀","⚡","🌈"];
+const LIKES = ["⚽ Sports","🎨 Art","🎵 Music","🎮 Games","📚 Reading","🧪 Science","💃 Dance","🍳 Cooking","🐶 Animals","✈️ Travel","🎬 Movies","💻 Coding"];
 const GH = ["Time", "Nick", "Date", "Paper", "Score", "Max", "Secs", "Wrong", "Fixed", "Topics"];
 const TZ = "Asia/Ho_Chi_Minh";
 // Tiền thưởng: cùng quy tắc với Juni (data/rewards.json). Teach Mum và mục tiêu tuần cần PIN bố mẹ nên chưa có ở bản nhóm.
@@ -61,9 +64,9 @@ function sheet_(name, head) {
 }
 function rows_(sh) { const n = sh.getLastRow(); return n > 1 ? sh.getRange(2, 1, n - 1, sh.getLastColumn()).getDisplayValues() : []; }
 function members_() {
-  return rows_(sheet_("Members", ["Nick", "Code", "Active", "Group"]))
+  return rows_(sheet_("Members", MH))
     .filter(r => r[0] && String(r[2] || "Yes").toLowerCase() !== "no")
-    .map(r => ({ nick: String(r[0]).trim(), code: String(r[1]).trim(), group: String(r[3] || "").trim() || "Squad" }));
+    .map(r => ({ nick: String(r[0]).trim(), code: String(r[1]).trim(), group: String(r[3] || "").trim() || "Squad", avatar: r[4] || "", likes: String(r[5] || "").split("|").filter(String) }));
 }
 function auth_(nick, code) {
   nick = String(nick || "").trim().toLowerCase(); code = String(code || "").trim();
@@ -79,10 +82,50 @@ function cfg_() {
   return { goal: g > 0 ? g : 50, link: sh ? sh.getRange("B2").getDisplayValue() : "" };
 }
 
+/* ---------- tự đăng ký bằng mã mời ----------
+   Tab "Invites": A Invite (mã mời) | B Group | C Active (Yes/No). Link mời = link app + "?invite=MÃ". */
+function invite_(code) {
+  code = String(code || "").trim().toUpperCase(); if (!code) return null;
+  const r = rows_(sheet_("Invites", ["Invite", "Group", "Active"])).find(x => String(x[0]).trim().toUpperCase() === code && String(x[2] || "Yes").toLowerCase() !== "no");
+  return r ? String(r[1] || "Squad").trim() : null;
+}
+function cleanNick_(n) { return String(n || "").replace(/\s+/g, " ").trim(); }
+function nickOk_(n) { return /^[\p{L}\p{N} _.-]{2,16}$/u.test(n); }
+function nickTaken_(n) { n = n.toLowerCase(); return rows_(sheet_("Members", MH)).some(r => String(r[0]).trim().toLowerCase() === n); }
+function check_(p) {
+  const group = invite_(p.invite), nick = cleanNick_(p.nick);
+  return { ok: true, invite: !!group, group: group, nickOk: nickOk_(nick), taken: nick ? nickTaken_(nick) : false, avatars: AVATARS, likes: LIKES };
+}
+function signup_(d) {
+  const group = invite_(d.invite), nick = cleanNick_(d.nick), code = String(d.code || "").trim();
+  if (!group) return { ok: false, error: "invite" };
+  if (!nickOk_(nick)) return { ok: false, error: "nick" };
+  if (!/^\d{4}$/.test(code)) return { ok: false, error: "code" };
+  const avatar = AVATARS.indexOf(d.avatar) >= 0 ? d.avatar : AVATARS[0];
+  const likes = (d.likes || []).filter(x => LIKES.indexOf(x) >= 0).slice(0, 3).join("|");
+  const lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try {
+    if (nickTaken_(nick)) return { ok: false, error: "taken" };
+    sheet_("Members", MH).appendRow(["'" + nick, "'" + code, "Yes", group, avatar, likes, new Date()]);
+  } finally { lock.releaseLock(); }
+  try { send_(nick, "Chào mừng con! 👋", "Chào " + nick + ", cô Hài rất vui khi con vào nhóm " + group + ". Mỗi ngày một đề nhỏ thôi, cả nhóm cùng tiến bộ nhé!"); } catch (e) { }
+  return { ok: true, nick: nick, group: group };
+}
+function profile_(me, d) {
+  const sh = sheet_("Members", MH), rs = rows_(sh);
+  const i = rs.findIndex(r => String(r[0]).trim() === me.nick); if (i < 0) return { ok: false };
+  const avatar = AVATARS.indexOf(d.avatar) >= 0 ? d.avatar : rs[i][4];
+  const likes = (d.likes || []).filter(x => LIKES.indexOf(x) >= 0).slice(0, 3).join("|");
+  sh.getRange(i + 2, 5, 1, 2).setValues([[avatar, likes]]);
+  return { ok: true };
+}
+
 function groupPost(d) {
+  if (d.kind === "signup") return signup_(d);
   const me = auth_(d.nick, d.code);
   if (!me) return { ok: false, error: "login" };
   if (d.kind === "token") { saveToken_(me.nick, String(d.token || "")); return { ok: true }; }
+  if (d.kind === "profile") return profile_(me, d);
   const lock = LockService.getScriptLock(); lock.waitLock(10000);
   let before, after;
   try {
@@ -111,7 +154,8 @@ function groupPost(d) {
 
 function doGet(e) {
   const p = (e && e.parameter) || {};
-  if (p.action === "login") { const m = auth_(p.nick, p.code); return out({ ok: !!m, nick: m && m.nick, group: m && m.group }); }
+  if (p.action === "check") return out(check_(p));
+  if (p.action === "login") { const m = auth_(p.nick, p.code); return out({ ok: !!m, nick: m && m.nick, group: m && m.group, avatar: m && m.avatar, likes: m && m.likes, avatars: AVATARS, allLikes: LIKES }); }
   if (p.action === "board") {
     const m = auth_(p.nick, p.code);
     if (!m) return out({ ok: false, error: "login" });
@@ -128,9 +172,10 @@ function doGet(e) {
 function board_(group, week) {
   const conf = cfg_(), today = vnToday_();
   const start = /^\d{4}-\d{2}-\d{2}$/.test(week || "") ? week : sundayOf_(today), end = addDays_(start, 6);
-  const nicks = members_().filter(m => m.group === group).map(m => m.nick);
+  const mem = members_().filter(m => m.group === group), nicks = mem.map(m => m.nick);
   const st = {};
-  nicks.forEach(n => st[n] = { nick: n, pts: 0, vnd: 0, papers: 0, days: 0, fixed: 0, perfect: 0, today: 0, _d: {}, _f: {}, _all: {}, _ev: [] });
+  mem.forEach(m => st[m.nick] = { avatar: m.avatar, likes: m.likes });
+  nicks.forEach(n => st[n] = { nick: n, avatar: st[n].avatar, likes: st[n].likes, pts: 0, vnd: 0, papers: 0, days: 0, fixed: 0, perfect: 0, today: 0, _d: {}, _f: {}, _all: {}, _ev: [] });
   const rs = rows_(sheet_("Group", GH)).sort((a, b) => a[2].localeCompare(b[2]));
   let teamPapers = 0;
   const topicDays = {};   // nick -> topic -> số ngày ≥80%
@@ -240,7 +285,9 @@ function nightly() {
 function setup() {
   ScriptApp.getProjectTriggers().filter(t => t.getHandlerFunction() === "nightly").forEach(t => ScriptApp.deleteTrigger(t));
   ScriptApp.newTrigger("nightly").timeBased().everyDays(1).atHour(20).nearMinute(0).inTimezone(TZ).create();
-  sheet_("Members", ["Nick", "Code", "Active", "Group"]); sheet_("Group", GH); sheet_("Push", ["Nick", "Token", "Updated"]); sheet_("Messages", ["Time", "To", "Title", "Body"]);
+  sheet_("Members", MH).getRange(1, 1, 1, MH.length).setValues([MH]); sheet_("Group", GH);
+  const inv = sheet_("Invites", ["Invite", "Group", "Active"]);
+  if (inv.getLastRow() < 2) inv.appendRow(["Y10-" + Math.random().toString(36).slice(2, 6).toUpperCase(), "Y10", "Yes"]); sheet_("Push", ["Nick", "Token", "Updated"]); sheet_("Messages", ["Time", "To", "Title", "Body"]);
 }
 
 /* ---------- hộp thư + thông báo điện thoại (Firebase Cloud Messaging) ---------- */

@@ -28,7 +28,7 @@ async function getJSON(params){const r=await fetch(CFG.url+"?"+new URLSearchPara
 async function loadBoard(paper){
   try{const b=await getJSON({action:"board",nick:ME.nick,code:ME.code,week:sundayOf(todayISO()),...(paper?{paper}:{})});
     if(b&&b.error==="login"){signOut();return null}
-    if(b&&b.ok){noticeChanges(BOARD,b);BOARD=b;st.set("sq-board",b)}}catch(e){}
+    if(b&&b.ok){noticeChanges(BOARD,b);BOARD=b;st.set("sq-board",b);const m=myRow(b);if(m&&m.avatar&&m.avatar!==ME.avatar){ME.avatar=m.avatar;st.set("sq-me",ME);$("who").textContent=ME.avatar+" "+ME.nick}}}catch(e){}
   return BOARD;
 }
 
@@ -48,17 +48,65 @@ function noticeChanges(old,nw){
 function toast(title,body){const t=$("toast");t.innerHTML=`<b>${esc(title)}</b><br>${esc(body)}`;t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>t.hidden=true,8000)}
 $("toast").onclick=()=>{$("toast").hidden=true};
 
-/* ---------- login ---------- */
-function showLogin(){$("login").hidden=false;$("app").hidden=true;$("tabs").hidden=true;$("who").hidden=true}
-function signOut(){["sq-me","sq-board","sq-seen"].forEach(k=>localStorage.removeItem(k));ME=null;BOARD=null;clearInterval(pollT);showLogin()}
+/* ---------- sign in and self sign-up (needs the invite link) ---------- */
+const urlInvite=new URLSearchParams(location.search).get("invite");
+if(urlInvite)st.set("sq-invite",urlInvite.trim().toUpperCase());
+const INVITE=st.get("sq-invite","");
+let SU={avatar:null,likes:[],avatars:[],allLikes:[]};
+function showLogin(mode){
+  $("app").hidden=true;$("tabs").hidden=true;$("who").hidden=true;
+  const su=INVITE&&mode!=="login";
+  $("signup").hidden=!su;$("login").hidden=su;
+  $("to-signup-wrap").hidden=!INVITE;$("no-invite").hidden=!!INVITE;
+  if(su)prepSignup();
+}
+function signOut(){["sq-me","sq-board","sq-seen"].forEach(k=>localStorage.removeItem(k));ME=null;BOARD=null;clearInterval(pollT);showLogin("login")}
+$("to-login").onclick=()=>showLogin("login");$("to-signup").onclick=()=>showLogin("signup");
+async function prepSignup(){
+  if(!CFG.url){$("s-msg").textContent="The squad is not set up yet.";return}
+  if(!SU.avatars.length){
+    try{const c=await getJSON({action:"check",invite:INVITE});
+      if(!c.invite){$("signup").innerHTML=`<h2>This invite link isn't working</h2><p class="muted">Ask your group leader for a new invite link.</p><button class="linkbtn" id="to-login2">I already have a profile</button>`;$("to-login2").onclick=()=>showLogin("login");return}
+      SU.avatars=c.avatars;SU.allLikes=c.likes;SU.group=c.group;
+    }catch(e){$("s-msg").textContent="Can't reach the squad right now. Check your internet.";return}
+  }
+  $("s-av").className="pick av";
+  $("s-av").innerHTML=SU.avatars.map(a=>`<button type="button" data-av="${a}" aria-pressed="${a===SU.avatar}" aria-label="avatar ${a}">${a}</button>`).join("");
+  $("s-likes").innerHTML=SU.allLikes.map(l=>`<button type="button" data-like="${esc(l)}" aria-pressed="${SU.likes.includes(l)}">${esc(l)}</button>`).join("");
+}
+$("s-av").addEventListener("click",e=>{const b=e.target.closest("[data-av]");if(b){SU.avatar=b.dataset.av;prepSignup()}});
+$("s-likes").addEventListener("click",e=>{const b=e.target.closest("[data-like]");if(!b)return;const l=b.dataset.like;
+  if(SU.likes.includes(l))SU.likes=SU.likes.filter(x=>x!==l);else if(SU.likes.length<3)SU.likes.push(l);prepSignup()});
+const NICK_RE=/^[\p{L}\p{N} _.-]{2,16}$/u;
+let nickT=null;
+$("s-nick").addEventListener("input",()=>{clearTimeout(nickT);const n=$("s-nick").value.replace(/\s+/g," ").trim();const m=$("s-nickmsg");
+  if(!n){m.textContent="";return}
+  if(!NICK_RE.test(n)){m.textContent="2 to 16 letters or numbers, please.";return}
+  m.textContent="Checking…";nickT=setTimeout(async()=>{try{const c=await getJSON({action:"check",invite:INVITE,nick:n});m.textContent=c.taken?"😕 Someone already has that nickname. Try another.":"✅ That nickname is free!"}catch(e){m.textContent=""}},500)});
+$("s-go").onclick=async()=>{
+  const nick=$("s-nick").value.replace(/\s+/g," ").trim(),code=$("s-code").value.trim(),code2=$("s-code2").value.trim(),msg=$("s-msg");
+  if(!NICK_RE.test(nick)){msg.textContent="Choose a nickname (2 to 16 letters or numbers).";return}
+  if(!SU.avatar){msg.textContent="Pick an avatar.";return}
+  if(!/^\d{4}$/.test(code)){msg.textContent="Your PIN must be 4 digits.";return}
+  if(code!==code2){msg.textContent="The two PINs don't match.";return}
+  msg.textContent="Creating your profile…";$("s-go").disabled=true;
+  try{
+    const c=await getJSON({action:"check",invite:INVITE,nick});
+    if(c.taken){msg.textContent="Someone already has that nickname. Try another.";$("s-go").disabled=false;return}
+    await fetch(CFG.url,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({group:true,kind:"signup",invite:INVITE,nick,code,avatar:SU.avatar,likes:SU.likes})});
+    for(let i=0;i<4;i++){const r=await getJSON({action:"login",nick,code});if(r.ok){ME={nick:r.nick,code,group:r.group,avatar:r.avatar};st.set("sq-me",ME);start();return}await new Promise(ok=>setTimeout(ok,1500))}
+    msg.textContent="Couldn't create your profile. Try again in a minute.";
+  }catch(e){msg.textContent="Can't reach the squad right now. Check your internet."}
+  $("s-go").disabled=false;
+};
 $("l-go").onclick=async()=>{
   const nick=$("l-nick").value.trim(),code=$("l-code").value.trim();
-  if(!nick||!code){$("l-msg").textContent="Type your nickname and code.";return}
+  if(!nick||!code){$("l-msg").textContent="Type your nickname and PIN.";return}
   if(!CFG.url){$("l-msg").textContent="The squad is not set up yet. Ask your group leader.";return}
   $("l-msg").textContent="Checking…";
   try{const r=await getJSON({action:"login",nick,code});
-    if(!r.ok){$("l-msg").textContent="That nickname and code don't match. Try again.";return}
-    ME={nick:r.nick||nick,code,group:r.group};st.set("sq-me",ME);start();
+    if(!r.ok){$("l-msg").textContent="That nickname and PIN don't match. Try again.";return}
+    ME={nick:r.nick||nick,code,group:r.group,avatar:r.avatar};st.set("sq-me",ME);start();
   }catch(e){$("l-msg").textContent="Can't reach the squad right now. Check your internet."}
 };
 $("who").onclick=()=>{if(confirm("Sign out of Study Squad on this phone?"))signOut()};
@@ -220,9 +268,9 @@ function drawBoardFrom(b){
   <div class="card"><div class="seg" role="tablist"><button role="tab" data-bt="pts" aria-selected="${!money}">🏆 Points</button><button role="tab" data-bt="vnd" aria-selected="${money}">💰 Money</button></div>
     <p class="muted" style="margin:8px 0 0">${esc(b.group||"")} · week from ${esc(fmt(b.week))} · updates live · new week every Sunday</p>
     <table><thead><tr><th>#</th><th>Nickname</th><th class="n">${money?"Topics":"Days"}</th><th class="n">${money?"Earned":"Points"}</th></tr></thead><tbody>
-    ${list.map(m=>{const r=money?m.rankVnd:m.rank,v=money?m.vnd:m.pts;return`<tr class="${m.nick===ME.nick?"me":""}"><td>${medal(r,v)}</td><td>${esc(m.nick)}${m.streak>=3?` <span title="streak">🔥${m.streak}</span>`:""}</td><td class="n">${money?(m.money?m.money.topics:0):m.days}</td><td class="n"><b>${money?vnd(v):v}</b></td></tr>`}).join("")}</tbody></table>
+    ${list.map(m=>{const r=money?m.rankVnd:m.rank,v=money?m.vnd:m.pts;return`<tr class="${m.nick===ME.nick?"me":""}"><td>${medal(r,v)}</td><td>${esc(m.avatar||"")} ${esc(m.nick)}${m.streak>=3?` <span title="streak">🔥${m.streak}</span>`:""}${m.likes&&m.likes.length?`<br><span class="likes">${esc(m.likes.join(" · "))}</span>`:""}</td><td class="n">${money?(m.money?m.money.topics:0):m.days}</td><td class="n"><b>${money?vnd(v):v}</b></td></tr>`}).join("")}</tbody></table>
     ${money?"":`<p class="muted" style="margin:8px 0 0">Squad average: <b>${b.avg}</b> points</p>`}</div>
-  <div class="card"><h2>⭐ You · #${me.rank} in points · #${me.rankVnd} in money</h2>
+  <div class="card"><h2>${esc(me.avatar||"⭐")} You · #${me.rank} in points · #${me.rankVnd} in money</h2>
     <p style="margin:0">${me.pts} points · ${me.papers} papers · ${me.fixed} fixed · streak ${me.streak} 🔥</p>
     <p style="margin:4px 0 0">💰 <b>${vnd(me.vnd)}</b> this week <span class="muted">(study days ${vnd(me.money.day)} · fixes ${vnd(me.money.fix)} · topics ${vnd(me.money.master)} · weekend ${vnd(me.money.weekend)})</span></p>
     <div>${badges(me).map(x=>`<span class="badge">${x}</span>`).join("")||`<span class="muted">Badges appear as you study: 🔥 3-day streak, 🎯 perfect paper, 🛠️ 10 fixes, 📅 5 days, 📚 10 papers, 🏅 topic mastered.</span>`}</div></div>
@@ -241,7 +289,9 @@ async function drawBoard(){drawBoardFrom(BOARD);drawBoardFrom(await loadBoard()|
 /* ---------- start ---------- */
 async function start(){
   if(!ME)return showLogin();
-  $("login").hidden=true;$("app").hidden=false;$("tabs").hidden=false;$("who").hidden=false;$("who").textContent="👤 "+ME.nick;
+  $("login").hidden=true;$("signup").hidden=true;$("app").hidden=false;$("tabs").hidden=false;$("who").hidden=false;
+  if(location.search)history.replaceState(null,"",location.pathname);
+  $("who").textContent=(ME.avatar||"👤")+" "+ME.nick;
   Q=st.get("sq-q",null);
   showTab(Q?(Q.mode==="fix"?"fix":"today"):"today");
   flush();await loadBoard();redraw();startPolling();resumePush();

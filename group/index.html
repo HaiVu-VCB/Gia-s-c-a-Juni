@@ -52,18 +52,37 @@ nav.tabbar button[aria-selected=true] span{background:var(--hi);border-radius:10
 .seg{display:flex;gap:6px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:4px}.seg button{flex:1;border:0;background:none;min-height:40px}.seg button[aria-selected=true]{background:var(--ink);color:var(--paper);font-weight:600}
 .linkbtn{border:0;padding:0;min-height:0;background:none;text-decoration:underline;color:var(--soft);font-size:14px}
 #toast{position:fixed;left:50%;transform:translateX(-50%);top:max(12px,env(safe-area-inset-top));width:min(92vw,520px);background:var(--ink);color:var(--paper);border-radius:14px;padding:12px 16px;z-index:9;box-shadow:0 8px 30px rgba(0,0,0,.25);cursor:pointer}
+.pick{display:flex;flex-wrap:wrap;gap:8px}.pick button{min-height:44px;padding:0 12px;border-radius:99px}.pick.av button{font-size:26px;width:52px;height:52px;padding:0}
+.pick button[aria-pressed=true]{border:2px solid var(--acc);background:color-mix(in srgb,var(--acc) 12%,var(--paper));font-weight:600}
+.likes{font-size:12px;color:var(--soft)}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="top"><div><p class="muted" style="margin:0">Year 10 · learn together</p><h1>Study <mark>Squad</mark></h1></div><button id="who" hidden></button></div>
 
+  <section id="signup" class="card" hidden>
+    <h2>Join the squad 👋</h2>
+    <p class="muted" style="margin-top:0">Make your study profile. Use a fun nickname, <b>not your full real name</b>.</p>
+    <label>Nickname<input id="s-nick" maxlength="16" autocomplete="off" autocapitalize="off" placeholder="e.g. Bubble Tea"></label>
+    <p id="s-nickmsg" class="muted" style="margin:4px 0 0"></p>
+    <p style="margin:12px 0 4px"><b>Pick your avatar</b></p><div id="s-av" class="pick"></div>
+    <p style="margin:12px 0 4px"><b>What do you like?</b> <span class="muted">(up to 3)</span></p><div id="s-likes" class="pick"></div>
+    <label style="display:block;margin-top:12px">Make a 4-digit PIN<input id="s-code" inputmode="numeric" maxlength="4" type="password" autocomplete="new-password"></label>
+    <label style="display:block;margin-top:10px">Type your PIN again<input id="s-code2" inputmode="numeric" maxlength="4" type="password" autocomplete="new-password"></label>
+    <p class="muted">Remember your nickname and PIN. You'll need them to sign in on another phone.</p>
+    <div class="row"><button class="primary" id="s-go">Create my profile</button><span id="s-msg" class="muted"></span></div>
+    <p style="margin:12px 0 0"><button class="linkbtn" id="to-login">I already have a profile</button></p>
+  </section>
+
   <section id="login" class="card" hidden>
-    <h2>Join the squad</h2>
-    <p class="muted" style="margin-top:0">Use the nickname and 4-digit code your group leader gave you. No real names, please.</p>
+    <h2>Sign in</h2>
+    <p class="muted" style="margin-top:0">Type your nickname and your 4-digit PIN.</p>
     <label>Nickname<input id="l-nick" autocomplete="username" autocapitalize="off"></label>
-    <label style="display:block;margin-top:10px">Code<input id="l-code" inputmode="numeric" maxlength="6" autocomplete="current-password"></label>
+    <label style="display:block;margin-top:10px">PIN<input id="l-code" inputmode="numeric" maxlength="6" type="password" autocomplete="current-password"></label>
     <div class="row" style="margin-top:12px"><button class="primary" id="l-go">Start</button><span id="l-msg" class="muted"></span></div>
+    <p id="to-signup-wrap" style="margin:12px 0 0" hidden><button class="linkbtn" id="to-signup">I'm new, make my profile</button></p>
+    <p id="no-invite" class="muted" style="margin:12px 0 0">New here? Ask your group leader for the invite link.</p>
   </section>
 
   <main id="app" hidden>
