@@ -274,11 +274,20 @@ function fcm_(tokens, title, body) {
   const dead = tokens.filter((t, i) => res[i].getResponseCode() === 404 || /UNREGISTERED|INVALID_ARGUMENT/.test(res[i].getContentText()));
   if (dead.length) { const sh = sheet_("Push"), rs = rows_(sh); for (let i = rs.length - 1; i >= 0; i--) if (dead.indexOf(rs[i][1]) >= 0) sh.deleteRow(i + 2); }
 }
+// Sửa các lỗi dán khóa thường gặp: dán cả file JSON, thừa dấu ngoặc kép, "\n" dạng chữ, mất xuống dòng.
+function pem_(raw) {
+  if (!raw) return null;
+  let k = String(raw).trim();
+  if (k.charAt(0) === "{") { try { k = JSON.parse(k).private_key || ""; } catch (e) { } }
+  k = k.replace(/^["']+|["',]+$/g, "").replace(/\\n/g, "\n");
+  const body = k.replace(/-----(BEGIN|END) PRIVATE KEY-----/g, "").replace(/[^A-Za-z0-9+/=]/g, "");
+  if (!body) return null;
+  return "-----BEGIN PRIVATE KEY-----\n" + body.match(/.{1,64}/g).join("\n") + "\n-----END PRIVATE KEY-----\n";
+}
 function fcmToken_() {
   const c = CacheService.getScriptCache(), hit = c.get("fcm_access"); if (hit) return hit;
   const P = PropertiesService.getScriptProperties(), email = P.getProperty("FCM_CLIENT_EMAIL");
-  let key = P.getProperty("FCM_PRIVATE_KEY"); if (!email || !key) return null;
-  key = key.replace(/\\n/g, "\n");
+  let key = pem_(P.getProperty("FCM_PRIVATE_KEY")); if (!email || !key) return null;
   const now = Math.floor(Date.now() / 1000), b64 = s => Utilities.base64EncodeWebSafe(s).replace(/=+$/, "");
   const head = b64(JSON.stringify({ alg: "RS256", typ: "JWT" }));
   const claim = b64(JSON.stringify({ iss: email, scope: "https://www.googleapis.com/auth/firebase.messaging", aud: "https://oauth2.googleapis.com/token", iat: now, exp: now + 3600 }));
