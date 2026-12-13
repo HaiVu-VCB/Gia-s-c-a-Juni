@@ -287,6 +287,8 @@ function fcmToken_() {
   const tok = JSON.parse(r.getContentText()).access_token; if (tok) c.put("fcm_access", tok, 3000);
   return tok || null;
 }
+// Bấm Run > checkPush để kiểm tra khóa Firebase (xem Nhật ký thực thi: OK hoặc FAIL).
+function checkPush() { CacheService.getScriptCache().remove("fcm_access"); Logger.log(fcmToken_() ? "OK – khóa Firebase dùng được" : "FAIL – kiểm tra lại 3 thuộc tính FCM_"); }
 // Bấm Run > testPush để thử gửi 1 thông báo tới một bạn (đổi biệt danh bên dưới).
 function testPush() { send_("Juni", "Thử thông báo 🔔", "Nếu con thấy tin này là thông báo đã chạy rồi!"); }
 
