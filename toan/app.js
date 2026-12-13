@@ -1,4 +1,4 @@
-// Toán Tư Duy – app học kiểu từng bậc, lớp 1–9. Dữ liệu chỉ lưu trên máy (localStorage), không gửi đi đâu.
+// Thái Sơn Edu (môn Toán) – app học kiểu từng bậc, lớp 1–9. Dữ liệu chỉ lưu trên máy (localStorage), không gửi đi đâu.
 (function () {
   'use strict';
   var T = window.TOAN, app = document.getElementById('app');
@@ -51,7 +51,7 @@
   function welcome() {
     var g = st.grade || 0;
     if (INVITE && API && !g) g = 1;
-    app.innerHTML = '<div class="wrap"><div class="big">🦊</div><div class="card"><h1>Chào bạn!</h1>' +
+    app.innerHTML = '<div class="wrap"><div class="big">🦊</div><div class="card"><div class="note" style="margin:0 0 4px;font-weight:700;color:var(--gd)">Thái Sơn Edu · Toán tư duy</div><h1>Chào bạn!</h1>' +
       (INVITE && API ? '<p class="invite">Bạn được mời vào lớp <b>' + INVITE.toUpperCase() + '</b>. Đặt biệt danh rồi bấm Bắt đầu nhé.</p>' : '') +
       '<p class="mut">Mỗi ngày học vài phút, đi từng bậc từ dễ đến khó. Làm sai thì xem cách giải rồi thử lại.</p>' +
       '<label><b>Biệt danh của bạn</b><input class="txt" id="nick" maxlength="20" placeholder="VD: Sóc Nâu" value="' + esc(st.nick || '') + '"></label>' +

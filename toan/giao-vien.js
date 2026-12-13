@@ -12,7 +12,7 @@
   function base() { return location.href.replace(/giao-vien\.html.*$/, ''); }
   function skillName(id) { return T.S[id] ? T.S[id].t : (id === 'tron' ? 'Ôn tập trộn' : id); }
   function ago(t) { if (!t) return '—'; var d = Math.floor((Date.now() - t) / 864e5); return d <= 0 ? 'Hôm nay' : d === 1 ? 'Hôm qua' : d + ' ngày trước'; }
-  function head(title) { return '<div class="top"><b style="color:var(--gd)">Toán Tư Duy · Thầy cô</b><span class="sp"></span>' + (title ? '<button class="grade" id="back">‹ Các lớp</button>' : '') + '</div>'; }
+  function head(title) { return '<div class="top"><b style="color:var(--gd)">Thái Sơn Edu · Thầy cô</b><span class="sp"></span>' + (title ? '<button class="grade" id="back">‹ Các lớp</button>' : '') + '</div>'; }
   function toast(m) { var d = document.createElement('div'); d.className = 'toast'; d.textContent = m; document.body.appendChild(d); setTimeout(function () { d.remove(); }, 3500); }
 
   function list() {
