@@ -11,7 +11,8 @@ const toUTC=iso=>{const[y,m,d]=iso.split("-").map(Number);return Date.UTC(y,m-1,
 const addDays=(iso,n)=>new Date(toUTC(iso)+n*864e5).toISOString().slice(0,10);
 const diffDays=(a,b)=>Math.round((toUTC(b)-toUTC(a))/864e5);
 const fmtDate=(iso,o={weekday:"long",day:"numeric",month:"long"})=>new Date(toUTC(iso)).toLocaleDateString("en-GB",{...o,timeZone:"UTC"});
-const mondayOf=iso=>{const wd=(new Date(toUTC(iso)).getUTCDay()+6)%7;return addDays(iso,-wd)};
+/* reward week = Sunday..Saturday (Mum pays on Sunday morning) */
+const mondayOf=iso=>{const wd=new Date(toUTC(iso)).getUTCDay();return addDays(iso,-wd)};
 const fmtMs=ms=>{const s=Math.round(ms/1000);return s<60?s+" s":Math.floor(s/60)+" min "+(s%60)+" s"};
 
 /* ---------- state ---------- */
@@ -36,7 +37,7 @@ function CUR(){if(!P)return TODAY;if(P===WKP)return{date:TODAY.date,subjects:["T
 /* papers after the new ones: mixed from questions Juni has already seen (mistakes first), 5 per level, answers shuffled, half money */
 function bankIds(){const R=RES();const seen=new Set(Object.values(R).flatMap(allItems).map(x=>x.id));return Object.keys(POOL).filter(id=>seen.has(id))}
 function weeklyPaper(){
-  const R=RES(),mon=mondayOf(TODAY.date),W=WRONG();
+  const R=RES(),mon=addDays(TODAY.date,-6),W=WRONG();
   const ids=[...new Set(Object.keys(R).filter(d=>d>=mon&&d<=TODAY.date).flatMap(d=>allItems(R[d])).map(x=>x.id))].filter(id=>POOL[id]);
   const wrong=new Set([...Object.keys(W),...Object.keys(R).filter(d=>d>=mon).flatMap(d=>allItems(R[d])).filter(x=>x.g<x.m).map(x=>x.id)]);
   const seed="wk"+TODAY.date;const prevWk=new Set(Object.keys(R).filter(d=>d>=mon&&d<TODAY.date&&R[d].wk).flatMap(d=>R[d].wk.items.map(x=>x.id)));const rnd=a=>a.map(id=>[hash(id+seed),id]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
@@ -436,7 +437,7 @@ function drawWeek(){
   $("w-rewards").innerHTML=[["📅 Day studied (main paper + explanations + why I was wrong)",wr.day,REW.day],["🔧 Old mistake now right",wr.fix,REW.fix],["🏆 Topic conquered (80%+ three times)",wr.master,REW.master],["📝 Weekend review tests – Sat and Sun (by % correct)",wr.weekly,REW.weekly],["👩‍🏫 Taught Mum (Mum confirms)",wr.teach,REW.teach],["🎯 Reached my goal (Mum approved it)",wr.goal,REW.goal]].map(([t,[n,v],each])=>`<tr><td>${t}<br><span class="muted">${t.startsWith("📝")?"up to ":""}${VND(each)}${t.startsWith("📝")?" each test":t.startsWith("👩")||t.startsWith("🎯")?" once a week":" each"}${t.startsWith("🔧")?` · max ${VND(REW.fixMax)} a week`:t.startsWith("🏆")?` · max ${VND(REW.masterMax)} a week`:""}</span></td><td class="n">${n}×</td><td class="n">${VND(v)}</td></tr>`).join("")+`<tr class="now"><td><b>This week</b>${wr.raw>REW.cap?` <span class="muted">(capped)</span>`:""}</td><td></td><td class="n"><b>${VND(wr.total)}</b></td></tr>`+(wr.topics.length?`<tr><td colspan="3" class="muted">Conquered: ${wr.topics.map(k=>esc(topicName(k))).join(", ")}</td></tr>`:"");
   $("w-eval").innerHTML=evaluate(days,elapsed,done);
   drawGoal(mon);drawTeach(mon);
-  const R=RES();const weeks=[...new Set(Object.keys(R).map(mondayOf))].filter(m=>m!==mon&&m>="2026-12-07").sort().reverse();
+  const R=RES();const weeks=[...new Set(Object.keys(R).map(mondayOf))].filter(m=>m!==mon&&m>="2026-12-06").sort().reverse();
   $("w-hist").innerHTML=weeks.map(m=>`<div><b>${VND(weekRewards(m).total)}</b> · week of ${esc(fmtDate(m,{day:"numeric",month:"short"}))}</div>`).join("")||`<div class="muted">No earlier weeks yet.</div>`;
 }
 function weeklyBtnWeek(mon){const done=weekTests(mon).map(({d,w})=>`<p>📝 ${esc(fmtDate(d,{weekday:"long"}))} test: <b>${w.score}/${w.max}</b> (${Math.round(w.score/w.max*100)}%)</p>`).join("");const today=todayISO();
