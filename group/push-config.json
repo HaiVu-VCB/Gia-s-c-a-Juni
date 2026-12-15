@@ -1,0 +1,11 @@
+{
+  "firebase": {
+    "apiKey": "AIzaSyAWCG7SmpfXXR26BbCjLPjxSE4c-qcDcJE",
+    "authDomain": "study-squad-8a32a.firebaseapp.com",
+    "projectId": "study-squad-8a32a",
+    "storageBucket": "study-squad-8a32a.firebasestorage.app",
+    "messagingSenderId": "976178630854",
+    "appId": "1:976178630854:web:f0abcbbeede9ea748f87c7"
+  },
+  "vapidKey": "BN-bmnDsCyOybSo9jwdAv4x54eWdbdheLzQEquu761TcHlUEGE8S4nUzwOrJPDlacXApWifW9QYQremB-7WPqos"
+}

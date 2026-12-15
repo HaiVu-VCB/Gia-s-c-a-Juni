@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Study Squad</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#18213d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Study Squad">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Same notebook look as Juni's app: paper white + deep ink, one lime highlighter. */
+:root{color-scheme:light dark;--bg:light-dark(#f7f8fb,#0f1424);--paper:light-dark(#ffffff,#161d33);--ink:light-dark(#18213d,#e8ecf8);--soft:light-dark(#5b6585,#a3acc9);--line:light-dark(#dfe4f0,#2a3352);--hi:light-dark(#d9f99d,#3f5a12);--hiInk:light-dark(#1a2e05,#e7ffc2);--acc:light-dark(#2f4bd8,#8ea2ff);--bad:light-dark(#b42318,#ff8a80);--good:light-dark(#157f3b,#7ee2a1)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Lexend,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:max(16px,env(safe-area-inset-top)) max(4vw,14px) calc(96px + env(safe-area-inset-bottom))}
+h1{font-size:clamp(28px,7vw,40px);line-height:1.05;margin:0;font-weight:700}h2{font-size:19px;margin:0 0 8px}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--paper);padding:0 16px;cursor:pointer}
+button.primary{background:var(--ink);color:var(--paper);border-color:var(--ink);font-weight:600}
+button:disabled{opacity:.5;cursor:default}
+input{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--paper);padding:0 12px;font-size:16px;width:100%}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.muted{color:var(--soft);font-size:14px}
+mark{background:var(--hi);color:var(--hiInk);padding:0 4px;border-radius:3px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(14px,3vw,22px);margin:12px 0}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;margin-bottom:6px}
+.bar{height:12px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--hi);border-right:2px solid var(--hiInk)}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:10px 14px;min-height:52px}
+.opt[aria-pressed=true]{border:2px solid var(--acc);background:color-mix(in srgb,var(--acc) 10%,var(--paper))}
+.opt.ok{border:2px solid var(--good)}.opt.no{border:2px solid var(--bad)}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.dots button{min-height:34px;min-width:34px;padding:0;border-radius:99px;font-size:13px}
+.dots button.done{background:var(--hi);color:var(--hiInk)}.dots button.cur{border:2px solid var(--acc)}
+.navrow{display:flex;justify-content:space-between;gap:10px;margin-top:12px}.navrow button{flex:1}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.me td{background:color-mix(in srgb,var(--hi) 45%,transparent)}
+.paper{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.paper:last-child{border:0}
+.exp{border-left:4px solid var(--hi);padding:4px 12px;margin:10px 0}
+.badge{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:2px 10px;margin:3px 3px 0 0;font-size:14px}
+.big{font-size:44px;font-weight:700;line-height:1}
+nav.tabbar{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:4px max(6px,env(safe-area-inset-left)) calc(4px + env(safe-area-inset-bottom));z-index:5}
+nav.tabbar button{border:0;background:none;display:grid;justify-items:center;gap:1px;font-size:12px;min-height:56px;padding:4px 2px;color:var(--soft);border-radius:12px}
+nav.tabbar button span{font-size:22px;line-height:1}
+nav.tabbar button[aria-selected=true]{color:var(--ink);font-weight:600}
+nav.tabbar button[aria-selected=true] span{background:var(--hi);border-radius:10px;padding:0 10px}
+.seg{display:flex;gap:6px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:4px}.seg button{flex:1;border:0;background:none;min-height:40px}.seg button[aria-selected=true]{background:var(--ink);color:var(--paper);font-weight:600}
+.linkbtn{border:0;padding:0;min-height:0;background:none;text-decoration:underline;color:var(--soft);font-size:14px}
+#toast{position:fixed;left:50%;transform:translateX(-50%);top:max(12px,env(safe-area-inset-top));width:min(92vw,520px);background:var(--ink);color:var(--paper);border-radius:14px;padding:12px 16px;z-index:9;box-shadow:0 8px 30px rgba(0,0,0,.25);cursor:pointer}
+.pick{display:flex;flex-wrap:wrap;gap:8px}.pick button{min-height:44px;padding:0 12px;border-radius:99px}.pick.av button{font-size:26px;width:52px;height:52px;padding:0}
+.pick button[aria-pressed=true]{border:2px solid var(--acc);background:color-mix(in srgb,var(--acc) 12%,var(--paper));font-weight:600}
+.likes{font-size:12px;color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><div><p class="muted" style="margin:0">Year 10 · learn together</p><h1>Study <mark>Squad</mark></h1></div><button id="who" hidden></button></div>
+
+  <section id="signup" class="card" hidden>
+    <h2>Join the squad 👋</h2>
+    <p class="muted" style="margin-top:0">Make your study profile. Use a fun nickname, <b>not your full real name</b>.</p>
+    <label>Nickname<input id="s-nick" maxlength="16" autocomplete="off" autocapitalize="off" placeholder="e.g. Bubble Tea"></label>
+    <p id="s-nickmsg" class="muted" style="margin:4px 0 0"></p>
+    <p style="margin:12px 0 4px"><b>Pick your avatar</b></p><div id="s-av" class="pick"></div>
+    <p style="margin:12px 0 4px"><b>What do you like?</b> <span class="muted">(up to 3)</span></p><div id="s-likes" class="pick"></div>
+    <label style="display:block;margin-top:12px">Make a 4-digit PIN<input id="s-code" inputmode="numeric" maxlength="4" type="password" autocomplete="new-password"></label>
+    <label style="display:block;margin-top:10px">Type your PIN again<input id="s-code2" inputmode="numeric" maxlength="4" type="password" autocomplete="new-password"></label>
+    <p class="muted">Remember your nickname and PIN. You'll need them to sign in on another phone.</p>
+    <div class="row"><button class="primary" id="s-go">Create my profile</button><span id="s-msg" class="muted"></span></div>
+    <p style="margin:12px 0 0"><button class="linkbtn" id="to-login">I already have a profile</button></p>
+  </section>
+
+  <section id="login" class="card" hidden>
+    <h2>Sign in</h2>
+    <p class="muted" style="margin-top:0">Type your nickname and your 4-digit PIN.</p>
+    <label>Nickname<input id="l-nick" autocomplete="username" autocapitalize="off"></label>
+    <label style="display:block;margin-top:10px">PIN<input id="l-code" inputmode="numeric" maxlength="6" type="password" autocomplete="current-password"></label>
+    <div class="row" style="margin-top:12px"><button class="primary" id="l-go">Start</button><span id="l-msg" class="muted"></span></div>
+    <p id="to-signup-wrap" style="margin:12px 0 0" hidden><button class="linkbtn" id="to-signup">I'm new, make my profile</button></p>
+    <p id="no-invite" class="muted" style="margin:12px 0 0">New here? Ask your group leader for the invite link.</p>
+  </section>
+
+  <main id="app" hidden>
+    <section id="p-today"></section>
+    <section id="p-fix" hidden></section>
+    <section id="p-board" hidden></section>
+  </main>
+</div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<nav class="tabbar" id="tabs" role="tablist" aria-label="Sections" hidden>
+  <button role="tab" id="t-today" aria-selected="true"><span>📚</span>Today</button>
+  <button role="tab" id="t-fix" aria-selected="false"><span>🛠️</span>Fix mistakes</button>
+  <button role="tab" id="t-board" aria-selected="false"><span>🏆</span>Squad</button>
+</nav>
+<script src="group.js"></script>
+</body>
+</html>
