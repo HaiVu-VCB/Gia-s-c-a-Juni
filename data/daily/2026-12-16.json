@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-16",
+ "subjects": [
+  "Biology 0610",
+  "PE 0413"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Which muscle bends (flexes) the arm at the elbow?",
+    "options": [
+     "biceps",
+     "deltoid",
+     "pectorals",
+     "triceps"
+    ],
+    "answer": 0,
+    "scheme": "Biceps (front of upper arm) flexes the elbow; triceps extends it.",
+    "explain_en": "The biceps is on the front of the upper arm. When it contracts, it pulls the forearm up and the elbow bends. Bending a joint is called flexion. The triceps, on the back of the arm, does the opposite and straightens the elbow. Trap: the deltoid is on the shoulder, not the elbow.",
+    "explain_vi": "Biceps nằm ở mặt trước cánh tay trên. Khi co, nó kéo cẳng tay lên và khuỷu tay gập lại. Gập khớp gọi là flexion. Triceps ở mặt sau cánh tay làm ngược lại, duỗi thẳng khuỷu tay. Bẫy: deltoid nằm ở vai, không phải ở khuỷu tay."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 1,
+    "marks": 1,
+    "q": "A fern reproduces using which of these?",
+    "options": [
+     "spores",
+     "fruits",
+     "flowers",
+     "seeds"
+    ],
+    "answer": 0,
+    "scheme": "Ferns have fronds, no flowers, and reproduce by spores.",
+    "explain_en": "Ferns are plants with large leaves called fronds. They do not have flowers, so they cannot make seeds or fruits. Instead, they make tiny spores, often seen as brown dots under the fronds. Spores are carried by the wind and grow into new plants. Trap: seeds and fruits only come from flowering plants.",
+    "explain_vi": "Dương xỉ (ferns) là thực vật có lá lớn gọi là fronds. Chúng không có hoa nên không tạo được hạt hay quả. Thay vào đó, chúng tạo ra bào tử (spores) nhỏ li ti, thường thấy là những chấm nâu dưới lá. Bào tử bay theo gió và mọc thành cây mới. Bẫy: hạt và quả chỉ có ở thực vật có hoa."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Which muscle group is at the front of the thigh?",
+    "options": [
+     "gluteals",
+     "gastrocnemius",
+     "quadriceps",
+     "hamstrings"
+    ],
+    "answer": 2,
+    "scheme": "Quadriceps: front of thigh (extend the knee). Hamstrings: back of thigh.",
+    "explain_en": "The thigh has two big muscle groups. The quadriceps are on the front and straighten the knee, for example when kicking a ball. The hamstrings are on the back and bend the knee. The gluteals are the buttock muscles. Trap: the gastrocnemius is the calf, in the lower leg.",
+    "explain_vi": "Đùi có hai nhóm cơ lớn. Quadriceps (cơ tứ đầu) ở mặt trước, duỗi thẳng đầu gối, ví dụ khi sút bóng. Hamstrings ở mặt sau, gập đầu gối. Gluteals là cơ mông. Bẫy: gastrocnemius là cơ bắp chân, ở cẳng chân."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 1,
+    "marks": 1,
+    "q": "Which feature is found in plant cells but NOT in animal cells?",
+    "options": [
+     "a nucleus",
+     "a cell membrane",
+     "cytoplasm",
+     "a cell wall made of cellulose"
+    ],
+    "answer": 3,
+    "scheme": "Plant kingdom: cellulose cell walls, chloroplasts (many cells), large vacuole.",
+    "explain_en": "Plants and animals both have cells with a nucleus, cytoplasm and a cell membrane. Plant cells also have a cell wall made of cellulose. Many plant cells have chloroplasts for photosynthesis too. Animal cells have no cell wall. Trap: a nucleus is found in both, so it cannot be used to tell them apart.",
+    "explain_vi": "Tế bào thực vật và động vật đều có nhân, tế bào chất và màng tế bào. Tế bào thực vật có thêm thành tế bào làm bằng cellulose. Nhiều tế bào thực vật còn có lục lạp để quang hợp. Tế bào động vật không có thành tế bào. Bẫy: cả hai đều có nhân, nên không dùng nhân để phân biệt được."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Which type of muscle fibre is best for a marathon runner?",
+    "options": [
+     "cardiac",
+     "smooth",
+     "fast twitch",
+     "slow twitch"
+    ],
+    "answer": 3,
+    "scheme": "Slow twitch fibres: aerobic, resist fatigue → endurance events.",
+    "explain_en": "Skeletal muscle has slow twitch and fast twitch fibres. Slow twitch fibres contract slowly but can keep working for a long time without tiring. They use oxygen, so they suit long events like a marathon. Fast twitch fibres are powerful but tire quickly, which suits sprinting. Trap: cardiac and smooth are muscle types, not fibre types for skeletal muscle.",
+    "explain_vi": "Cơ vân có sợi co chậm (slow twitch) và sợi co nhanh (fast twitch). Sợi co chậm co chậm nhưng làm việc lâu mà không mỏi. Chúng dùng oxy, nên hợp với môn dài như marathon. Sợi co nhanh rất mạnh nhưng mau mỏi, hợp với chạy nước rút. Bẫy: cardiac và smooth là loại cơ, không phải loại sợi của cơ vân."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 2,
+    "marks": 1,
+    "q": "A plant has leaves with parallel veins and flower parts in threes. What is it?",
+    "options": [
+     "a conifer",
+     "a monocotyledon",
+     "a dicotyledon",
+     "a fern"
+    ],
+    "answer": 1,
+    "scheme": "Monocot: parallel veins, flower parts in multiples of 3, one cotyledon.",
+    "explain_en": "Flowering plants are split into two groups. Monocotyledons have one seed leaf, parallel leaf veins and flower parts in threes, like grasses, rice and lilies. Dicotyledons have two seed leaves, net-like veins and flower parts in fours or fives. The clues point to a monocot. Trap: ferns have no flowers at all.",
+    "explain_vi": "Thực vật có hoa chia làm hai nhóm. Monocotyledons (một lá mầm) có gân lá song song và các bộ phận hoa theo bội số 3, như cỏ, lúa, hoa lily. Dicotyledons (hai lá mầm) có gân lá hình mạng và bộ phận hoa theo bội số 4 hoặc 5. Các dấu hiệu chỉ tới monocot. Bẫy: dương xỉ không có hoa."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "During a press-up, the elbows straighten as the body moves up. Which muscle is the agonist?",
+    "options": [
+     "biceps",
+     "hamstrings",
+     "triceps",
+     "abdominals"
+    ],
+    "answer": 2,
+    "scheme": "Elbow extension: triceps = agonist (prime mover), biceps = antagonist.",
+    "explain_en": "Muscles work in antagonistic pairs: one pulls, the other relaxes. The agonist is the muscle that contracts to cause the movement. Straightening the elbow is extension, done by the triceps. So the triceps is the agonist and the biceps relaxes as the antagonist. Trap: in a biceps curl the roles swap, because the movement is flexion.",
+    "explain_vi": "Cơ hoạt động theo cặp đối kháng (antagonistic pairs): một cơ kéo, cơ kia giãn. Agonist là cơ co để tạo ra cử động. Duỗi thẳng khuỷu tay là extension, do triceps thực hiện. Vậy triceps là agonist, còn biceps giãn ra làm antagonist. Bẫy: khi cuộn tạ tay, vai trò đổi ngược vì cử động là flexion."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 2,
+    "marks": 1,
+    "q": "An arthropod has a body with many segments, each with jointed legs, and one pair of antennae. Which group is it?",
+    "options": [
+     "insects",
+     "arachnids",
+     "myriapods",
+     "crustaceans"
+    ],
+    "answer": 2,
+    "scheme": "Myriapods (centipedes, millipedes): many segments with legs, one pair of antennae.",
+    "explain_en": "Use the clues one by one. Many body segments, each with legs, is the key feature of myriapods, like centipedes and millipedes. Insects have only six legs. Arachnids have eight legs and no antennae. Crustaceans have two pairs of antennae. Trap: 'many legs' alone is not enough; check the antennae too.",
+    "explain_vi": "Dùng từng dấu hiệu một. Cơ thể nhiều đốt, đốt nào cũng có chân, là đặc điểm chính của myriapods như rết và cuốn chiếu. Insects chỉ có sáu chân. Arachnids có tám chân và không có râu. Crustaceans có hai đôi râu. Bẫy: chỉ 'nhiều chân' thì chưa đủ; hãy kiểm tra cả râu."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "A gymnast holds a plank position without moving. What type of muscle contraction is this?",
+    "options": [
+     "eccentric",
+     "concentric",
+     "isotonic",
+     "isometric"
+    ],
+    "answer": 3,
+    "scheme": "Isometric: muscle contracts but does not change length; no movement.",
+    "explain_en": "Muscles can contract in different ways. In an isometric contraction, the muscle works hard but stays the same length, so nothing moves. Holding a plank is a good example. In isotonic contractions the muscle changes length: shorter (concentric) or longer (eccentric). Trap: 'no movement' does not mean 'no contraction'.",
+    "explain_vi": "Cơ có thể co theo nhiều cách. Khi co isometric (đẳng trường), cơ làm việc mạnh nhưng không đổi chiều dài, nên không có cử động. Giữ tư thế plank là ví dụ tốt. Khi co isotonic (đẳng trương), cơ thay đổi chiều dài: ngắn lại (concentric) hoặc dài ra (eccentric). Bẫy: 'không cử động' không có nghĩa là 'không co cơ'."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 2,
+    "marks": 3,
+    "q": "State THREE features that are shared by all animals in the animal kingdom.",
+    "scheme": "Multicellular [1]\nCells have no cell wall / no chloroplasts [1]\nFeed on organic substances made by other living things / cannot photosynthesise [1]\n(Also: usually have nervous coordination; can move whole body; store carbohydrate as glycogen) Max 3",
+    "explain_en": "Think about how animals differ from plants and fungi. All animals are multicellular, made of many cells. Their cells have no cell wall and no chloroplasts. They cannot make their own food, so they eat other organisms. Most have a nervous system and can move their whole body. Write three separate features, not one idea three times.",
+    "explain_vi": "Hãy nghĩ động vật khác thực vật và nấm thế nào. Mọi động vật đều đa bào. Tế bào của chúng không có thành tế bào và không có lục lạp. Chúng không tự tạo thức ăn được, nên phải ăn sinh vật khác. Đa số có hệ thần kinh và di chuyển được cả cơ thể. Hãy viết ba đặc điểm khác nhau, không lặp một ý ba lần."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 1,
+    "q": "In the DOWNWARD phase of a squat, the knees bend slowly. What are the quadriceps doing?",
+    "options": [
+     "relaxing completely",
+     "contracting concentrically",
+     "contracting eccentrically",
+     "contracting isometrically"
+    ],
+    "answer": 2,
+    "scheme": "Lowering under control: quadriceps lengthen while under tension = eccentric contraction.",
+    "explain_en": "In the downward phase, gravity pulls the body down. The quadriceps must control the fall, so they stay contracted. But the knee bends, so the quadriceps get longer. A muscle that lengthens while contracting is working eccentrically. Trap: many students say the muscle relaxes; if it did, you would drop to the floor.",
+    "explain_vi": "Ở pha đi xuống, trọng lực kéo cơ thể xuống. Quadriceps phải kiểm soát việc hạ xuống, nên vẫn đang co. Nhưng đầu gối gập lại, nên quadriceps dài ra. Cơ dài ra trong khi vẫn co là co eccentric (co dài). Bẫy: nhiều bạn nói cơ giãn hoàn toàn; nếu vậy em sẽ ngã phịch xuống sàn."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 3,
+    "marks": 1,
+    "q": "Two birds look almost identical, but their DNA base sequences are very different. What is the best conclusion?",
+    "options": [
+     "they may not be closely related; looks can be misleading",
+     "DNA cannot be used for birds",
+     "they must be in different kingdoms",
+     "they must be the same species"
+    ],
+    "answer": 0,
+    "scheme": "DNA sequences are more reliable than appearance; similar looks can come from similar ways of life.",
+    "explain_en": "Scientists used to classify only by how organisms look. Now they also compare DNA base sequences. Very different DNA means the two birds shared a common ancestor long ago, so they are not closely related. They may look alike because they live in similar habitats. Trap: both are still birds, so they are certainly in the same kingdom.",
+    "explain_vi": "Trước đây các nhà khoa học chỉ phân loại dựa vào hình dáng. Bây giờ họ còn so sánh trình tự base DNA. DNA rất khác nghĩa là hai con chim có tổ tiên chung từ rất lâu, nên không có quan hệ gần. Chúng có thể trông giống nhau vì sống ở môi trường giống nhau. Bẫy: cả hai vẫn là chim, nên chắc chắn cùng một giới."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 1,
+    "q": "A sprinter has a high percentage of fast twitch fibres. Which statement explains why this helps her in a 100 m race?",
+    "options": [
+     "they contract quickly and powerfully, but tire quickly",
+     "they store more fat for energy",
+     "they contract slowly and steadily",
+     "they use oxygen and never tire"
+    ],
+    "answer": 0,
+    "scheme": "Fast twitch: rapid, forceful contractions, anaerobic, fatigue quickly – ideal for short explosive events.",
+    "explain_en": "A 100 m race lasts about 10 to 15 seconds and needs explosive power. Fast twitch fibres contract very quickly and with great force. They mainly work without oxygen, so they tire fast, but the race is over before that matters. Slow twitch fibres are better for long, steady events. Trap: no fibre type 'never tires'.",
+    "explain_vi": "Cuộc đua 100 m kéo dài khoảng 10 đến 15 giây và cần sức bùng nổ. Sợi co nhanh co rất nhanh và rất mạnh. Chúng chủ yếu làm việc không cần oxy nên mau mỏi, nhưng cuộc đua đã kết thúc trước khi điều đó thành vấn đề. Sợi co chậm hợp hơn với môn dài, đều sức. Bẫy: không có loại sợi nào 'không bao giờ mỏi'."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 3,
+    "q": "Using the biceps and triceps, explain how muscles work as an antagonistic pair when a basketball player lowers the ball slowly from chest to waist.",
+    "scheme": "Movement at elbow is extension (angle increases) [1]\nBiceps is the agonist working eccentrically / lengthens under tension to control the lowering [1]\nTriceps is the antagonist / relaxes [1]\n(Accept: gravity causes the movement, so the biceps controls it)",
+    "explain_en": "First name the movement: lowering the ball straightens the elbow, so it is extension. Here gravity does the work, so the biceps must control the speed. The biceps stays contracted while getting longer: an eccentric contraction. The triceps is the antagonist and relaxes. This tricky case shows the agonist is not always the muscle on the side the joint moves towards.",
+    "explain_vi": "Trước hết, gọi tên cử động: hạ bóng làm khuỷu tay duỗi ra, đó là extension. Ở đây trọng lực tạo ra cử động, nên biceps phải kiểm soát tốc độ. Biceps vẫn co trong khi dài ra: co eccentric. Triceps là antagonist và giãn ra. Trường hợp khó này cho thấy agonist không phải lúc nào cũng là cơ ở phía khớp di chuyển tới."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 3,
+    "marks": 3,
+    "q": "A student finds a small organism in a pond. It is single-celled, has a nucleus, and has chloroplasts. Explain why it is classified as a protoctist and not as a plant or a prokaryote.",
+    "scheme": "Has a nucleus, so it is not a prokaryote (prokaryotes have no nucleus) [1]\nIt is single-celled, but plants are multicellular, so it is not a plant [1]\nProtoctists are mostly single-celled eukaryotes; some (e.g. algae like Euglena/Chlorella) have chloroplasts [1]",
+    "explain_en": "Classify by ruling out each kingdom with evidence. It has a nucleus, so it cannot be a prokaryote like bacteria. It is single-celled, but all plants are multicellular, so it is not a plant. Protoctists are mostly single-celled organisms with a nucleus. Some, like algae, have chloroplasts and photosynthesise. Trap: chloroplasts alone do not make something a plant.",
+    "explain_vi": "Hãy phân loại bằng cách loại trừ từng giới với bằng chứng. Nó có nhân, nên không thể là prokaryote như vi khuẩn. Nó đơn bào, mà mọi thực vật đều đa bào, nên không phải thực vật. Protoctists đa số là sinh vật đơn bào có nhân. Một số, như tảo, có lục lạp và quang hợp được. Bẫy: chỉ có lục lạp thì chưa chắc là thực vật."
+   }
+  ],
+  [
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 1,
+    "marks": 1,
+    "q": "What does a dichotomous key do?",
+    "options": [
+     "it measures organisms",
+     "it shows where organisms live",
+     "it shows what organisms eat",
+     "it identifies organisms using pairs of statements"
+    ],
+    "answer": 3,
+    "scheme": "Dichotomous key: series of paired (two-choice) statements leading to the organism's name.",
+    "explain_en": "'Dichotomous' means 'dividing into two'. A dichotomous key gives you two statements at each step. You choose the one that is true and follow it to the next step. In the end, you reach the name of the organism. Trap: a key does not tell you about diet or habitat.",
+    "explain_vi": "'Dichotomous' nghĩa là 'chia làm hai'. Khóa lưỡng phân cho em hai mệnh đề ở mỗi bước. Em chọn mệnh đề đúng và theo nó sang bước tiếp. Cuối cùng em sẽ đến tên của sinh vật. Bẫy: khóa phân loại không cho biết thức ăn hay nơi sống."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Which muscle is found in the calf?",
+    "options": [
+     "latissimus dorsi",
+     "quadriceps",
+     "deltoid",
+     "gastrocnemius"
+    ],
+    "answer": 3,
+    "scheme": "Gastrocnemius = calf muscle (points the toes, plantar flexion).",
+    "explain_en": "The gastrocnemius is the big muscle at the back of the lower leg: the calf. It pulls on the heel through the Achilles tendon. This points the toes and lifts you onto tiptoe, which helps in jumping and sprinting. The quadriceps are in the thigh. Trap: latissimus dorsi is a large back muscle.",
+    "explain_vi": "Gastrocnemius là cơ lớn ở mặt sau cẳng chân: cơ bắp chân. Nó kéo gót chân qua gân Achilles. Điều này làm duỗi mũi chân và nhón người lên, giúp bật nhảy và chạy nước rút. Quadriceps nằm ở đùi. Bẫy: latissimus dorsi là cơ lưng lớn."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 1,
+    "marks": 1,
+    "q": "Which group of vertebrates has dry, scaly skin and lays eggs with rubbery shells on land?",
+    "options": [
+     "amphibians",
+     "reptiles",
+     "fish",
+     "birds"
+    ],
+    "answer": 1,
+    "scheme": "Reptiles: dry scaly skin, eggs with rubbery/leathery shells laid on land.",
+    "explain_en": "Reptiles include snakes, lizards, crocodiles and turtles. They have dry skin covered in scales. They lay eggs on land, and the eggs have soft, rubbery shells. Birds lay eggs with hard shells. Trap: fish have scales too, but fish live in water and have gills.",
+    "explain_vi": "Bò sát (reptiles) gồm rắn, thằn lằn, cá sấu và rùa. Chúng có da khô phủ vảy. Chúng đẻ trứng trên cạn, trứng có vỏ mềm dai. Chim đẻ trứng vỏ cứng. Bẫy: cá cũng có vảy, nhưng cá sống dưới nước và thở bằng mang."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Which muscle raises the arm out to the side at the shoulder?",
+    "options": [
+     "biceps",
+     "abdominals",
+     "deltoid",
+     "gluteals"
+    ],
+    "answer": 2,
+    "scheme": "Deltoid: abducts the arm at the shoulder.",
+    "explain_en": "The deltoid is the rounded muscle that covers the shoulder. When it contracts, it lifts the arm out to the side, which is abduction. This is used in a jumping jack or a badminton serve. The biceps works at the elbow. Trap: the gluteals are in the buttocks and move the hip.",
+    "explain_vi": "Deltoid là cơ tròn phủ lên vai. Khi co, nó nâng cánh tay sang ngang, đó là abduction. Động tác này dùng khi nhảy dang tay chân hoặc giao cầu lông. Biceps làm việc ở khuỷu tay. Bẫy: gluteals nằm ở mông và cử động khớp háng."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 1,
+    "marks": 1,
+    "q": "Which of these is a crustacean?",
+    "options": [
+     "centipede",
+     "spider",
+     "butterfly",
+     "crab"
+    ],
+    "answer": 3,
+    "scheme": "Crustaceans (crabs, prawns, woodlice): more than 4 pairs of legs, 2 pairs of antennae.",
+    "explain_en": "Crustaceans are arthropods with a hard exoskeleton, more than four pairs of legs and two pairs of antennae. Crabs, prawns and woodlice are crustaceans. A spider is an arachnid. A centipede is a myriapod. Trap: a butterfly is an insect, even though it looks very different from a beetle.",
+    "explain_vi": "Crustaceans (giáp xác) là arthropods có bộ xương ngoài cứng, hơn bốn đôi chân và hai đôi râu. Cua, tôm và mọt ẩm là giáp xác. Nhện là arachnid. Rết là myriapod. Bẫy: bướm là côn trùng, dù trông rất khác con bọ cánh cứng."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "In a biceps curl, the hand moves up towards the shoulder. Which statement is correct?",
+    "options": [
+     "biceps contracts concentrically, triceps relaxes",
+     "biceps contracts eccentrically, triceps contracts",
+     "triceps contracts concentrically, biceps relaxes",
+     "both muscles relax"
+    ],
+    "answer": 0,
+    "scheme": "Upward phase: elbow flexion, biceps agonist shortening (concentric), triceps antagonist relaxes.",
+    "explain_en": "Lifting the hand to the shoulder bends the elbow: flexion. The biceps does this work, so it is the agonist. It gets shorter while contracting, which is a concentric contraction. The triceps is the antagonist and relaxes so the arm can bend. Trap: when the weight goes back down, the biceps works eccentrically instead.",
+    "explain_vi": "Nâng tay lên vai làm khuỷu tay gập: flexion. Biceps làm việc này nên là agonist. Nó ngắn lại trong khi co, đó là co concentric (co ngắn). Triceps là antagonist và giãn ra để cánh tay gập được. Bẫy: khi hạ tạ xuống, biceps lại làm việc theo kiểu eccentric."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 2,
+    "marks": 1,
+    "q": "Which statement about a virus is correct?",
+    "options": [
+     "it belongs to the prokaryote kingdom",
+     "it is made of genetic material inside a protein coat",
+     "it can respire on its own",
+     "it has a nucleus and cytoplasm"
+    ],
+    "answer": 1,
+    "scheme": "Virus structure: protein coat + genetic material (DNA or RNA); not a cell; not in any kingdom.",
+    "explain_en": "A virus is much simpler than a cell. It is just genetic material, DNA or RNA, wrapped in a protein coat. It has no nucleus, no cytoplasm and no cell membrane of its own. It cannot respire or reproduce outside a host cell. Trap: bacteria are prokaryotes, but viruses are not in any kingdom.",
+    "explain_vi": "Virus đơn giản hơn tế bào rất nhiều. Nó chỉ là vật chất di truyền, DNA hoặc RNA, bọc trong một lớp vỏ protein. Nó không có nhân, không có tế bào chất, không có màng tế bào riêng. Nó không hô hấp hay sinh sản được bên ngoài tế bào chủ. Bẫy: vi khuẩn là prokaryotes, nhưng virus không thuộc giới nào."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "Which pair of muscles works antagonistically at the knee?",
+    "options": [
+     "biceps and triceps",
+     "deltoid and latissimus dorsi",
+     "gastrocnemius and abdominals",
+     "quadriceps and hamstrings"
+    ],
+    "answer": 3,
+    "scheme": "Knee: quadriceps (extend) and hamstrings (flex).",
+    "explain_en": "An antagonistic pair is two muscles that move the same joint in opposite directions. At the knee, the quadriceps straighten the leg and the hamstrings bend it. So they work as a pair: when one contracts, the other relaxes. Biceps and triceps are a pair too, but at the elbow. Trap: always check which joint the question asks about.",
+    "explain_vi": "Cặp đối kháng là hai cơ cử động cùng một khớp theo hai hướng ngược nhau. Ở đầu gối, quadriceps duỗi chân và hamstrings gập chân. Vì vậy chúng làm việc theo cặp: một cơ co thì cơ kia giãn. Biceps và triceps cũng là một cặp, nhưng ở khuỷu tay. Bẫy: luôn kiểm tra câu hỏi đang hỏi về khớp nào."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 2,
+    "marks": 1,
+    "q": "A dicotyledon leaf would usually have which feature?",
+    "options": [
+     "parallel veins",
+     "veins only at the edge",
+     "no veins",
+     "a network of branching veins"
+    ],
+    "answer": 3,
+    "scheme": "Dicots: net-like (branching) veins; monocots: parallel veins.",
+    "explain_en": "Look at the veins in a leaf to tell monocots and dicots apart. Dicotyledons, like beans, roses and mango trees, have veins that branch to form a network. Monocotyledons, like grass and rice, have long parallel veins. Dicots also usually have flower parts in fours or fives. Trap: all flowering plant leaves have veins to carry water and food.",
+    "explain_vi": "Hãy nhìn gân lá để phân biệt monocots và dicots. Dicotyledons như đậu, hoa hồng và cây xoài có gân phân nhánh tạo thành mạng lưới. Monocotyledons như cỏ và lúa có gân dài song song. Dicots cũng thường có bộ phận hoa theo bội số 4 hoặc 5. Bẫy: lá của mọi cây có hoa đều có gân để vận chuyển nước và chất dinh dưỡng."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 3,
+    "q": "Name the agonist and the antagonist at the knee when a footballer kicks a ball, and state the type of contraction of the agonist.",
+    "scheme": "Movement at the knee is extension [1 for any correct naming context]\nAgonist: quadriceps; antagonist: hamstrings [1]\nAgonist contracts concentrically / shortens [1]\n(Max 3: 1 agonist, 1 antagonist, 1 concentric)",
+    "explain_en": "When kicking, the leg swings forward and the knee straightens: extension. The quadriceps cause this, so they are the agonist. The hamstrings relax to let the knee straighten, so they are the antagonist. The quadriceps get shorter as they pull, which is a concentric contraction. Give all three parts to score full marks.",
+    "explain_vi": "Khi sút bóng, chân vung về trước và đầu gối duỗi thẳng: extension. Quadriceps tạo ra cử động này nên là agonist. Hamstrings giãn ra để đầu gối duỗi được nên là antagonist. Quadriceps ngắn lại khi kéo, đó là co concentric. Hãy nêu đủ ba ý để được điểm tối đa."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 3,
+    "marks": 1,
+    "q": "Scientists once grouped whales with fish because both swim and have fins. Why are whales now classified as mammals?",
+    "options": [
+     "they breathe air with lungs, have hair at some stage and feed young on milk",
+     "they are very large",
+     "they eat fish",
+     "they live in the sea"
+    ],
+    "answer": 0,
+    "scheme": "Classification uses key features: lungs, hair, mammary glands → mammals; similar shape comes from similar habitat.",
+    "explain_en": "Whales look like fish because both are shaped for swimming. But classification depends on key features, not habitat or size. Whales breathe air using lungs, are born with a few hairs, and feed their young on milk. These are mammal features. So whales are mammals that live in water. Trap: 'lives in the sea' is about habitat, not about the group.",
+    "explain_vi": "Cá voi trông giống cá vì cả hai đều có hình dạng để bơi. Nhưng phân loại dựa vào đặc điểm chính, không dựa vào nơi sống hay kích thước. Cá voi thở không khí bằng phổi, khi mới sinh có vài sợi lông, và nuôi con bằng sữa. Đây là đặc điểm của thú. Vậy cá voi là thú sống dưới nước. Bẫy: 'sống ở biển' là nơi sống, không phải nhóm phân loại."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 1,
+    "q": "A volleyball player jumps to block. Which muscle mainly causes the ankle to point the toes (plantar flexion) during take-off?",
+    "options": [
+     "tibialis anterior",
+     "hamstrings",
+     "gastrocnemius",
+     "quadriceps"
+    ],
+    "answer": 2,
+    "scheme": "Plantar flexion at the ankle: gastrocnemius (agonist).",
+    "explain_en": "At take-off the player pushes up onto the toes. Pointing the toes is called plantar flexion and happens at the ankle. The gastrocnemius in the calf pulls on the heel to do this. The quadriceps straighten the knee at the same time, but they do not move the ankle. Trap: tibialis anterior does the opposite, lifting the toes up.",
+    "explain_vi": "Lúc bật lên, vận động viên đẩy người lên mũi chân. Duỗi mũi chân gọi là plantar flexion và xảy ra ở khớp cổ chân. Gastrocnemius ở bắp chân kéo gót để làm việc này. Quadriceps cùng lúc duỗi đầu gối, nhưng không cử động cổ chân. Bẫy: tibialis anterior làm ngược lại, kéo mũi chân lên."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 3,
+    "marks": 1,
+    "q": "A key step says: '1a Has feathers → go to 2; 1b No feathers → go to 3.' A student puts a bat into step 1a. What mistake has the student made?",
+    "options": [
+     "bats have fur, not feathers, so it should go to 1b",
+     "bats are not animals",
+     "the key should not use feathers",
+     "no mistake – bats fly, so they have feathers"
+    ],
+    "answer": 0,
+    "scheme": "Use the actual feature, not a guess from behaviour; bats are mammals with fur.",
+    "explain_en": "In a key you must use what you can see, not guess from how the animal behaves. A bat flies, so the student assumed it has feathers. But bats are mammals and are covered in fur, and their wings are skin. So the bat must go to 1b: no feathers. Trap: flying is not a feature of birds only; insects and bats fly too.",
+    "explain_vi": "Với khóa phân loại, em phải dùng đặc điểm nhìn thấy, không đoán từ hành vi. Dơi biết bay nên bạn học sinh nghĩ nó có lông vũ. Nhưng dơi là thú, phủ lông mao, và cánh là da. Vậy dơi phải đi theo 1b: không có lông vũ. Bẫy: bay không chỉ là đặc điểm của chim; côn trùng và dơi cũng bay."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 4,
+    "q": "Compare slow twitch and fast twitch muscle fibres. Use a sporting example for each.",
+    "scheme": "Slow twitch: contract slowly / less force [1]; resist fatigue / work aerobically for a long time [1]\nFast twitch: contract quickly / more force [1]; fatigue quickly / work anaerobically [1]\nExamples needed for full marks: slow twitch – marathon/long-distance swim/cycling; fast twitch – 100 m sprint/shot put/high jump",
+    "explain_en": "Compare means say how they are different, point by point. Slow twitch fibres contract slowly with less force, but keep going for a long time without tiring. They suit a marathon or long-distance cycling. Fast twitch fibres contract quickly and powerfully, but tire fast. They suit a 100 m sprint or a high jump. Use words like 'whereas' to link the two sides.",
+    "explain_vi": "Compare nghĩa là nêu điểm khác nhau, từng ý một. Sợi co chậm co chậm, lực yếu hơn, nhưng làm việc lâu mà không mỏi. Chúng hợp với marathon hoặc đạp xe đường dài. Sợi co nhanh co nhanh và mạnh, nhưng mau mỏi. Chúng hợp với chạy 100 m hoặc nhảy cao. Hãy dùng từ như 'whereas' để nối hai vế so sánh."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Characteristics and classification of living organisms",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain why scientists now use DNA base sequences, as well as appearance, to classify organisms.",
+    "scheme": "Organisms that look similar may not be closely related (e.g. similar features from similar environments) [1]\nDNA base sequences show how closely related organisms are / the more similar the sequence, the more recent the common ancestor [1]\nSo classification reflects evolutionary relationships more accurately [1]",
+    "explain_en": "Appearance can trick scientists. Two species can look alike just because they live in similar places, even if they are not related. DNA base sequences are passed down from ancestors. The more alike two sequences are, the more recently the species shared a common ancestor. So DNA gives a more accurate picture of evolutionary relationships.",
+    "explain_vi": "Hình dáng có thể đánh lừa các nhà khoa học. Hai loài có thể trông giống nhau chỉ vì sống ở nơi giống nhau, dù không có quan hệ họ hàng. Trình tự base DNA được truyền từ tổ tiên. Hai trình tự càng giống, hai loài càng có tổ tiên chung gần đây. Vì vậy DNA cho bức tranh chính xác hơn về quan hệ tiến hóa."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Biology 0610",
+   "title": "Most living things still have no name",
+   "text": "Scientists have named about 1.2 million species so far. A well-known study in 2011 estimated that there may be around 8.7 million species on Earth. That means most species, especially insects, fungi and tiny sea creatures, have never been described. Every year, thousands of new species are named, some found in places as ordinary as a backyard.",
+   "think": "If you discovered a new species, what three features would you record first to work out its group?"
+  },
+  {
+   "subject": "PE 0413",
+   "title": "Sprinters and marathon runners are built differently",
+   "text": "Studies of muscle samples show that elite marathon runners often have a very high share of slow twitch fibres in their leg muscles, while top sprinters have far more fast twitch fibres. Your mix of fibres is partly set by your genes. Training can still improve how well each type works. This is one reason why the same person is rarely a world champion at both 100 m and the marathon.",
+   "think": "Do you think you have more fast twitch or slow twitch fibres? Which sports clues make you think so?"
+  }
+ ]
+}
