@@ -1,4 +1,4 @@
-# Toán Tư Duy (bản học thử)
+# GardenEdu – môn Toán tư duy (bản học thử)
 
 App học Toán tư duy kiểu đi từng bậc cho lớp 1–9, chạy trên điện thoại, miễn phí.
 
