@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-17",
+ "subjects": [
+  "Physics 0625",
+  "Computer Science 0478"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 1,
+    "marks": 1,
+    "q": "How is the moment of a force about a pivot calculated?",
+    "options": [
+     "force ÷ distance from the pivot",
+     "force × time",
+     "mass × distance from the pivot",
+     "force × perpendicular distance from the pivot"
+    ],
+    "answer": 3,
+    "scheme": "Moment = force × perpendicular distance from the pivot (N m).",
+    "explain_en": "A moment is the turning effect of a force. It depends on how big the force is and how far it acts from the pivot. Multiply the force by the perpendicular distance to the pivot. The unit is the newton metre, N m. Trap: use force in newtons, not mass in kilograms.",
+    "explain_vi": "Moment là tác dụng làm quay của một lực. Nó phụ thuộc vào độ lớn của lực và khoảng cách từ lực đến trục quay (pivot). Lấy lực nhân với khoảng cách vuông góc tới trục quay. Đơn vị là newton mét, N m. Bẫy: dùng lực tính bằng newton, không dùng khối lượng tính bằng kg."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the denary number 37 as an 8-bit binary number?",
+    "options": [
+     "00100101",
+     "00101001",
+     "01000101",
+     "00100011"
+    ],
+    "answer": 0,
+    "scheme": "37 = 32 + 4 + 1 → 00100101.",
+    "explain_en": "Write the place values: 128, 64, 32, 16, 8, 4, 2, 1. Find the biggest value that fits into 37: that is 32, leaving 5. Then 4 fits, leaving 1, and 1 fits, leaving 0. Put a 1 under 32, 4 and 1, and 0 everywhere else: 00100101. Trap: always write all 8 bits, including the leading zeros.",
+    "explain_vi": "Viết các giá trị vị trí: 128, 64, 32, 16, 8, 4, 2, 1. Tìm giá trị lớn nhất vừa với 37: đó là 32, còn lại 5. Sau đó 4 vừa, còn 1, rồi 1 vừa, còn 0. Ghi 1 dưới 32, 4 và 1, còn lại ghi 0: 00100101. Bẫy: luôn viết đủ 8 bit, kể cả các số 0 ở đầu."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 1,
+    "marks": 1,
+    "q": "A spring obeys Hooke's law. A 4.0 N load stretches it by 2.0 cm. What is the extension with a 10 N load?",
+    "options": [
+     "8.0 cm",
+     "4.0 cm",
+     "20 cm",
+     "5.0 cm"
+    ],
+    "answer": 3,
+    "scheme": "Extension ∝ load: 2.0 cm per 4.0 N = 0.5 cm/N; 10 N → 5.0 cm.",
+    "explain_en": "Hooke's law says the extension is proportional to the load, until the limit of proportionality. 4.0 N gives 2.0 cm, so each newton gives 0.5 cm. 10 N gives 10 × 0.5 = 5.0 cm. Another way: 10 N is 2.5 times 4.0 N, so the extension is 2.5 × 2.0 cm. Trap: extension is the increase in length, not the total length.",
+    "explain_vi": "Định luật Hooke nói độ giãn tỉ lệ thuận với lực kéo, cho đến giới hạn tỉ lệ. 4,0 N cho 2,0 cm, nên mỗi newton cho 0,5 cm. 10 N cho 10 × 0,5 = 5,0 cm. Cách khác: 10 N gấp 2,5 lần 4,0 N, nên độ giãn là 2,5 × 2,0 cm. Bẫy: extension là phần dài thêm, không phải tổng chiều dài lò xo."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "level": 1,
+    "marks": 1,
+    "q": "Which of these is a lossless compression method?",
+    "options": [
+     "run-length encoding (RLE)",
+     "reducing the colour depth of an image",
+     "removing sounds humans cannot hear",
+     "reducing the resolution of an image"
+    ],
+    "answer": 0,
+    "scheme": "RLE is lossless: the original data can be rebuilt exactly.",
+    "explain_en": "Compression makes files smaller. Lossless compression keeps all the data, so the original file can be rebuilt exactly. Run-length encoding is lossless: it replaces repeated values with a count and the value. Reducing resolution, colour depth or removing sounds throws data away, so those are lossy. Trap: lossy files may look fine, but data is gone for ever.",
+    "explain_vi": "Nén (compression) làm tệp nhỏ hơn. Nén không mất dữ liệu (lossless) giữ lại toàn bộ dữ liệu, nên dựng lại được đúng tệp gốc. Run-length encoding là lossless: nó thay các giá trị lặp lại bằng số lần và giá trị đó. Giảm độ phân giải, độ sâu màu hay bỏ âm thanh là vứt bỏ dữ liệu, nên đó là lossy. Bẫy: tệp lossy có thể trông vẫn ổn, nhưng dữ liệu đã mất vĩnh viễn."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the unit of momentum?",
+    "options": [
+     "J/s",
+     "N/m",
+     "kg m/s²",
+     "kg m/s"
+    ],
+    "answer": 3,
+    "scheme": "Momentum p = mv → kg × m/s = kg m/s.",
+    "explain_en": "Momentum is mass multiplied by velocity. Mass is in kilograms and velocity in metres per second. So the unit is kg m/s. It is a vector, so direction matters. Trap: kg m/s² is the unit of force, which is the newton.",
+    "explain_vi": "Động lượng (momentum) bằng khối lượng nhân vận tốc. Khối lượng tính bằng kg, vận tốc bằng m/s. Vậy đơn vị là kg m/s. Nó là đại lượng vector, nên có hướng. Bẫy: kg m/s² là đơn vị của lực, tức là newton."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 2,
+    "marks": 1,
+    "q": "A force of 40 N is applied at right angles to the end of a spanner 0.25 m long. What is the moment about the nut?",
+    "options": [
+     "40 N m",
+     "0.0063 N m",
+     "10 N m",
+     "160 N m"
+    ],
+    "answer": 2,
+    "scheme": "Moment = 40 N × 0.25 m = 10 N m.",
+    "explain_en": "Moment equals force times perpendicular distance from the pivot. Here the pivot is the nut. The force is 40 N and the distance is 0.25 m. 40 × 0.25 = 10 N m. Trap: do not divide; 40 ÷ 0.25 gives 160, which is wrong.",
+    "explain_vi": "Moment bằng lực nhân khoảng cách vuông góc tới trục quay. Ở đây trục quay là con ốc. Lực là 40 N và khoảng cách là 0,25 m. 40 × 0,25 = 10 N m. Bẫy: đừng chia; 40 ÷ 0,25 ra 160, là sai."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "level": 2,
+    "marks": 1,
+    "q": "What is the denary number 99 as an 8-bit binary number?",
+    "options": [
+     "01100011",
+     "01100101",
+     "11000110",
+     "01010011"
+    ],
+    "answer": 0,
+    "scheme": "99 = 64 + 32 + 2 + 1 → 01100011.",
+    "explain_en": "Start from the left with 128: it is too big, so write 0. 64 fits, leaving 35. 32 fits, leaving 3. 16, 8 and 4 do not fit, so write 0s. 2 fits, leaving 1, and 1 fits. The answer is 01100011. Trap: check by adding back: 64 + 32 + 2 + 1 = 99.",
+    "explain_vi": "Bắt đầu từ bên trái với 128: quá lớn nên ghi 0. 64 vừa, còn 35. 32 vừa, còn 3. 16, 8 và 4 không vừa nên ghi 0. 2 vừa, còn 1, và 1 vừa. Đáp án là 01100011. Bẫy: hãy kiểm tra bằng cách cộng lại: 64 + 32 + 2 + 1 = 99."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 2,
+    "marks": 1,
+    "q": "A car of mass 1200 kg travels at 15 m/s. What is its momentum?",
+    "options": [
+     "135 000 kg m/s",
+     "18 000 kg m/s",
+     "1215 kg m/s",
+     "80 kg m/s"
+    ],
+    "answer": 1,
+    "scheme": "p = mv = 1200 × 15 = 18 000 kg m/s.",
+    "explain_en": "Momentum is mass times velocity: p = m × v. The mass is 1200 kg and the velocity is 15 m/s. 1200 × 15 = 18 000 kg m/s. Big, fast objects have a lot of momentum. Trap: do not add mass and velocity, and do not square the velocity; that is for kinetic energy.",
+    "explain_vi": "Động lượng bằng khối lượng nhân vận tốc: p = m × v. Khối lượng là 1200 kg, vận tốc là 15 m/s. 1200 × 15 = 18 000 kg m/s. Vật lớn và nhanh có động lượng lớn. Bẫy: đừng cộng khối lượng với vận tốc, và đừng bình phương vận tốc; đó là công thức động năng."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "level": 2,
+    "marks": 1,
+    "q": "Why does Unicode use more bits per character than standard ASCII?",
+    "options": [
+     "so it can represent many more characters, such as other alphabets and emoji",
+     "so text uses less storage",
+     "because ASCII cannot store numbers",
+     "to make text files load faster"
+    ],
+    "answer": 0,
+    "scheme": "Unicode uses more bits so it can represent far more characters (all world languages, symbols, emoji).",
+    "explain_en": "A character set gives every character a binary code. Standard ASCII uses 7 bits, so it has only 128 codes, enough for English letters, digits and symbols. Unicode uses more bits per character, so it can represent many thousands of characters. That includes Vietnamese letters with accents, Chinese characters and emoji. Trap: more bits means bigger files, not smaller.",
+    "explain_vi": "Bộ ký tự (character set) gán cho mỗi ký tự một mã nhị phân. ASCII chuẩn dùng 7 bit nên chỉ có 128 mã, đủ cho chữ cái tiếng Anh, chữ số và ký hiệu. Unicode dùng nhiều bit hơn cho mỗi ký tự nên biểu diễn được hàng nghìn ký tự. Trong đó có chữ tiếng Việt có dấu, chữ Hán và emoji. Bẫy: nhiều bit hơn thì tệp lớn hơn, không nhỏ hơn."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "level": 2,
+    "marks": 3,
+    "q": "Convert the denary number 181 into 8-bit binary and then into hexadecimal. Show your working.",
+    "scheme": "181 = 128 + 32 + 16 + 4 + 1 (working) [1]\nBinary 10110101 [1]\nHexadecimal B5 (1011 = B, 0101 = 5) [1]",
+    "explain_en": "First find binary using place values. 128 fits into 181, leaving 53. 32 fits, leaving 21; 16 fits, leaving 5; 4 fits, leaving 1; 1 fits. So 181 = 10110101. For hex, split into two groups of four bits: 1011 and 0101. 1011 is 11, which is B, and 0101 is 5, so the answer is B5.",
+    "explain_vi": "Trước hết đổi sang nhị phân bằng giá trị vị trí. 128 vừa với 181, còn 53. 32 vừa, còn 21; 16 vừa, còn 5; 4 vừa, còn 1; 1 vừa. Vậy 181 = 10110101. Để đổi sang hex, chia thành hai nhóm 4 bit: 1011 và 0101. 1011 là 11, tức là B, còn 0101 là 5, nên đáp án là B5."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 3,
+    "marks": 1,
+    "q": "A child of weight 300 N sits 2.0 m from the pivot of a seesaw. Where must a child of weight 400 N sit, on the other side, to balance it?",
+    "options": [
+     "1.5 m from the pivot",
+     "2.0 m from the pivot",
+     "2.7 m from the pivot",
+     "1.0 m from the pivot"
+    ],
+    "answer": 0,
+    "scheme": "Principle of moments: 300 × 2.0 = 400 × d → d = 600/400 = 1.5 m.",
+    "explain_en": "For balance, the clockwise moment equals the anticlockwise moment. The first child's moment is 300 N × 2.0 m = 600 N m. The second child must give 600 N m too: 400 × d = 600. So d = 600 ÷ 400 = 1.5 m. The heavier child sits closer to the pivot. Trap: 2.7 m comes from multiplying the wrong way round.",
+    "explain_vi": "Để cân bằng, moment theo chiều kim đồng hồ bằng moment ngược chiều kim đồng hồ. Moment của bạn thứ nhất là 300 N × 2,0 m = 600 N m. Bạn thứ hai cũng phải tạo 600 N m: 400 × d = 600. Vậy d = 600 ÷ 400 = 1,5 m. Bạn nặng hơn ngồi gần trục quay hơn. Bẫy: 2,7 m là do nhân chia ngược."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "level": 3,
+    "marks": 1,
+    "q": "A sound is recorded again with the sample rate doubled and the same sample resolution and length. What happens?",
+    "options": [
+     "the file size halves",
+     "the file size stays the same but the sound is louder",
+     "the file size doubles and the sound is more accurate",
+     "the file size doubles but the quality gets worse"
+    ],
+    "answer": 2,
+    "scheme": "File size = sample rate × resolution × time; doubling sample rate doubles size; more samples → closer to the original sound.",
+    "explain_en": "Sound file size equals sample rate times sample resolution times length in seconds. If the sample rate doubles and the rest stays the same, the file size doubles. More samples each second means the recording follows the real sound wave more closely. So the quality is better. Trap: sample rate does not change loudness.",
+    "explain_vi": "Kích thước tệp âm thanh bằng tần số lấy mẫu nhân độ phân giải mẫu nhân thời lượng (giây). Nếu tần số lấy mẫu tăng gấp đôi và các thứ khác giữ nguyên, kích thước tệp tăng gấp đôi. Lấy nhiều mẫu hơn mỗi giây thì bản ghi bám sát sóng âm thật hơn. Vì vậy chất lượng tốt hơn. Bẫy: tần số lấy mẫu không làm âm to hơn."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 3,
+    "marks": 1,
+    "q": "A student loads a spring: 0 N → 0 cm, 2 N → 1.5 cm, 4 N → 3.0 cm, 6 N → 4.5 cm, 8 N → 7.0 cm. What is the best conclusion?",
+    "options": [
+     "the spring obeys Hooke's law up to about 6 N, then passes the limit of proportionality",
+     "the spring never obeys Hooke's law",
+     "the extension is proportional to the load for all values",
+     "the spring broke at 4 N"
+    ],
+    "answer": 0,
+    "scheme": "Equal 1.5 cm steps up to 6 N → proportional; jump of 2.5 cm from 6 N to 8 N → beyond limit of proportionality.",
+    "explain_en": "Look at the extension for each 2 N step. From 0 to 6 N, every 2 N adds exactly 1.5 cm, so extension is proportional to load. From 6 N to 8 N, the extension grows by 2.5 cm, not 1.5 cm. So the spring has passed its limit of proportionality somewhere after 6 N. Trap: check the pattern in the steps, not just the last number.",
+    "explain_vi": "Hãy xem độ giãn sau mỗi bước 2 N. Từ 0 đến 6 N, mỗi 2 N thêm đúng 1,5 cm, nên độ giãn tỉ lệ với lực. Từ 6 N đến 8 N, độ giãn tăng 2,5 cm chứ không phải 1,5 cm. Vậy lò xo đã vượt giới hạn tỉ lệ (limit of proportionality) ở đâu đó sau 6 N. Bẫy: hãy xem quy luật của từng bước, đừng chỉ nhìn số cuối cùng."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 3,
+    "marks": 4,
+    "q": "A car of mass 1500 kg is moving at 20 m/s. It brakes and stops in 5.0 s.\n(a) Calculate the change in momentum of the car.\n(b) Calculate the average braking force.",
+    "scheme": "(a) Δp = m × Δv = 1500 × 20 [1] = 30 000 kg m/s [1]\n(b) F = Δp / t = 30 000 / 5.0 [1] = 6000 N [1]",
+    "explain_en": "Start with momentum before and after. Before, p = 1500 × 20 = 30 000 kg m/s; after stopping, p = 0. So the change in momentum is 30 000 kg m/s. Force equals change in momentum divided by time. 30 000 ÷ 5.0 = 6000 N. Trap: always show the equation and units; that is where many marks are.",
+    "explain_vi": "Bắt đầu với động lượng trước và sau. Trước, p = 1500 × 20 = 30 000 kg m/s; sau khi dừng, p = 0. Vậy độ biến thiên động lượng là 30 000 kg m/s. Lực bằng độ biến thiên động lượng chia cho thời gian. 30 000 ÷ 5,0 = 6000 N. Bẫy: luôn ghi công thức và đơn vị; rất nhiều điểm nằm ở đó."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "level": 3,
+    "marks": 3,
+    "q": "A school website shows many large photos. Explain why lossy compression is usually used for these photos, and give one drawback.",
+    "scheme": "Lossy compression makes the file size much smaller (than lossless) [1]\nSo pages load faster / use less bandwidth and storage [1]\nDrawback: some data is permanently removed, so quality is lower / the original cannot be rebuilt [1]",
+    "explain_en": "Photos have huge numbers of pixels, so the files are big. Lossy compression removes detail that people hardly notice, making the file much smaller. Smaller files download faster, so the website loads quickly and uses less storage. The drawback is that the removed data is gone for ever. If compressed too much, the photo looks blurry or blocky.",
+    "explain_vi": "Ảnh có rất nhiều pixel nên tệp rất lớn. Nén lossy bỏ bớt chi tiết mà người xem hầu như không nhận ra, làm tệp nhỏ đi rất nhiều. Tệp nhỏ tải nhanh hơn, nên trang web mở nhanh và tốn ít dung lượng lưu trữ. Nhược điểm là dữ liệu bị bỏ đi thì mất vĩnh viễn. Nếu nén quá mức, ảnh sẽ mờ hoặc vỡ hình."
+   }
+  ],
+  [
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the binary number 01010101 in denary?",
+    "options": [
+     "170",
+     "85",
+     "101",
+     "55"
+    ],
+    "answer": 1,
+    "scheme": "64 + 16 + 4 + 1 = 85.",
+    "explain_en": "Write the place values above each bit: 128, 64, 32, 16, 8, 4, 2, 1. The 1s are under 64, 16, 4 and 1. Add them: 64 + 16 + 4 + 1 = 85. Trap: 170 is 10101010, the same pattern shifted one place to the left.",
+    "explain_vi": "Viết giá trị vị trí trên mỗi bit: 128, 64, 32, 16, 8, 4, 2, 1. Các số 1 nằm dưới 64, 16, 4 và 1. Cộng lại: 64 + 16 + 4 + 1 = 85. Bẫy: 170 là 10101010, cùng mẫu nhưng dịch sang trái một vị trí."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 1,
+    "marks": 1,
+    "q": "What does the principle of moments say about an object in equilibrium?",
+    "options": [
+     "the heaviest side goes down",
+     "all the forces act in the same direction",
+     "the clockwise moments equal the anticlockwise moments",
+     "the object must be moving"
+    ],
+    "answer": 2,
+    "scheme": "In equilibrium: sum of clockwise moments = sum of anticlockwise moments (and resultant force = 0).",
+    "explain_en": "An object in equilibrium does not start to turn. For this, the turning effects must cancel out. The total clockwise moment about any point equals the total anticlockwise moment. There is also no resultant force. Trap: a heavy object can balance a light one if the light one is further from the pivot.",
+    "explain_vi": "Vật ở trạng thái cân bằng không bắt đầu quay. Muốn vậy, các tác dụng làm quay phải triệt tiêu nhau. Tổng moment theo chiều kim đồng hồ quanh một điểm bằng tổng moment ngược chiều. Đồng thời hợp lực bằng 0. Bẫy: vật nặng có thể cân bằng với vật nhẹ nếu vật nhẹ ở xa trục quay hơn."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "level": 1,
+    "marks": 1,
+    "q": "What is a character set?",
+    "options": [
+     "the number of pixels in an image",
+     "a list of characters and the binary code for each one",
+     "a compression method",
+     "a type of font"
+    ],
+    "answer": 1,
+    "scheme": "Character set: all the characters a computer can represent, each with a unique binary code (e.g. ASCII, Unicode).",
+    "explain_en": "Computers store everything as binary, including letters. A character set is a list of all the characters a computer can use. Each character has its own unique binary code. ASCII and Unicode are two character sets. Trap: a font only changes how a character looks, not its code.",
+    "explain_vi": "Máy tính lưu mọi thứ dưới dạng nhị phân, kể cả chữ cái. Character set là danh sách tất cả ký tự máy tính dùng được. Mỗi ký tự có một mã nhị phân riêng. ASCII và Unicode là hai bộ ký tự. Bẫy: phông chữ (font) chỉ thay đổi hình dáng ký tự, không đổi mã của nó."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 1,
+    "marks": 1,
+    "q": "In which energy store is energy kept in a stretched spring?",
+    "options": [
+     "elastic (strain) potential",
+     "thermal",
+     "chemical",
+     "kinetic"
+    ],
+    "answer": 0,
+    "scheme": "Stretched/compressed spring stores elastic (strain) potential energy.",
+    "explain_en": "When you stretch or squash a spring, you do work on it. That energy is stored in the spring as elastic potential energy, also called strain energy. When you let go, the energy can be transferred to kinetic energy. A catapult uses this idea. Trap: the spring is not moving, so it has no kinetic energy while it is held.",
+    "explain_vi": "Khi kéo giãn hoặc nén lò xo, em thực hiện công lên nó. Năng lượng đó được lưu trong lò xo dưới dạng thế năng đàn hồi (elastic hay strain energy). Khi thả ra, năng lượng có thể chuyển thành động năng. Súng cao su dùng ý tưởng này. Bẫy: lò xo đang được giữ yên nên không có động năng."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the unit of power?",
+    "options": [
+     "watt",
+     "pascal",
+     "joule",
+     "newton"
+    ],
+    "answer": 0,
+    "scheme": "Power in watts (W); 1 W = 1 J/s.",
+    "explain_en": "Power is how fast energy is transferred or work is done. Power = work done ÷ time taken. Its unit is the watt, W. One watt means one joule every second. Trap: the joule is the unit of energy, not power.",
+    "explain_vi": "Công suất (power) cho biết năng lượng được chuyển nhanh thế nào. Power = công ÷ thời gian. Đơn vị là watt, W. Một watt nghĩa là một joule mỗi giây. Bẫy: joule là đơn vị năng lượng, không phải công suất."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 2,
+    "marks": 1,
+    "q": "A box of weight 50 N is lifted 2.0 m straight up. How much work is done?",
+    "options": [
+     "52 J",
+     "100 J",
+     "200 J",
+     "25 J"
+    ],
+    "answer": 1,
+    "scheme": "W = F × d = 50 × 2.0 = 100 J.",
+    "explain_en": "Work done equals force times distance moved in the direction of the force. To lift the box, the force must equal its weight, 50 N. The distance is 2.0 m upwards. 50 × 2.0 = 100 J. Trap: do not divide or add; work is always force multiplied by distance.",
+    "explain_vi": "Công bằng lực nhân quãng đường dịch chuyển theo hướng của lực. Để nâng hộp, lực phải bằng trọng lượng của nó, 50 N. Quãng đường là 2,0 m hướng lên. 50 × 2,0 = 100 J. Bẫy: đừng chia hay cộng; công luôn là lực nhân quãng đường."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "level": 2,
+    "marks": 1,
+    "q": "What is the denary number 250 in hexadecimal?",
+    "options": [
+     "9A",
+     "AF",
+     "F5",
+     "FA"
+    ],
+    "answer": 3,
+    "scheme": "250 ÷ 16 = 15 remainder 10 → F and A → FA.",
+    "explain_en": "Divide by 16 to find the first hex digit. 250 ÷ 16 = 15 remainder 10. 15 is F and 10 is A. So the answer is FA. Check: 15 × 16 + 10 = 240 + 10 = 250. Trap: AF has the digits in the wrong order.",
+    "explain_vi": "Chia cho 16 để tìm chữ số hex đầu tiên. 250 ÷ 16 = 15 dư 10. 15 là F và 10 là A. Vậy đáp án là FA. Kiểm tra: 15 × 16 + 10 = 240 + 10 = 250. Bẫy: AF bị đảo ngược thứ tự chữ số."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 2,
+    "marks": 1,
+    "q": "A force of 12 N stretches a spring by 0.040 m. What is the spring constant?",
+    "options": [
+     "480 N/m",
+     "300 N/m",
+     "0.48 N/m",
+     "3.0 N/m"
+    ],
+    "answer": 1,
+    "scheme": "k = F/x = 12 / 0.040 = 300 N/m.",
+    "explain_en": "The spring constant tells you how stiff a spring is. Use k = F ÷ x, where x is the extension in metres. 12 ÷ 0.040 = 300 N/m. A bigger k means a stiffer spring. Trap: 0.48 comes from multiplying instead of dividing.",
+    "explain_vi": "Hằng số lò xo (spring constant) cho biết lò xo cứng đến đâu. Dùng k = F ÷ x, với x là độ giãn tính bằng mét. 12 ÷ 0,040 = 300 N/m. k càng lớn thì lò xo càng cứng. Bẫy: 0,48 là do nhân thay vì chia."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "level": 2,
+    "marks": 1,
+    "q": "Using run-length encoding, how could the data WWWWWWBBB be stored?",
+    "options": [
+     "W6B3W",
+     "WB63",
+     "9WB",
+     "6W3B"
+    ],
+    "answer": 3,
+    "scheme": "RLE stores the count and the value for each run: 6 W then 3 B.",
+    "explain_en": "Run-length encoding looks for runs: the same value repeated in a row. Here there are 6 Ws followed by 3 Bs. Each run is stored as the count and the value: 6W then 3B. That is 4 characters instead of 9, so the data is smaller. Trap: the order of runs must stay the same, or the data cannot be rebuilt.",
+    "explain_vi": "Run-length encoding tìm các 'chuỗi lặp': cùng một giá trị lặp liên tiếp. Ở đây có 6 chữ W rồi 3 chữ B. Mỗi chuỗi được lưu bằng số lần và giá trị: 6W rồi 3B. Đó là 4 ký tự thay vì 9, nên dữ liệu nhỏ hơn. Bẫy: thứ tự các chuỗi phải giữ nguyên, nếu không sẽ không dựng lại được dữ liệu."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 2,
+    "marks": 3,
+    "q": "An electric motor lifts a load of weight 200 N through a height of 3.0 m in 4.0 s.\nCalculate the useful power output of the motor.",
+    "scheme": "Work done = F × d = 200 × 3.0 = 600 J [1]\nP = W / t = 600 / 4.0 [1]\n= 150 W [1]",
+    "explain_en": "Power needs two steps. First find the work done: force times distance, 200 N × 3.0 m = 600 J. Then divide by the time: power = work ÷ time. 600 ÷ 4.0 = 150 W. Trap: write the unit W; a number with no unit loses a mark.",
+    "explain_vi": "Công suất cần hai bước. Trước hết tính công: lực nhân quãng đường, 200 N × 3,0 m = 600 J. Sau đó chia cho thời gian: power = công ÷ thời gian. 600 ÷ 4,0 = 150 W. Bẫy: nhớ ghi đơn vị W; con số không có đơn vị sẽ mất điểm."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "level": 3,
+    "marks": 1,
+    "q": "Two 8-bit binary numbers are added: 11010010 + 01011010. What is the problem?",
+    "options": [
+     "the answer is 00000000",
+     "the result needs 9 bits, so an overflow error occurs",
+     "there is no problem",
+     "the answer is negative"
+    ],
+    "answer": 1,
+    "scheme": "210 + 90 = 300 > 255 → needs 9 bits → overflow.",
+    "explain_en": "Change both numbers to denary to check: 11010010 is 210 and 01011010 is 90. 210 + 90 = 300. The largest number 8 bits can hold is 255. So the answer needs a ninth bit, which is lost: an overflow error. Trap: the computer still shows 8 bits, but they give the wrong value.",
+    "explain_vi": "Đổi cả hai số sang thập phân để kiểm tra: 11010010 là 210 và 01011010 là 90. 210 + 90 = 300. Số lớn nhất 8 bit chứa được là 255. Vậy kết quả cần bit thứ chín, và bit này bị mất: lỗi tràn (overflow). Bẫy: máy tính vẫn hiện 8 bit, nhưng giá trị bị sai."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 3,
+    "marks": 1,
+    "q": "Racing cars are built low and wide. Why does this make them more stable?",
+    "options": [
+     "it increases the car's momentum",
+     "it lowers the centre of gravity and widens the base",
+     "it makes the car lighter",
+     "it reduces the weight of the car"
+    ],
+    "answer": 1,
+    "scheme": "Stability: low centre of gravity + wide base → the line of action of weight stays inside the base when tilted.",
+    "explain_en": "An object topples when the line of its weight falls outside its base. A low centre of gravity and a wide base make this much harder. The car can tilt further before the weight acts outside the wheels. So it is less likely to roll over on sharp bends. Trap: being low does not change the car's weight or mass.",
+    "explain_vi": "Một vật bị đổ khi đường tác dụng của trọng lực rơi ra ngoài mặt chân đế. Trọng tâm thấp và chân đế rộng làm việc này khó xảy ra hơn nhiều. Xe có thể nghiêng nhiều hơn trước khi trọng lực rơi ra ngoài các bánh xe. Vì vậy xe khó bị lật ở khúc cua gấp. Bẫy: thấp không làm thay đổi trọng lượng hay khối lượng của xe."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 3,
+    "marks": 1,
+    "q": "A 2.0 kg trolley moving at 3.0 m/s hits a stationary 1.0 kg trolley. They stick together. What is their speed just after the collision?",
+    "options": [
+     "2.0 m/s",
+     "1.5 m/s",
+     "3.0 m/s",
+     "1.0 m/s"
+    ],
+    "answer": 0,
+    "scheme": "Conservation of momentum: 2.0 × 3.0 = (2.0 + 1.0) × v → v = 6.0/3.0 = 2.0 m/s.",
+    "explain_en": "In a collision, total momentum is conserved. Before: 2.0 kg × 3.0 m/s = 6.0 kg m/s; the other trolley has none. After, they move together with a mass of 3.0 kg. So 3.0 × v = 6.0, which gives v = 2.0 m/s. Trap: the speed drops because the same momentum is shared by more mass.",
+    "explain_vi": "Trong va chạm, tổng động lượng được bảo toàn. Trước: 2,0 kg × 3,0 m/s = 6,0 kg m/s; xe kia đứng yên nên bằng 0. Sau, hai xe dính vào nhau, khối lượng 3,0 kg. Vậy 3,0 × v = 6,0, nên v = 2,0 m/s. Bẫy: tốc độ giảm vì cùng một động lượng chia cho khối lượng lớn hơn."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data representation",
+    "level": 3,
+    "marks": 3,
+    "q": "A student converts denary 77 into binary and writes 1001101.\n(a) Is the value correct? Write it as an 8-bit binary number.\n(b) Convert 77 into hexadecimal.",
+    "scheme": "(a) Yes, the value is correct (64 + 8 + 4 + 1 = 77) [1]; as 8 bits: 01001101 (leading zero added) [1]\n(b) 0100 = 4, 1101 = D → 4D [1]",
+    "explain_en": "Check the student's answer by adding the place values: 64 + 8 + 4 + 1 = 77, so the value is right. But it has only 7 bits. An 8-bit number needs a leading zero: 01001101. For hex, split into 0100 and 1101. 0100 is 4 and 1101 is 13, which is D, so 77 is 4D.",
+    "explain_vi": "Kiểm tra đáp án của bạn bằng cách cộng giá trị vị trí: 64 + 8 + 4 + 1 = 77, vậy giá trị đúng. Nhưng nó chỉ có 7 bit. Số 8 bit cần thêm số 0 ở đầu: 01001101. Để đổi sang hex, chia thành 0100 và 1101. 0100 là 4 và 1101 là 13, tức là D, nên 77 là 4D."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain, using the idea of moments, why it is easier to open a door by pushing at the handle than by pushing near the hinges.",
+    "scheme": "The hinge is the pivot [1]\nMoment = force × perpendicular distance from the pivot; the handle is further from the hinge [1]\nSo a smaller force gives the same moment needed to turn the door [1]",
+    "explain_en": "First name the pivot: the door turns about its hinges. The turning effect is the moment, force times distance from the pivot. The handle is far from the hinges, so the distance is large. A large distance means a small force can make a big enough moment. Near the hinges, the distance is tiny, so you need a huge force.",
+    "explain_vi": "Trước hết gọi tên trục quay: cánh cửa quay quanh bản lề. Tác dụng làm quay là moment, bằng lực nhân khoảng cách tới trục quay. Tay nắm ở xa bản lề nên khoảng cách lớn. Khoảng cách lớn thì chỉ cần lực nhỏ là tạo đủ moment. Ở gần bản lề, khoảng cách rất nhỏ nên em cần lực rất lớn."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Physics 0625",
+   "title": "Move the Earth with a lever?",
+   "text": "Over 2,000 years ago, the Greek scientist Archimedes studied levers. He is said to have claimed: 'Give me a place to stand, and I will move the Earth.' He meant that with a long enough lever and a pivot, a small force can make a huge moment. Today the same idea is used in crowbars, scissors, wheelbarrows and even your own arm.",
+   "think": "Which lever do you use every day without noticing – and where is its pivot?"
+  },
+  {
+   "subject": "Computer Science 0478",
+   "title": "The first emoji",
+   "text": "In 1999, a Japanese designer called Shigetaka Kurita drew 176 tiny pictures, each only 12 × 12 pixels, for a mobile phone service. These were some of the first emoji. Later, emoji were added to Unicode, so every phone in the world could show the same character from the same binary code. The original set is now kept in a famous art museum in New York.",
+   "think": "Why would emoji not work between different phones if every company used its own code for them?"
+  }
+ ]
+}
