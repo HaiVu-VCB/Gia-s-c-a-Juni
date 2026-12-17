@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-18",
+ "subjects": [
+  "Chemistry 0620",
+  "Business (Edexcel 4BS1)"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 1,
+    "marks": 1,
+    "q": "Which particle has a relative charge of 0?",
+    "options": [
+     "ion",
+     "neutron",
+     "proton",
+     "electron"
+    ],
+    "answer": 1,
+    "scheme": "Proton +1, electron −1, neutron 0.",
+    "explain_en": "An atom has three kinds of particle. Protons have a charge of +1 and electrons have a charge of −1. Neutrons have no charge, so their relative charge is 0. Protons and neutrons are in the nucleus; electrons are in shells around it. Trap: an ion has a charge, because it has gained or lost electrons.",
+    "explain_vi": "Nguyên tử có ba loại hạt. Proton mang điện tích +1, electron mang điện tích −1. Neutron không mang điện, nên điện tích tương đối là 0. Proton và neutron ở trong hạt nhân; electron ở các lớp vỏ bên ngoài. Bẫy: ion có điện tích vì đã nhận thêm hoặc mất bớt electron."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 1,
+    "marks": 1,
+    "q": "What does 'limited liability' mean for the owners of a business?",
+    "options": [
+     "they must pay all the business's debts from their own money",
+     "the business can only sell a limited amount",
+     "they can only lose the money they invested in the business",
+     "the business can only have a limited number of owners"
+    ],
+    "answer": 2,
+    "scheme": "Limited liability: owners (shareholders) can lose only what they invested; personal assets are safe.",
+    "explain_en": "Liability means responsibility for debts. With limited liability, the business is a separate legal body from its owners. If it fails, owners lose only the money they put in. Their own house and savings are safe. Shareholders in private and public limited companies have this protection. Trap: sole traders usually have unlimited liability, the opposite.",
+    "explain_vi": "Liability là trách nhiệm với các khoản nợ. Với limited liability (trách nhiệm hữu hạn), doanh nghiệp là một thực thể pháp lý tách biệt với chủ. Nếu doanh nghiệp thất bại, chủ chỉ mất số tiền đã góp vào. Nhà và tiền tiết kiệm riêng vẫn an toàn. Cổ đông của công ty ltd và plc được bảo vệ như vậy. Bẫy: sole trader thường chịu unlimited liability, ngược lại hoàn toàn."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the proton number (atomic number) of an atom?",
+    "options": [
+     "the number of neutrons",
+     "the number of electron shells",
+     "the number of protons in the nucleus",
+     "the number of protons plus neutrons"
+    ],
+    "answer": 2,
+    "scheme": "Proton number = number of protons; nucleon (mass) number = protons + neutrons.",
+    "explain_en": "Every element has its own proton number. It is the number of protons in the nucleus of each atom. In a neutral atom, it also equals the number of electrons. The nucleon number, or mass number, is protons plus neutrons. Trap: do not mix up the two numbers; the smaller one is the proton number.",
+    "explain_vi": "Mỗi nguyên tố có proton number riêng. Đó là số proton trong hạt nhân của mỗi nguyên tử. Trong nguyên tử trung hòa, nó cũng bằng số electron. Nucleon number (hay mass number) là tổng proton và neutron. Bẫy: đừng nhầm hai số này; số nhỏ hơn là proton number."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 1,
+    "marks": 1,
+    "q": "Which business is in the public sector?",
+    "options": [
+     "a public limited company",
+     "a family restaurant",
+     "a state-owned railway",
+     "a franchise café"
+    ],
+    "answer": 2,
+    "scheme": "Public sector = owned/controlled by the government; a plc is in the private sector.",
+    "explain_en": "The public sector is made up of organisations owned and run by the government, such as state hospitals or a state-owned railway. The private sector is made up of businesses owned by individuals or shareholders. A public limited company sounds 'public', but it is owned by private shareholders. So it is in the private sector. Trap: 'public' in plc means anyone can buy its shares.",
+    "explain_vi": "Khu vực công (public sector) gồm các tổ chức do nhà nước sở hữu và điều hành, như bệnh viện công hay đường sắt quốc doanh. Khu vực tư nhân (private sector) gồm doanh nghiệp do cá nhân hoặc cổ đông sở hữu. Public limited company nghe có chữ 'public', nhưng do các cổ đông tư nhân sở hữu. Vì vậy nó thuộc khu vực tư nhân. Bẫy: 'public' trong plc nghĩa là ai cũng mua được cổ phiếu của nó."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 1,
+    "marks": 1,
+    "q": "What are isotopes?",
+    "options": [
+     "atoms with different numbers of protons",
+     "atoms of different elements with the same mass",
+     "molecules made of two atoms",
+     "atoms of the same element with different numbers of neutrons"
+    ],
+    "answer": 3,
+    "scheme": "Isotopes: same proton number, different nucleon number (different number of neutrons).",
+    "explain_en": "Isotopes are atoms of the same element, so they have the same number of protons. They have different numbers of neutrons, so their mass numbers are different. For example, carbon-12 and carbon-14 both have 6 protons. Isotopes have the same chemical properties because they have the same electrons. Trap: changing the number of protons makes a different element, not an isotope.",
+    "explain_vi": "Đồng vị (isotopes) là các nguyên tử của cùng một nguyên tố, nên có cùng số proton. Chúng có số neutron khác nhau, nên số khối khác nhau. Ví dụ, carbon-12 và carbon-14 đều có 6 proton. Các đồng vị có tính chất hóa học giống nhau vì có cùng số electron. Bẫy: thay đổi số proton là tạo ra nguyên tố khác, không phải đồng vị."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 2,
+    "marks": 1,
+    "q": "An atom has 11 protons and 12 neutrons. What is its nucleon (mass) number?",
+    "options": [
+     "1",
+     "23",
+     "12",
+     "11"
+    ],
+    "answer": 1,
+    "scheme": "Nucleon number = protons + neutrons = 11 + 12 = 23 (sodium-23).",
+    "explain_en": "The nucleon number counts all the particles in the nucleus. The nucleus has protons and neutrons. So add them: 11 + 12 = 23. The proton number, 11, tells you the element is sodium. Trap: electrons are not counted, because their mass is tiny.",
+    "explain_vi": "Nucleon number đếm tất cả các hạt trong hạt nhân. Hạt nhân gồm proton và neutron. Vậy cộng lại: 11 + 12 = 23. Proton number là 11 cho biết đó là natri (sodium). Bẫy: không đếm electron, vì khối lượng của chúng rất nhỏ."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 2,
+    "marks": 1,
+    "q": "Interest rates in a country rise. What is the most likely effect on a business that has a large bank loan?",
+    "options": [
+     "its costs fall",
+     "its sales of luxury goods rise",
+     "its costs rise because loan repayments increase",
+     "it pays less tax"
+    ],
+    "answer": 2,
+    "scheme": "Higher interest rates → higher repayments on loans → higher costs, lower profit.",
+    "explain_en": "An interest rate is the cost of borrowing money. When rates rise, a business with a loan must pay more interest each month. Its costs go up, so its profit may fall. Customers with loans also have less money to spend, so sales may fall too. Trap: higher interest rates usually reduce spending on luxury goods, not increase it.",
+    "explain_vi": "Lãi suất là chi phí của việc vay tiền. Khi lãi suất tăng, doanh nghiệp đang vay phải trả nhiều tiền lãi hơn mỗi tháng. Chi phí tăng nên lợi nhuận có thể giảm. Khách hàng đang vay cũng có ít tiền chi tiêu hơn, nên doanh số có thể giảm. Bẫy: lãi suất cao thường làm giảm chi tiêu cho hàng xa xỉ, không làm tăng."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 2,
+    "marks": 1,
+    "q": "What is the electronic configuration of magnesium (proton number 12)?",
+    "options": [
+     "2,8,2",
+     "2,8,1,1",
+     "2,10",
+     "8,2,2"
+    ],
+    "answer": 0,
+    "scheme": "12 electrons: 2 in the first shell, 8 in the second, 2 in the third → 2,8,2.",
+    "explain_en": "A neutral magnesium atom has 12 electrons, the same as its protons. Fill the shells in order: the first shell holds up to 2, and the second up to 8. That uses 10 electrons, so 2 go into the third shell. The configuration is 2,8,2. Trap: the second shell cannot hold 10 electrons.",
+    "explain_vi": "Nguyên tử magie trung hòa có 12 electron, bằng số proton. Điền các lớp theo thứ tự: lớp thứ nhất chứa tối đa 2, lớp thứ hai tối đa 8. Như vậy đã dùng 10 electron, nên 2 electron còn lại vào lớp thứ ba. Cấu hình là 2,8,2. Bẫy: lớp thứ hai không chứa được 10 electron."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 2,
+    "marks": 1,
+    "q": "What is a franchise?",
+    "options": [
+     "a business owned by the government",
+     "two businesses that join together equally",
+     "a business that buys the right to use another firm's name, brand and way of working",
+     "a business run by a single owner with no brand"
+    ],
+    "answer": 2,
+    "scheme": "Franchise: franchisee pays franchisor for the right to trade using its brand, products and methods.",
+    "explain_en": "In a franchise there are two sides. The franchisor owns a well-known brand, like a fast-food chain. The franchisee pays a fee to open a shop using that brand, its products and its way of working. The franchisee has less risk, because the brand is already known. Trap: the franchisee must follow the franchisor's rules and pay a share of revenue.",
+    "explain_vi": "Trong mô hình nhượng quyền (franchise) có hai bên. Franchisor sở hữu thương hiệu nổi tiếng, như một chuỗi đồ ăn nhanh. Franchisee trả phí để mở cửa hàng dùng thương hiệu, sản phẩm và cách làm của bên kia. Franchisee ít rủi ro hơn vì thương hiệu đã có tiếng. Bẫy: franchisee phải theo quy định của franchisor và trả một phần doanh thu."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 2,
+    "marks": 3,
+    "q": "Tuan and Hoa run a bicycle repair shop as a partnership.\nExplain one advantage to Tuan of being in a partnership rather than a sole trader.",
+    "scheme": "Advantage identified, e.g. shared workload / more capital / shared decisions / shared skills [1]\nDevelopment, e.g. two people can bring more money into the business, so it is easier to buy equipment [1]\nApplication to context, e.g. Hoa could run the shop when Tuan is ill or buy new bike tools [1]",
+    "explain_en": "A good answer has three parts: the point, why it helps, and a link to the case. One advantage is that partners share the work and the decisions. This means Tuan does not have to run the shop alone every day. For example, Hoa can repair bikes when Tuan is busy or ill. Another valid point is that two partners can put in more money for tools.",
+    "explain_vi": "Một câu trả lời tốt có ba phần: ý chính, vì sao nó có lợi, và gắn với tình huống. Một ưu điểm là các thành viên hợp danh chia sẻ công việc và quyết định. Nghĩa là Tuấn không phải một mình trông tiệm mỗi ngày. Ví dụ, Hoa có thể sửa xe khi Tuấn bận hoặc ốm. Một ý hợp lệ khác là hai người góp được nhiều tiền hơn để mua dụng cụ."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 3,
+    "marks": 1,
+    "q": "Chlorine has two isotopes: 75% chlorine-35 and 25% chlorine-37. What is its relative atomic mass?",
+    "options": [
+     "37.5",
+     "36.0",
+     "35.0",
+     "35.5"
+    ],
+    "answer": 3,
+    "scheme": "Ar = (35 × 75 + 37 × 25) / 100 = 3550 / 100 = 35.5.",
+    "explain_en": "Relative atomic mass is an average that takes the amount of each isotope into account. Multiply each mass by its percentage: 35 × 75 = 2625 and 37 × 25 = 925. Add them: 2625 + 925 = 3550. Divide by 100 to get 35.5. Trap: 36.0 is a simple average that ignores the percentages.",
+    "explain_vi": "Relative atomic mass là giá trị trung bình có tính đến lượng của mỗi đồng vị. Nhân mỗi số khối với phần trăm: 35 × 75 = 2625 và 37 × 25 = 925. Cộng lại: 2625 + 925 = 3550. Chia cho 100 được 35,5. Bẫy: 36,0 là trung bình cộng đơn giản, bỏ qua phần trăm."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 3,
+    "marks": 1,
+    "q": "The Vietnamese dong falls in value against the US dollar. What is the most likely effect on a Vietnamese coffee exporter?",
+    "options": [
+     "its coffee becomes more expensive for US buyers",
+     "there is no effect on exporters",
+     "its costs of buying Vietnamese coffee beans rise sharply",
+     "its coffee becomes cheaper for US buyers, so export sales may rise"
+    ],
+    "answer": 3,
+    "scheme": "Weaker home currency → exports cheaper in foreign currency → more competitive.",
+    "explain_en": "When the dong falls, one US dollar buys more dong than before. A US buyer can now pay fewer dollars for the same bag of Vietnamese coffee. So the exporter's coffee is cheaper and more competitive in the USA. Its export sales may rise. Trap: a weaker currency makes imports more expensive, but helps exports.",
+    "explain_vi": "Khi đồng Việt Nam giảm giá, một đô la Mỹ đổi được nhiều đồng hơn trước. Người mua Mỹ giờ trả ít đô la hơn cho cùng một bao cà phê Việt Nam. Vì vậy cà phê của doanh nghiệp rẻ hơn và cạnh tranh hơn ở Mỹ. Doanh số xuất khẩu có thể tăng. Bẫy: đồng nội tệ yếu làm hàng nhập khẩu đắt hơn, nhưng có lợi cho xuất khẩu."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 3,
+    "marks": 1,
+    "q": "An element has the electronic configuration 2,8,3. Which group and period is it in?",
+    "options": [
+     "Group III, Period 2",
+     "Group VIII, Period 3",
+     "Group II, Period 3",
+     "Group III, Period 3"
+    ],
+    "answer": 3,
+    "scheme": "3 shells → Period 3; 3 outer electrons → Group III (aluminium).",
+    "explain_en": "The electronic configuration tells you the position in the Periodic Table. The number of shells gives the period: 2,8,3 has three shells, so Period 3. The number of electrons in the outer shell gives the group: 3 outer electrons means Group III. This element has 13 electrons, so it is aluminium. Trap: do not use the total number of electrons for the group.",
+    "explain_vi": "Cấu hình electron cho biết vị trí trong Bảng tuần hoàn. Số lớp electron cho biết chu kỳ: 2,8,3 có ba lớp, nên Chu kỳ 3. Số electron lớp ngoài cùng cho biết nhóm: 3 electron ngoài cùng nghĩa là Nhóm III. Nguyên tố này có 13 electron, nên là nhôm. Bẫy: không dùng tổng số electron để xác định nhóm."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 3,
+    "marks": 3,
+    "q": "Sodium-23 and sodium-24 are isotopes of sodium (proton number 11).\nCompare the numbers of protons, neutrons and electrons in atoms of these two isotopes.",
+    "scheme": "Both have 11 protons [1]\nBoth have 11 electrons [1]\nSodium-23 has 12 neutrons but sodium-24 has 13 neutrons [1]",
+    "explain_en": "Isotopes are the same element, so they have the same proton number: 11 protons each. Neutral atoms have the same number of electrons as protons, so both have 11 electrons. For neutrons, subtract the proton number from the mass number. Sodium-23 has 23 − 11 = 12 neutrons, and sodium-24 has 24 − 11 = 13. 'Compare' means say what is the same and what is different.",
+    "explain_vi": "Đồng vị là cùng một nguyên tố, nên có cùng proton number: mỗi loại 11 proton. Nguyên tử trung hòa có số electron bằng số proton, nên cả hai có 11 electron. Để tìm neutron, lấy số khối trừ proton number. Sodium-23 có 23 − 11 = 12 neutron, sodium-24 có 24 − 11 = 13. 'Compare' nghĩa là nêu điểm giống và điểm khác."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 3,
+    "marks": 4,
+    "q": "Linh's Tea is a private limited company that sells bubble tea in Hanoi. It has a bank loan of $20 000. The interest rate rises from 5% to 8% a year.\n(a) Calculate the increase in Linh's Tea's yearly interest payment.\n(b) Explain one way the rise in interest rates could affect Linh's Tea's sales.",
+    "scheme": "(a) 5% of 20 000 = $1000; 8% of 20 000 = $1600 [1]; increase = $600 [1]\n(b) Customers with loans/mortgages have less disposable income [1], so they may buy fewer bubble teas, which are not essential, so sales fall [1]",
+    "explain_en": "For (a), work out the interest before and after. 5% of $20 000 is $1000, and 8% is $1600. The increase is $1600 − $1000 = $600 a year. For (b), think about customers. Higher interest rates mean people with loans pay more, so they have less money to spend. Bubble tea is a treat, not a need, so sales may fall.",
+    "explain_vi": "Ở phần (a), tính tiền lãi trước và sau. 5% của 20 000 đô là 1000 đô, còn 8% là 1600 đô. Phần tăng là 1600 − 1000 = 600 đô mỗi năm. Ở phần (b), hãy nghĩ về khách hàng. Lãi suất cao khiến người đang vay phải trả nhiều hơn, nên họ có ít tiền chi tiêu hơn. Trà sữa là món thích chứ không thiết yếu, nên doanh số có thể giảm."
+   }
+  ],
+  [
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 1,
+    "marks": 1,
+    "q": "Who owns a private limited company (ltd)?",
+    "options": [
+     "one person with unlimited liability",
+     "the government",
+     "shareholders, usually family and friends, whose shares are not sold to the public",
+     "anyone who buys shares on the stock exchange"
+    ],
+    "answer": 2,
+    "scheme": "Ltd: owned by shareholders; shares not sold publicly (often family/friends); limited liability.",
+    "explain_en": "A private limited company is owned by shareholders. But its shares cannot be sold to the general public on a stock exchange. Shares are usually held by the founders, family and friends. All shareholders have limited liability. Trap: selling shares to anyone on the stock exchange is what a public limited company does.",
+    "explain_vi": "Công ty TNHH (private limited company) do các cổ đông sở hữu. Nhưng cổ phần không được bán công khai cho mọi người trên sàn chứng khoán. Cổ phần thường do người sáng lập, gia đình và bạn bè nắm giữ. Mọi cổ đông đều có limited liability. Bẫy: bán cổ phiếu cho bất kỳ ai trên sàn là việc của public limited company."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 1,
+    "marks": 1,
+    "q": "Where is almost all the mass of an atom found?",
+    "options": [
+     "in the electron shells",
+     "in the outer shell only",
+     "in the nucleus",
+     "spread evenly through the atom"
+    ],
+    "answer": 2,
+    "scheme": "Protons and neutrons (mass 1 each) are in the nucleus; electrons have negligible mass.",
+    "explain_en": "Protons and neutrons each have a relative mass of 1. Electrons have a tiny mass, about 1/1840. Protons and neutrons are both in the nucleus. So almost all the mass of an atom is in its very small nucleus. Trap: the electron shells take up most of the space, but very little of the mass.",
+    "explain_vi": "Proton và neutron đều có khối lượng tương đối là 1. Electron có khối lượng rất nhỏ, khoảng 1/1840. Proton và neutron đều nằm trong hạt nhân. Vì vậy gần như toàn bộ khối lượng nguyên tử nằm ở hạt nhân rất nhỏ. Bẫy: các lớp electron chiếm phần lớn không gian, nhưng rất ít khối lượng."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 1,
+    "marks": 1,
+    "q": "What is a multinational company?",
+    "options": [
+     "a business with operations or factories in more than one country",
+     "a business that only exports",
+     "a business owned by several governments",
+     "a business with many products"
+    ],
+    "answer": 0,
+    "scheme": "Multinational: has production or service operations in more than one country.",
+    "explain_en": "A multinational company produces goods or provides services in more than one country. It has factories, offices or shops in several countries, for example a car maker with factories in Vietnam and Japan. Just selling abroad is exporting, not being multinational. Trap: having many products does not make a business multinational.",
+    "explain_vi": "Công ty đa quốc gia (multinational) sản xuất hàng hóa hoặc cung cấp dịch vụ ở nhiều hơn một quốc gia. Nó có nhà máy, văn phòng hoặc cửa hàng ở nhiều nước, ví dụ hãng xe có nhà máy ở Việt Nam và Nhật Bản. Chỉ bán hàng ra nước ngoài là xuất khẩu, chưa phải đa quốc gia. Bẫy: có nhiều sản phẩm không làm doanh nghiệp thành đa quốc gia."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 1,
+    "marks": 1,
+    "q": "Which of these is a compound?",
+    "options": [
+     "air",
+     "iron, Fe",
+     "oxygen gas, O₂",
+     "water, H₂O"
+    ],
+    "answer": 3,
+    "scheme": "Compound: two or more elements chemically combined (H₂O). O₂ and Fe are elements; air is a mixture.",
+    "explain_en": "An element contains only one type of atom, like iron or oxygen. A compound contains two or more different elements chemically joined together. Water is made of hydrogen and oxygen bonded together, so it is a compound. Air is a mixture, because its gases are not chemically joined. Trap: O₂ has two atoms, but both are oxygen, so it is still an element.",
+    "explain_vi": "Nguyên tố (element) chỉ chứa một loại nguyên tử, như sắt hay oxy. Hợp chất (compound) chứa hai hay nhiều nguyên tố khác nhau liên kết hóa học với nhau. Nước gồm hydro và oxy liên kết với nhau nên là hợp chất. Không khí là hỗn hợp, vì các khí trong đó không liên kết hóa học. Bẫy: O₂ có hai nguyên tử, nhưng đều là oxy, nên vẫn là nguyên tố."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the relative charge and relative mass of an electron?",
+    "options": [
+     "charge +1, mass 1",
+     "charge −1, mass about 1/1840",
+     "charge −1, mass 1",
+     "charge 0, mass 1"
+    ],
+    "answer": 1,
+    "scheme": "Electron: relative charge −1, relative mass ≈ 1/1840 (negligible).",
+    "explain_en": "Learn the three particles as a table. A proton has charge +1 and mass 1. A neutron has charge 0 and mass 1. An electron has charge −1 and a tiny mass, about 1/1840. This is why electrons are ignored when working out the mass number. Trap: an electron's charge is as big as a proton's, but its mass is much smaller.",
+    "explain_vi": "Hãy học ba loại hạt như một bảng. Proton có điện tích +1 và khối lượng 1. Neutron có điện tích 0 và khối lượng 1. Electron có điện tích −1 và khối lượng rất nhỏ, khoảng 1/1840. Vì thế bỏ qua electron khi tính số khối. Bẫy: điện tích của electron lớn bằng proton, nhưng khối lượng nhỏ hơn rất nhiều."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 2,
+    "marks": 1,
+    "q": "Prices in a country rise by 10% over a year (inflation). Wages rise by only 3%. What is the most likely effect on a business selling expensive holidays?",
+    "options": [
+     "costs fall",
+     "nothing changes",
+     "sales fall because customers' real incomes fall",
+     "sales rise because wages are higher"
+    ],
+    "answer": 2,
+    "scheme": "Inflation > wage growth → real income falls → less spent on luxuries.",
+    "explain_en": "Inflation means the general price level is rising. If prices rise by 10% but wages rise by only 3%, people can buy less with their pay. Their real income has fallen. They cut spending on luxuries first, like expensive holidays. So the business's sales are likely to fall. Trap: wages did rise, but less than prices, so people are worse off.",
+    "explain_vi": "Lạm phát (inflation) nghĩa là mặt bằng giá chung đang tăng. Nếu giá tăng 10% mà lương chỉ tăng 3%, người dân mua được ít hơn bằng tiền lương. Thu nhập thực tế (real income) của họ đã giảm. Họ cắt chi tiêu cho đồ xa xỉ trước, như các chuyến du lịch đắt tiền. Vì vậy doanh số có thể giảm. Bẫy: lương có tăng, nhưng tăng ít hơn giá, nên người dân thiệt hơn."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 2,
+    "marks": 1,
+    "q": "How many electrons does a sodium ion, Na⁺, have? (Proton number of sodium = 11)",
+    "options": [
+     "10",
+     "12",
+     "1",
+     "11"
+    ],
+    "answer": 0,
+    "scheme": "Na atom 11 electrons; Na⁺ has lost one → 10 electrons.",
+    "explain_en": "A neutral sodium atom has 11 protons and 11 electrons. The + sign means the ion has one more positive charge than negative. That happens when the atom loses one electron. So Na⁺ has 11 − 1 = 10 electrons. Trap: the number of protons never changes when an ion forms.",
+    "explain_vi": "Nguyên tử natri trung hòa có 11 proton và 11 electron. Dấu + nghĩa là ion có nhiều hơn một điện tích dương so với âm. Điều đó xảy ra khi nguyên tử mất một electron. Vậy Na⁺ có 11 − 1 = 10 electron. Bẫy: số proton không bao giờ thay đổi khi tạo ion."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 2,
+    "marks": 1,
+    "q": "A T-shirt made in Vietnam costs 200 000 dong. The exchange rate changes from $1 = 25 000 dong to $1 = 20 000 dong. What happens to its price in US dollars?",
+    "options": [
+     "it rises from $8 to $12",
+     "it stays at $8",
+     "it rises from $8 to $10",
+     "it falls from $10 to $8"
+    ],
+    "answer": 2,
+    "scheme": "200 000 / 25 000 = $8; 200 000 / 20 000 = $10 → price rises.",
+    "explain_en": "Divide the dong price by the exchange rate to get the dollar price. Before: 200 000 ÷ 25 000 = $8. After: 200 000 ÷ 20 000 = $10. The dong has become stronger, because a dollar now buys fewer dong. So Vietnamese exports become more expensive for US buyers. Trap: a smaller number of dong per dollar means a stronger dong, not a weaker one.",
+    "explain_vi": "Chia giá bằng đồng cho tỉ giá để ra giá bằng đô la. Trước: 200 000 ÷ 25 000 = 8 đô. Sau: 200 000 ÷ 20 000 = 10 đô. Đồng Việt Nam đã mạnh lên, vì một đô la giờ đổi được ít đồng hơn. Vì vậy hàng xuất khẩu Việt Nam đắt hơn với người mua Mỹ. Bẫy: số đồng đổi được trên mỗi đô ít đi nghĩa là đồng Việt Nam mạnh lên, không phải yếu đi."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 2,
+    "marks": 1,
+    "q": "Why do the noble gases (Group VIII) not react easily?",
+    "options": [
+     "they have no electrons",
+     "they have a full outer shell of electrons",
+     "they are liquids",
+     "they have too many protons"
+    ],
+    "answer": 1,
+    "scheme": "Noble gases have full outer shells → stable, unreactive.",
+    "explain_en": "Atoms react to gain, lose or share electrons until their outer shell is full. Noble gases, like neon (2,8) and argon (2,8,8), already have a full outer shell. They have no need to gain or lose electrons. So they are very unreactive. Trap: noble gases are gases at room temperature, and they do have electrons.",
+    "explain_vi": "Nguyên tử phản ứng để nhận, nhường hoặc dùng chung electron cho đến khi lớp ngoài cùng đầy đủ. Khí hiếm như neon (2,8) và argon (2,8,8) đã có lớp ngoài cùng đầy đủ. Chúng không cần nhận hay nhường electron. Vì vậy chúng rất kém hoạt động. Bẫy: khí hiếm ở thể khí ở nhiệt độ phòng, và chúng có electron."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 2,
+    "marks": 3,
+    "q": "Draw or write the electronic configuration of a sulfur atom (proton number 16), and use it to state sulfur's group and period.",
+    "scheme": "2,8,6 [1]\nGroup VI (6 outer electrons) [1]\nPeriod 3 (3 shells) [1]",
+    "explain_en": "Sulfur has 16 protons, so a neutral atom has 16 electrons. Fill the shells: 2 in the first, 8 in the second, and the remaining 6 in the third. So the configuration is 2,8,6. Six electrons in the outer shell means Group VI. Three occupied shells means Period 3.",
+    "explain_vi": "Lưu huỳnh có 16 proton, nên nguyên tử trung hòa có 16 electron. Điền các lớp: 2 ở lớp thứ nhất, 8 ở lớp thứ hai, 6 còn lại ở lớp thứ ba. Vậy cấu hình là 2,8,6. Sáu electron lớp ngoài cùng nghĩa là Nhóm VI. Ba lớp electron nghĩa là Chu kỳ 3."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 3,
+    "marks": 1,
+    "q": "A business wants to grow fast and raise a large amount of money by selling shares to the public. What must it become?",
+    "options": [
+     "a franchisee",
+     "a partnership",
+     "a public limited company (plc)",
+     "a sole trader"
+    ],
+    "answer": 2,
+    "scheme": "Only a plc can sell shares to the general public on a stock exchange.",
+    "explain_en": "To raise a large amount of money from many investors, a business can sell shares. Only a public limited company can sell shares to the general public on a stock exchange. This can raise far more money than a sole trader or partnership could borrow. The downside is that the original owners may lose some control. Trap: a franchisee raises money by paying a franchisor, not by selling shares.",
+    "explain_vi": "Để huy động nhiều tiền từ nhiều nhà đầu tư, doanh nghiệp có thể bán cổ phần. Chỉ public limited company mới được bán cổ phần cho công chúng trên sàn chứng khoán. Cách này huy động được nhiều tiền hơn hẳn so với sole trader hay partnership đi vay. Nhược điểm là chủ ban đầu có thể mất một phần quyền kiểm soát. Bẫy: franchisee phải trả tiền cho franchisor, không huy động tiền bằng cách bán cổ phần."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 3,
+    "marks": 1,
+    "q": "Atom X has 17 protons and 18 neutrons. Atom Y has 17 protons and 20 neutrons. Which statement is correct?",
+    "options": [
+     "X and Y are different elements",
+     "Y is more reactive because it has more neutrons",
+     "X and Y have different numbers of electrons",
+     "X and Y are isotopes of the same element and react in the same way"
+    ],
+    "answer": 3,
+    "scheme": "Same protons (17, chlorine) → same element; different neutrons → isotopes; same electrons → same chemistry.",
+    "explain_en": "Both atoms have 17 protons, so they are the same element: chlorine. They have different numbers of neutrons, so they are isotopes. Chemical reactions depend on electrons, and both atoms have 17 electrons. So they react in the same way. Trap: neutrons change the mass, not the chemistry.",
+    "explain_vi": "Cả hai nguyên tử đều có 17 proton, nên là cùng một nguyên tố: clo. Chúng có số neutron khác nhau, nên là đồng vị. Phản ứng hóa học phụ thuộc vào electron, và cả hai đều có 17 electron. Vì vậy chúng phản ứng giống nhau. Bẫy: neutron thay đổi khối lượng, không thay đổi tính chất hóa học."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 3,
+    "marks": 1,
+    "q": "GreenBottle Ltd makes plastic bottles. The government introduces a new law that charges businesses for plastic waste. What is the most likely response from GreenBottle?",
+    "options": [
+     "lower the quality of its bottles to sell more",
+     "close immediately",
+     "invest in recyclable materials to reduce the charge, even though costs rise in the short term",
+     "ignore the law"
+    ],
+    "answer": 2,
+    "scheme": "Legislation adds costs; firms adapt (e.g. change materials) – short-term cost, long-term benefit.",
+    "explain_en": "Governments influence businesses through laws. A charge on plastic waste increases GreenBottle's costs if it keeps using the same plastic. A sensible response is to switch to recyclable materials. This costs money now, but cuts the charge and may improve its image with customers. Trap: breaking the law could lead to fines and bad publicity.",
+    "explain_vi": "Nhà nước tác động đến doanh nghiệp thông qua luật. Phí rác thải nhựa làm tăng chi phí của GreenBottle nếu vẫn dùng loại nhựa cũ. Phản ứng hợp lý là chuyển sang vật liệu tái chế được. Việc này tốn tiền trước mắt, nhưng giảm phí và có thể cải thiện hình ảnh với khách hàng. Bẫy: vi phạm luật có thể bị phạt và mang tiếng xấu."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business activity and influences on business",
+    "level": 3,
+    "marks": 4,
+    "q": "Ha Long Kayaks is a sole trader that wants to open three new branches. The owner, Minh, is thinking of becoming a private limited company.\nDiscuss whether Minh should change Ha Long Kayaks into a private limited company.",
+    "scheme": "Advantage: limited liability – Minh's personal assets are protected if the branches fail [1]; can raise more capital by selling shares to family/friends to fund three branches [1]\nDisadvantage: must share control and profits with shareholders / more paperwork and accounts must be published [1]\nJustified conclusion linked to the case, e.g. yes, because opening three branches is risky and needs money [1]",
+    "explain_en": "'Discuss' means look at both sides and then decide. On the plus side, Minh would get limited liability, so her own home is safe if the new branches fail. She could also raise money by selling shares to family and friends. On the minus side, she would share control and profits, and the paperwork is more complex. A good conclusion says which matters more for this case, such as the high risk of opening three branches.",
+    "explain_vi": "'Discuss' nghĩa là xem xét cả hai mặt rồi đưa ra quyết định. Về mặt lợi, Minh có limited liability, nên nhà riêng vẫn an toàn nếu các chi nhánh mới thất bại. Cô ấy cũng có thể huy động vốn bằng cách bán cổ phần cho người thân, bạn bè. Về mặt hại, cô ấy phải chia quyền kiểm soát và lợi nhuận, và giấy tờ phức tạp hơn. Kết luận tốt nói rõ điều gì quan trọng hơn trong tình huống này, như rủi ro cao khi mở ba chi nhánh."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 3,
+    "marks": 3,
+    "q": "The relative atomic mass of chlorine is 35.5, but no chlorine atom has a mass number of 35.5.\nExplain why the relative atomic mass is not a whole number.",
+    "scheme": "Chlorine has isotopes / atoms with different numbers of neutrons (e.g. Cl-35 and Cl-37) [1]\nRelative atomic mass is an average mass of the atoms, taking into account the abundance (percentage) of each isotope [1]\nThere is more Cl-35 than Cl-37, so the average is closer to 35 [1]",
+    "explain_en": "No single atom can have half a neutron, so each atom's mass number is a whole number. But chlorine exists as two isotopes, chlorine-35 and chlorine-37. Relative atomic mass is the average mass of all the atoms in a natural sample. It takes into account how common each isotope is. About three quarters are chlorine-35, so the average, 35.5, is closer to 35 than to 37.",
+    "explain_vi": "Không nguyên tử nào có nửa neutron, nên số khối của mỗi nguyên tử luôn là số nguyên. Nhưng clo tồn tại ở hai đồng vị, clo-35 và clo-37. Relative atomic mass là khối lượng trung bình của mọi nguyên tử trong một mẫu tự nhiên. Nó có tính đến mỗi đồng vị phổ biến đến mức nào. Khoảng ba phần tư là clo-35, nên giá trị trung bình 35,5 gần 35 hơn là 37."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Chemistry 0620",
+   "title": "You are made of stardust",
+   "text": "Almost all the carbon, oxygen and iron atoms in your body were made inside stars that exploded billions of years ago. Only the lightest elements, like hydrogen and most helium, were made in the Big Bang. Heavier elements were built up as stars fused nuclei together. Every atom in a breath of air has a history older than the Earth itself.",
+   "think": "If the number of protons decides which element an atom is, what must happen inside a star to turn one element into another?"
+  },
+  {
+   "subject": "Business (Edexcel 4BS1)",
+   "title": "Most McDonald's are not run by McDonald's",
+   "text": "About 95% of McDonald's restaurants around the world are owned and run by franchisees, not by the company itself. Each franchisee pays fees and a share of sales to use the brand, recipes and systems. This let McDonald's grow into tens of thousands of restaurants without paying for every one. The franchisees take much of the risk, but also keep much of the profit.",
+   "think": "Would you rather own a franchise of a famous brand or start your own brand from nothing? Why?"
+  }
+ ]
+}
