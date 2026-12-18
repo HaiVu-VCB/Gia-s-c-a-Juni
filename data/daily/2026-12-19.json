@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-19",
+ "subjects": [
+  "Biology 0610",
+  "PE 0413"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 1,
+    "marks": 1,
+    "q": "Which part of a cell is where aerobic respiration happens?",
+    "options": [
+     "mitochondrion",
+     "ribosome",
+     "nucleus",
+     "cell wall"
+    ],
+    "answer": 0,
+    "scheme": "Mitochondria: site of aerobic respiration (release energy).",
+    "explain_en": "Each cell part has its own job. Mitochondria are where aerobic respiration happens, releasing energy from glucose. Cells that need lots of energy, like muscle cells, have many mitochondria. Ribosomes make proteins, and the nucleus holds the genetic material. Trap: the cell wall supports plant cells; it does not release energy.",
+    "explain_vi": "Mỗi bộ phận của tế bào có nhiệm vụ riêng. Ty thể (mitochondria) là nơi diễn ra hô hấp hiếu khí, giải phóng năng lượng từ glucose. Tế bào cần nhiều năng lượng, như tế bào cơ, có rất nhiều ty thể. Ribosome tổng hợp protein, còn nhân chứa vật chất di truyền. Bẫy: thành tế bào nâng đỡ tế bào thực vật; nó không giải phóng năng lượng."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Where in the lungs does gas exchange take place?",
+    "options": [
+     "bronchi",
+     "alveoli",
+     "larynx",
+     "trachea"
+    ],
+    "answer": 1,
+    "scheme": "Gas exchange happens in the alveoli (air sacs).",
+    "explain_en": "Air travels down the trachea, into the bronchi and then the smaller bronchioles. At the end are millions of tiny air sacs called alveoli. Here oxygen passes into the blood and carbon dioxide passes out. The trachea and bronchi only carry air. Trap: the larynx is the voice box, high in the airway.",
+    "explain_vi": "Không khí đi xuống khí quản (trachea), vào phế quản (bronchi) rồi các tiểu phế quản (bronchioles). Ở cuối là hàng triệu túi khí nhỏ gọi là phế nang (alveoli). Tại đây oxy đi vào máu và carbon dioxide đi ra. Khí quản và phế quản chỉ dẫn khí. Bẫy: larynx là thanh quản, nằm cao trên đường thở."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 1,
+    "marks": 1,
+    "q": "Which structure is found in plant cells but NOT in animal cells?",
+    "options": [
+     "cell membrane",
+     "mitochondrion",
+     "chloroplast",
+     "nucleus"
+    ],
+    "answer": 2,
+    "scheme": "Plant cells only: cell wall, chloroplasts, large permanent vacuole.",
+    "explain_en": "Animal and plant cells share a nucleus, cytoplasm, cell membrane, mitochondria and ribosomes. Plant cells also have three extra parts. They have a cellulose cell wall, chloroplasts and a large permanent vacuole. Chloroplasts absorb light for photosynthesis. Trap: mitochondria are in plant cells too, because plants also respire.",
+    "explain_vi": "Tế bào động vật và thực vật đều có nhân, tế bào chất, màng tế bào, ty thể và ribosome. Tế bào thực vật có thêm ba bộ phận. Đó là thành tế bào cellulose, lục lạp và không bào lớn cố định. Lục lạp hấp thụ ánh sáng để quang hợp. Bẫy: tế bào thực vật cũng có ty thể, vì thực vật cũng hô hấp."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "What is tidal volume?",
+    "options": [
+     "the air left in the lungs after breathing out fully",
+     "the number of breaths per minute",
+     "the volume of air breathed in or out in one normal breath",
+     "the most air you can breathe out after breathing in as much as possible"
+    ],
+    "answer": 2,
+    "scheme": "Tidal volume = volume of air inspired or expired per normal breath (~0.5 L at rest).",
+    "explain_en": "Tidal volume is the amount of air in one normal breath, in or out. At rest it is about half a litre. The biggest breath out after the biggest breath in is the vital capacity. The air that always stays in the lungs is the residual volume. Trap: breaths per minute is the breathing rate, not a volume.",
+    "explain_vi": "Tidal volume là lượng khí trong một nhịp thở bình thường, hít vào hoặc thở ra. Khi nghỉ khoảng nửa lít. Lượng thở ra tối đa sau khi hít vào tối đa là vital capacity (dung tích sống). Lượng khí luôn còn lại trong phổi là residual volume. Bẫy: số nhịp thở mỗi phút là breathing rate, không phải thể tích."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 1,
+    "marks": 1,
+    "q": "What is a tissue?",
+    "options": [
+     "a part inside a cell",
+     "a single specialised cell",
+     "a group of organs working together",
+     "a group of similar cells working together to perform a function"
+    ],
+    "answer": 3,
+    "scheme": "Levels: cell → tissue → organ → organ system → organism.",
+    "explain_en": "Living things are organised in levels. A tissue is a group of similar cells working together, like muscle tissue. Several tissues make an organ, such as the heart. Organs work together in an organ system, like the circulatory system. Trap: a part inside a cell, like a nucleus, is an organelle, not a tissue.",
+    "explain_vi": "Sinh vật được tổ chức theo nhiều cấp độ. Mô (tissue) là một nhóm tế bào giống nhau cùng làm việc, như mô cơ. Nhiều mô tạo thành một cơ quan (organ), như tim. Các cơ quan làm việc cùng nhau trong một hệ cơ quan, như hệ tuần hoàn. Bẫy: bộ phận bên trong tế bào, như nhân, là bào quan chứ không phải mô."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "What happens to the diaphragm when you breathe in?",
+    "options": [
+     "it pushes air out",
+     "it relaxes and domes upwards",
+     "it contracts and flattens",
+     "it stays still"
+    ],
+    "answer": 2,
+    "scheme": "Inhalation: diaphragm contracts and flattens, chest volume increases, pressure falls, air in.",
+    "explain_en": "Breathing in depends on changing the volume of the chest. The diaphragm contracts and moves down, so it becomes flatter. The intercostal muscles lift the ribs up and out. The chest gets bigger, so the pressure inside falls and air rushes in. Trap: when the diaphragm relaxes and domes up, you breathe out.",
+    "explain_vi": "Hít vào phụ thuộc vào việc thay đổi thể tích lồng ngực. Cơ hoành (diaphragm) co lại và hạ xuống, nên phẳng hơn. Cơ liên sườn nâng xương sườn lên và ra ngoài. Lồng ngực to ra, áp suất bên trong giảm và không khí tràn vào. Bẫy: khi cơ hoành giãn và vồng lên là lúc thở ra."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 2,
+    "marks": 1,
+    "q": "Why does a root hair cell have a long, thin extension?",
+    "options": [
+     "to increase the surface area for absorbing water and mineral ions",
+     "to help the root move",
+     "to make food by photosynthesis",
+     "to carry oxygen"
+    ],
+    "answer": 0,
+    "scheme": "Root hair: long projection → large surface area → more absorption of water and ions.",
+    "explain_en": "Specialised cells have features that suit their job. A root hair cell takes in water and mineral ions from the soil. Its long, thin extension pushes between soil particles. This gives a large surface area, so more water and ions are absorbed. Trap: root hair cells are underground, so they have no chloroplasts and do not photosynthesise.",
+    "explain_vi": "Tế bào chuyên hóa có đặc điểm phù hợp với nhiệm vụ. Tế bào lông hút (root hair cell) hút nước và ion khoáng từ đất. Phần kéo dài mảnh của nó len giữa các hạt đất. Điều này tạo diện tích bề mặt lớn, nên hút được nhiều nước và ion hơn. Bẫy: tế bào lông hút nằm dưới đất nên không có lục lạp và không quang hợp."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "Which is the correct order for the path of air into the lungs?",
+    "options": [
+     "trachea → alveoli → bronchi → bronchioles",
+     "bronchi → trachea → alveoli → bronchioles",
+     "alveoli → bronchioles → bronchi → trachea",
+     "trachea → bronchi → bronchioles → alveoli"
+    ],
+    "answer": 3,
+    "scheme": "Mouth/nose → pharynx → larynx → trachea → bronchi → bronchioles → alveoli.",
+    "explain_en": "Air enters through the nose or mouth and passes the larynx. It goes down the trachea, the windpipe. The trachea splits into two bronchi, one for each lung. These branch into smaller bronchioles, which end in alveoli. Trap: the reverse order is the path of air breathed out.",
+    "explain_vi": "Không khí vào qua mũi hoặc miệng và đi qua thanh quản. Nó đi xuống khí quản (trachea). Khí quản chia thành hai phế quản (bronchi), mỗi bên một phổi. Phế quản chia nhánh thành các tiểu phế quản (bronchioles), tận cùng là phế nang (alveoli). Bẫy: thứ tự ngược lại là đường đi của khí thở ra."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 2,
+    "marks": 1,
+    "q": "A cell is drawn 30 mm long. Its actual length is 0.1 mm. What is the magnification?",
+    "options": [
+     "×300",
+     "×30",
+     "×3000",
+     "×3"
+    ],
+    "answer": 0,
+    "scheme": "Magnification = image size ÷ actual size = 30 ÷ 0.1 = ×300 (same units).",
+    "explain_en": "Use magnification = image size ÷ actual size. Both lengths must be in the same unit; here both are in mm. 30 ÷ 0.1 = 300. So the magnification is ×300. Trap: dividing by 0.1 is the same as multiplying by 10, so the answer gets bigger, not smaller.",
+    "explain_vi": "Dùng công thức magnification = kích thước ảnh ÷ kích thước thật. Hai độ dài phải cùng đơn vị; ở đây đều là mm. 30 ÷ 0,1 = 300. Vậy độ phóng đại là ×300. Bẫy: chia cho 0,1 giống như nhân với 10, nên kết quả lớn lên, không nhỏ đi."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 3,
+    "q": "Describe how the alveoli are adapted for efficient gas exchange.",
+    "scheme": "Any three from: large surface area (millions of alveoli) [1]; thin walls – one cell thick, short diffusion distance [1]; surrounded by many capillaries / good blood supply [1]; moist lining so gases dissolve [1]\nMax 3",
+    "explain_en": "Gas exchange happens by diffusion, so anything that speeds up diffusion helps. There are millions of alveoli, giving a huge surface area. Their walls are only one cell thick, so the distance for gases to travel is very short. Each alveolus is covered in capillaries, so blood keeps carrying oxygen away. The lining is moist, so gases can dissolve and pass through.",
+    "explain_vi": "Trao đổi khí xảy ra bằng khuếch tán, nên điều gì làm khuếch tán nhanh hơn đều có ích. Có hàng triệu phế nang, tạo diện tích bề mặt rất lớn. Thành phế nang chỉ dày một lớp tế bào, nên quãng đường khí đi qua rất ngắn. Mỗi phế nang được bao bọc bởi mao mạch, nên máu liên tục mang oxy đi. Lớp lót ẩm giúp khí hòa tan và đi qua dễ dàng."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 3,
+    "marks": 1,
+    "q": "A cell has many mitochondria and long fibres that can shorten. Which tissue is it most likely from?",
+    "options": [
+     "fat storage tissue",
+     "root tissue",
+     "muscle tissue",
+     "bone marrow"
+    ],
+    "answer": 2,
+    "scheme": "Contraction needs lots of energy → many mitochondria; contractile fibres → muscle.",
+    "explain_en": "Use the features to work out the job. Long fibres that shorten are what muscle cells use to contract. Contracting needs a lot of energy from respiration. Mitochondria are where aerobic respiration happens. So a cell with many mitochondria and contractile fibres is a muscle cell. Trap: root tissue does not contract.",
+    "explain_vi": "Dùng đặc điểm để suy ra nhiệm vụ. Các sợi dài có thể co ngắn là thứ tế bào cơ dùng để co. Co cơ cần nhiều năng lượng từ hô hấp. Ty thể là nơi diễn ra hô hấp hiếu khí. Vậy tế bào có nhiều ty thể và sợi co rút là tế bào cơ. Bẫy: mô rễ không co rút."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 1,
+    "q": "At rest, an athlete's tidal volume is 0.5 L and her breathing rate is 12 breaths per minute. During exercise, they rise to 2.5 L and 40 breaths per minute. By how much does her minute ventilation increase?",
+    "options": [
+     "6 L/min",
+     "100 L/min",
+     "106 L/min",
+     "94 L/min"
+    ],
+    "answer": 3,
+    "scheme": "Minute ventilation = TV × rate: rest 0.5 × 12 = 6 L/min; exercise 2.5 × 40 = 100 L/min; increase = 94 L/min.",
+    "explain_en": "Minute ventilation is the volume of air breathed in one minute. It equals tidal volume times breathing rate. At rest: 0.5 × 12 = 6 L/min. During exercise: 2.5 × 40 = 100 L/min. The increase is 100 − 6 = 94 L/min. Trap: the question asks for the increase, not the new value.",
+    "explain_vi": "Minute ventilation là thể tích khí thở trong một phút. Nó bằng tidal volume nhân với nhịp thở. Khi nghỉ: 0,5 × 12 = 6 L/phút. Khi tập: 2,5 × 40 = 100 L/phút. Phần tăng là 100 − 6 = 94 L/phút. Bẫy: câu hỏi hỏi phần tăng, không phải giá trị mới."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 3,
+    "marks": 1,
+    "q": "A cell measures 45 mm in a photo taken at ×1500 magnification. What is its actual size?",
+    "options": [
+     "3 µm",
+     "0.3 µm",
+     "300 µm",
+     "30 µm"
+    ],
+    "answer": 3,
+    "scheme": "Actual = image ÷ magnification = 45 mm ÷ 1500 = 0.03 mm = 30 µm.",
+    "explain_en": "Rearrange the formula: actual size = image size ÷ magnification. 45 mm ÷ 1500 = 0.03 mm. To change mm to micrometres, multiply by 1000. 0.03 × 1000 = 30 µm. Trap: 1 mm is 1000 µm, not 100 µm.",
+    "explain_vi": "Biến đổi công thức: kích thước thật = kích thước ảnh ÷ độ phóng đại. 45 mm ÷ 1500 = 0,03 mm. Để đổi mm sang micromet, nhân với 1000. 0,03 × 1000 = 30 µm. Bẫy: 1 mm bằng 1000 µm, không phải 100 µm."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 3,
+    "marks": 3,
+    "q": "Red blood cells have no nucleus and contain haemoglobin. Explain how these two features help them to do their job.",
+    "scheme": "Job: transport oxygen (from lungs to body cells) [1]\nHaemoglobin combines with / carries oxygen [1]\nNo nucleus gives more space for haemoglobin, so more oxygen can be carried [1]",
+    "explain_en": "Start with the job: red blood cells carry oxygen from the lungs to the body's cells. Haemoglobin is a red protein that joins with oxygen in the lungs and releases it in the tissues. Having no nucleus leaves more space inside the cell. That space is filled with extra haemoglobin. So each cell can carry more oxygen.",
+    "explain_vi": "Bắt đầu với nhiệm vụ: hồng cầu vận chuyển oxy từ phổi đến các tế bào trong cơ thể. Haemoglobin là protein màu đỏ kết hợp với oxy ở phổi và nhả oxy ở các mô. Không có nhân giúp tế bào có thêm chỗ trống bên trong. Chỗ trống đó chứa thêm haemoglobin. Vì vậy mỗi tế bào mang được nhiều oxy hơn."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 4,
+    "q": "Explain how the breathing system responds during a 20-minute run, and why these changes help the runner.",
+    "scheme": "Breathing rate increases [1]\nTidal volume / depth of breathing increases [1]\nSo more oxygen is taken in / delivered to the working muscles for aerobic respiration [1]\nAnd more carbon dioxide is removed [1]",
+    "explain_en": "During a long run, the muscles respire aerobically and need lots of oxygen. The body responds by breathing faster, so the breathing rate increases. Each breath is also deeper, so tidal volume increases. Together, more air reaches the alveoli each minute, and more oxygen gets into the blood. At the same time, extra carbon dioxide made by the muscles is breathed out.",
+    "explain_vi": "Khi chạy lâu, cơ hô hấp hiếu khí và cần nhiều oxy. Cơ thể phản ứng bằng cách thở nhanh hơn, nên nhịp thở tăng. Mỗi hơi thở cũng sâu hơn, nên tidal volume tăng. Kết hợp lại, nhiều không khí đến phế nang mỗi phút hơn và nhiều oxy vào máu hơn. Đồng thời, lượng carbon dioxide thêm do cơ tạo ra được thở ra ngoài."
+   }
+  ],
+  [
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Which gas moves from the alveoli into the blood?",
+    "options": [
+     "nitrogen",
+     "water vapour",
+     "carbon dioxide",
+     "oxygen"
+    ],
+    "answer": 3,
+    "scheme": "O₂ diffuses alveoli → blood; CO₂ diffuses blood → alveoli.",
+    "explain_en": "Gas exchange happens by diffusion, from high to low concentration. The air in the alveoli has more oxygen than the blood arriving there. So oxygen diffuses into the blood. Carbon dioxide does the opposite, moving from the blood into the alveoli to be breathed out. Trap: nitrogen is breathed in, but the body does not use it.",
+    "explain_vi": "Trao đổi khí xảy ra bằng khuếch tán, từ nồng độ cao đến thấp. Không khí trong phế nang có nhiều oxy hơn máu đi đến đó. Vì vậy oxy khuếch tán vào máu. Carbon dioxide thì ngược lại, đi từ máu vào phế nang để được thở ra. Bẫy: nitơ được hít vào, nhưng cơ thể không dùng nó."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the job of ribosomes?",
+    "options": [
+     "controlling what enters the cell",
+     "storing cell sap",
+     "releasing energy",
+     "making proteins"
+    ],
+    "answer": 3,
+    "scheme": "Ribosomes: protein synthesis.",
+    "explain_en": "Ribosomes are tiny structures found in the cytoplasm. Their job is to make proteins, following instructions from the DNA. Proteins include enzymes and many parts of the cell. All cells, even bacteria, have ribosomes. Trap: releasing energy is the job of mitochondria.",
+    "explain_vi": "Ribosome là cấu trúc rất nhỏ nằm trong tế bào chất. Nhiệm vụ của nó là tổng hợp protein theo chỉ dẫn từ DNA. Protein gồm enzyme và nhiều bộ phận của tế bào. Mọi tế bào, kể cả vi khuẩn, đều có ribosome. Bẫy: giải phóng năng lượng là nhiệm vụ của ty thể."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "What is vital capacity?",
+    "options": [
+     "the most air that can be breathed out after breathing in as much as possible",
+     "the air always left in the lungs",
+     "the amount of oxygen in the blood",
+     "the air in one normal breath"
+    ],
+    "answer": 0,
+    "scheme": "Vital capacity = maximum volume exhaled after maximum inhalation.",
+    "explain_en": "Vital capacity is the biggest breath you can move. You breathe in as deeply as you can, then breathe out as much as you can. The volume breathed out is your vital capacity. Trained swimmers and rowers often have a large vital capacity. Trap: one normal breath is the tidal volume, which is much smaller.",
+    "explain_vi": "Vital capacity là hơi thở lớn nhất mà em có thể thực hiện. Em hít vào sâu nhất có thể, rồi thở ra hết mức. Lượng khí thở ra đó là vital capacity. Vận động viên bơi và chèo thuyền thường có vital capacity lớn. Bẫy: một nhịp thở bình thường là tidal volume, nhỏ hơn nhiều."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 1,
+    "marks": 1,
+    "q": "Which is the correct order of organisation from smallest to largest?",
+    "options": [
+     "cell → tissue → organ → organ system → organism",
+     "cell → organ → tissue → organ system → organism",
+     "organ → tissue → cell → organism → organ system",
+     "tissue → cell → organ → organism → organ system"
+    ],
+    "answer": 0,
+    "scheme": "Cell → tissue → organ → organ system → organism.",
+    "explain_en": "Start with the smallest unit of life, the cell. Similar cells form a tissue. Different tissues form an organ, like the stomach. Organs working together form an organ system, like the digestive system. All the systems together make the organism. Trap: an organ is made of tissues, so tissue comes before organ.",
+    "explain_vi": "Bắt đầu từ đơn vị sống nhỏ nhất, tế bào. Các tế bào giống nhau tạo thành mô. Các mô khác nhau tạo thành cơ quan, như dạ dày. Các cơ quan làm việc cùng nhau tạo thành hệ cơ quan, như hệ tiêu hóa. Tất cả các hệ cùng nhau tạo nên cơ thể sinh vật. Bẫy: cơ quan được tạo từ mô, nên mô đứng trước cơ quan."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 1,
+    "marks": 1,
+    "q": "What does the cell membrane do?",
+    "options": [
+     "controls what enters and leaves the cell",
+     "makes food",
+     "contains the genetic material",
+     "makes the cell rigid"
+    ],
+    "answer": 0,
+    "scheme": "Cell membrane: partially permeable, controls movement of substances in and out.",
+    "explain_en": "The cell membrane is a thin layer around every cell. It controls which substances can enter and leave the cell. It is partially permeable, so it lets some molecules through but not others. The cell wall, only in plants, is what makes a cell rigid. Trap: the genetic material is in the nucleus.",
+    "explain_vi": "Màng tế bào là một lớp mỏng bao quanh mọi tế bào. Nó kiểm soát chất nào được vào và ra khỏi tế bào. Nó có tính thấm chọn lọc, cho một số phân tử đi qua nhưng không cho các phân tử khác. Thành tế bào, chỉ có ở thực vật, mới làm tế bào cứng chắc. Bẫy: vật chất di truyền nằm trong nhân."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "Compared with inhaled air, exhaled air contains:",
+    "options": [
+     "the same amount of oxygen",
+     "more oxygen and less carbon dioxide",
+     "less oxygen and more carbon dioxide",
+     "no oxygen at all"
+    ],
+    "answer": 2,
+    "scheme": "Inhaled ≈ 21% O₂, 0.04% CO₂; exhaled ≈ 16% O₂, 4% CO₂.",
+    "explain_en": "Inhaled air has about 21% oxygen and very little carbon dioxide. In the alveoli, some oxygen moves into the blood, and carbon dioxide moves out. So exhaled air has less oxygen, about 16%, and more carbon dioxide, about 4%. Trap: exhaled air still has plenty of oxygen, which is why mouth-to-mouth rescue breathing works.",
+    "explain_vi": "Khí hít vào có khoảng 21% oxy và rất ít carbon dioxide. Ở phế nang, một phần oxy đi vào máu và carbon dioxide đi ra. Vì vậy khí thở ra có ít oxy hơn, khoảng 16%, và nhiều carbon dioxide hơn, khoảng 4%. Bẫy: khí thở ra vẫn còn khá nhiều oxy, đó là lý do hô hấp nhân tạo miệng-miệng có tác dụng."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 2,
+    "marks": 1,
+    "q": "Which feature helps a palisade mesophyll cell to carry out photosynthesis?",
+    "options": [
+     "it has a long tail",
+     "it has cilia",
+     "it has no nucleus",
+     "it contains many chloroplasts"
+    ],
+    "answer": 3,
+    "scheme": "Palisade cells: packed with chloroplasts near the top of the leaf.",
+    "explain_en": "Palisade mesophyll cells are near the upper surface of a leaf, where the light is strongest. They are packed with chloroplasts. Chloroplasts contain chlorophyll, which absorbs light for photosynthesis. More chloroplasts means more light can be absorbed. Trap: cilia belong to ciliated cells in the airways, and a tail belongs to sperm cells.",
+    "explain_vi": "Tế bào mô giậu (palisade mesophyll) nằm gần mặt trên của lá, nơi có nhiều ánh sáng nhất. Chúng chứa rất nhiều lục lạp. Lục lạp có diệp lục, hấp thụ ánh sáng để quang hợp. Càng nhiều lục lạp thì hấp thụ được càng nhiều ánh sáng. Bẫy: lông rung (cilia) thuộc tế bào có lông ở đường thở, còn đuôi thuộc tinh trùng."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "What is the main job of haemoglobin?",
+    "options": [
+     "to help blood clot",
+     "to carry digested food",
+     "to fight infection",
+     "to carry oxygen in red blood cells"
+    ],
+    "answer": 3,
+    "scheme": "Haemoglobin in red blood cells combines with oxygen → oxyhaemoglobin.",
+    "explain_en": "Haemoglobin is a protein found in red blood cells. In the lungs, it combines with oxygen to form oxyhaemoglobin. In the muscles, it releases the oxygen for respiration. More haemoglobin means more oxygen can reach working muscles. Trap: white blood cells fight infection and platelets help clotting.",
+    "explain_vi": "Haemoglobin là protein trong hồng cầu. Ở phổi, nó kết hợp với oxy tạo thành oxyhaemoglobin. Ở cơ, nó nhả oxy ra để hô hấp. Càng nhiều haemoglobin thì càng nhiều oxy đến được cơ đang làm việc. Bẫy: bạch cầu chống nhiễm trùng, còn tiểu cầu giúp đông máu."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 2,
+    "marks": 1,
+    "q": "A bacterial cell is different from a plant cell because it has:",
+    "options": [
+     "no cell wall",
+     "a nucleus and chloroplasts",
+     "no nucleus, but circular DNA and plasmids",
+     "no ribosomes"
+    ],
+    "answer": 2,
+    "scheme": "Bacteria: no nucleus; circular DNA + plasmids; cell wall (not cellulose); ribosomes.",
+    "explain_en": "Bacteria are prokaryotes, so they have no nucleus. Their DNA is a single loop, called circular DNA, lying in the cytoplasm. They often also have small extra rings of DNA called plasmids. They do have a cell wall, a membrane and ribosomes. Trap: bacteria have a cell wall, but it is not made of cellulose.",
+    "explain_vi": "Vi khuẩn là prokaryote nên không có nhân. DNA của chúng là một vòng duy nhất, gọi là circular DNA, nằm trong tế bào chất. Chúng thường có thêm các vòng DNA nhỏ gọi là plasmid. Chúng vẫn có thành tế bào, màng tế bào và ribosome. Bẫy: vi khuẩn có thành tế bào, nhưng không làm bằng cellulose."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 3,
+    "q": "Describe what happens to the diaphragm and the intercostal muscles when you breathe out at rest, and how this makes air leave the lungs.",
+    "scheme": "Diaphragm relaxes and moves up / becomes dome-shaped [1]\nExternal intercostal muscles relax, ribs move down and in [1]\nVolume of the chest decreases, pressure increases, so air is forced out [1]",
+    "explain_en": "Breathing out at rest is mostly passive. The diaphragm relaxes and springs back up into a dome. The intercostal muscles relax, so the ribs move down and in. This makes the chest smaller. A smaller volume means higher pressure inside, so air is pushed out of the lungs.",
+    "explain_vi": "Thở ra khi nghỉ chủ yếu là thụ động. Cơ hoành giãn ra và bật lên thành hình vòm. Cơ liên sườn giãn, nên xương sườn hạ xuống và vào trong. Lồng ngực nhỏ lại. Thể tích nhỏ hơn nghĩa là áp suất bên trong cao hơn, nên không khí bị đẩy ra khỏi phổi."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 3,
+    "marks": 1,
+    "q": "Which statement about cells, tissues and organs in the heart is correct?",
+    "options": [
+     "the heart is a tissue made of one type of cell",
+     "the heart is an organ system",
+     "the heart is an organ made of several tissues, such as muscle and nerve tissue",
+     "the heart is a single specialised cell"
+    ],
+    "answer": 2,
+    "scheme": "Heart = organ (several tissues); circulatory system = organ system.",
+    "explain_en": "An organ is made of several different tissues working together. The heart has muscle tissue to pump, nerve tissue to control the beat and other tissues too. So the heart is an organ. The heart, blood vessels and blood together form the circulatory system, which is an organ system. Trap: a tissue has only one type of similar cell.",
+    "explain_vi": "Cơ quan được tạo từ nhiều mô khác nhau cùng làm việc. Tim có mô cơ để bơm máu, mô thần kinh để điều khiển nhịp đập và một số mô khác. Vậy tim là một cơ quan. Tim, mạch máu và máu cùng nhau tạo thành hệ tuần hoàn, là một hệ cơ quan. Bẫy: mô chỉ gồm một loại tế bào giống nhau."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 1,
+    "q": "A smoker's blood has carbon monoxide attached to some of their haemoglobin. How does this affect their performance in a long race?",
+    "options": [
+     "less oxygen can be carried to the muscles, so endurance falls",
+     "there is no effect",
+     "more oxygen reaches the muscles",
+     "their tidal volume doubles"
+    ],
+    "answer": 0,
+    "scheme": "CO binds to haemoglobin → less O₂ transported → less aerobic respiration → reduced endurance.",
+    "explain_en": "Carbon monoxide from cigarette smoke joins tightly to haemoglobin. That haemoglobin can no longer carry oxygen. So less oxygen reaches the working muscles. The muscles cannot respire aerobically as well, so the runner tires sooner. Trap: breathing harder cannot fully fix this, because the problem is in the blood, not the lungs.",
+    "explain_vi": "Carbon monoxide trong khói thuốc lá gắn chặt vào haemoglobin. Phần haemoglobin đó không còn mang oxy được nữa. Vì vậy ít oxy đến được cơ đang làm việc. Cơ không hô hấp hiếu khí tốt được, nên người chạy mệt sớm hơn. Bẫy: thở mạnh hơn không giải quyết được hết, vì vấn đề nằm ở máu, không phải ở phổi."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 3,
+    "marks": 1,
+    "q": "A student measures a drawing of a cell as 6 cm. The actual cell is 20 µm long. What is the magnification?",
+    "options": [
+     "×300",
+     "×30",
+     "×0.3",
+     "×3000"
+    ],
+    "answer": 3,
+    "scheme": "6 cm = 60 mm = 60 000 µm; 60 000 ÷ 20 = ×3000.",
+    "explain_en": "First make the units the same. 6 cm is 60 mm, and 60 mm is 60 000 µm. Now divide: magnification = image size ÷ actual size. 60 000 ÷ 20 = 3000. So the magnification is ×3000. Trap: dividing 6 by 20 without changing units gives a wrong, tiny answer.",
+    "explain_vi": "Trước hết đổi về cùng đơn vị. 6 cm là 60 mm, và 60 mm là 60 000 µm. Bây giờ chia: magnification = kích thước ảnh ÷ kích thước thật. 60 000 ÷ 20 = 3000. Vậy độ phóng đại là ×3000. Bẫy: lấy 6 chia 20 mà không đổi đơn vị sẽ ra kết quả sai và rất nhỏ."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain why a swimmer with a large vital capacity may have an advantage in a 200 m race.",
+    "scheme": "Vital capacity = maximum air breathed out after maximum breath in / bigger breaths possible [1]\nMore air (oxygen) taken in with each breath / can hold breath longer between strokes [1]\nSo more oxygen reaches the working muscles / delays fatigue / fewer breaths needed, so less disruption to stroke [1]",
+    "explain_en": "First say what vital capacity means: the most air you can breathe out after the deepest breath in. A large vital capacity means each breath can hold more air. In swimming, you can only breathe at certain points in the stroke. Bigger breaths mean more oxygen with each one, so the swimmer needs fewer breaths. This keeps the muscles supplied with oxygen and the stroke smooth.",
+    "explain_vi": "Trước hết nói vital capacity là gì: lượng khí lớn nhất thở ra được sau lần hít vào sâu nhất. Vital capacity lớn nghĩa là mỗi hơi thở chứa được nhiều khí hơn. Khi bơi, em chỉ thở được ở một số thời điểm trong mỗi sải. Hơi thở lớn hơn mang nhiều oxy hơn, nên vận động viên cần ít lần thở hơn. Điều này giữ cho cơ đủ oxy và sải bơi nhịp nhàng."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 3,
+    "marks": 3,
+    "q": "Ciliated cells line the airways. Explain how their structure helps to keep the lungs clean.",
+    "scheme": "Cilia are tiny hairs on the cell surface [1]\nThey beat / move in waves [1]\nThis sweeps mucus (which traps dust and bacteria) up and away from the lungs [1]",
+    "explain_en": "Ciliated cells have tiny hairs called cilia on their surface. Nearby goblet cells make sticky mucus, which traps dust and bacteria. The cilia beat together in waves. This sweeps the mucus up the airway, away from the lungs, to be swallowed. Trap: cilia move mucus; they do not trap the dirt themselves.",
+    "explain_vi": "Tế bào có lông rung có những sợi lông nhỏ gọi là cilia trên bề mặt. Các tế bào hình chén gần đó tiết chất nhầy dính, giữ lại bụi và vi khuẩn. Các lông rung đập đồng loạt theo từng đợt sóng. Điều này đẩy chất nhầy lên trên đường thở, ra xa phổi, để nuốt đi. Bẫy: lông rung di chuyển chất nhầy; tự chúng không giữ bụi bẩn."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Biology 0610",
+   "title": "You are a city of 30 trillion cells",
+   "text": "Scientists estimate that an adult human body contains around 30 trillion human cells. Most of them are red blood cells, which have no nucleus so they can pack in more haemoglobin. Some cells live only a few days, like cells lining the gut, while many nerve cells can last a lifetime. Every second, your body makes millions of new red blood cells.",
+   "think": "Why might it be useful for some cells to be replaced every few days, but nerve cells to last a lifetime?"
+  },
+  {
+   "subject": "PE 0413",
+   "title": "A tennis court in your chest",
+   "text": "Your lungs contain hundreds of millions of tiny alveoli. If you could flatten them all out, their surface area would be roughly the size of a tennis court. This huge area is what lets oxygen diffuse into your blood fast enough when you sprint. Smoking and pollution can damage the alveoli, shrinking this area.",
+   "think": "How would a smaller alveoli surface area change how it feels to run up the stairs?"
+  }
+ ]
+}
