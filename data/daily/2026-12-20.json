@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-20",
+ "subjects": [
+  "Physics 0625",
+  "Computer Science 0478"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 1,
+    "marks": 1,
+    "q": "In packet switching, what part of a packet contains the destination address?",
+    "options": [
+     "the header",
+     "the payload",
+     "the checksum only",
+     "the trailer"
+    ],
+    "answer": 0,
+    "scheme": "Header: destination address, source address, packet number.",
+    "explain_en": "Data sent over a network is split into small packets. Each packet has three parts: header, payload and trailer. The header holds the destination address, the sender's address and the packet number. The payload is the actual data. Trap: the trailer is at the end and holds error-checking information.",
+    "explain_vi": "Dữ liệu gửi qua mạng được chia thành các gói nhỏ (packets). Mỗi gói có ba phần: header, payload và trailer. Header chứa địa chỉ đích, địa chỉ người gửi và số thứ tự gói. Payload là dữ liệu thật. Bẫy: trailer nằm ở cuối và chứa thông tin kiểm tra lỗi."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 1,
+    "marks": 1,
+    "q": "Which of these is a renewable energy resource?",
+    "options": [
+     "wind",
+     "uranium (nuclear fuel)",
+     "natural gas",
+     "coal"
+    ],
+    "answer": 0,
+    "scheme": "Renewable: will not run out (wind, solar, hydro, tidal, geothermal, biofuels).",
+    "explain_en": "A renewable resource is one that is replaced naturally and will not run out. Wind keeps blowing, so wind energy is renewable. Coal and natural gas are fossil fuels that took millions of years to form. Uranium is mined and will run out too. Trap: nuclear power does not release much carbon dioxide, but it is still non-renewable.",
+    "explain_vi": "Nguồn năng lượng tái tạo được thiên nhiên bù lại và không cạn kiệt. Gió luôn thổi, nên năng lượng gió là tái tạo. Than và khí tự nhiên là nhiên liệu hóa thạch, mất hàng triệu năm để hình thành. Uranium được khai thác và cũng sẽ cạn. Bẫy: điện hạt nhân thải ít CO₂, nhưng vẫn là năng lượng không tái tạo."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 1,
+    "marks": 1,
+    "q": "Which type of data transmission sends data in both directions, but only one direction at a time?",
+    "options": [
+     "simplex",
+     "serial",
+     "half-duplex",
+     "full-duplex"
+    ],
+    "answer": 2,
+    "scheme": "Simplex: one way only; half-duplex: both ways, not at the same time; full-duplex: both ways at once.",
+    "explain_en": "There are three directions of transmission. Simplex sends data in one direction only. Half-duplex sends both ways, but only one way at a time, like a walkie-talkie. Full-duplex sends both ways at the same time, like a phone call. Trap: serial is about how many bits are sent at once, not the direction.",
+    "explain_vi": "Có ba kiểu hướng truyền. Simplex chỉ truyền một chiều. Half-duplex truyền hai chiều, nhưng mỗi lúc chỉ một chiều, như bộ đàm. Full-duplex truyền hai chiều cùng lúc, như cuộc gọi điện thoại. Bẫy: serial nói về số bit gửi mỗi lần, không phải về hướng truyền."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the equation for pressure?",
+    "options": [
+     "pressure = force ÷ area",
+     "pressure = force × distance",
+     "pressure = mass ÷ volume",
+     "pressure = force × area"
+    ],
+    "answer": 0,
+    "scheme": "p = F / A (Pa = N/m²).",
+    "explain_en": "Pressure tells you how concentrated a force is. Divide the force by the area it acts on: p = F ÷ A. The unit is the pascal, Pa, which is one newton per square metre. A bigger area spreads the force out, so the pressure is lower. Trap: mass ÷ volume is density, and force × distance is work done.",
+    "explain_vi": "Áp suất cho biết lực tập trung đến mức nào. Chia lực cho diện tích chịu lực: p = F ÷ A. Đơn vị là pascal, Pa, bằng một newton trên mét vuông. Diện tích lớn hơn làm lực phân tán, nên áp suất nhỏ hơn. Bẫy: khối lượng ÷ thể tích là khối lượng riêng, còn lực × quãng đường là công."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 1,
+    "marks": 1,
+    "q": "A ball falls from a shelf. Which energy transfer happens as it falls?",
+    "options": [
+     "gravitational potential energy → kinetic energy",
+     "kinetic energy → gravitational potential energy",
+     "chemical energy → elastic energy",
+     "kinetic energy → chemical energy"
+    ],
+    "answer": 0,
+    "scheme": "Falling: height decreases (GPE ↓), speed increases (KE ↑).",
+    "explain_en": "As the ball falls, it gets lower, so its gravitational potential energy decreases. At the same time it speeds up, so its kinetic energy increases. The energy moves from the gravitational store to the kinetic store. When it hits the floor, some energy goes to thermal and sound. Trap: a ball thrown upwards does the opposite while it rises.",
+    "explain_vi": "Khi quả bóng rơi, nó thấp dần nên thế năng trọng trường giảm. Đồng thời nó nhanh dần nên động năng tăng. Năng lượng chuyển từ kho thế năng trọng trường sang kho động năng. Khi chạm sàn, một phần năng lượng chuyển thành nhiệt và âm thanh. Bẫy: quả bóng ném lên thì ngược lại trong lúc bay lên."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 2,
+    "marks": 1,
+    "q": "Why is serial transmission usually better than parallel transmission over long distances?",
+    "options": [
+     "it does not need any cables",
+     "it sends many bits at the same time",
+     "bits arrive in order with no skew, and only one wire is needed",
+     "it never has errors"
+    ],
+    "answer": 2,
+    "scheme": "Serial: one bit at a time on one wire → no skew, cheaper over long distance. Parallel: skew over long cables.",
+    "explain_en": "Serial transmission sends one bit at a time along a single wire. Parallel sends several bits at once along several wires. Over long cables, the bits in parallel wires can arrive at slightly different times; this is called skew. Serial avoids skew and needs fewer wires, so it is cheaper and more reliable over distance. Trap: serial can still have errors, so error checks are still needed.",
+    "explain_vi": "Truyền nối tiếp (serial) gửi từng bit một qua một dây. Truyền song song (parallel) gửi nhiều bit cùng lúc qua nhiều dây. Trên cáp dài, các bit trong các dây song song có thể đến lệch thời gian; gọi là skew. Serial tránh được skew và cần ít dây hơn, nên rẻ và tin cậy hơn ở khoảng cách xa. Bẫy: serial vẫn có thể có lỗi, nên vẫn cần kiểm tra lỗi."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 2,
+    "marks": 1,
+    "q": "A 2.0 kg ball moves at 3.0 m/s. What is its kinetic energy?",
+    "options": [
+     "3.0 J",
+     "18 J",
+     "6.0 J",
+     "9.0 J"
+    ],
+    "answer": 3,
+    "scheme": "Ek = ½mv² = 0.5 × 2.0 × 3.0² = 9.0 J.",
+    "explain_en": "Use Ek = ½ × m × v². First square the speed: 3.0² = 9.0. Then multiply by the mass: 2.0 × 9.0 = 18. Finally take half: 18 ÷ 2 = 9.0 J. Trap: 18 J comes from forgetting the half, and 6.0 J from not squaring the speed.",
+    "explain_vi": "Dùng Ek = ½ × m × v². Trước hết bình phương vận tốc: 3,0² = 9,0. Sau đó nhân với khối lượng: 2,0 × 9,0 = 18. Cuối cùng lấy một nửa: 18 ÷ 2 = 9,0 J. Bẫy: 18 J là do quên nhân một nửa, còn 6,0 J là do không bình phương vận tốc."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 2,
+    "marks": 1,
+    "q": "A system uses even parity. Which byte has been received with an error?",
+    "options": [
+     "10010000",
+     "10110101",
+     "01100110",
+     "11000011"
+    ],
+    "answer": 1,
+    "scheme": "Even parity: number of 1s must be even. 10110101 has five 1s → odd → error.",
+    "explain_en": "With even parity, every byte must contain an even number of 1s. Count the 1s in each option. 11000011 has four, 01100110 has four, and 10010000 has two; all are even. 10110101 has five 1s, which is odd. So that byte has an error. Trap: parity cannot tell you which bit is wrong, only that something is wrong.",
+    "explain_vi": "Với even parity (chẵn), mỗi byte phải có số chữ số 1 chẵn. Đếm số 1 trong từng phương án. 11000011 có bốn, 01100110 có bốn, 10010000 có hai; đều chẵn. 10110101 có năm chữ số 1, là số lẻ. Vậy byte đó bị lỗi. Bẫy: parity không cho biết bit nào sai, chỉ cho biết có lỗi."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 2,
+    "marks": 1,
+    "q": "A machine is supplied with 200 J of energy. It transfers 50 J usefully. What is its efficiency?",
+    "options": [
+     "75%",
+     "25%",
+     "40%",
+     "400%"
+    ],
+    "answer": 1,
+    "scheme": "Efficiency = useful output ÷ total input × 100 = 50/200 × 100 = 25%.",
+    "explain_en": "Efficiency tells you what fraction of the input energy is useful. Divide the useful output by the total input: 50 ÷ 200 = 0.25. Multiply by 100 to get a percentage: 25%. The other 150 J is wasted, usually as thermal energy. Trap: efficiency can never be more than 100%, so 400% must be wrong.",
+    "explain_vi": "Hiệu suất cho biết bao nhiêu phần năng lượng đầu vào là có ích. Chia năng lượng có ích cho tổng năng lượng vào: 50 ÷ 200 = 0,25. Nhân 100 để ra phần trăm: 25%. 150 J còn lại bị lãng phí, thường thành nhiệt. Bẫy: hiệu suất không bao giờ vượt quá 100%, nên 400% chắc chắn sai."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 2,
+    "marks": 3,
+    "q": "Describe how data is sent across the internet using packet switching.",
+    "scheme": "Data is split into packets (each with a header including destination address and packet number) [1]\nEach packet may take a different route through the network / routers choose the best route for each packet [1]\nPackets may arrive out of order and are reassembled in the correct order using the packet numbers at the destination [1]",
+    "explain_en": "First, the data is broken into small packets. Each packet has a header with the destination address and its packet number. Routers send each packet along whatever route is best at that moment, so packets can take different paths. They may arrive out of order. At the destination, the packet numbers are used to put them back in the right order.",
+    "explain_vi": "Đầu tiên, dữ liệu được chia thành các gói nhỏ. Mỗi gói có header chứa địa chỉ đích và số thứ tự gói. Router gửi mỗi gói theo đường tốt nhất lúc đó, nên các gói có thể đi các đường khác nhau. Chúng có thể đến không theo thứ tự. Ở đích, số thứ tự gói được dùng để sắp xếp lại đúng thứ tự."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 3,
+    "marks": 1,
+    "q": "A student of mass 50 kg climbs stairs 4.0 m high. What is the increase in her gravitational potential energy? (g = 9.8 N/kg)",
+    "options": [
+     "490 J",
+     "19 600 J",
+     "200 J",
+     "1960 J"
+    ],
+    "answer": 3,
+    "scheme": "ΔEp = mgΔh = 50 × 9.8 × 4.0 = 1960 J.",
+    "explain_en": "Use ΔEp = m × g × Δh. Mass is 50 kg, g is 9.8 N/kg and the height gained is 4.0 m. 50 × 9.8 = 490, then 490 × 4.0 = 1960 J. This is the energy her muscles must transfer to lift her body. Trap: 200 J forgets g, and 490 J forgets the height.",
+    "explain_vi": "Dùng ΔEp = m × g × Δh. Khối lượng là 50 kg, g là 9,8 N/kg và độ cao tăng thêm là 4,0 m. 50 × 9,8 = 490, rồi 490 × 4,0 = 1960 J. Đây là năng lượng cơ bắp phải truyền để nâng cơ thể lên. Bẫy: 200 J là do quên g, còn 490 J là do quên độ cao."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 3,
+    "marks": 1,
+    "q": "A receiving computer sends a message back to the sender after each packet arrives correctly. If the sender gets no message within a set time, it sends the packet again. What is this method called?",
+    "options": [
+     "echo check",
+     "parity check",
+     "checksum",
+     "automatic repeat request (ARQ)"
+    ],
+    "answer": 3,
+    "scheme": "ARQ: positive acknowledgement + timeout → resend.",
+    "explain_en": "In an automatic repeat request, the receiver sends an acknowledgement when a packet arrives correctly. The sender waits for this message. If no acknowledgement arrives before a timeout, the sender assumes the packet was lost or damaged. It then sends the packet again. Trap: in an echo check, the receiver sends the whole data back, not just an acknowledgement.",
+    "explain_vi": "Trong automatic repeat request (ARQ), bên nhận gửi một xác nhận (acknowledgement) khi nhận đúng một gói. Bên gửi chờ thông báo này. Nếu hết thời gian chờ (timeout) mà không có xác nhận, bên gửi coi như gói bị mất hoặc hỏng. Sau đó nó gửi lại gói. Bẫy: trong echo check, bên nhận gửi lại toàn bộ dữ liệu, không chỉ một xác nhận."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 3,
+    "marks": 1,
+    "q": "Why does a sharp knife cut better than a blunt one when the same force is used?",
+    "options": [
+     "the sharp knife is heavier",
+     "the force is bigger on a sharp knife",
+     "the sharp edge has a smaller area, so the pressure is greater",
+     "the sharp edge has a larger area, so the pressure is greater"
+    ],
+    "answer": 2,
+    "scheme": "p = F/A: same F, smaller A → bigger p.",
+    "explain_en": "Use p = F ÷ A. The force is the same for both knives. A sharp edge is very thin, so the area in contact is very small. Dividing the same force by a smaller area gives a much bigger pressure. That high pressure lets the blade cut through food easily. Trap: a larger area would make the pressure smaller, not greater.",
+    "explain_vi": "Dùng p = F ÷ A. Lực là như nhau cho cả hai con dao. Lưỡi sắc rất mỏng nên diện tích tiếp xúc rất nhỏ. Chia cùng một lực cho diện tích nhỏ hơn sẽ được áp suất lớn hơn nhiều. Áp suất cao giúp lưỡi dao cắt qua thức ăn dễ dàng. Bẫy: diện tích lớn hơn làm áp suất nhỏ đi, không lớn hơn."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 3,
+    "marks": 4,
+    "q": "A stone of mass 0.20 kg is dropped from a height of 5.0 m. Ignore air resistance. (g = 9.8 N/kg)\n(a) Calculate the gravitational potential energy lost when it reaches the ground.\n(b) Calculate its speed just before it hits the ground.",
+    "scheme": "(a) ΔEp = mgΔh = 0.20 × 9.8 × 5.0 [1] = 9.8 J [1]\n(b) ½mv² = 9.8 → v² = 2 × 9.8 / 0.20 = 98 [1]; v = 9.9 m/s [1]",
+    "explain_en": "For (a), use ΔEp = m × g × Δh: 0.20 × 9.8 × 5.0 = 9.8 J. For (b), with no air resistance, all the lost GPE becomes kinetic energy. So ½ × 0.20 × v² = 9.8. That gives v² = 9.8 × 2 ÷ 0.20 = 98. The square root of 98 is about 9.9 m/s.",
+    "explain_vi": "Ở (a), dùng ΔEp = m × g × Δh: 0,20 × 9,8 × 5,0 = 9,8 J. Ở (b), vì bỏ qua sức cản không khí, toàn bộ thế năng mất đi chuyển thành động năng. Vậy ½ × 0,20 × v² = 9,8. Suy ra v² = 9,8 × 2 ÷ 0,20 = 98. Căn bậc hai của 98 khoảng 9,9 m/s."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain how symmetric encryption protects data sent over a network, and give one weakness of it.",
+    "scheme": "Plaintext is encrypted into ciphertext using a key/algorithm, so if intercepted it cannot be understood [1]\nThe same key is used to encrypt and decrypt [1]\nWeakness: the key must be shared/sent to the receiver, and it could be intercepted [1]",
+    "explain_en": "Encryption does not stop data from being intercepted; it stops it being understood. The sender uses a key to turn plaintext into scrambled ciphertext. In symmetric encryption, the receiver uses the same key to decrypt it. The weakness is that both sides need that key. If the key is intercepted while being shared, a hacker can decrypt everything.",
+    "explain_vi": "Mã hóa không ngăn dữ liệu bị chặn bắt; nó ngăn dữ liệu bị đọc hiểu. Người gửi dùng một khóa để biến plaintext thành ciphertext bị xáo trộn. Trong mã hóa đối xứng (symmetric), người nhận dùng cùng khóa đó để giải mã. Điểm yếu là cả hai bên đều cần có khóa đó. Nếu khóa bị chặn bắt khi chia sẻ, kẻ xấu giải mã được tất cả."
+   }
+  ],
+  [
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the unit of pressure?",
+    "options": [
+     "newton (N)",
+     "joule (J)",
+     "pascal (Pa)",
+     "watt (W)"
+    ],
+    "answer": 2,
+    "scheme": "Pressure: pascal, 1 Pa = 1 N/m².",
+    "explain_en": "Pressure is measured in pascals, Pa. One pascal is one newton of force on one square metre. Because a pascal is small, you often see kPa, which is 1000 Pa. The newton is for force, the joule for energy and the watt for power. Trap: N/cm² is also a pressure unit, but it is not the pascal.",
+    "explain_vi": "Áp suất được đo bằng pascal, Pa. Một pascal là lực một newton trên một mét vuông. Vì pascal khá nhỏ, người ta hay dùng kPa, bằng 1000 Pa. Newton là đơn vị lực, joule là năng lượng và watt là công suất. Bẫy: N/cm² cũng là đơn vị áp suất, nhưng không phải pascal."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 1,
+    "marks": 1,
+    "q": "What is USB an example of?",
+    "options": [
+     "a parallel printer cable only",
+     "a serial transmission standard",
+     "a type of encryption",
+     "an error-checking method"
+    ],
+    "answer": 1,
+    "scheme": "USB = Universal Serial Bus: serial, standard connector, can power devices.",
+    "explain_en": "USB stands for Universal Serial Bus. It sends data serially, one bit at a time. It is a universal standard, so devices from different makers can connect. It can also supply power to small devices like phones. Trap: the 'S' in USB stands for serial, not speed.",
+    "explain_vi": "USB là viết tắt của Universal Serial Bus. Nó truyền dữ liệu nối tiếp, từng bit một. Nó là chuẩn chung, nên thiết bị của các hãng khác nhau đều kết nối được. Nó còn cấp điện cho thiết bị nhỏ như điện thoại. Bẫy: chữ 'S' trong USB là serial, không phải speed."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 1,
+    "marks": 1,
+    "q": "Which energy resource does NOT get its energy from the Sun?",
+    "options": [
+     "wind",
+     "solar",
+     "fossil fuels",
+     "geothermal"
+    ],
+    "answer": 3,
+    "scheme": "Geothermal (Earth's interior), nuclear and tidal (Moon) do not come from the Sun.",
+    "explain_en": "Most energy resources come from the Sun in some way. Solar is direct sunlight. Wind is caused by the Sun heating air unevenly. Fossil fuels formed from plants that used sunlight long ago. Geothermal energy comes from heat deep inside the Earth, not from the Sun. Trap: fossil fuels are underground, but their energy first came from sunlight.",
+    "explain_vi": "Hầu hết các nguồn năng lượng đều đến từ Mặt Trời theo cách nào đó. Năng lượng mặt trời là ánh sáng trực tiếp. Gió hình thành do Mặt Trời làm nóng không khí không đều. Nhiên liệu hóa thạch hình thành từ thực vật đã dùng ánh sáng từ rất lâu. Năng lượng địa nhiệt đến từ nhiệt sâu trong lòng Trái Đất, không phải từ Mặt Trời. Bẫy: nhiên liệu hóa thạch nằm dưới đất, nhưng năng lượng ban đầu của chúng đến từ ánh sáng mặt trời."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the payload of a data packet?",
+    "options": [
+     "the error check",
+     "the packet number",
+     "the actual data being sent",
+     "the destination address"
+    ],
+    "answer": 2,
+    "scheme": "Payload = the actual data; header = addresses + packet number; trailer = error check.",
+    "explain_en": "Each packet has three parts. The payload is the actual data being carried, like part of a photo or message. The header comes first and holds the addresses and packet number. The trailer comes last and holds an error check. Trap: the packet number is in the header, not the payload.",
+    "explain_vi": "Mỗi gói có ba phần. Payload là dữ liệu thật đang được chở, như một phần ảnh hay tin nhắn. Header đứng đầu, chứa địa chỉ và số thứ tự gói. Trailer đứng cuối, chứa thông tin kiểm tra lỗi. Bẫy: số thứ tự gói nằm trong header, không phải payload."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 1,
+    "marks": 1,
+    "q": "A phone call where both people can talk and listen at the same time uses which mode?",
+    "options": [
+     "full-duplex",
+     "parallel",
+     "half-duplex",
+     "simplex"
+    ],
+    "answer": 0,
+    "scheme": "Both directions at the same time = full-duplex.",
+    "explain_en": "In a phone call, both people can speak and hear each other at the same moment. Data travels in both directions at once, so this is full-duplex. A walkie-talkie is half-duplex, because you press a button to talk and must stop to listen. Simplex is one way only, like a TV broadcast. Trap: parallel is about the number of wires, not the direction.",
+    "explain_vi": "Trong cuộc gọi, cả hai người có thể nói và nghe nhau cùng lúc. Dữ liệu đi hai chiều cùng lúc, nên đây là full-duplex. Bộ đàm là half-duplex, vì phải bấm nút để nói và dừng để nghe. Simplex chỉ một chiều, như phát sóng TV. Bẫy: parallel nói về số dây, không phải về hướng truyền."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 2,
+    "marks": 1,
+    "q": "A box of weight 600 N rests on a floor. Its base has an area of 0.40 m². What pressure does it exert?",
+    "options": [
+     "1500 Pa",
+     "0.00067 Pa",
+     "240 Pa",
+     "600 Pa"
+    ],
+    "answer": 0,
+    "scheme": "p = F/A = 600 / 0.40 = 1500 Pa.",
+    "explain_en": "Use p = F ÷ A. The force is the box's weight, 600 N. The area is 0.40 m². 600 ÷ 0.40 = 1500 Pa. Dividing by a number less than 1 makes the answer bigger. Trap: 240 comes from multiplying instead of dividing.",
+    "explain_vi": "Dùng p = F ÷ A. Lực là trọng lượng của hộp, 600 N. Diện tích là 0,40 m². 600 ÷ 0,40 = 1500 Pa. Chia cho số nhỏ hơn 1 làm kết quả lớn hơn. Bẫy: 240 là do nhân thay vì chia."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 2,
+    "marks": 1,
+    "q": "What is the difference between symmetric and asymmetric encryption?",
+    "options": [
+     "symmetric is always slower",
+     "symmetric uses one key for both encrypting and decrypting; asymmetric uses a public key and a private key",
+     "symmetric can only encrypt images",
+     "asymmetric does not use keys"
+    ],
+    "answer": 1,
+    "scheme": "Symmetric: same key. Asymmetric: public key to encrypt, matching private key to decrypt.",
+    "explain_en": "In symmetric encryption, one secret key is used to encrypt and to decrypt. Both sides must have it, so it has to be shared safely. Asymmetric encryption uses a pair of keys. Anyone can use the public key to encrypt a message, but only the private key can decrypt it. Trap: both types use keys; the difference is how many and who holds them.",
+    "explain_vi": "Trong mã hóa đối xứng, một khóa bí mật dùng cho cả mã hóa và giải mã. Cả hai bên đều phải có, nên phải chia sẻ an toàn. Mã hóa bất đối xứng dùng một cặp khóa. Ai cũng dùng được public key để mã hóa, nhưng chỉ private key mới giải mã được. Bẫy: cả hai kiểu đều dùng khóa; khác nhau ở số lượng khóa và ai giữ chúng."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 2,
+    "marks": 1,
+    "q": "A car of mass 1200 kg travels at 10 m/s. What is its kinetic energy?",
+    "options": [
+     "6000 J",
+     "12 000 J",
+     "120 000 J",
+     "60 000 J"
+    ],
+    "answer": 3,
+    "scheme": "Ek = ½ × 1200 × 10² = 0.5 × 1200 × 100 = 60 000 J.",
+    "explain_en": "Use Ek = ½ × m × v². Square the speed first: 10² = 100. Multiply by the mass: 1200 × 100 = 120 000. Take half: 60 000 J. Trap: 120 000 J forgets the half, and 6000 J forgets to square the speed.",
+    "explain_vi": "Dùng Ek = ½ × m × v². Bình phương vận tốc trước: 10² = 100. Nhân với khối lượng: 1200 × 100 = 120 000. Lấy một nửa: 60 000 J. Bẫy: 120 000 J là quên nhân một nửa, còn 6000 J là quên bình phương vận tốc."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 2,
+    "marks": 1,
+    "q": "Using even parity, what parity bit should be added to the 7-bit data 1011001?",
+    "options": [
+     "0",
+     "it depends on the speed",
+     "1",
+     "2"
+    ],
+    "answer": 0,
+    "scheme": "1011001 has four 1s (even) → parity bit 0 keeps the total even.",
+    "explain_en": "Count the 1s in the data: 1, 0, 1, 1, 0, 0, 1 gives four 1s. Four is already even. With even parity, the total number of 1s, including the parity bit, must be even. So the parity bit is 0. Trap: if the count had been odd, the parity bit would be 1 to make it even.",
+    "explain_vi": "Đếm số chữ số 1 trong dữ liệu: 1, 0, 1, 1, 0, 0, 1 có bốn số 1. Bốn đã là số chẵn. Với even parity, tổng số chữ số 1, kể cả bit parity, phải chẵn. Vậy bit parity là 0. Bẫy: nếu số đếm là lẻ, bit parity sẽ là 1 để thành chẵn."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 2,
+    "marks": 3,
+    "q": "An electric kettle is supplied with 2000 J of electrical energy. 1600 J heats the water.\n(a) Calculate the efficiency of the kettle.\n(b) Suggest where the wasted energy goes.",
+    "scheme": "(a) 1600 / 2000 × 100 [1] = 80% [1]\n(b) Thermal energy to the surroundings / heats the kettle body and air (also some sound) [1]",
+    "explain_en": "The useful energy is the energy that heats the water: 1600 J. Efficiency is useful output ÷ total input × 100. 1600 ÷ 2000 = 0.8, which is 80%. The other 400 J is wasted. Most of it heats the kettle itself and the air around it, and a little becomes sound.",
+    "explain_vi": "Năng lượng có ích là phần làm nóng nước: 1600 J. Hiệu suất bằng năng lượng có ích ÷ tổng năng lượng vào × 100. 1600 ÷ 2000 = 0,8, tức là 80%. 400 J còn lại bị lãng phí. Phần lớn làm nóng chính ấm đun và không khí xung quanh, một ít thành âm thanh."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 3,
+    "marks": 1,
+    "q": "A sender adds up all the bytes in a block of data and sends the result with the block. The receiver does the same calculation and compares. What is this method?",
+    "options": [
+     "checksum",
+     "ARQ",
+     "echo check",
+     "parity check"
+    ],
+    "answer": 0,
+    "scheme": "Checksum: value calculated from the block, sent with it, recalculated and compared at the receiver.",
+    "explain_en": "A checksum is a value calculated from a whole block of data. The sender sends the block together with the checksum. The receiver calculates the checksum again from the data it received. If the two values do not match, an error has happened and the data is resent. Trap: a parity check looks at the number of 1s in each byte, not at a calculated total.",
+    "explain_vi": "Checksum là một giá trị tính từ cả khối dữ liệu. Bên gửi gửi khối dữ liệu kèm checksum. Bên nhận tính lại checksum từ dữ liệu nhận được. Nếu hai giá trị không khớp, đã có lỗi và dữ liệu được gửi lại. Bẫy: parity check xét số chữ số 1 trong mỗi byte, không phải một tổng được tính toán."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 3,
+    "marks": 1,
+    "q": "A diver goes from 2 m to 12 m below the surface of the sea. By how much does the water pressure on her increase? (density of seawater = 1030 kg/m³, g = 9.8 N/kg)",
+    "options": [
+     "about 10 000 Pa",
+     "about 120 000 Pa",
+     "about 100 000 Pa",
+     "about 1000 Pa"
+    ],
+    "answer": 2,
+    "scheme": "Δp = ρgΔh = 1030 × 9.8 × 10 = 100 940 Pa ≈ 100 000 Pa.",
+    "explain_en": "Pressure in a liquid increases with depth: Δp = ρ × g × Δh. The change in depth is 12 − 2 = 10 m. 1030 × 9.8 × 10 = 100 940 Pa, about 100 000 Pa. That is roughly one extra atmosphere for every 10 m. Trap: use the change in depth, 10 m, not the final depth of 12 m.",
+    "explain_vi": "Áp suất trong chất lỏng tăng theo độ sâu: Δp = ρ × g × Δh. Độ sâu thay đổi là 12 − 2 = 10 m. 1030 × 9,8 × 10 = 100 940 Pa, khoảng 100 000 Pa. Gần bằng thêm một atmosphere cho mỗi 10 m. Bẫy: dùng độ sâu thay đổi, 10 m, chứ không dùng độ sâu cuối 12 m."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 3,
+    "marks": 1,
+    "q": "A skier slides down a slope. At the bottom, her kinetic energy is less than the gravitational potential energy she lost. Why?",
+    "options": [
+     "energy was destroyed",
+     "her mass increased",
+     "some energy was transferred to thermal energy by friction and air resistance",
+     "gravity stopped acting on her"
+    ],
+    "answer": 2,
+    "scheme": "Energy is conserved; some GPE is dissipated as thermal energy (friction/air resistance).",
+    "explain_en": "Energy cannot be created or destroyed, only transferred. As she slides, her GPE decreases. Most of it becomes kinetic energy, but friction with the snow and air resistance act against her. These forces transfer some energy to thermal energy in the snow, skis and air. So the KE at the bottom is less than the GPE lost. Trap: 'energy was destroyed' breaks the law of conservation of energy.",
+    "explain_vi": "Năng lượng không tự sinh ra hay mất đi, chỉ chuyển hóa. Khi trượt xuống, thế năng của cô giảm. Phần lớn chuyển thành động năng, nhưng ma sát với tuyết và sức cản không khí cản lại. Các lực này chuyển một phần năng lượng thành nhiệt trong tuyết, ván trượt và không khí. Vì vậy động năng ở chân dốc nhỏ hơn thế năng đã mất. Bẫy: 'năng lượng bị phá hủy' vi phạm định luật bảo toàn năng lượng."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain why parallel transmission is not normally used for long-distance data transmission.",
+    "scheme": "Parallel sends several bits at once along several wires [1]\nOver long distances, bits can arrive at different times / skew, causing errors [1]\nMany wires make long cables expensive (and interference between wires / crosstalk) [1]",
+    "explain_en": "Parallel transmission sends several bits at once, each on its own wire. Over a short distance this is fast. Over a long distance, the bits may arrive at slightly different times, called skew. Skew means the data is put back together wrongly. Also, long cables with many wires are expensive, and the wires can interfere with each other.",
+    "explain_vi": "Truyền song song gửi nhiều bit cùng lúc, mỗi bit trên một dây riêng. Ở khoảng cách ngắn, cách này nhanh. Ở khoảng cách xa, các bit có thể đến lệch nhau, gọi là skew. Skew khiến dữ liệu được ghép lại sai. Ngoài ra, cáp dài nhiều dây rất đắt, và các dây có thể gây nhiễu cho nhau."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Motion, forces and energy",
+    "level": 3,
+    "marks": 3,
+    "q": "Compare wind turbines and coal-fired power stations as ways of generating electricity. Give one advantage and one disadvantage of wind turbines.",
+    "scheme": "Advantage: renewable / no fuel cost / no carbon dioxide (greenhouse gas) produced while generating [1]\nDisadvantage: unreliable – only works when the wind blows / output varies / visual or noise impact / large area needed [1]\nComparison: coal is reliable and can be controlled to meet demand, but is non-renewable and releases CO₂ (and other pollutants) [1]",
+    "explain_en": "'Compare' means set the two side by side. Wind turbines use a renewable resource, and they produce no carbon dioxide while generating. But they only work when the wind blows, so their output is not reliable. Coal power stations can run whenever electricity is needed. However, coal will run out and burning it releases carbon dioxide, which adds to climate change.",
+    "explain_vi": "'Compare' nghĩa là đặt hai thứ cạnh nhau để so sánh. Tua-bin gió dùng nguồn năng lượng tái tạo và không thải carbon dioxide khi phát điện. Nhưng chúng chỉ chạy khi có gió, nên sản lượng không ổn định. Nhà máy nhiệt điện than chạy được bất cứ khi nào cần điện. Tuy nhiên, than sẽ cạn và đốt than thải carbon dioxide, làm trầm trọng biến đổi khí hậu."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Physics 0625",
+   "title": "Why you can lie on a bed of nails",
+   "text": "A bed of nails looks terrifying, but people lie on them in shows without getting hurt. The trick is pressure = force ÷ area. With hundreds of nails, the person's weight is spread over a large total area, so the pressure from each nail is too small to pierce the skin. Standing on just one nail, the same weight would act on a tiny area, which would be very painful.",
+   "think": "Where else do we spread a force over a large area on purpose to lower the pressure?"
+  },
+  {
+   "subject": "Computer Science 0478",
+   "title": "Cables under the ocean",
+   "text": "Most data travelling between continents does not go through satellites. It goes through fibre-optic cables lying on the ocean floor, some stretching for many thousands of kilometres. Your video call to someone abroad is split into packets that may race through these cables in a fraction of a second. Occasionally, ship anchors or earthquakes damage the cables, slowing internet traffic for whole regions.",
+   "think": "Why might sending data through cables be faster and more reliable than bouncing it off satellites?"
+  }
+ ]
+}
