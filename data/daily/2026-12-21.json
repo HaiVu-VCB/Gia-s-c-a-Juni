@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-21",
+ "subjects": [
+  "Chemistry 0620",
+  "Business (Edexcel 4BS1)"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 1,
+    "marks": 1,
+    "q": "What type of bonding is found in sodium chloride?",
+    "options": [
+     "no bonding",
+     "metallic",
+     "covalent",
+     "ionic"
+    ],
+    "answer": 3,
+    "scheme": "Metal + non-metal → ionic bonding (electron transfer).",
+    "explain_en": "Sodium is a metal and chlorine is a non-metal. When a metal reacts with a non-metal, electrons are transferred. Sodium loses one electron to become Na⁺, and chlorine gains it to become Cl⁻. The oppositely charged ions attract strongly: this is ionic bonding. Trap: covalent bonding is between non-metals that share electrons.",
+    "explain_vi": "Natri là kim loại, clo là phi kim. Khi kim loại phản ứng với phi kim, electron được chuyển từ nguyên tử này sang nguyên tử kia. Natri mất một electron thành Na⁺, clo nhận electron đó thành Cl⁻. Các ion trái dấu hút nhau mạnh: đó là liên kết ion. Bẫy: liên kết cộng hóa trị là giữa các phi kim dùng chung electron."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 1,
+    "marks": 1,
+    "q": "What is a job description?",
+    "options": [
+     "a record of an employee's sick days",
+     "a list of the qualities the ideal worker should have",
+     "a letter offering someone a job",
+     "a document listing the duties and responsibilities of a job"
+    ],
+    "answer": 3,
+    "scheme": "Job description = duties/tasks of the job; person specification = qualities of the ideal candidate.",
+    "explain_en": "When a business recruits, it writes two documents. A job description lists the job title, the tasks and the responsibilities. A person specification lists the skills, qualifications and qualities the ideal person should have. Together they help attract the right applicants. Trap: these two are often mixed up; the job description is about the job, not the person.",
+    "explain_vi": "Khi tuyển dụng, doanh nghiệp viết hai tài liệu. Job description liệt kê chức danh, nhiệm vụ và trách nhiệm của công việc. Person specification liệt kê kỹ năng, bằng cấp và phẩm chất của ứng viên lý tưởng. Cả hai giúp thu hút đúng người. Bẫy: hai tài liệu này hay bị nhầm; job description nói về công việc, không phải về con người."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 1,
+    "marks": 1,
+    "q": "In a covalent bond, what happens to the electrons?",
+    "options": [
+     "a pair of electrons is shared between two atoms",
+     "electrons are transferred from a metal to a non-metal",
+     "electrons are lost to the air",
+     "electrons are destroyed"
+    ],
+    "answer": 0,
+    "scheme": "Covalent bond: a shared pair of electrons between two non-metal atoms.",
+    "explain_en": "Covalent bonds form between non-metal atoms. Neither atom can easily lose electrons, so they share them instead. Each covalent bond is one shared pair of electrons. Sharing lets both atoms get a full outer shell. Trap: transferring electrons makes ions, which is ionic bonding.",
+    "explain_vi": "Liên kết cộng hóa trị hình thành giữa các nguyên tử phi kim. Không nguyên tử nào dễ mất electron, nên chúng dùng chung electron. Mỗi liên kết cộng hóa trị là một cặp electron dùng chung. Dùng chung giúp cả hai nguyên tử có lớp ngoài cùng đầy đủ. Bẫy: chuyển electron tạo ra ion, đó là liên kết ion."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 1,
+    "marks": 1,
+    "q": "Which is an example of a financial method of motivation?",
+    "options": [
+     "job rotation",
+     "a bonus",
+     "working in teams",
+     "more responsibility"
+    ],
+    "answer": 1,
+    "scheme": "Financial: wages, salary, bonus, commission, profit sharing. Non-financial: job rotation, enrichment, teamwork.",
+    "explain_en": "Businesses motivate workers in two main ways. Financial methods give money, such as wages, a bonus, commission or a share of profits. Non-financial methods make the job itself more satisfying. Examples are job rotation, more responsibility and teamwork. Trap: more responsibility can lead to promotion, but on its own it is non-financial.",
+    "explain_vi": "Doanh nghiệp tạo động lực cho nhân viên theo hai cách chính. Cách tài chính là trả tiền, như lương, thưởng (bonus), hoa hồng hay chia lợi nhuận. Cách phi tài chính làm cho bản thân công việc thú vị hơn. Ví dụ là luân chuyển công việc (job rotation), giao thêm trách nhiệm và làm việc nhóm. Bẫy: thêm trách nhiệm có thể dẫn đến thăng chức, nhưng bản thân nó là phi tài chính."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 1,
+    "marks": 1,
+    "q": "Why can molten sodium chloride conduct electricity but solid sodium chloride cannot?",
+    "options": [
+     "in the molten state the ions are free to move",
+     "the molten state has more protons",
+     "solid sodium chloride has no ions",
+     "in the molten state electrons are shared"
+    ],
+    "answer": 0,
+    "scheme": "Ionic compounds conduct when molten or in solution: ions free to move. In solid, ions fixed in the lattice.",
+    "explain_en": "Electricity needs charged particles that can move. Solid sodium chloride is made of ions, but they are held in fixed places in a giant lattice. When it melts, the ions are free to move around. Moving ions carry the current, so molten sodium chloride conducts. Trap: the ions are there in the solid too; they just cannot move.",
+    "explain_vi": "Dòng điện cần các hạt mang điện có thể di chuyển. Natri clorua rắn gồm các ion, nhưng chúng bị giữ cố định trong mạng tinh thể khổng lồ. Khi nóng chảy, các ion di chuyển tự do. Ion di chuyển mang dòng điện, nên natri clorua nóng chảy dẫn điện. Bẫy: ion vẫn có trong chất rắn; chỉ là chúng không di chuyển được."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 2,
+    "marks": 1,
+    "q": "A manager has 8 workers who report directly to her. What is her span of control?",
+    "options": [
+     "9",
+     "it depends on the number of managers above her",
+     "1",
+     "8"
+    ],
+    "answer": 3,
+    "scheme": "Span of control = number of subordinates directly reporting to a manager.",
+    "explain_en": "Span of control is the number of people who report directly to one manager. Here, 8 workers report to her, so her span of control is 8. A wide span means many people report to one manager, which is common in flat structures. A narrow span means only a few people, which is common in tall structures. Trap: do not count the manager herself.",
+    "explain_vi": "Span of control (tầm quản lý) là số người báo cáo trực tiếp cho một người quản lý. Ở đây có 8 nhân viên báo cáo cho cô ấy, nên tầm quản lý là 8. Tầm quản lý rộng nghĩa là nhiều người báo cáo cho một quản lý, hay gặp ở cấu trúc phẳng. Tầm quản lý hẹp nghĩa là chỉ vài người, hay gặp ở cấu trúc nhiều tầng. Bẫy: đừng đếm cả người quản lý."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 2,
+    "marks": 1,
+    "q": "What is the formula of the ionic compound formed between calcium ions (Ca²⁺) and chloride ions (Cl⁻)?",
+    "options": [
+     "CaCl₂",
+     "CaCl",
+     "Ca₂Cl₂",
+     "Ca₂Cl"
+    ],
+    "answer": 0,
+    "scheme": "Charges must balance: one Ca²⁺ (+2) needs two Cl⁻ (−2) → CaCl₂.",
+    "explain_en": "An ionic compound has no overall charge, so the charges must cancel. A calcium ion has a charge of +2. Each chloride ion has a charge of −1. You need two chloride ions to cancel one calcium ion. So the formula is CaCl₂. Trap: CaCl would have an overall charge of +1.",
+    "explain_vi": "Hợp chất ion không mang điện tổng, nên các điện tích phải triệt tiêu nhau. Ion canxi có điện tích +2. Mỗi ion clorua có điện tích −1. Cần hai ion clorua để triệt tiêu một ion canxi. Vậy công thức là CaCl₂. Bẫy: CaCl sẽ có điện tích tổng là +1."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 2,
+    "marks": 1,
+    "q": "Which is an advantage of recruiting internally (from inside the business)?",
+    "options": [
+     "it brings in fresh new ideas",
+     "the person already knows how the business works, so less training is needed",
+     "it attracts many more applicants",
+     "it always creates no vacancy elsewhere"
+    ],
+    "answer": 1,
+    "scheme": "Internal: cheaper, quicker, known person, less induction; but fewer new ideas and leaves another vacancy.",
+    "explain_en": "Internal recruitment fills a job with someone already working for the business. They already know the business and its people, so they need less training. It is usually quicker and cheaper than advertising outside. It can also motivate staff who want promotion. Trap: fresh ideas are an advantage of external recruitment, and an internal move leaves another job empty.",
+    "explain_vi": "Tuyển dụng nội bộ là lấp vị trí bằng người đang làm việc trong doanh nghiệp. Họ đã hiểu doanh nghiệp và đồng nghiệp, nên cần ít đào tạo hơn. Cách này thường nhanh và rẻ hơn đăng tuyển bên ngoài. Nó còn tạo động lực cho nhân viên muốn thăng tiến. Bẫy: ý tưởng mới là ưu điểm của tuyển dụng bên ngoài, và chuyển người nội bộ sẽ để trống một vị trí khác."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 2,
+    "marks": 1,
+    "q": "How many covalent bonds does a carbon atom form in methane, CH₄?",
+    "options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "answer": 1,
+    "scheme": "Carbon (2,4) needs 4 more electrons → 4 single covalent bonds with 4 H atoms.",
+    "explain_en": "Carbon has the configuration 2,4, so it has 4 electrons in its outer shell. It needs 4 more to fill the shell. Each hydrogen atom shares one electron with carbon. So carbon forms 4 single covalent bonds, one to each hydrogen. Trap: count the bonds from the formula; CH₄ has four H atoms attached to C.",
+    "explain_vi": "Carbon có cấu hình 2,4, nên có 4 electron lớp ngoài cùng. Nó cần thêm 4 electron để đầy lớp. Mỗi nguyên tử hydro dùng chung một electron với carbon. Vậy carbon tạo 4 liên kết cộng hóa trị đơn, mỗi liên kết với một hydro. Bẫy: đếm liên kết từ công thức; CH₄ có bốn nguyên tử H gắn với C."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 2,
+    "marks": 3,
+    "q": "Mai works in a clothes factory and is paid $0.50 for each shirt she finishes. Last week she finished 400 shirts.\n(a) Calculate her pay for last week.\n(b) State one disadvantage to the factory of paying this way.",
+    "scheme": "(a) 400 × $0.50 [1] = $200 [1]\n(b) Workers may rush, so quality falls / more faulty shirts / quality checks needed [1]",
+    "explain_en": "This is a piece-rate system: workers are paid for each item they make. For (a), multiply: 400 × $0.50 = $200. For (b), think about what workers do when they are paid per item. They try to make as many as possible, so they may rush. That can lower quality, and the factory may need more quality checks.",
+    "explain_vi": "Đây là trả lương theo sản phẩm (piece rate): công nhân được trả tiền cho mỗi sản phẩm làm ra. Ở (a), nhân lên: 400 × 0,50 = 200 đô. Ở (b), hãy nghĩ công nhân sẽ làm gì khi được trả theo sản phẩm. Họ cố làm càng nhiều càng tốt, nên có thể làm vội. Điều đó làm giảm chất lượng, và nhà máy có thể cần kiểm tra chất lượng nhiều hơn."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 3,
+    "marks": 1,
+    "q": "Graphite conducts electricity but diamond does not, although both are pure carbon. Why?",
+    "options": [
+     "graphite is a liquid",
+     "graphite contains metal atoms",
+     "diamond has ions that cannot move",
+     "in graphite each carbon forms 3 bonds, leaving delocalised electrons that can move"
+    ],
+    "answer": 3,
+    "scheme": "Graphite: 3 bonds per C, one delocalised electron per atom moves between layers → conducts. Diamond: 4 bonds, no free electrons.",
+    "explain_en": "Both are giant covalent structures made only of carbon. In diamond, each carbon forms 4 covalent bonds, so all its outer electrons are used. In graphite, each carbon forms only 3 bonds, in flat layers. The fourth electron from each atom is delocalised and can move along the layers. These moving electrons carry the current. Trap: neither substance has ions or metal atoms.",
+    "explain_vi": "Cả hai đều là cấu trúc cộng hóa trị khổng lồ chỉ gồm carbon. Trong kim cương, mỗi carbon tạo 4 liên kết, nên dùng hết electron lớp ngoài. Trong than chì, mỗi carbon chỉ tạo 3 liên kết, xếp thành các lớp phẳng. Electron thứ tư của mỗi nguyên tử là electron tự do (delocalised), di chuyển được dọc theo các lớp. Electron di chuyển này mang dòng điện. Bẫy: cả hai chất đều không có ion hay nguyên tử kim loại."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 3,
+    "marks": 1,
+    "q": "A business removes two layers of middle managers. What is the most likely result?",
+    "options": [
+     "a taller structure with narrower spans of control",
+     "communication becomes slower",
+     "fewer workers report to each manager",
+     "a flatter structure with wider spans of control and faster communication"
+    ],
+    "answer": 3,
+    "scheme": "Delayering → flatter hierarchy, wider spans, quicker communication; but managers have more people to supervise.",
+    "explain_en": "Removing layers of management is called delayering. The structure becomes flatter, with fewer levels between the top and the bottom. The remaining managers must look after more people, so spans of control get wider. Messages pass through fewer levels, so communication is usually faster. Trap: a risk is that managers become overloaded with too many workers.",
+    "explain_vi": "Cắt bớt các tầng quản lý gọi là delayering. Cấu trúc trở nên phẳng hơn, ít cấp hơn giữa cấp trên cùng và dưới cùng. Các quản lý còn lại phải phụ trách nhiều người hơn, nên tầm quản lý rộng hơn. Thông tin đi qua ít cấp hơn nên thường nhanh hơn. Bẫy: rủi ro là quản lý bị quá tải vì có quá nhiều nhân viên."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 3,
+    "marks": 1,
+    "q": "An element X forms an ion X²⁻ with the electronic configuration 2,8,8. What is element X?",
+    "options": [
+     "oxygen",
+     "sulfur",
+     "argon",
+     "calcium"
+    ],
+    "answer": 1,
+    "scheme": "X²⁻ has 18 electrons; atom had 16 (gained 2) → proton number 16 → sulfur.",
+    "explain_en": "The ion has 2 + 8 + 8 = 18 electrons. The 2− charge means the atom gained 2 electrons. So the neutral atom had 18 − 2 = 16 electrons, and 16 protons. Proton number 16 is sulfur. Trap: argon has 2,8,8 as a neutral atom, but it does not form ions.",
+    "explain_vi": "Ion có 2 + 8 + 8 = 18 electron. Điện tích 2− nghĩa là nguyên tử đã nhận thêm 2 electron. Vậy nguyên tử trung hòa có 18 − 2 = 16 electron và 16 proton. Proton number 16 là lưu huỳnh. Bẫy: argon có cấu hình 2,8,8 khi là nguyên tử trung hòa, nhưng nó không tạo ion."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 3,
+    "marks": 3,
+    "q": "Describe, in terms of electrons, how a magnesium atom (2,8,2) and an oxygen atom (2,6) form magnesium oxide.",
+    "scheme": "Magnesium loses/transfers two electrons to oxygen [1]\nMagnesium becomes Mg²⁺ (2,8) and oxygen becomes O²⁻ (2,8) – both with full outer shells [1]\nOppositely charged ions attract strongly / ionic bond [1]",
+    "explain_en": "Magnesium has 2 outer electrons, and oxygen needs 2 more to fill its outer shell. So magnesium transfers its 2 outer electrons to oxygen. Magnesium becomes Mg²⁺ with configuration 2,8. Oxygen becomes O²⁻, also 2,8. The oppositely charged ions attract each other strongly, forming ionic bonds.",
+    "explain_vi": "Magie có 2 electron lớp ngoài, còn oxy cần thêm 2 electron để đầy lớp ngoài. Vậy magie chuyển 2 electron lớp ngoài cho oxy. Magie trở thành Mg²⁺ với cấu hình 2,8. Oxy trở thành O²⁻, cũng là 2,8. Các ion trái dấu hút nhau mạnh, tạo thành liên kết ion."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 3,
+    "marks": 4,
+    "q": "Green Leaf Café has high labour turnover. Many young staff leave after a few months. The owner pays the minimum wage and gives no training.\nDiscuss whether the owner should introduce a training programme to reduce labour turnover.",
+    "scheme": "For: training improves skills and confidence, so staff feel valued and more motivated, so they stay longer [1]; lower turnover cuts recruitment costs and improves service [1]\nAgainst: training costs money and time; trained staff may leave for better-paid jobs / low pay may be the real cause [1]\nJustified conclusion linked to the café, e.g. train AND review pay, since low pay is likely a key reason staff leave [1]",
+    "explain_en": "'Discuss' means give both sides and then decide. Training can help: staff become more skilled and feel the café cares about them, so they may stay longer. Lower turnover saves money on recruiting and keeps service quality high. But training costs money, and trained staff might leave for better-paid jobs. Since the café pays only the minimum wage, a good conclusion might be to train staff and also review pay.",
+    "explain_vi": "'Discuss' nghĩa là nêu cả hai mặt rồi quyết định. Đào tạo có thể giúp: nhân viên giỏi hơn và cảm thấy quán quan tâm đến họ, nên họ có thể ở lại lâu hơn. Tỉ lệ nghỉ việc thấp hơn giúp tiết kiệm chi phí tuyển dụng và giữ chất lượng phục vụ. Nhưng đào tạo tốn tiền, và nhân viên đã được đào tạo có thể chuyển sang việc lương cao hơn. Vì quán chỉ trả lương tối thiểu, kết luận tốt có thể là vừa đào tạo vừa xem lại mức lương."
+   }
+  ],
+  [
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 1,
+    "marks": 1,
+    "q": "What is induction training?",
+    "options": [
+     "training to introduce new employees to the business and its rules",
+     "training only for managers",
+     "training while doing the job at the workplace",
+     "training at a college away from work"
+    ],
+    "answer": 0,
+    "scheme": "Induction: introduces new staff to the business (layout, rules, health and safety, colleagues).",
+    "explain_en": "Induction training happens when a new employee starts. It introduces them to the business: the people, the layout, the rules and health and safety. It helps new staff settle in quickly and feel welcome. On-the-job training is learning while working; off-the-job training happens away from the workplace. Trap: induction is for all new staff, not only managers.",
+    "explain_vi": "Induction training diễn ra khi nhân viên mới bắt đầu làm việc. Nó giới thiệu cho họ về doanh nghiệp: con người, cách bố trí, nội quy và an toàn lao động. Nó giúp nhân viên mới hòa nhập nhanh và cảm thấy được chào đón. On-the-job training là học trong lúc làm việc; off-the-job training diễn ra bên ngoài nơi làm việc. Bẫy: induction dành cho mọi nhân viên mới, không chỉ quản lý."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 1,
+    "marks": 1,
+    "q": "Which type of substance is made of simple molecules with weak forces between them?",
+    "options": [
+     "copper",
+     "water",
+     "sodium chloride",
+     "diamond"
+    ],
+    "answer": 1,
+    "scheme": "Simple molecular (covalent): weak intermolecular forces → low mp/bp (e.g. H₂O, CO₂, CH₄).",
+    "explain_en": "Water is made of small, separate H₂O molecules. Inside each molecule, the covalent bonds are strong. But the forces between molecules are weak, so little energy is needed to separate them. That is why water has a low boiling point. Sodium chloride is ionic, diamond is giant covalent and copper is metallic. Trap: the covalent bonds do not break when water boils.",
+    "explain_vi": "Nước gồm các phân tử H₂O nhỏ, riêng rẽ. Bên trong mỗi phân tử, liên kết cộng hóa trị rất bền. Nhưng lực giữa các phân tử thì yếu, nên cần ít năng lượng để tách chúng. Vì vậy nước có nhiệt độ sôi thấp. Natri clorua là hợp chất ion, kim cương là cộng hóa trị khổng lồ, còn đồng là kim loại. Bẫy: khi nước sôi, liên kết cộng hóa trị không bị phá vỡ."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 1,
+    "marks": 1,
+    "q": "What is commission?",
+    "options": [
+     "pay for each item produced",
+     "pay for extra hours worked",
+     "a fixed yearly salary",
+     "pay based on a percentage of the value of sales made"
+    ],
+    "answer": 3,
+    "scheme": "Commission: % of sales value, common for sales staff.",
+    "explain_en": "Commission is a payment linked to sales. A salesperson receives a percentage of the value of the sales they make. The more they sell, the more they earn, which motivates them. A salary is a fixed yearly amount. Trap: pay for each item produced is piece rate, and pay for extra hours is overtime.",
+    "explain_vi": "Hoa hồng (commission) là khoản tiền gắn với doanh số. Nhân viên bán hàng nhận một phần trăm của giá trị hàng họ bán được. Bán càng nhiều thì thu nhập càng cao, điều này tạo động lực. Lương cố định (salary) là một khoản cố định mỗi năm. Bẫy: trả tiền cho mỗi sản phẩm làm ra là piece rate, còn trả cho giờ làm thêm là overtime."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the structure of diamond?",
+    "options": [
+     "a simple molecule",
+     "a giant ionic lattice",
+     "a giant covalent structure where each carbon forms four bonds",
+     "layers of carbon with free electrons"
+    ],
+    "answer": 2,
+    "scheme": "Diamond: giant covalent, each C bonded to 4 others in a tetrahedral network → very hard, high mp, no conduction.",
+    "explain_en": "Diamond is made only of carbon atoms. Each carbon atom forms four strong covalent bonds to other carbon atoms. This builds a huge three-dimensional network, a giant covalent structure. Breaking it needs lots of energy, so diamond is very hard with a very high melting point. Trap: layers with free electrons describe graphite.",
+    "explain_vi": "Kim cương chỉ gồm nguyên tử carbon. Mỗi nguyên tử carbon tạo bốn liên kết cộng hóa trị bền với các carbon khác. Điều này tạo thành một mạng ba chiều khổng lồ, cấu trúc cộng hóa trị khổng lồ. Phá vỡ nó cần rất nhiều năng lượng, nên kim cương rất cứng và có nhiệt độ nóng chảy rất cao. Bẫy: các lớp có electron tự do là mô tả than chì."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 1,
+    "marks": 1,
+    "q": "Which pair of elements would form a covalent compound?",
+    "options": [
+     "sodium and chlorine",
+     "magnesium and oxygen",
+     "hydrogen and chlorine",
+     "potassium and fluorine"
+    ],
+    "answer": 2,
+    "scheme": "Non-metal + non-metal → covalent (HCl).",
+    "explain_en": "Check whether each element is a metal or a non-metal. Hydrogen and chlorine are both non-metals, so they share electrons and form a covalent compound, HCl. The other pairs each have a metal and a non-metal. They form ionic compounds by transferring electrons. Trap: hydrogen is in Group I on some tables, but it is a non-metal.",
+    "explain_vi": "Hãy kiểm tra mỗi nguyên tố là kim loại hay phi kim. Hydro và clo đều là phi kim, nên chúng dùng chung electron, tạo hợp chất cộng hóa trị HCl. Các cặp còn lại đều có một kim loại và một phi kim. Chúng tạo hợp chất ion bằng cách chuyển electron. Bẫy: một số bảng đặt hydro ở Nhóm I, nhưng nó là phi kim."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 2,
+    "marks": 1,
+    "q": "A salesperson earns 5% commission. She sells goods worth $8000 this month. How much commission does she earn?",
+    "options": [
+     "$4000",
+     "$160",
+     "$40",
+     "$400"
+    ],
+    "answer": 3,
+    "scheme": "5% of 8000 = 0.05 × 8000 = $400.",
+    "explain_en": "Commission is a percentage of the value of sales. Find 5% of $8000. 5% is 5 ÷ 100 = 0.05. 0.05 × 8000 = $400. A quick check: 10% of 8000 is 800, so 5% is half of that, 400. Trap: $40 comes from moving the decimal point one place too far.",
+    "explain_vi": "Hoa hồng là một phần trăm của giá trị doanh số. Tìm 5% của 8000 đô. 5% là 5 ÷ 100 = 0,05. 0,05 × 8000 = 400 đô. Kiểm tra nhanh: 10% của 8000 là 800, nên 5% là một nửa, 400. Bẫy: 40 đô là do dịch dấu phẩy sai một chỗ."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 2,
+    "marks": 1,
+    "q": "Why does graphite make a good lubricant?",
+    "options": [
+     "it is very hard",
+     "it has a very low melting point",
+     "it conducts electricity",
+     "its layers are held by weak forces, so they can slide over each other"
+    ],
+    "answer": 3,
+    "scheme": "Weak forces between layers → layers slide → slippery.",
+    "explain_en": "Graphite is made of flat layers of carbon atoms. Within each layer, the covalent bonds are strong. But the forces between the layers are weak. So the layers can slide over each other easily, making graphite slippery. That is why it is used as a lubricant and in pencils. Trap: conducting electricity is true, but it is not why graphite is a lubricant.",
+    "explain_vi": "Than chì gồm các lớp nguyên tử carbon phẳng. Trong mỗi lớp, liên kết cộng hóa trị rất bền. Nhưng lực giữa các lớp thì yếu. Vì vậy các lớp dễ trượt lên nhau, làm than chì trơn. Đó là lý do nó được dùng làm chất bôi trơn và ruột bút chì. Bẫy: dẫn điện là đúng, nhưng không phải lý do than chì dùng làm chất bôi trơn."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 2,
+    "marks": 1,
+    "q": "Which is an example of job rotation?",
+    "options": [
+     "a worker is given more responsibility and decisions",
+     "a worker is given a pay rise",
+     "a worker moves between different tasks, such as packing, labelling and checking",
+     "a worker leaves the business"
+    ],
+    "answer": 2,
+    "scheme": "Job rotation: moving between tasks of a similar level to reduce boredom; job enrichment: more responsibility.",
+    "explain_en": "Job rotation means a worker moves between different tasks, usually of a similar level. For example, packing one week, labelling the next and checking after that. It reduces boredom and teaches several skills. Giving more responsibility and decisions is called job enrichment. Trap: a pay rise is a financial method, not job rotation.",
+    "explain_vi": "Job rotation (luân chuyển công việc) là nhân viên chuyển qua lại giữa các nhiệm vụ khác nhau, thường cùng cấp độ. Ví dụ tuần này đóng gói, tuần sau dán nhãn, rồi kiểm tra. Nó giảm nhàm chán và dạy nhiều kỹ năng. Giao thêm trách nhiệm và quyền quyết định gọi là job enrichment. Bẫy: tăng lương là cách tài chính, không phải job rotation."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 2,
+    "marks": 1,
+    "q": "What is the formula of aluminium oxide? (Ions: Al³⁺ and O²⁻)",
+    "options": [
+     "AlO₃",
+     "AlO",
+     "Al₃O₂",
+     "Al₂O₃"
+    ],
+    "answer": 3,
+    "scheme": "Lowest common multiple of 3 and 2 is 6: 2 Al³⁺ (+6) and 3 O²⁻ (−6) → Al₂O₃.",
+    "explain_en": "The charges must add up to zero. Al³⁺ is +3 and O²⁻ is −2. Find the lowest number both 3 and 2 go into: 6. Two Al³⁺ ions give +6, and three O²⁻ ions give −6. So the formula is Al₂O₃. Trap: a quick trick is to swap the charge numbers: Al gets 2, O gets 3.",
+    "explain_vi": "Tổng điện tích phải bằng không. Al³⁺ là +3, O²⁻ là −2. Tìm số nhỏ nhất chia hết cho cả 3 và 2: là 6. Hai ion Al³⁺ cho +6, ba ion O²⁻ cho −6. Vậy công thức là Al₂O₃. Bẫy: mẹo nhanh là đổi chéo số điện tích: Al lấy 2, O lấy 3."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 2,
+    "marks": 3,
+    "q": "Explain one advantage to a business of having a tall organisational structure.",
+    "scheme": "Advantage identified, e.g. narrow spans of control / close supervision / clear promotion ladder [1]\nDevelopment, e.g. each manager has few workers, so they can check work closely and give support [1]\nConsequence, e.g. fewer mistakes / staff motivated by many chances for promotion [1]",
+    "explain_en": "A tall structure has many levels of management. Each manager has only a few people to look after, so spans of control are narrow. This allows close supervision and support, which can reduce mistakes. Another advantage is a clear ladder of promotion with many steps. Remember to explain the consequence, not just name the feature.",
+    "explain_vi": "Cấu trúc nhiều tầng (tall) có nhiều cấp quản lý. Mỗi quản lý chỉ phụ trách vài người, nên tầm quản lý hẹp. Điều này cho phép giám sát và hỗ trợ sát sao, giúp giảm sai sót. Một ưu điểm khác là nấc thang thăng tiến rõ ràng với nhiều bậc. Hãy nhớ giải thích hệ quả, không chỉ nêu tên đặc điểm."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 3,
+    "marks": 1,
+    "q": "A factory has an average of 40 workers. During the year, 6 workers leave. What is the labour turnover?",
+    "options": [
+     "6%",
+     "34%",
+     "24%",
+     "15%"
+    ],
+    "answer": 3,
+    "scheme": "Labour turnover = leavers ÷ average staff × 100 = 6/40 × 100 = 15%.",
+    "explain_en": "Labour turnover measures how many workers leave in a year, as a percentage. Divide the number who left by the average number of staff, then multiply by 100. 6 ÷ 40 = 0.15, and 0.15 × 100 = 15%. A high labour turnover can mean staff are unhappy. Trap: 34 comes from subtracting; percentages need dividing.",
+    "explain_vi": "Labour turnover (tỉ lệ nghỉ việc) đo bao nhiêu nhân viên rời đi trong một năm, tính theo phần trăm. Lấy số người nghỉ chia cho số nhân viên trung bình, rồi nhân 100. 6 ÷ 40 = 0,15, và 0,15 × 100 = 15%. Tỉ lệ nghỉ việc cao có thể cho thấy nhân viên không hài lòng. Bẫy: 34 là do trừ; tính phần trăm phải chia."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 3,
+    "marks": 1,
+    "q": "Silicon(IV) oxide (SiO₂) has a very high melting point. What is the best explanation?",
+    "options": [
+     "it is an ionic compound",
+     "it has a giant covalent structure with many strong covalent bonds to break",
+     "it has weak forces between layers",
+     "it is made of small molecules"
+    ],
+    "answer": 1,
+    "scheme": "SiO₂: giant covalent like diamond → many strong bonds → very high mp.",
+    "explain_en": "Silicon(IV) oxide, found in sand, has a giant covalent structure like diamond. Each silicon atom is bonded to four oxygen atoms, and each oxygen to two silicon atoms. To melt it, a huge number of strong covalent bonds must be broken. That needs a lot of energy, so the melting point is very high. Trap: although its formula looks small, SiO₂ is not made of small molecules.",
+    "explain_vi": "Silicon(IV) oxide, có trong cát, có cấu trúc cộng hóa trị khổng lồ giống kim cương. Mỗi nguyên tử silic liên kết với bốn oxy, và mỗi oxy liên kết với hai silic. Để nóng chảy, phải phá vỡ rất nhiều liên kết cộng hóa trị bền. Việc này cần rất nhiều năng lượng, nên nhiệt độ nóng chảy rất cao. Bẫy: dù công thức trông nhỏ, SiO₂ không gồm các phân tử nhỏ."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 3,
+    "marks": 1,
+    "q": "Which is the best reason why a business might choose external recruitment for a new marketing manager?",
+    "options": [
+     "it takes less time",
+     "it is always cheaper",
+     "the person will already know the staff",
+     "it can bring in new skills and fresh ideas from outside"
+    ],
+    "answer": 3,
+    "scheme": "External: wider pool, new ideas/skills; but costlier, slower, longer induction.",
+    "explain_en": "External recruitment looks for applicants from outside the business. This gives a much wider choice of people. A new marketing manager from outside may bring new skills, experience and fresh ideas. However, it usually costs more and takes longer than internal recruitment. Trap: knowing the staff already is an advantage of internal recruitment.",
+    "explain_vi": "Tuyển dụng bên ngoài tìm ứng viên từ ngoài doanh nghiệp. Cách này cho nhiều lựa chọn hơn hẳn. Một quản lý marketing mới từ bên ngoài có thể mang đến kỹ năng, kinh nghiệm và ý tưởng mới. Tuy nhiên, cách này thường tốn kém và lâu hơn tuyển nội bộ. Bẫy: đã quen nhân viên là ưu điểm của tuyển dụng nội bộ."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Atoms, elements and compounds",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain why simple molecular substances, such as carbon dioxide, have low melting and boiling points.",
+    "scheme": "The covalent bonds within each molecule are strong [1]\nBut the forces of attraction between molecules (intermolecular forces) are weak [1]\nOnly a small amount of energy is needed to overcome these weak forces, so mp/bp are low [1]",
+    "explain_en": "Carbon dioxide is made of separate CO₂ molecules. Inside each molecule, the covalent bonds are strong. But between one molecule and the next, the forces of attraction are weak. Melting or boiling only needs to overcome these weak forces, not the covalent bonds. Little energy is needed, so the melting and boiling points are low.",
+    "explain_vi": "Carbon dioxide gồm các phân tử CO₂ riêng rẽ. Bên trong mỗi phân tử, liên kết cộng hóa trị rất bền. Nhưng giữa các phân tử với nhau, lực hút thì yếu. Nóng chảy hay sôi chỉ cần thắng các lực yếu này, không phải phá liên kết cộng hóa trị. Cần ít năng lượng, nên nhiệt độ nóng chảy và sôi thấp."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 3,
+    "marks": 4,
+    "q": "SunTech plc makes solar panels. Its workers do the same task all day and say they are bored.\nEvaluate whether SunTech should use job enrichment or a pay rise to improve motivation.",
+    "scheme": "Job enrichment: more responsibility/varied, challenging tasks tackles boredom directly, gives a sense of achievement [1]; may need training and not all workers want responsibility [1]\nPay rise: quick and valued by workers [1]; but costly and may not solve boredom long-term [1]\nJudgement linked to case (boredom is the cause) e.g. job enrichment is better – max 4 with justified conclusion",
+    "explain_en": "Look at the cause first: the workers are bored, not unhappy with pay. Job enrichment gives more responsibility and more interesting tasks, which tackles boredom directly. But it needs training and some workers may not want extra responsibility. A pay rise is quick and popular, but it is expensive and the job stays boring. Since boredom is the problem, a strong conclusion would favour job enrichment.",
+    "explain_vi": "Trước hết hãy nhìn vào nguyên nhân: công nhân thấy nhàm chán, không phải không hài lòng về lương. Job enrichment giao thêm trách nhiệm và nhiệm vụ thú vị hơn, giải quyết trực tiếp sự nhàm chán. Nhưng nó cần đào tạo và một số công nhân có thể không muốn thêm trách nhiệm. Tăng lương thì nhanh và được ưa thích, nhưng tốn kém và công việc vẫn nhàm chán. Vì vấn đề là sự nhàm chán, kết luận tốt nên nghiêng về job enrichment."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Chemistry 0620",
+   "title": "Pencil lead is not lead",
+   "text": "The 'lead' in a pencil contains no lead metal at all; it is graphite mixed with clay. Graphite's layers slide off onto the paper, leaving a grey line. In 2004, scientists peeled a single layer of graphite, just one atom thick, using sticky tape. This material, called graphene, is extremely strong and conducts electricity very well, and its discovery won a Nobel Prize in 2010.",
+   "think": "Diamond and graphite are both pure carbon. Why do you think one is so hard and the other so soft?"
+  },
+  {
+   "subject": "Business (Edexcel 4BS1)",
+   "title": "The 20% time idea",
+   "text": "Some technology companies have let engineers spend part of their working time on their own projects. Google once encouraged staff to use about 20% of their time this way. Workers said it made them feel trusted and creative, and some well-known products grew from these side projects. It is an example of non-financial motivation: giving people freedom and responsibility rather than just more money.",
+   "think": "If your school gave you one free lesson a week to work on any project, what would you do – and would it make you work harder in other lessons?"
+  }
+ ]
+}
