@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-22",
+ "subjects": [
+  "Biology 0610",
+  "PE 0413"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 1,
+    "marks": 1,
+    "q": "Which part of a cell controls the cell's activities and contains the genetic material?",
+    "options": [
+     "vacuole",
+     "nucleus",
+     "cytoplasm",
+     "cell membrane"
+    ],
+    "answer": 1,
+    "scheme": "Nucleus: contains chromosomes (DNA), controls the cell.",
+    "explain_en": "The nucleus holds the chromosomes, which are made of DNA. DNA carries the instructions for making proteins. By controlling which proteins are made, the nucleus controls what the cell does. The cytoplasm is where most chemical reactions happen. Trap: the cell membrane controls what goes in and out, not the whole cell's activities.",
+    "explain_vi": "Nhân (nucleus) chứa nhiễm sắc thể, được tạo từ DNA. DNA mang chỉ dẫn để tạo protein. Bằng cách quyết định protein nào được tạo, nhân điều khiển hoạt động của tế bào. Tế bào chất (cytoplasm) là nơi diễn ra hầu hết phản ứng hóa học. Bẫy: màng tế bào kiểm soát chất ra vào, không điều khiển mọi hoạt động của tế bào."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Which blood vessels carry blood AWAY from the heart?",
+    "options": [
+     "arteries",
+     "veins",
+     "valves",
+     "capillaries"
+    ],
+    "answer": 0,
+    "scheme": "Arteries carry blood away from the heart; veins carry blood back to the heart.",
+    "explain_en": "A simple memory trick: Arteries go Away from the heart. Veins bring blood back into the heart. Capillaries are the tiny vessels that link arteries and veins. Gas exchange with the muscles happens in the capillaries. Trap: valves are flaps that stop backflow; they are not vessels.",
+    "explain_vi": "Mẹo nhớ: Arteries (động mạch) đi Away, tức là rời khỏi tim. Veins (tĩnh mạch) đưa máu trở về tim. Mao mạch (capillaries) là mạch rất nhỏ nối động mạch và tĩnh mạch. Trao đổi khí với cơ diễn ra ở mao mạch. Bẫy: valves là van ngăn máu chảy ngược, không phải mạch máu."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 1,
+    "marks": 1,
+    "q": "What is an organ?",
+    "options": [
+     "a group of similar cells",
+     "a group of different tissues working together to perform specific functions",
+     "a structure inside the nucleus",
+     "a group of organ systems"
+    ],
+    "answer": 1,
+    "scheme": "Organ = several tissues working together (e.g. stomach, leaf).",
+    "explain_en": "Organisation goes cell → tissue → organ → organ system → organism. An organ is made of several DIFFERENT tissues. For example, the stomach has muscle tissue, glandular tissue and lining tissue. Together they do one job, digesting food. Trap: a group of SIMILAR cells is a tissue, not an organ.",
+    "explain_vi": "Thứ tự tổ chức là tế bào → mô → cơ quan → hệ cơ quan → cơ thể. Cơ quan (organ) gồm nhiều loại mô KHÁC nhau. Ví dụ dạ dày có mô cơ, mô tuyến và mô lót. Chúng cùng làm một việc là tiêu hóa thức ăn. Bẫy: nhóm tế bào GIỐNG nhau là mô (tissue), không phải cơ quan."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Which part of the blood helps the blood to clot when you cut your knee?",
+    "options": [
+     "red blood cells",
+     "platelets",
+     "plasma",
+     "white blood cells"
+    ],
+    "answer": 1,
+    "scheme": "Platelets: clotting. Plasma: transports. RBC: oxygen. WBC: fight infection.",
+    "explain_en": "Blood has four main parts, each with its own job. Platelets are tiny cell fragments that help blood clot at a wound. Red blood cells carry oxygen. White blood cells fight infection. Plasma is the liquid that carries everything, such as glucose, carbon dioxide and hormones. Trap: white blood cells protect against germs but do not form the clot.",
+    "explain_vi": "Máu có bốn thành phần chính, mỗi phần một nhiệm vụ. Tiểu cầu (platelets) là mảnh tế bào nhỏ giúp máu đông ở vết thương. Hồng cầu chở oxy. Bạch cầu chống nhiễm trùng. Huyết tương (plasma) là phần lỏng chở mọi thứ như glucose, carbon dioxide và hormone. Bẫy: bạch cầu chống vi khuẩn nhưng không tạo cục máu đông."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 1,
+    "marks": 1,
+    "q": "Which structure is found in a bacterial cell but NOT in a plant cell?",
+    "options": [
+     "cell membrane",
+     "ribosome",
+     "plasmid",
+     "cell wall"
+    ],
+    "answer": 2,
+    "scheme": "Bacteria: no nucleus, circular DNA + plasmids; plant cells have no plasmids.",
+    "explain_en": "Bacterial cells have no nucleus. Their DNA is a single circular loop in the cytoplasm. Many bacteria also have small extra rings of DNA called plasmids. Plant cells do not have plasmids. Trap: both plant and bacterial cells have a cell wall, ribosomes and a cell membrane.",
+    "explain_vi": "Tế bào vi khuẩn không có nhân. DNA của chúng là một vòng tròn nằm trong tế bào chất. Nhiều vi khuẩn còn có những vòng DNA nhỏ gọi là plasmid. Tế bào thực vật không có plasmid. Bẫy: cả tế bào thực vật và vi khuẩn đều có thành tế bào, ribosome và màng tế bào."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "A 15-year-old has a stroke volume of 70 mL and a resting heart rate of 60 beats per minute. What is her cardiac output?",
+    "options": [
+     "42 L/min",
+     "4.2 L/min",
+     "130 mL/min",
+     "0.86 L/min"
+    ],
+    "answer": 1,
+    "scheme": "Cardiac output = stroke volume × heart rate = 70 mL × 60 = 4200 mL/min = 4.2 L/min.",
+    "explain_en": "Cardiac output is the volume of blood the heart pumps in one minute. It equals stroke volume times heart rate. 70 mL × 60 = 4200 mL per minute. There are 1000 mL in a litre, so this is 4.2 L/min. Trap: adding 70 and 60 makes no sense; volume per beat times beats per minute gives volume per minute.",
+    "explain_vi": "Cardiac output là thể tích máu tim bơm trong một phút. Nó bằng stroke volume nhân heart rate. 70 mL × 60 = 4200 mL mỗi phút. 1 lít có 1000 mL, nên kết quả là 4,2 L/phút. Bẫy: cộng 70 với 60 là vô nghĩa; thể tích mỗi nhịp nhân số nhịp mỗi phút mới ra thể tích mỗi phút."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 2,
+    "marks": 1,
+    "q": "Why does a sperm cell have many mitochondria in its middle section?",
+    "options": [
+     "to carry the genetic material",
+     "to make the cell lighter",
+     "to store food for the embryo",
+     "to release energy for swimming to the egg"
+    ],
+    "answer": 3,
+    "scheme": "Sperm: many mitochondria release energy (respiration) for the tail to swim.",
+    "explain_en": "A sperm cell has to swim a long way to reach the egg. Its tail moves to push it along, and movement needs energy. Mitochondria release energy by aerobic respiration. So the middle section is packed with mitochondria to power the tail. Trap: food for the embryo is stored in the egg cell's cytoplasm, not in the sperm.",
+    "explain_vi": "Tinh trùng phải bơi một quãng dài để tới trứng. Đuôi của nó chuyển động để đẩy nó đi, và chuyển động cần năng lượng. Ty thể giải phóng năng lượng bằng hô hấp hiếu khí. Vì vậy phần giữa chứa rất nhiều ty thể để cung cấp năng lượng cho đuôi. Bẫy: thức ăn dự trữ cho phôi nằm trong tế bào chất của trứng, không phải ở tinh trùng."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "Which statement about veins is correct?",
+    "options": [
+     "their walls are one cell thick",
+     "they have thick muscular walls to cope with high pressure",
+     "they have valves to stop blood flowing backwards",
+     "they carry blood away from the heart"
+    ],
+    "answer": 2,
+    "scheme": "Veins: low pressure, thinner walls, wide lumen, valves prevent backflow.",
+    "explain_en": "By the time blood reaches the veins, its pressure is low. Veins have thinner walls and a wide space inside, called the lumen. Because the pressure is low, blood could flow backwards, so veins have valves. Squeezing from nearby muscles helps push the blood back to the heart. Trap: thick muscular walls belong to arteries, and walls one cell thick belong to capillaries.",
+    "explain_vi": "Khi máu tới tĩnh mạch, áp suất đã thấp. Tĩnh mạch có thành mỏng hơn và lòng mạch (lumen) rộng. Vì áp suất thấp, máu có thể chảy ngược, nên tĩnh mạch có van (valves). Cơ xung quanh co bóp giúp đẩy máu về tim. Bẫy: thành cơ dày là của động mạch, còn thành dày một lớp tế bào là của mao mạch."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 2,
+    "marks": 1,
+    "q": "A cell is 8 mm long in a drawing made at ×400. What is its actual length?",
+    "options": [
+     "3.2 mm",
+     "2 µm",
+     "200 µm",
+     "20 µm"
+    ],
+    "answer": 3,
+    "scheme": "Actual = image ÷ magnification = 8 mm ÷ 400 = 0.02 mm = 20 µm.",
+    "explain_en": "Use actual size = image size ÷ magnification. 8 mm ÷ 400 = 0.02 mm. Change to micrometres by multiplying by 1000. 0.02 × 1000 = 20 µm. Trap: multiplying 8 by 400 gives a size bigger than the drawing, which cannot be right for a real cell.",
+    "explain_vi": "Dùng công thức kích thước thật = kích thước ảnh ÷ độ phóng đại. 8 mm ÷ 400 = 0,02 mm. Đổi sang micromet bằng cách nhân 1000. 0,02 × 1000 = 20 µm. Bẫy: nhân 8 với 400 ra kích thước lớn hơn cả hình vẽ, không thể đúng với một tế bào thật."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 3,
+    "q": "Describe the path of blood through the heart, starting from blood returning from the body.",
+    "scheme": "Vena cava → right atrium [1]\nRight ventricle → pulmonary artery to lungs [1]\nPulmonary vein → left atrium → left ventricle → aorta to body [1]",
+    "explain_en": "Blood from the body enters through the vena cava into the right atrium. It passes down into the right ventricle, which pumps it through the pulmonary artery to the lungs. In the lungs it picks up oxygen. It returns through the pulmonary vein into the left atrium, then the left ventricle. The left ventricle pumps it out through the aorta to the body.",
+    "explain_vi": "Máu từ cơ thể vào qua tĩnh mạch chủ (vena cava) tới tâm nhĩ phải (right atrium). Nó xuống tâm thất phải (right ventricle), nơi bơm máu qua động mạch phổi (pulmonary artery) lên phổi. Ở phổi máu nhận oxy. Máu quay về qua tĩnh mạch phổi (pulmonary vein) vào tâm nhĩ trái, rồi tâm thất trái. Tâm thất trái bơm máu ra động mạch chủ (aorta) đi khắp cơ thể."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 3,
+    "marks": 1,
+    "q": "Xylem vessels are made of dead cells with no end walls, joined into long hollow tubes. Why is this an advantage?",
+    "options": [
+     "the cells can photosynthesise more",
+     "sugar can be stored in the empty cells",
+     "the dead cells release energy for transport",
+     "water can flow up the plant in a continuous column without obstruction"
+    ],
+    "answer": 3,
+    "scheme": "Xylem: no end walls/contents → continuous tube → water and mineral ions flow freely; lignin strengthens.",
+    "explain_en": "Xylem carries water and mineral ions from the roots to the leaves. The cells are dead and have no contents or end walls. This makes a long, open tube, like a drinking straw. Water can move up in a continuous column with nothing blocking it. Trap: dead cells cannot respire, so they do not release energy; sugar is moved in phloem, not xylem.",
+    "explain_vi": "Mạch gỗ (xylem) dẫn nước và ion khoáng từ rễ lên lá. Các tế bào đã chết, không có chất bên trong và không có vách ngăn hai đầu. Nhờ vậy tạo thành ống dài thông suốt, giống ống hút. Nước đi lên thành cột liên tục, không bị cản. Bẫy: tế bào chết không hô hấp nên không giải phóng năng lượng; đường được vận chuyển trong mạch rây (phloem), không phải xylem."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 1,
+    "q": "During a race, a runner's stroke volume rises to 120 mL and her heart rate to 150 bpm. What is her cardiac output now?",
+    "options": [
+     "180 L/min",
+     "270 L/min",
+     "18 L/min",
+     "1.8 L/min"
+    ],
+    "answer": 2,
+    "scheme": "CO = 120 mL × 150 = 18 000 mL/min = 18 L/min.",
+    "explain_en": "Use cardiac output = stroke volume × heart rate. 120 × 150 = 18 000 mL per minute. Divide by 1000 to change to litres: 18 L/min. That is more than four times her resting value. Trap: forgetting to convert mL to L, or dropping a zero, gives 1.8 or 180.",
+    "explain_vi": "Dùng cardiac output = stroke volume × heart rate. 120 × 150 = 18 000 mL mỗi phút. Chia 1000 để đổi sang lít: 18 L/phút. Gấp hơn bốn lần lúc nghỉ. Bẫy: quên đổi mL sang L, hoặc thiếu một số 0, sẽ ra 1,8 hoặc 180."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 3,
+    "marks": 1,
+    "q": "A cell has a cell wall, a nucleus and a large vacuole, but NO chloroplasts. Where in a plant is it most likely found?",
+    "options": [
+     "in the root",
+     "in a guard cell",
+     "in the palisade layer of a leaf",
+     "on the upper surface of a leaf exposed to light"
+    ],
+    "answer": 0,
+    "scheme": "Plant cell (wall, vacuole) without chloroplasts → no light → root.",
+    "explain_en": "The cell wall and large vacuole show it is a plant cell. Chloroplasts are only useful where there is light for photosynthesis. Roots grow underground in the dark. So root cells do not need chloroplasts. Trap: palisade cells and guard cells are in leaves and do contain chloroplasts.",
+    "explain_vi": "Thành tế bào và không bào lớn cho thấy đây là tế bào thực vật. Lục lạp chỉ có ích ở nơi có ánh sáng để quang hợp. Rễ mọc dưới đất, trong bóng tối. Vì vậy tế bào rễ không cần lục lạp. Bẫy: tế bào palisade và tế bào khí khổng (guard cell) nằm ở lá và có lục lạp."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain why the wall of the left ventricle is thicker than the wall of the right ventricle.",
+    "scheme": "Left ventricle pumps blood to the whole body / right pumps only to the lungs [1]\nMore muscle gives stronger contraction / higher pressure [1]\nHigh pressure needed to push blood a long distance (lungs are close; high pressure would damage them) [1]",
+    "explain_en": "Compare where each side sends its blood. The right ventricle only pumps blood to the lungs, which are very close. The left ventricle pumps blood all around the body, out to the toes and back. A thicker muscle wall contracts more strongly and creates a higher pressure. That high pressure is needed to push blood such a long way.",
+    "explain_vi": "So sánh nơi mỗi bên gửi máu tới. Tâm thất phải chỉ bơm máu lên phổi, rất gần. Tâm thất trái bơm máu đi khắp cơ thể, xuống tận ngón chân rồi quay lại. Thành cơ dày hơn co mạnh hơn và tạo áp suất cao hơn. Áp suất cao đó cần để đẩy máu đi xa như vậy."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 3,
+    "marks": 3,
+    "q": "An egg cell is much larger than a sperm cell and cannot move. Explain how its structure is adapted to its function.",
+    "scheme": "Large cytoplasm with energy store / food reserves [1]\nto feed the embryo after fertilisation (until it implants) [1]\nJelly coat / membrane changes after fertilisation so only one sperm enters [1]",
+    "explain_en": "The egg cell's job is to join with one sperm and then feed the new embryo. It does not need to move, so it can be large. Its big cytoplasm stores food and energy for the first cell divisions. After one sperm enters, its jelly coat changes. This stops any other sperm getting in, so the embryo has the right number of chromosomes.",
+    "explain_vi": "Nhiệm vụ của trứng là kết hợp với một tinh trùng rồi nuôi phôi mới. Nó không cần di chuyển nên có thể lớn. Tế bào chất lớn của trứng dự trữ thức ăn và năng lượng cho những lần phân chia đầu tiên. Sau khi một tinh trùng đi vào, lớp vỏ thạch (jelly coat) thay đổi. Điều này ngăn tinh trùng khác vào, để phôi có đúng số nhiễm sắc thể."
+   }
+  ],
+  [
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Which chamber of the heart pumps blood to the lungs?",
+    "options": [
+     "left atrium",
+     "right atrium",
+     "left ventricle",
+     "right ventricle"
+    ],
+    "answer": 3,
+    "scheme": "Right ventricle → pulmonary artery → lungs.",
+    "explain_en": "The heart has four chambers: two atria on top and two ventricles below. Ventricles are the pumping chambers that push blood out of the heart. The right side deals with deoxygenated blood from the body. So the right ventricle pumps it to the lungs. Trap: the left ventricle pumps blood to the body, not the lungs.",
+    "explain_vi": "Tim có bốn ngăn: hai tâm nhĩ ở trên và hai tâm thất ở dưới. Tâm thất là ngăn bơm, đẩy máu ra khỏi tim. Bên phải nhận máu nghèo oxy từ cơ thể. Vì vậy tâm thất phải bơm máu lên phổi. Bẫy: tâm thất trái bơm máu đi cơ thể, không phải lên phổi."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the function of the cell membrane?",
+    "options": [
+     "gives the cell a fixed shape",
+     "controls which substances enter and leave the cell",
+     "stores cell sap",
+     "makes proteins"
+    ],
+    "answer": 1,
+    "scheme": "Membrane: partially permeable, controls movement in/out.",
+    "explain_en": "The cell membrane is a thin layer around every cell. It is partially permeable, so it lets some substances through but not others. This controls what enters and leaves the cell. Ribosomes make proteins, and the vacuole stores cell sap. Trap: the rigid cell wall, not the membrane, gives plant cells a fixed shape.",
+    "explain_vi": "Màng tế bào là lớp mỏng bao quanh mọi tế bào. Nó có tính thấm chọn lọc (partially permeable), cho một số chất qua và giữ lại chất khác. Nhờ vậy nó kiểm soát chất ra vào tế bào. Ribosome tạo protein, còn không bào chứa dịch bào. Bẫy: thành tế bào cứng, không phải màng, giữ hình dạng cố định cho tế bào thực vật."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "What is stroke volume?",
+    "options": [
+     "the volume of blood pumped out of the left ventricle in one beat",
+     "the volume of air in one breath",
+     "the volume of blood pumped in one minute",
+     "the number of heart beats per minute"
+    ],
+    "answer": 0,
+    "scheme": "Stroke volume = blood ejected by the (left) ventricle per beat.",
+    "explain_en": "Stroke volume is how much blood the heart pushes out in one beat. It is measured from the left ventricle, in millilitres. Heart rate is the number of beats per minute. Multiply them to get cardiac output, the volume per minute. Trap: the volume of air in one breath is tidal volume, from the breathing system.",
+    "explain_vi": "Stroke volume là lượng máu tim đẩy ra trong một nhịp. Nó được đo từ tâm thất trái, tính bằng mL. Heart rate là số nhịp mỗi phút. Nhân hai số này ra cardiac output, thể tích mỗi phút. Bẫy: thể tích khí trong một nhịp thở là tidal volume, thuộc hệ hô hấp."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 1,
+    "marks": 1,
+    "q": "What does the large permanent vacuole in a plant cell contain?",
+    "options": [
+     "DNA",
+     "cell sap",
+     "cellulose",
+     "chlorophyll"
+    ],
+    "answer": 1,
+    "scheme": "Vacuole: cell sap (water, sugars, salts); keeps the cell firm.",
+    "explain_en": "Most plant cells have one large permanent vacuole. It is filled with cell sap, a solution of water, sugars and salts. When it is full, it presses outwards on the cell wall. This keeps the cell firm, which helps support the plant. Trap: chlorophyll is in chloroplasts, and cellulose makes the cell wall.",
+    "explain_vi": "Hầu hết tế bào thực vật có một không bào lớn cố định. Nó chứa dịch bào (cell sap), là dung dịch nước, đường và muối. Khi đầy, nó ép ra ngoài lên thành tế bào. Điều này giữ tế bào căng, giúp nâng đỡ cây. Bẫy: diệp lục nằm trong lục lạp, còn cellulose tạo nên thành tế bào."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the main job of white blood cells?",
+    "options": [
+     "to carry oxygen",
+     "to fight infection",
+     "to carry glucose",
+     "to clot the blood"
+    ],
+    "answer": 1,
+    "scheme": "White blood cells: defend against pathogens.",
+    "explain_en": "White blood cells are part of the body's defence system. Some engulf germs, and others make antibodies. This protects athletes from illness so they can keep training. Red blood cells carry oxygen, and plasma carries glucose. Trap: clotting is done by platelets.",
+    "explain_vi": "Bạch cầu là một phần của hệ phòng thủ cơ thể. Một số nuốt vi khuẩn, số khác tạo kháng thể. Điều này giúp vận động viên không bị ốm để tiếp tục tập luyện. Hồng cầu chở oxy, còn huyết tương chở glucose. Bẫy: đông máu là việc của tiểu cầu."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 2,
+    "marks": 1,
+    "q": "Which list shows a specialised cell matched correctly to one adaptation?",
+    "options": [
+     "nerve cell – long, so it can carry impulses over long distances",
+     "palisade cell – no chloroplasts so light passes through",
+     "root hair cell – many chloroplasts to absorb light",
+     "red blood cell – large nucleus to control oxygen uptake"
+    ],
+    "answer": 0,
+    "scheme": "Nerve cell: long axon carries impulses far.",
+    "explain_en": "Check each adaptation against the cell's job. A nerve cell carries electrical impulses around the body, so being long helps it reach far. Red blood cells have NO nucleus, to fit in more haemoglobin. Root hair cells are underground, so they have no chloroplasts. Trap: palisade cells are PACKED with chloroplasts for photosynthesis.",
+    "explain_vi": "Kiểm tra từng đặc điểm với nhiệm vụ của tế bào. Tế bào thần kinh dẫn xung điện khắp cơ thể, nên dài giúp nó vươn xa. Hồng cầu KHÔNG có nhân, để chứa nhiều haemoglobin hơn. Tế bào lông hút ở dưới đất nên không có lục lạp. Bẫy: tế bào palisade chứa RẤT NHIỀU lục lạp để quang hợp."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "Why do arteries have thick, elastic, muscular walls?",
+    "options": [
+     "to stop blood flowing backwards",
+     "to allow gases to diffuse through them",
+     "to carry blood at low pressure",
+     "to withstand and maintain the high pressure of blood from the heart"
+    ],
+    "answer": 3,
+    "scheme": "Arteries: high pressure → thick muscular, elastic walls; narrow lumen.",
+    "explain_en": "Arteries receive blood straight from the ventricles, so the pressure is high. Thick walls stop them bursting. Elastic tissue stretches with each beat and then springs back, keeping the blood moving. That is what you feel as a pulse. Trap: thin walls for diffusion belong to capillaries, and valves to stop backflow belong to veins.",
+    "explain_vi": "Động mạch nhận máu trực tiếp từ tâm thất, nên áp suất cao. Thành dày giúp chúng không bị vỡ. Mô đàn hồi giãn ra mỗi nhịp rồi co lại, giữ cho máu tiếp tục chảy. Đó là nhịp mạch bạn cảm nhận được. Bẫy: thành mỏng để khuếch tán là của mao mạch, còn van chống chảy ngược là của tĩnh mạch."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 2,
+    "marks": 1,
+    "q": "An image of a cell is 15 mm long. The real cell is 50 µm long. What is the magnification?",
+    "options": [
+     "×3",
+     "×3000",
+     "×0.3",
+     "×300"
+    ],
+    "answer": 3,
+    "scheme": "Same units: 15 mm = 15 000 µm; 15 000 ÷ 50 = ×300.",
+    "explain_en": "Magnification = image size ÷ actual size, in the same units. Change 15 mm to micrometres: 15 × 1000 = 15 000 µm. Then 15 000 ÷ 50 = 300. So the magnification is ×300. Trap: dividing 15 by 50 without changing units gives 0.3, which would mean the image is smaller than the cell.",
+    "explain_vi": "Độ phóng đại = kích thước ảnh ÷ kích thước thật, cùng đơn vị. Đổi 15 mm sang micromet: 15 × 1000 = 15 000 µm. Rồi 15 000 ÷ 50 = 300. Vậy độ phóng đại là ×300. Bẫy: lấy 15 chia 50 mà không đổi đơn vị ra 0,3, nghĩa là ảnh nhỏ hơn tế bào thật – vô lý."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "Using the formula 220 − age, what is the estimated maximum heart rate of a 14-year-old?",
+    "options": [
+     "186 bpm",
+     "206 bpm",
+     "234 bpm",
+     "200 bpm"
+    ],
+    "answer": 1,
+    "scheme": "Max HR ≈ 220 − age = 220 − 14 = 206 bpm.",
+    "explain_en": "A simple estimate of maximum heart rate is 220 minus your age. For a 14-year-old: 220 − 14 = 206 beats per minute. Coaches use this to set training zones. For example, aerobic training is often about 60–80% of maximum. Trap: adding the age gives 234, which is far too high.",
+    "explain_vi": "Ước tính đơn giản cho nhịp tim tối đa là 220 trừ tuổi. Với bạn 14 tuổi: 220 − 14 = 206 nhịp/phút. Huấn luyện viên dùng số này để đặt vùng tập. Ví dụ tập aerobic thường khoảng 60–80% mức tối đa. Bẫy: cộng tuổi vào ra 234, quá cao."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 2,
+    "marks": 2,
+    "q": "State TWO differences between a plant cell and an animal cell.",
+    "scheme": "Any two: plant has cellulose cell wall, animal does not [1]; plant has chloroplasts, animal does not [1]; plant has large permanent vacuole, animal has none/small temporary ones [1]\nMax 2",
+    "explain_en": "Start from what both have: nucleus, cytoplasm, cell membrane, mitochondria and ribosomes. Then list what only plant cells have. Plant cells have a cellulose cell wall. They have chloroplasts for photosynthesis. They have a large permanent vacuole full of cell sap. Write each as a full comparison, e.g. 'plant cells have a cell wall but animal cells do not'.",
+    "explain_vi": "Bắt đầu từ những gì cả hai đều có: nhân, tế bào chất, màng, ty thể và ribosome. Rồi liệt kê những gì chỉ tế bào thực vật có. Tế bào thực vật có thành tế bào cellulose. Chúng có lục lạp để quang hợp. Chúng có không bào lớn cố định chứa dịch bào. Viết thành câu so sánh đầy đủ, ví dụ 'plant cells have a cell wall but animal cells do not'."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 1,
+    "q": "A trained athlete has a resting heart rate of 50 bpm, but the same resting cardiac output as an untrained person (about 5 L/min). What must be true?",
+    "options": [
+     "her heart is weaker",
+     "her blood has fewer red cells",
+     "her stroke volume is smaller",
+     "her stroke volume is larger"
+    ],
+    "answer": 3,
+    "scheme": "CO = SV × HR; same CO with lower HR → higher SV (bradycardia from training, stronger heart).",
+    "explain_en": "Use cardiac output = stroke volume × heart rate. If cardiac output stays the same but heart rate falls, stroke volume must rise. Here 5000 mL ÷ 50 = 100 mL per beat. Training makes the heart muscle bigger and stronger, so it pumps more blood each beat. Trap: a low resting heart rate in an athlete is a sign of a stronger heart, not a weaker one.",
+    "explain_vi": "Dùng cardiac output = stroke volume × heart rate. Nếu cardiac output không đổi mà nhịp tim giảm, stroke volume phải tăng. Ở đây 5000 mL ÷ 50 = 100 mL mỗi nhịp. Tập luyện làm cơ tim to và khỏe hơn, nên mỗi nhịp bơm được nhiều máu hơn. Bẫy: nhịp tim nghỉ thấp ở vận động viên là dấu hiệu tim khỏe hơn, không phải yếu hơn."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 3,
+    "marks": 1,
+    "q": "A student says: 'Bacteria have no nucleus, so they have no DNA.' Why is this wrong?",
+    "options": [
+     "bacteria get DNA from the cells they infect",
+     "bacteria store DNA in their cell wall",
+     "bacteria have DNA as a circular chromosome loose in the cytoplasm",
+     "bacteria use mitochondria instead of DNA"
+    ],
+    "answer": 2,
+    "scheme": "Bacteria: no nucleus but DNA as a circular chromosome (+ plasmids) in cytoplasm.",
+    "explain_en": "Every living cell needs DNA to carry its instructions. In plant and animal cells, DNA is kept inside a nucleus. Bacteria have no nucleus, but they still have DNA. It is a single circular chromosome lying free in the cytoplasm, often with extra plasmids. Trap: bacteria have no mitochondria at all.",
+    "explain_vi": "Mọi tế bào sống đều cần DNA để mang chỉ dẫn. Ở tế bào thực vật và động vật, DNA nằm trong nhân. Vi khuẩn không có nhân nhưng vẫn có DNA. Đó là một nhiễm sắc thể vòng nằm tự do trong tế bào chất, thường kèm các plasmid. Bẫy: vi khuẩn hoàn toàn không có ty thể."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain how blood is redistributed during a basketball match and why this helps performance.",
+    "scheme": "More blood goes to working muscles / less to digestive system (stomach, intestines) [1]\nArterioles to muscles dilate (vasodilation); arterioles to gut constrict (vasoconstriction) [1]\nMore oxygen/glucose delivered to muscles and more CO2/lactic acid removed, so muscles can keep working [1]",
+    "explain_en": "At rest, a lot of blood goes to the stomach and intestines. During a match, the working muscles need much more oxygen. Blood vessels leading to the muscles widen, called vasodilation. Vessels leading to the gut narrow, called vasoconstriction. So more blood brings oxygen and glucose to the muscles and removes carbon dioxide, helping the player keep going.",
+    "explain_vi": "Khi nghỉ, nhiều máu đi tới dạ dày và ruột. Trong trận đấu, cơ đang hoạt động cần nhiều oxy hơn hẳn. Mạch máu dẫn tới cơ giãn ra, gọi là vasodilation. Mạch máu dẫn tới ruột co lại, gọi là vasoconstriction. Nhờ vậy nhiều máu hơn mang oxy và glucose tới cơ, mang carbon dioxide đi, giúp cầu thủ chơi bền hơn."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 3,
+    "marks": 1,
+    "q": "Which example is an organ system, not an organ?",
+    "options": [
+     "the digestive system: mouth, stomach, intestines and liver working together",
+     "the stomach",
+     "the leaf",
+     "the heart"
+    ],
+    "answer": 0,
+    "scheme": "Organ system = several organs working together.",
+    "explain_en": "An organ is made of several tissues doing one job, like the stomach, heart or leaf. An organ system is a group of ORGANS working together. The digestive system includes the mouth, stomach, intestines and liver. Together they break down and absorb food. Trap: the heart is a single organ; with the blood vessels it forms the circulatory system.",
+    "explain_vi": "Cơ quan gồm nhiều mô cùng làm một việc, như dạ dày, tim hay lá. Hệ cơ quan là nhóm các CƠ QUAN cùng làm việc. Hệ tiêu hóa gồm miệng, dạ dày, ruột và gan. Chúng cùng phân giải và hấp thụ thức ăn. Bẫy: tim chỉ là một cơ quan; cùng với mạch máu nó tạo nên hệ tuần hoàn."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Organisation of the organism",
+    "level": 3,
+    "marks": 3,
+    "q": "A student looks at onion epidermis cells under a microscope and sees no chloroplasts. Suggest and explain why.",
+    "scheme": "Onion bulb grows underground / cells not exposed to light [1]\nNo photosynthesis happens there [1]\nSo chloroplasts are not needed (energy is not wasted making them) [1]",
+    "explain_en": "Onion epidermis is taken from the bulb, which grows under the soil. Light does not reach these cells. Chloroplasts are only useful for photosynthesis, which needs light. So the cells do not have chloroplasts. They are still plant cells, because they have a cell wall and a large vacuole.",
+    "explain_vi": "Biểu bì hành được lấy từ củ hành, mọc dưới đất. Ánh sáng không tới được các tế bào này. Lục lạp chỉ có ích để quang hợp, mà quang hợp cần ánh sáng. Vì vậy các tế bào không có lục lạp. Chúng vẫn là tế bào thực vật, vì có thành tế bào và không bào lớn."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Biology 0610",
+   "title": "Your body's cell count",
+   "text": "Scientists estimate that an adult human body is made of about 30 trillion human cells. Around 84% of them are red blood cells, which are tiny and have no nucleus. A single red blood cell lives about 120 days, so your bone marrow makes about 2 million new ones every second. You also carry roughly as many bacterial cells as human cells, mostly in your gut.",
+   "think": "If most of your cells are red blood cells, why do you think we still say the body is 'organised' into tissues and organs?"
+  },
+  {
+   "subject": "PE 0413",
+   "title": "A heart that beats 40 times a minute",
+   "text": "A normal teenager's resting heart rate is about 60–100 beats per minute. Some elite endurance athletes, like top cyclists and rowers, have resting rates below 40. Years of training make their heart muscle larger and stronger, so each beat pumps much more blood. Their heart can rest more between beats while still delivering the same oxygen.",
+   "think": "Count your own resting pulse for 15 seconds and multiply by 4. How do you think it would change after six months of regular running?"
+  }
+ ]
+}
