@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-23",
+ "subjects": [
+  "Physics 0625",
+  "Computer Science 0478"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 1,
+    "marks": 1,
+    "q": "In which state of matter are the particles close together but able to move past each other?",
+    "options": [
+     "liquid",
+     "solid",
+     "gas",
+     "all three states"
+    ],
+    "answer": 0,
+    "scheme": "Solid: fixed positions, vibrate. Liquid: close, move past each other. Gas: far apart, fast, random.",
+    "explain_en": "Picture the particles in each state. In a solid they are packed tightly in fixed positions and only vibrate. In a liquid they are still close together, but they can slide past each other, so liquids flow. In a gas they are far apart and move quickly in all directions. Trap: liquids are NOT much more spread out than solids; that is why they are hard to compress.",
+    "explain_vi": "Hãy hình dung các hạt trong từng thể. Ở thể rắn, hạt xếp sát nhau ở vị trí cố định và chỉ dao động. Ở thể lỏng, hạt vẫn gần nhau nhưng trượt qua nhau được, nên chất lỏng chảy được. Ở thể khí, hạt cách xa nhau và chuyển động nhanh theo mọi hướng. Bẫy: chất lỏng KHÔNG thưa hơn chất rắn nhiều; vì vậy chất lỏng khó nén."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 1,
+    "marks": 1,
+    "q": "What is an echo check?",
+    "options": [
+     "a value calculated from the data is sent with it",
+     "the receiver sends the data back to the sender, which compares it with the original",
+     "the receiver sends a message back only when a packet arrives correctly",
+     "an extra bit is added to make the number of 1s even or odd"
+    ],
+    "answer": 1,
+    "scheme": "Echo check: data sent back to sender and compared; mismatch → error (resend).",
+    "explain_en": "In an echo check, the receiver sends a copy of the data straight back. The sender compares the returned copy with the original. If they are different, an error happened, so the data is sent again. One weakness is that the error might have happened on the way back. Trap: adding an extra bit is a parity check, and sending an acknowledgement is ARQ.",
+    "explain_vi": "Trong echo check, bên nhận gửi ngay một bản sao dữ liệu trở lại. Bên gửi so sánh bản trả về với bản gốc. Nếu khác nhau là đã có lỗi, nên dữ liệu được gửi lại. Một điểm yếu là lỗi có thể xảy ra ở chiều gửi về. Bẫy: thêm một bit là parity check, còn gửi tin xác nhận là ARQ."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 1,
+    "marks": 1,
+    "q": "What is 27 °C in kelvin?",
+    "options": [
+     "300 K",
+     "−246 K",
+     "2700 K",
+     "27 K"
+    ],
+    "answer": 0,
+    "scheme": "T(K) = θ(°C) + 273 = 27 + 273 = 300 K.",
+    "explain_en": "To change Celsius to kelvin, add 273. 27 + 273 = 300 K. The kelvin scale starts at absolute zero, where particles have the least possible energy. Absolute zero is −273 °C, which is 0 K. Trap: subtracting 273 gives a negative kelvin value, which is impossible.",
+    "explain_vi": "Để đổi độ C sang kelvin, cộng thêm 273. 27 + 273 = 300 K. Thang kelvin bắt đầu từ độ không tuyệt đối, nơi các hạt có năng lượng ít nhất có thể. Độ không tuyệt đối là −273 °C, tức 0 K. Bẫy: trừ 273 ra số kelvin âm, điều không thể xảy ra."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 1,
+    "marks": 1,
+    "q": "In public key (asymmetric) encryption, which key is used to DECRYPT a message sent to you?",
+    "options": [
+     "a key shared by everyone",
+     "the sender's public key",
+     "your private key",
+     "your public key"
+    ],
+    "answer": 2,
+    "scheme": "Asymmetric: encrypt with receiver's public key; only receiver's private key decrypts.",
+    "explain_en": "Asymmetric encryption uses a pair of keys. Your public key can be given to anyone, and they use it to encrypt messages to you. Only your private key can decrypt those messages. You never share the private key. Trap: the public key cannot unlock what it locked; that is the whole point.",
+    "explain_vi": "Mã hóa bất đối xứng dùng một cặp khóa. Khóa công khai (public key) của bạn có thể đưa cho mọi người, và họ dùng nó để mã hóa tin gửi bạn. Chỉ khóa riêng (private key) của bạn mới giải mã được. Bạn không bao giờ chia sẻ khóa riêng. Bẫy: khóa công khai không mở được thứ nó đã khóa; đó chính là ý tưởng chính."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 1,
+    "marks": 1,
+    "q": "Using the particle model, what causes the pressure of a gas in a container?",
+    "options": [
+     "the particles are stationary and press on the walls",
+     "the walls push on the gas",
+     "its particles collide with the walls and exert a force on them",
+     "its particles are attracted to the walls"
+    ],
+    "answer": 2,
+    "scheme": "Gas pressure: particles hit walls → change of momentum → force on area.",
+    "explain_en": "Gas particles move quickly in random directions. They keep hitting the walls of the container. Each collision pushes on the wall with a small force. Millions of collisions every second, spread over the wall's area, create the pressure. Trap: the particles are moving, not sitting still and pressing.",
+    "explain_vi": "Các hạt khí chuyển động nhanh theo hướng ngẫu nhiên. Chúng liên tục va vào thành bình. Mỗi va chạm đẩy lên thành một lực nhỏ. Hàng triệu va chạm mỗi giây, trải trên diện tích thành bình, tạo ra áp suất. Bẫy: các hạt đang chuyển động, không đứng yên mà ép lên thành."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 2,
+    "marks": 1,
+    "q": "A gas in a sealed container of fixed volume is heated. Why does its pressure increase?",
+    "options": [
+     "the particles get bigger",
+     "the number of particles increases",
+     "the particles stop moving",
+     "the particles move faster and hit the walls more often and harder"
+    ],
+    "answer": 3,
+    "scheme": "Higher temperature → faster particles → more frequent, harder collisions → higher pressure.",
+    "explain_en": "Heating gives the particles more kinetic energy, so they move faster. Faster particles hit the walls more often. Each hit is also harder, with a bigger force. More force on the same area means higher pressure. Trap: the particles do not grow, and no new particles appear in a sealed container.",
+    "explain_vi": "Đun nóng làm các hạt có thêm động năng, nên chuyển động nhanh hơn. Hạt nhanh hơn va vào thành thường xuyên hơn. Mỗi lần va cũng mạnh hơn, lực lớn hơn. Lực lớn hơn trên cùng diện tích nghĩa là áp suất cao hơn. Bẫy: các hạt không to ra, và trong bình kín không có thêm hạt mới."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 2,
+    "marks": 1,
+    "q": "Using ODD parity, what parity bit should be added to the 7-bit data 1010110?",
+    "options": [
+     "it depends on the sender",
+     "0",
+     "1",
+     "no bit is needed"
+    ],
+    "answer": 2,
+    "scheme": "1010110 has four 1s (even) → odd parity needs one more 1 → parity bit 1.",
+    "explain_en": "Count the 1s in 1010110: there are four. With odd parity, the total number of 1s, including the parity bit, must be odd. Four is even, so we need one more 1. The parity bit is therefore 1, giving five 1s. Trap: with even parity the answer would be 0, so always check which type is used.",
+    "explain_vi": "Đếm số bit 1 trong 1010110: có bốn. Với parity lẻ (odd), tổng số bit 1, kể cả bit parity, phải là số lẻ. Bốn là số chẵn, nên cần thêm một bit 1. Vậy bit parity là 1, tổng là năm bit 1. Bẫy: với parity chẵn đáp án sẽ là 0, nên luôn kiểm tra loại parity."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 2,
+    "marks": 1,
+    "q": "How much energy is needed to heat 2.0 kg of water by 15 °C? (specific heat capacity of water = 4200 J/(kg °C))",
+    "options": [
+     "4215 J",
+     "126 000 J",
+     "63 000 J",
+     "8400 J"
+    ],
+    "answer": 1,
+    "scheme": "ΔE = mcΔθ = 2.0 × 4200 × 15 = 126 000 J.",
+    "explain_en": "Use ΔE = m c Δθ. m is 2.0 kg, c is 4200 J/(kg °C) and Δθ is 15 °C. 2.0 × 4200 = 8400. 8400 × 15 = 126 000 J. Trap: stopping after 2.0 × 4200 forgets the temperature change.",
+    "explain_vi": "Dùng ΔE = m c Δθ. m là 2,0 kg, c là 4200 J/(kg °C) và Δθ là 15 °C. 2,0 × 4200 = 8400. 8400 × 15 = 126 000 J. Bẫy: dừng ở 2,0 × 4200 là quên mất độ tăng nhiệt độ."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 2,
+    "marks": 1,
+    "q": "How does ARQ (Automatic Repeat reQuest) deal with a packet that does not arrive?",
+    "options": [
+     "the receiver ignores the missing packet",
+     "the sender waits for an acknowledgement; if none comes before the timeout, it resends the packet",
+     "the packet is sent back to the sender to compare",
+     "the receiver rebuilds the missing packet from the parity bits"
+    ],
+    "answer": 1,
+    "scheme": "ARQ: positive acknowledgement + timeout → resend if no ACK.",
+    "explain_en": "With ARQ, the receiver checks each packet for errors. If it is correct, the receiver sends back an acknowledgement. The sender waits for this acknowledgement for a set time, called a timeout. If no acknowledgement arrives in time, the sender sends the packet again. Trap: sending the data back to compare is an echo check, not ARQ.",
+    "explain_vi": "Với ARQ, bên nhận kiểm tra lỗi từng gói tin. Nếu gói đúng, bên nhận gửi lại một tin xác nhận (acknowledgement). Bên gửi chờ tin xác nhận này trong một khoảng thời gian gọi là timeout. Nếu hết thời gian mà không có xác nhận, bên gửi gửi lại gói tin. Bẫy: gửi dữ liệu trở lại để so sánh là echo check, không phải ARQ."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 2,
+    "marks": 3,
+    "q": "Describe, in terms of particles, what happens when ice melts.",
+    "scheme": "Energy is absorbed / supplied (temperature stays at 0 °C while melting) [1]\nParticles gain energy and vibrate more / forces of attraction are partly overcome [1]\nParticles leave fixed positions and can move past each other (still close together) [1]",
+    "explain_en": "When ice is heated, energy is transferred to its particles. In the solid they vibrate about fixed positions. As they gain energy, they vibrate more strongly. At the melting point, the energy is used to weaken the forces holding them in place, so the temperature stays the same. The particles can then slide past each other, but they are still close together.",
+    "explain_vi": "Khi đun nóng nước đá, năng lượng truyền cho các hạt. Ở thể rắn, chúng dao động quanh vị trí cố định. Khi nhận thêm năng lượng, chúng dao động mạnh hơn. Ở điểm nóng chảy, năng lượng dùng để làm yếu lực giữ chúng tại chỗ, nên nhiệt độ không đổi. Sau đó các hạt có thể trượt qua nhau nhưng vẫn ở gần nhau."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 3,
+    "marks": 1,
+    "q": "A 13-digit barcode is scanned in a shop and its check digit does not match the one calculated from the other 12 digits. What does the system do?",
+    "options": [
+     "sends the data back to the scanner for an echo check",
+     "accepts it, because the check digit is only decoration",
+     "rejects the scan, because an error happened while reading the digits",
+     "corrects the wrong digit automatically"
+    ],
+    "answer": 2,
+    "scheme": "Check digit: recalculated on entry; mismatch → input error detected → reject/rescan.",
+    "explain_en": "A check digit is calculated from the other digits using a fixed method. When the barcode is scanned, the computer does the same calculation. If its answer does not match the check digit, a digit was misread or entered wrongly. The system rejects it and the item is scanned again. Trap: a check digit detects an error but cannot tell which digit is wrong.",
+    "explain_vi": "Check digit được tính từ các chữ số khác theo một cách cố định. Khi quét mã vạch, máy tính làm lại phép tính đó. Nếu kết quả không khớp với check digit, có chữ số bị đọc hoặc nhập sai. Hệ thống từ chối và món hàng được quét lại. Bẫy: check digit phát hiện được lỗi nhưng không chỉ ra chữ số nào sai."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 3,
+    "marks": 1,
+    "q": "A 0.50 kg metal block needs 9000 J to warm it by 20 °C. What is its specific heat capacity?",
+    "options": [
+     "900 J/(kg °C)",
+     "1800 J/(kg °C)",
+     "90 000 J/(kg °C)",
+     "225 J/(kg °C)"
+    ],
+    "answer": 0,
+    "scheme": "c = ΔE ÷ (mΔθ) = 9000 ÷ (0.50 × 20) = 9000 ÷ 10 = 900 J/(kg °C).",
+    "explain_en": "Rearrange ΔE = m c Δθ to give c = ΔE ÷ (m Δθ). First work out m × Δθ: 0.50 × 20 = 10. Then 9000 ÷ 10 = 900. So c = 900 J/(kg °C), which is the value for aluminium. Trap: dividing 9000 by 0.50 and then by 20 gives the same answer, but dividing by only one of them does not.",
+    "explain_vi": "Biến đổi ΔE = m c Δθ thành c = ΔE ÷ (m Δθ). Trước hết tính m × Δθ: 0,50 × 20 = 10. Rồi 9000 ÷ 10 = 900. Vậy c = 900 J/(kg °C), đúng giá trị của nhôm. Bẫy: chia 9000 cho 0,50 rồi cho 20 cũng ra đúng, nhưng chỉ chia cho một trong hai số thì sai."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 3,
+    "marks": 1,
+    "q": "A gas at 200 kPa has a volume of 3.0 L. It is slowly compressed at constant temperature to 1.5 L. What is the new pressure?",
+    "options": [
+     "100 kPa",
+     "600 kPa",
+     "300 kPa",
+     "400 kPa"
+    ],
+    "answer": 3,
+    "scheme": "pV = constant: 200 × 3.0 = p × 1.5 → p = 600 ÷ 1.5 = 400 kPa.",
+    "explain_en": "At constant temperature, pressure × volume stays the same for a fixed mass of gas. Before: 200 × 3.0 = 600. After: p × 1.5 = 600. So p = 600 ÷ 1.5 = 400 kPa. Halving the volume doubles the pressure, because particles hit the walls twice as often. Trap: pressure goes UP when volume goes down, so 100 kPa cannot be right.",
+    "explain_vi": "Ở nhiệt độ không đổi, áp suất × thể tích không đổi với một lượng khí cố định. Lúc đầu: 200 × 3,0 = 600. Lúc sau: p × 1,5 = 600. Vậy p = 600 ÷ 1,5 = 400 kPa. Thể tích giảm một nửa thì áp suất gấp đôi, vì hạt va vào thành nhiều gấp đôi. Bẫy: thể tích giảm thì áp suất TĂNG, nên 100 kPa không thể đúng."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 3,
+    "marks": 3,
+    "q": "Compare symmetric and asymmetric encryption.",
+    "scheme": "Symmetric uses the same key to encrypt and decrypt [1]\nAsymmetric uses a public key to encrypt and a matching private key to decrypt [1]\nSymmetric key must be shared/sent, so it could be intercepted; asymmetric private key is never sent, so it is more secure [1]",
+    "explain_en": "A comparison must say how both are alike or different, not just describe one. Symmetric encryption uses one key that both sender and receiver must have. Asymmetric encryption uses two keys: a public key to encrypt and a private key to decrypt. With symmetric, the key itself has to be sent, so a hacker could intercept it. With asymmetric, the private key never leaves its owner, which is safer.",
+    "explain_vi": "Câu so sánh phải nói cả hai giống hoặc khác nhau thế nào, không chỉ mô tả một loại. Mã hóa đối xứng dùng một khóa mà cả người gửi và người nhận đều phải có. Mã hóa bất đối xứng dùng hai khóa: public key để mã hóa và private key để giải mã. Với đối xứng, chính khóa phải được gửi đi, nên hacker có thể chặn được. Với bất đối xứng, private key không bao giờ rời chủ sở hữu, nên an toàn hơn."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 3,
+    "marks": 3,
+    "q": "Railway tracks are laid with small gaps between the rails. Explain why.",
+    "scheme": "In hot weather the rails get hotter and expand [1]\n(Particles vibrate more and take up more space)\nWithout gaps, the expanding rails would push on each other [1]\nand buckle / bend / cause derailment; gaps give room to expand [1]",
+    "explain_en": "Start with what happens on a hot day: the steel rails get hotter. Their particles vibrate more and move slightly further apart. So each rail gets a little longer, which is thermal expansion. If the rails touched end to end, they would push hard on each other. They could buckle and bend, which is dangerous, so the gaps leave room for expansion.",
+    "explain_vi": "Bắt đầu từ ngày nắng nóng: đường ray thép nóng lên. Các hạt dao động mạnh hơn và cách nhau xa hơn một chút. Vì vậy mỗi thanh ray dài ra một chút, gọi là giãn nở vì nhiệt (thermal expansion). Nếu các thanh ray sát đầu nhau, chúng sẽ đẩy mạnh vào nhau. Chúng có thể cong vênh, rất nguy hiểm, nên khe hở chừa chỗ cho ray giãn ra."
+   }
+  ],
+  [
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 1,
+    "marks": 1,
+    "q": "What is a checksum?",
+    "options": [
+     "a value calculated from a block of data and sent with it, so the receiver can recalculate and compare",
+     "a copy of the data returned to the sender",
+     "a message saying a packet has arrived",
+     "an extra bit added to each byte"
+    ],
+    "answer": 0,
+    "scheme": "Checksum: calculated from data, sent with it; receiver recalculates; mismatch → error.",
+    "explain_en": "Before sending, the sender uses a fixed calculation on the block of data to get a value, the checksum. The checksum is sent along with the data. The receiver does the same calculation on the data it receives. If its answer is different from the checksum, there is an error and the data is resent. Trap: an extra bit per byte is a parity bit.",
+    "explain_vi": "Trước khi gửi, bên gửi dùng một phép tính cố định trên khối dữ liệu để ra một giá trị, gọi là checksum. Checksum được gửi kèm dữ liệu. Bên nhận làm cùng phép tính trên dữ liệu nhận được. Nếu kết quả khác checksum là có lỗi, và dữ liệu được gửi lại. Bẫy: thêm một bit cho mỗi byte là parity bit."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 1,
+    "marks": 1,
+    "q": "What is absolute zero?",
+    "options": [
+     "the temperature of outer space",
+     "0 °C, where water freezes",
+     "−100 °C",
+     "−273 °C, the lowest possible temperature, where particles have the least kinetic energy"
+    ],
+    "answer": 3,
+    "scheme": "Absolute zero = 0 K = −273 °C: particles have least possible KE.",
+    "explain_en": "Temperature measures the average kinetic energy of particles. As a substance cools, its particles move more and more slowly. At absolute zero they have the least energy possible, so nothing can be colder. This temperature is −273 °C, or 0 K. Trap: 0 °C is only where water freezes; things can get much colder.",
+    "explain_vi": "Nhiệt độ đo động năng trung bình của các hạt. Khi một chất nguội đi, hạt chuyển động ngày càng chậm. Ở độ không tuyệt đối, chúng có năng lượng ít nhất có thể, nên không gì lạnh hơn được. Nhiệt độ đó là −273 °C, hay 0 K. Bẫy: 0 °C chỉ là điểm nước đóng băng; mọi thứ có thể lạnh hơn nhiều."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 1,
+    "marks": 1,
+    "q": "Which TWO items are found in the header of a data packet?",
+    "options": [
+     "destination IP address and packet number",
+     "the actual data and the checksum",
+     "the trailer and the payload",
+     "the payload and the parity bits"
+    ],
+    "answer": 0,
+    "scheme": "Header: sender IP, destination IP, packet number. Payload: data. Trailer: end marker + error check.",
+    "explain_en": "A packet has three parts: header, payload and trailer. The header has the sender's IP address, the destination IP address and the packet number. The packet number lets the receiver put the packets back in order. The payload is the actual data. Trap: error-checking values such as a checksum go in the trailer.",
+    "explain_vi": "Một gói tin có ba phần: header, payload và trailer. Header chứa địa chỉ IP người gửi, địa chỉ IP người nhận và số thứ tự gói. Số thứ tự giúp bên nhận xếp lại các gói cho đúng. Payload là dữ liệu thật. Bẫy: các giá trị kiểm tra lỗi như checksum nằm ở trailer."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 1,
+    "marks": 1,
+    "q": "What does specific heat capacity mean?",
+    "options": [
+     "the total energy stored in an object",
+     "the energy needed to melt 1 kg of a substance",
+     "the energy needed to raise the temperature of 1 kg of a substance by 1 °C",
+     "the temperature at which a substance boils"
+    ],
+    "answer": 2,
+    "scheme": "c = energy per kg per °C (J/(kg °C)).",
+    "explain_en": "Specific heat capacity tells you how much energy a material needs to warm up. It is the energy to raise 1 kg of the substance by 1 °C. Water has a high value, 4200 J/(kg °C), so it heats up slowly. Metals have low values, so they heat up quickly. Trap: the energy to melt 1 kg without a temperature change is a different idea, latent heat.",
+    "explain_vi": "Nhiệt dung riêng (specific heat capacity) cho biết một chất cần bao nhiêu năng lượng để nóng lên. Đó là năng lượng để làm 1 kg chất tăng 1 °C. Nước có giá trị cao, 4200 J/(kg °C), nên nóng lên chậm. Kim loại có giá trị thấp, nên nóng lên nhanh. Bẫy: năng lượng để làm nóng chảy 1 kg mà không đổi nhiệt độ là khái niệm khác, nhiệt ẩn (latent heat)."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 1,
+    "marks": 1,
+    "q": "Why can a gas be compressed easily but a solid cannot?",
+    "options": [
+     "gas particles are far apart with lots of space between them",
+     "solid particles move faster",
+     "gas particles are smaller",
+     "gas particles have no mass"
+    ],
+    "answer": 0,
+    "scheme": "Gas: large spaces between particles → compressible. Solid: particles touching.",
+    "explain_en": "In a gas, the particles are far apart with lots of empty space between them. Pushing on the gas moves the particles closer together, so the volume gets smaller. In a solid, the particles are already touching. There is almost no space to squeeze them into. Trap: the particles themselves are the same size in all states.",
+    "explain_vi": "Trong chất khí, các hạt cách xa nhau, có nhiều khoảng trống. Ép chất khí làm các hạt gần nhau hơn, nên thể tích giảm. Trong chất rắn, các hạt đã sát nhau. Hầu như không còn chỗ để ép chúng vào. Bẫy: bản thân các hạt có cùng kích thước ở mọi thể."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 2,
+    "marks": 1,
+    "q": "A sender uses EVEN parity. Which received byte must contain an error?",
+    "options": [
+     "01010101",
+     "10110110",
+     "00000000",
+     "11000011"
+    ],
+    "answer": 1,
+    "scheme": "Even parity → even number of 1s. 10110110 has five 1s (odd) → error.",
+    "explain_en": "With even parity, every correct byte must have an even number of 1s. Count each byte. 11000011 has four 1s, 01010101 has four, and 00000000 has zero, which is even. 10110110 has five 1s, which is odd, so it must contain an error. Trap: a byte with no 1s at all still passes, because zero is an even number.",
+    "explain_vi": "Với parity chẵn, mọi byte đúng phải có số bit 1 chẵn. Đếm từng byte. 11000011 có bốn bit 1, 01010101 có bốn, 00000000 có không, là số chẵn. 10110110 có năm bit 1, là số lẻ, nên chắc chắn có lỗi. Bẫy: byte không có bit 1 nào vẫn hợp lệ, vì 0 là số chẵn."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 2,
+    "marks": 1,
+    "q": "How much energy is needed to heat 0.50 kg of water from 20 °C to 100 °C? (c = 4200 J/(kg °C))",
+    "options": [
+     "336 000 J",
+     "42 000 J",
+     "168 000 J",
+     "210 000 J"
+    ],
+    "answer": 2,
+    "scheme": "Δθ = 100 − 20 = 80 °C; ΔE = 0.50 × 4200 × 80 = 168 000 J.",
+    "explain_en": "First find the temperature change: 100 − 20 = 80 °C. Then use ΔE = m c Δθ. 0.50 × 4200 = 2100. 2100 × 80 = 168 000 J. Trap: using 100 °C as the change instead of 80 °C gives 210 000 J.",
+    "explain_vi": "Trước hết tìm độ tăng nhiệt độ: 100 − 20 = 80 °C. Rồi dùng ΔE = m c Δθ. 0,50 × 4200 = 2100. 2100 × 80 = 168 000 J. Bẫy: lấy 100 °C làm độ tăng thay vì 80 °C sẽ ra 210 000 J."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 2,
+    "marks": 1,
+    "q": "Why is USB a popular way to connect devices to a computer?",
+    "options": [
+     "it uses parallel transmission so it works over very long cables",
+     "it can only send data in one direction",
+     "the connector only fits one way and the device is automatically detected",
+     "it needs a separate driver disk for every device"
+    ],
+    "answer": 2,
+    "scheme": "USB: standard, fits one way, auto-detected (drivers loaded automatically), supplies power.",
+    "explain_en": "USB is a standard used by many devices, so the same port works for mice, keyboards and memory sticks. The connector only fits the correct way. When a device is plugged in, the computer detects it and loads the driver automatically. USB can also power small devices. Trap: USB is a serial connection, and its cables have a limited length.",
+    "explain_vi": "USB là chuẩn được nhiều thiết bị dùng, nên cùng một cổng dùng cho chuột, bàn phím và USB lưu trữ. Đầu cắm chỉ vừa theo đúng chiều. Khi cắm thiết bị, máy tính tự nhận ra và tự nạp driver. USB còn cấp điện cho thiết bị nhỏ. Bẫy: USB là kết nối nối tiếp (serial), và cáp có độ dài giới hạn."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 2,
+    "marks": 1,
+    "q": "After swimming, you feel cold as the water evaporates from your skin. Why?",
+    "options": [
+     "evaporation only happens at 100 °C",
+     "water particles take in cold from the air",
+     "the remaining particles speed up",
+     "the most energetic water particles escape, so the average kinetic energy of those left falls"
+    ],
+    "answer": 3,
+    "scheme": "Evaporation: fastest particles leave the surface → mean KE of remaining liquid falls → cooler.",
+    "explain_en": "In a liquid, particles have a range of speeds. Only the most energetic ones near the surface have enough energy to escape as a gas. When they leave, the particles left behind are the slower ones. Their average kinetic energy is lower, so the water on your skin gets colder. It takes energy from your skin, so you feel cold too. Trap: evaporation happens at any temperature; boiling is what happens at 100 °C.",
+    "explain_vi": "Trong chất lỏng, các hạt có tốc độ khác nhau. Chỉ những hạt nhiều năng lượng nhất ở bề mặt mới đủ sức thoát ra thành khí. Khi chúng rời đi, các hạt còn lại là hạt chậm hơn. Động năng trung bình của chúng thấp hơn, nên nước trên da lạnh đi. Nó lấy năng lượng từ da, nên bạn cũng thấy lạnh. Bẫy: bay hơi xảy ra ở mọi nhiệt độ; sôi mới là hiện tượng ở 100 °C."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 2,
+    "marks": 2,
+    "q": "Explain why the temperature of water stays at 100 °C while it is boiling, even though it is still being heated.",
+    "scheme": "The energy supplied is used to overcome / break the forces of attraction between particles [1]\nnot to increase the kinetic energy of the particles, so temperature does not rise [1]",
+    "explain_en": "Temperature depends on the average kinetic energy of the particles. While water boils, it is changing state from liquid to gas. The energy supplied is used to pull the particles apart, overcoming the forces between them. It does not make the particles move faster on average. So the temperature stays at 100 °C until all the water has boiled.",
+    "explain_vi": "Nhiệt độ phụ thuộc vào động năng trung bình của các hạt. Khi nước sôi, nó đang chuyển từ thể lỏng sang thể khí. Năng lượng cung cấp được dùng để tách các hạt ra, thắng lực hút giữa chúng. Nó không làm các hạt chuyển động nhanh hơn trung bình. Vì vậy nhiệt độ giữ ở 100 °C cho đến khi nước sôi hết."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 3,
+    "marks": 1,
+    "q": "Two blocks of equal mass, one aluminium (c = 900 J/(kg °C)) and one copper (c = 385 J/(kg °C)), are given the same amount of energy. Which statement is correct?",
+    "options": [
+     "neither changes temperature",
+     "the copper block has the bigger temperature rise",
+     "the aluminium block has the bigger temperature rise",
+     "both have the same temperature rise"
+    ],
+    "answer": 1,
+    "scheme": "Δθ = ΔE ÷ (mc): same ΔE and m, smaller c → bigger Δθ → copper.",
+    "explain_en": "Rearrange ΔE = m c Δθ to give Δθ = ΔE ÷ (m c). The energy and mass are the same for both blocks. So the block with the smaller c has the bigger temperature rise. Copper has the smaller c, 385 compared with 900. Trap: a high specific heat capacity means it is HARDER to heat up, not easier.",
+    "explain_vi": "Biến đổi ΔE = m c Δθ thành Δθ = ΔE ÷ (m c). Năng lượng và khối lượng của hai khối như nhau. Vì vậy khối có c nhỏ hơn sẽ tăng nhiệt độ nhiều hơn. Đồng có c nhỏ hơn, 385 so với 900. Bẫy: nhiệt dung riêng cao nghĩa là KHÓ nóng lên hơn, không phải dễ hơn."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 3,
+    "marks": 1,
+    "q": "A user sends a large file over a busy internet connection. Some packets arrive in a different order from the one they were sent in. What happens?",
+    "options": [
+     "the routers wait and only send packets in order",
+     "the receiver asks for all packets to be sent again in order",
+     "the whole file is rejected",
+     "the receiver uses the packet numbers in the headers to put them back in order"
+    ],
+    "answer": 3,
+    "scheme": "Packet switching: packets take different routes; reassembled using packet numbers.",
+    "explain_en": "In packet switching, each packet can take a different route through the network. Routers choose the best route at that moment, so some packets arrive earlier than others. Each header contains a packet number. The receiver uses these numbers to put the packets back into the right order. Trap: arriving out of order is normal and is not an error.",
+    "explain_vi": "Trong chuyển mạch gói, mỗi gói có thể đi theo đường khác nhau qua mạng. Router chọn đường tốt nhất tại thời điểm đó, nên có gói đến sớm hơn gói khác. Mỗi header có số thứ tự gói. Bên nhận dùng số này để xếp lại các gói đúng thứ tự. Bẫy: đến không theo thứ tự là bình thường, không phải lỗi."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Data transmission",
+    "level": 3,
+    "marks": 3,
+    "q": "A parity check uses even parity. The byte 1100 1010 is sent but is received as 1100 1110. Then a different byte, 1000 0001, is received as 1010 0101. Explain why parity detects the first error but not the second.",
+    "scheme": "First: one bit changed, so the number of 1s changed from four (even) to five (odd) and the check fails [1]\nSecond: two bits changed, so the number of 1s is still even and the check passes [1]\nParity cannot detect an even number of bit errors (transposed/two bits) [1]",
+    "explain_en": "Parity only checks whether the total number of 1s is even or odd. In the first case one bit flipped, so the count of 1s changed by one, from even to odd, and the check fails. In the second case two bits flipped from 0 to 1. The count went up by two, so it is still even. The check passes even though the data is wrong, because parity cannot detect an even number of errors.",
+    "explain_vi": "Parity chỉ kiểm tra tổng số bit 1 là chẵn hay lẻ. Ở trường hợp đầu, một bit bị đảo, nên số bit 1 thay đổi một, từ chẵn sang lẻ, và kiểm tra thất bại. Ở trường hợp thứ hai, hai bit đổi từ 0 sang 1. Số bit 1 tăng hai nên vẫn chẵn. Kiểm tra vẫn đạt dù dữ liệu sai, vì parity không phát hiện được số lỗi chẵn."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 3,
+    "marks": 1,
+    "q": "A metal lid is stuck tight on a glass jar. Why does holding the lid under hot water help to open it?",
+    "options": [
+     "hot water makes the lid lighter",
+     "the glass expands more than the metal, so it loosens",
+     "the heat melts the lid slightly",
+     "the metal lid expands more than the glass, so it loosens"
+    ],
+    "answer": 3,
+    "scheme": "Metal expands more than glass for the same temperature rise → lid gets bigger than jar rim.",
+    "explain_en": "When heated, both the metal lid and the glass jar expand. But metals expand much more than glass for the same temperature rise. So the lid gets slightly bigger than the rim of the jar. This loosens the grip and the lid turns more easily. Trap: if the glass expanded more, the lid would get even tighter.",
+    "explain_vi": "Khi được làm nóng, cả nắp kim loại và lọ thủy tinh đều giãn nở. Nhưng kim loại giãn nở nhiều hơn thủy tinh với cùng độ tăng nhiệt độ. Vì vậy nắp to ra hơn miệng lọ một chút. Nắp bớt chặt và xoay dễ hơn. Bẫy: nếu thủy tinh giãn nhiều hơn, nắp sẽ càng chặt."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 3,
+    "marks": 3,
+    "q": "A swimming pool is heated during the day but the paving stones around it get much hotter in the sun. Use the idea of specific heat capacity to explain this.",
+    "scheme": "Water has a high specific heat capacity / stone has a lower specific heat capacity [1]\nSo water needs much more energy to raise its temperature by the same amount [1]\nWith similar energy from the Sun, the stone's temperature rises more (the pool also has a large mass) [1]",
+    "explain_en": "Both the water and the stones receive energy from the Sun. Water has a very high specific heat capacity, 4200 J/(kg °C). Stone has a much lower value. So the same energy raises the stone's temperature far more than the water's. The pool also has a huge mass of water, which makes its temperature rise even smaller.",
+    "explain_vi": "Cả nước và gạch đá đều nhận năng lượng từ Mặt Trời. Nước có nhiệt dung riêng rất cao, 4200 J/(kg °C). Đá có giá trị thấp hơn nhiều. Vì vậy cùng một năng lượng làm đá nóng lên nhiều hơn hẳn nước. Hồ bơi còn có khối lượng nước rất lớn, khiến nhiệt độ tăng càng ít."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Physics 0625",
+   "title": "The coldest place in the universe",
+   "text": "Nothing can be colder than absolute zero, −273.15 °C. Deep space is about 3 K, just above it. But in laboratories, scientists have cooled atoms to less than a billionth of a degree above absolute zero, colder than anywhere known in nature. At such low temperatures, atoms behave in strange ways, joining into a single 'super-atom' called a Bose–Einstein condensate.",
+   "think": "If temperature is about how fast particles move, what do you think would happen to a gas if its particles stopped moving completely?"
+  },
+  {
+   "subject": "Computer Science 0478",
+   "title": "Why your messages don't arrive scrambled",
+   "text": "Every time you send a photo, it is cut into hundreds of small packets. Each one may travel a different route, even through other countries, and some get damaged on the way. Checksums and acknowledgements spot damaged or missing packets and ask for them again. All of this happens in a fraction of a second, so the photo arrives perfectly.",
+   "think": "If you were sending a 100-page letter by post in separate envelopes, what would you write on each envelope so your friend could put it back together?"
+  }
+ ]
+}
