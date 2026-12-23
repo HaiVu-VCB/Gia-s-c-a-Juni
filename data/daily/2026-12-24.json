@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-24",
+ "subjects": [
+  "Chemistry 0620",
+  "Business (Edexcel 4BS1)"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the relative formula mass (Mr) of carbon dioxide, CO₂? (Ar: C = 12, O = 16)",
+    "options": [
+     "40",
+     "28",
+     "32",
+     "44"
+    ],
+    "answer": 3,
+    "scheme": "Mr(CO₂) = 12 + 2 × 16 = 44.",
+    "explain_en": "To find Mr, add up the relative atomic masses of all the atoms in the formula. CO₂ has one carbon atom and two oxygen atoms. Carbon gives 12. Two oxygens give 2 × 16 = 32. 12 + 32 = 44. Trap: forgetting the small 2 and counting only one oxygen gives 28.",
+    "explain_vi": "Để tính Mr, cộng nguyên tử khối (Ar) của tất cả các nguyên tử trong công thức. CO₂ có một nguyên tử carbon và hai nguyên tử oxy. Carbon là 12. Hai oxy là 2 × 16 = 32. 12 + 32 = 44. Bẫy: quên số 2 nhỏ, chỉ tính một oxy sẽ ra 28."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 1,
+    "marks": 1,
+    "q": "According to Maslow's hierarchy of needs, which need must usually be met FIRST?",
+    "options": [
+     "social needs, such as friendship",
+     "esteem needs, such as recognition",
+     "self-actualisation",
+     "physiological needs, such as food, water and shelter"
+    ],
+    "answer": 3,
+    "scheme": "Maslow (bottom → top): physiological, safety, social, esteem, self-actualisation.",
+    "explain_en": "Maslow arranged human needs in a pyramid of five levels. At the bottom are physiological needs: food, water, warmth and shelter. Next come safety needs, like job security. Then social needs, esteem needs, and at the top self-actualisation, reaching your full potential. Trap: Maslow said people move UP the pyramid, so the bottom level comes first.",
+    "explain_vi": "Maslow xếp nhu cầu con người thành kim tự tháp năm tầng. Dưới cùng là nhu cầu sinh lý (physiological): ăn, uống, ấm áp, chỗ ở. Tiếp theo là nhu cầu an toàn (safety), như công việc ổn định. Rồi đến nhu cầu xã hội, nhu cầu được tôn trọng (esteem), và trên cùng là tự hoàn thiện (self-actualisation). Bẫy: Maslow nói con người đi LÊN kim tự tháp, nên tầng dưới cùng đến trước."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 1,
+    "marks": 1,
+    "q": "Which is the correctly balanced equation for magnesium burning in oxygen?",
+    "options": [
+     "2Mg + 2O₂ → 2MgO",
+     "Mg + O₂ → MgO",
+     "2Mg + O₂ → 2MgO",
+     "Mg + O₂ → MgO₂"
+    ],
+    "answer": 2,
+    "scheme": "Same number of each atom on both sides: 2 Mg, 2 O.",
+    "explain_en": "Oxygen gas is O₂, so the left side starts with two oxygen atoms. Magnesium oxide is MgO, with one oxygen in each unit. To use both oxygen atoms, we need 2MgO on the right. That needs 2 Mg atoms, so we write 2Mg on the left. Now both sides have 2 Mg and 2 O. Trap: you must never change a formula, such as writing MgO₂, to balance an equation.",
+    "explain_vi": "Khí oxy là O₂, nên vế trái có hai nguyên tử oxy. Magnesium oxide là MgO, mỗi đơn vị có một oxy. Để dùng hết hai oxy, vế phải cần 2MgO. Như vậy cần 2 nguyên tử Mg, nên viết 2Mg ở vế trái. Giờ hai vế đều có 2 Mg và 2 O. Bẫy: không bao giờ được đổi công thức, ví dụ viết MgO₂, để cân bằng phương trình."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 1,
+    "marks": 1,
+    "q": "What is delegation?",
+    "options": [
+     "recruiting staff from outside the business",
+     "the number of workers a manager controls",
+     "passing authority to a person lower in the hierarchy to make decisions or carry out tasks",
+     "removing layers of management"
+    ],
+    "answer": 2,
+    "scheme": "Delegation: passing authority down (manager stays responsible).",
+    "explain_en": "Delegation means a manager gives some authority to a worker lower down. For example, a shop manager lets a supervisor organise the staff rota. This frees the manager's time and can motivate the worker, who feels trusted. The manager is still responsible for the result. Trap: the number of workers a manager controls is the span of control.",
+    "explain_vi": "Ủy quyền (delegation) là khi quản lý trao một phần quyền hạn cho nhân viên cấp dưới. Ví dụ, quản lý cửa hàng để giám sát viên sắp xếp lịch làm việc. Điều này giúp quản lý có thêm thời gian và có thể tạo động lực cho nhân viên vì cảm thấy được tin tưởng. Quản lý vẫn chịu trách nhiệm về kết quả. Bẫy: số nhân viên một quản lý phụ trách là span of control."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the mass of 1 mole of water, H₂O? (Ar: H = 1, O = 16)",
+    "options": [
+     "17 g",
+     "10 g",
+     "18 g",
+     "34 g"
+    ],
+    "answer": 2,
+    "scheme": "Molar mass = Mr in grams: 2 × 1 + 16 = 18 g.",
+    "explain_en": "One mole of any substance has a mass equal to its Mr in grams. For H₂O, there are two hydrogen atoms and one oxygen atom. 2 × 1 = 2, plus 16 = 18. So one mole of water has a mass of 18 g. Trap: counting only one hydrogen gives 17.",
+    "explain_vi": "Một mol của bất kỳ chất nào có khối lượng bằng Mr tính theo gam. H₂O có hai nguyên tử hydro và một nguyên tử oxy. 2 × 1 = 2, cộng 16 = 18. Vậy một mol nước nặng 18 g. Bẫy: chỉ tính một hydro sẽ ra 17."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 2,
+    "marks": 1,
+    "q": "How many moles are there in 22 g of carbon dioxide, CO₂? (Mr = 44)",
+    "options": [
+     "22 mol",
+     "968 mol",
+     "2 mol",
+     "0.5 mol"
+    ],
+    "answer": 3,
+    "scheme": "n = m ÷ Mr = 22 ÷ 44 = 0.5 mol.",
+    "explain_en": "Use moles = mass ÷ Mr. The mass is 22 g and Mr is 44. 22 ÷ 44 = 0.5. So there are 0.5 mol of CO₂. Trap: dividing the other way, 44 ÷ 22, gives 2, which is wrong because 22 g is less than one mole.",
+    "explain_vi": "Dùng số mol = khối lượng ÷ Mr. Khối lượng là 22 g, Mr là 44. 22 ÷ 44 = 0,5. Vậy có 0,5 mol CO₂. Bẫy: chia ngược 44 ÷ 22 ra 2, sai vì 22 g ít hơn một mol."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 2,
+    "marks": 1,
+    "q": "According to Herzberg, which is a HYGIENE factor rather than a motivator?",
+    "options": [
+     "promotion",
+     "pay and working conditions",
+     "recognition for good work",
+     "responsibility"
+    ],
+    "answer": 1,
+    "scheme": "Herzberg: hygiene factors (pay, conditions, security, supervision) prevent dissatisfaction; motivators (achievement, recognition, responsibility, promotion) motivate.",
+    "explain_en": "Herzberg split workplace factors into two groups. Hygiene factors include pay, working conditions, job security and company rules. If they are poor, workers are unhappy, but improving them does not really motivate. Motivators include recognition, responsibility, achievement and promotion. These are what make people want to work harder. Trap: Herzberg said pay is a hygiene factor, which surprises many students.",
+    "explain_vi": "Herzberg chia các yếu tố nơi làm việc thành hai nhóm. Yếu tố duy trì (hygiene factors) gồm lương, điều kiện làm việc, sự ổn định công việc và quy định công ty. Nếu chúng kém, nhân viên không hài lòng, nhưng cải thiện chúng không thực sự tạo động lực. Yếu tố thúc đẩy (motivators) gồm sự công nhận, trách nhiệm, thành tích và thăng tiến. Đây mới là thứ khiến người ta muốn làm việc chăm hơn. Bẫy: Herzberg coi lương là hygiene factor, điều nhiều học sinh bất ngờ."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 2,
+    "marks": 1,
+    "q": "What is the volume of 0.50 mol of oxygen gas at room temperature and pressure? (1 mol of gas = 24 dm³)",
+    "options": [
+     "24 dm³",
+     "48 dm³",
+     "0.021 dm³",
+     "12 dm³"
+    ],
+    "answer": 3,
+    "scheme": "V = n × 24 = 0.50 × 24 = 12 dm³.",
+    "explain_en": "At room temperature and pressure, one mole of ANY gas takes up 24 dm³. So volume = moles × 24. 0.50 × 24 = 12 dm³. It does not matter which gas it is. Trap: dividing 0.50 by 24 gives a tiny number that cannot be right.",
+    "explain_vi": "Ở nhiệt độ và áp suất phòng (r.t.p.), một mol khí BẤT KỲ chiếm 24 dm³. Vậy thể tích = số mol × 24. 0,50 × 24 = 12 dm³. Không quan trọng là khí gì. Bẫy: chia 0,50 cho 24 ra số rất nhỏ, không thể đúng."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 2,
+    "marks": 1,
+    "q": "Which is an example of off-the-job training?",
+    "options": [
+     "a new waiter watches an experienced waiter serve customers",
+     "a new employee attends a two-day course at a college",
+     "an apprentice learns by working beside a plumber",
+     "a worker is shown how to use a till during her shift"
+    ],
+    "answer": 1,
+    "scheme": "Off-the-job: away from the workplace (courses, college). On-the-job: learning while working.",
+    "explain_en": "On-the-job training happens while the worker is doing the job, often by watching an experienced colleague. Off-the-job training happens away from normal work, such as a course at a college. Off-the-job training can teach wider skills from experts. But it costs more and the worker is not producing anything while training. Trap: watching a colleague at work is on-the-job training.",
+    "explain_vi": "Đào tạo tại chỗ (on-the-job) diễn ra trong khi nhân viên đang làm việc, thường bằng cách quan sát đồng nghiệp có kinh nghiệm. Đào tạo ngoài công việc (off-the-job) diễn ra ngoài nơi làm việc, như khóa học ở trường. Off-the-job có thể dạy kỹ năng rộng hơn từ chuyên gia. Nhưng tốn kém hơn và nhân viên không tạo ra sản phẩm khi đang học. Bẫy: quan sát đồng nghiệp tại chỗ làm là on-the-job."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 2,
+    "marks": 3,
+    "q": "Calculate the mass of magnesium oxide formed when 12 g of magnesium burns completely.\n2Mg + O₂ → 2MgO (Ar: Mg = 24, O = 16)",
+    "scheme": "Moles of Mg = 12 ÷ 24 = 0.5 mol [1]\nRatio Mg : MgO = 2 : 2 so 0.5 mol MgO [1]\nMass = 0.5 × 40 = 20 g [1]",
+    "explain_en": "Step 1: change mass of magnesium into moles: 12 ÷ 24 = 0.5 mol. Step 2: use the equation. 2 Mg make 2 MgO, so the ratio is 1 : 1, and 0.5 mol Mg makes 0.5 mol MgO. Step 3: find Mr of MgO: 24 + 16 = 40. Step 4: mass = moles × Mr = 0.5 × 40 = 20 g. Trap: the mass goes up because oxygen from the air has been added.",
+    "explain_vi": "Bước 1: đổi khối lượng magnesium ra mol: 12 ÷ 24 = 0,5 mol. Bước 2: dùng phương trình. 2 Mg tạo 2 MgO, tỉ lệ 1 : 1, nên 0,5 mol Mg tạo 0,5 mol MgO. Bước 3: tính Mr của MgO: 24 + 16 = 40. Bước 4: khối lượng = số mol × Mr = 0,5 × 40 = 20 g. Bẫy: khối lượng tăng lên vì có thêm oxy từ không khí."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 3,
+    "marks": 1,
+    "q": "Taylor believed workers are mainly motivated by money. Which method of payment fits his ideas best?",
+    "options": [
+     "a fixed annual salary",
+     "job enrichment",
+     "piece rate, paying workers for each item they produce",
+     "praise from managers"
+    ],
+    "answer": 2,
+    "scheme": "Taylor (scientific management): money motivates → piece rate, efficiency.",
+    "explain_en": "F. W. Taylor studied how factory work could be made more efficient. He believed workers mainly want money. So paying for each item produced, called piece rate, should make them work faster. A fixed salary pays the same however much is produced, so it does not fit his idea. Trap: job enrichment and praise are non-financial, which links to Herzberg, not Taylor.",
+    "explain_vi": "F. W. Taylor nghiên cứu cách làm việc trong nhà máy hiệu quả hơn. Ông tin rằng công nhân chủ yếu muốn tiền. Vì vậy trả tiền theo từng sản phẩm, gọi là piece rate, sẽ khiến họ làm nhanh hơn. Lương cố định trả như nhau dù làm được bao nhiêu, nên không hợp với ý tưởng của ông. Bẫy: job enrichment và lời khen là phi tài chính, gắn với Herzberg, không phải Taylor."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 3,
+    "marks": 1,
+    "q": "A student makes 15 g of product. The maximum possible (theoretical) mass is 20 g. What is the percentage yield?",
+    "options": [
+     "25%",
+     "75%",
+     "133%",
+     "15%"
+    ],
+    "answer": 1,
+    "scheme": "% yield = actual ÷ theoretical × 100 = 15 ÷ 20 × 100 = 75%.",
+    "explain_en": "Percentage yield compares what you actually got with the most you could get. Use actual ÷ theoretical × 100. 15 ÷ 20 = 0.75. 0.75 × 100 = 75%. Some product is always lost, for example when filtering or because the reaction is incomplete. Trap: dividing the other way gives over 100%, which is impossible for a pure product.",
+    "explain_vi": "Hiệu suất phần trăm so sánh lượng thực tế thu được với lượng tối đa có thể. Dùng thực tế ÷ lý thuyết × 100. 15 ÷ 20 = 0,75. 0,75 × 100 = 75%. Luôn có một phần sản phẩm bị mất, ví dụ khi lọc hoặc phản ứng chưa hoàn toàn. Bẫy: chia ngược ra trên 100%, điều không thể với sản phẩm tinh khiết."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 3,
+    "marks": 1,
+    "q": "A large supermarket chain lets each store manager decide prices and staff rotas. What is the main benefit of this decentralised structure?",
+    "options": [
+     "it removes the need for store managers",
+     "head office has more control",
+     "all stores will be exactly the same",
+     "decisions can be made quickly to suit local customers"
+    ],
+    "answer": 3,
+    "scheme": "Decentralised: authority delegated to local managers → faster, locally suited decisions; less consistency.",
+    "explain_en": "In a decentralised structure, decisions are made lower down, close to the customers. A store manager knows the local customers and competitors. So they can react quickly, such as cutting prices if a rival opens nearby. Staff may also feel more motivated with more responsibility. Trap: more control and identical stores are features of a centralised structure.",
+    "explain_vi": "Trong cơ cấu phân quyền (decentralised), quyết định được đưa ra ở cấp thấp hơn, gần khách hàng. Quản lý cửa hàng hiểu khách hàng và đối thủ tại địa phương. Vì vậy họ phản ứng nhanh, như giảm giá khi đối thủ mở gần đó. Nhân viên cũng có thể có thêm động lực vì được giao trách nhiệm. Bẫy: kiểm soát nhiều hơn và các cửa hàng giống hệt nhau là đặc điểm của cơ cấu tập trung (centralised)."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 3,
+    "marks": 3,
+    "q": "Calcium carbonate decomposes when heated: CaCO₃ → CaO + CO₂.\nCalculate the volume of carbon dioxide, at room temperature and pressure, made from 50 g of calcium carbonate. (Ar: Ca = 40, C = 12, O = 16; 1 mol of gas = 24 dm³)",
+    "scheme": "Mr CaCO₃ = 100 [1]\nMoles = 50 ÷ 100 = 0.5 mol, ratio 1 : 1 so 0.5 mol CO₂ [1]\nVolume = 0.5 × 24 = 12 dm³ [1]",
+    "explain_en": "Step 1: Mr of CaCO₃ = 40 + 12 + 3 × 16 = 100. Step 2: moles of CaCO₃ = 50 ÷ 100 = 0.5 mol. Step 3: the equation shows 1 CaCO₃ makes 1 CO₂, so 0.5 mol of CO₂ is made. Step 4: volume = 0.5 × 24 = 12 dm³. Trap: do not use the mass of CO₂ in the volume step; volume comes from moles.",
+    "explain_vi": "Bước 1: Mr của CaCO₃ = 40 + 12 + 3 × 16 = 100. Bước 2: số mol CaCO₃ = 50 ÷ 100 = 0,5 mol. Bước 3: phương trình cho thấy 1 CaCO₃ tạo 1 CO₂, nên tạo ra 0,5 mol CO₂. Bước 4: thể tích = 0,5 × 24 = 12 dm³. Bẫy: đừng dùng khối lượng CO₂ để tính thể tích; thể tích tính từ số mol."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 3,
+    "marks": 4,
+    "q": "Bloom Florists has 12 staff. Many say they feel ignored and that their ideas are never used. The owner plans to give everyone a 5% pay rise.\nUsing a motivation theory, evaluate whether the pay rise will solve the problem.",
+    "scheme": "Identify theory: e.g. Herzberg – pay is a hygiene factor / Maslow – esteem or social needs not met [1]\nApply: staff feel ignored, so the problem is recognition/esteem, not money [1]\nPay rise may reduce dissatisfaction or help short-term but will not motivate long-term [1]\nJustified judgement: better to involve staff (meetings, suggestion scheme, recognition), possibly alongside pay [1]",
+    "explain_en": "Start by finding the real cause in the case: staff feel ignored and unheard. Under Herzberg, pay is only a hygiene factor, so a rise may stop complaints but will not truly motivate. Under Maslow, being listened to meets esteem and social needs, which money does not. The pay rise might help a little in the short term, but it costs the owner money every month. A strong conclusion would say that recognising and using staff ideas is more likely to solve the problem.",
+    "explain_vi": "Trước hết tìm nguyên nhân thật trong tình huống: nhân viên cảm thấy bị phớt lờ, không được lắng nghe. Theo Herzberg, lương chỉ là hygiene factor, nên tăng lương có thể giảm phàn nàn nhưng không thực sự tạo động lực. Theo Maslow, được lắng nghe đáp ứng nhu cầu được tôn trọng (esteem) và xã hội, điều tiền không làm được. Tăng lương có thể giúp chút ít trước mắt, nhưng tốn tiền của chủ mỗi tháng. Kết luận tốt nên nói rằng công nhận và dùng ý tưởng của nhân viên có khả năng giải quyết vấn đề hơn."
+   }
+  ],
+  [
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the difference between a wage and a salary?",
+    "options": [
+     "a wage is paid per hour or week worked; a salary is a fixed annual amount paid monthly",
+     "a wage is always higher than a salary",
+     "there is no difference",
+     "a salary is paid only to part-time workers"
+    ],
+    "answer": 0,
+    "scheme": "Wage: hourly/weekly, varies with hours. Salary: fixed yearly amount, paid monthly.",
+    "explain_en": "A wage is paid for the hours or days worked, usually weekly. If you work more hours, you get more money. A salary is a fixed amount per year, divided into monthly payments. It stays the same even if you work longer one week. Trap: managers and office staff are often salaried, and factory or shop staff are often paid wages, but neither is always higher.",
+    "explain_vi": "Tiền công (wage) được trả theo giờ hoặc ngày làm việc, thường hằng tuần. Làm nhiều giờ hơn thì được nhiều tiền hơn. Lương (salary) là số tiền cố định mỗi năm, chia ra trả hằng tháng. Nó không đổi dù tuần đó bạn làm thêm giờ. Bẫy: quản lý và nhân viên văn phòng thường nhận salary, công nhân và nhân viên bán hàng thường nhận wage, nhưng không loại nào luôn cao hơn."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the Avogadro constant?",
+    "options": [
+     "24, the volume of one mole of gas in dm³",
+     "6.02 × 10²³, the number of particles in one mole",
+     "1000, the number of cm³ in a dm³",
+     "the mass of one atom of carbon"
+    ],
+    "answer": 1,
+    "scheme": "1 mol = 6.02 × 10²³ particles.",
+    "explain_en": "A mole is a counting unit, like a dozen, but much bigger. One mole contains 6.02 × 10²³ particles, which is called the Avogadro constant. The particles can be atoms, molecules or ions. One mole of any substance has the same number of particles. Trap: 24 dm³ is the molar volume of a gas, not the Avogadro constant.",
+    "explain_vi": "Mol là đơn vị đếm, giống như 'tá', nhưng lớn hơn rất nhiều. Một mol chứa 6,02 × 10²³ hạt, gọi là hằng số Avogadro. Hạt có thể là nguyên tử, phân tử hoặc ion. Một mol của chất nào cũng có cùng số hạt. Bẫy: 24 dm³ là thể tích mol của chất khí, không phải hằng số Avogadro."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 1,
+    "marks": 1,
+    "q": "What is a chain of command?",
+    "options": [
+     "the order in which workers are recruited",
+     "a group of shops owned by one company",
+     "the number of people reporting to one manager",
+     "the path through which instructions pass down the levels of a business"
+    ],
+    "answer": 3,
+    "scheme": "Chain of command: line of authority from top to bottom of the hierarchy.",
+    "explain_en": "In an organisation chart, the chain of command is the line from the top manager down to the workers. Instructions pass down this chain, and information passes back up. A long chain means many levels, which can slow communication. A short chain means fewer levels and faster messages. Trap: the number of people reporting to one manager is the span of control.",
+    "explain_vi": "Trong sơ đồ tổ chức, chain of command là đường từ quản lý cao nhất xuống tới nhân viên. Chỉ thị đi xuống theo đường này, còn thông tin đi ngược lên. Chuỗi dài nghĩa là nhiều cấp, có thể làm chậm việc truyền đạt. Chuỗi ngắn nghĩa là ít cấp và thông tin nhanh hơn. Bẫy: số người báo cáo cho một quản lý là span of control."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 1,
+    "marks": 1,
+    "q": "What does the state symbol (aq) mean in a chemical equation?",
+    "options": [
+     "a solid",
+     "dissolved in water",
+     "a liquid",
+     "a gas"
+    ],
+    "answer": 1,
+    "scheme": "(s) solid, (l) liquid, (g) gas, (aq) aqueous = dissolved in water.",
+    "explain_en": "State symbols show the physical state of each substance. (s) is solid, (l) is liquid and (g) is gas. (aq) stands for aqueous, which means dissolved in water. For example, salt water is NaCl(aq). Trap: water itself is H₂O(l), not (aq).",
+    "explain_vi": "Ký hiệu trạng thái cho biết trạng thái của từng chất. (s) là rắn, (l) là lỏng, (g) là khí. (aq) là aqueous, nghĩa là hòa tan trong nước. Ví dụ nước muối là NaCl(aq). Bẫy: bản thân nước là H₂O(l), không phải (aq)."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the relative formula mass of calcium carbonate, CaCO₃? (Ar: Ca = 40, C = 12, O = 16)",
+    "options": [
+     "116",
+     "68",
+     "84",
+     "100"
+    ],
+    "answer": 3,
+    "scheme": "Mr = 40 + 12 + 3 × 16 = 100.",
+    "explain_en": "Count each type of atom in CaCO₃. There is one calcium, one carbon and three oxygens. 40 + 12 = 52. Three oxygens are 3 × 16 = 48. 52 + 48 = 100. Trap: counting only one oxygen gives 68.",
+    "explain_vi": "Đếm từng loại nguyên tử trong CaCO₃. Có một calcium, một carbon và ba oxy. 40 + 12 = 52. Ba oxy là 3 × 16 = 48. 52 + 48 = 100. Bẫy: chỉ tính một oxy ra 68."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 2,
+    "marks": 1,
+    "q": "0.20 mol of sodium hydroxide is dissolved to make 500 cm³ of solution. What is its concentration?",
+    "options": [
+     "100 mol/dm³",
+     "0.0004 mol/dm³",
+     "0.10 mol/dm³",
+     "0.40 mol/dm³"
+    ],
+    "answer": 3,
+    "scheme": "500 cm³ = 0.500 dm³; c = n ÷ V = 0.20 ÷ 0.500 = 0.40 mol/dm³.",
+    "explain_en": "Concentration = moles ÷ volume in dm³. First change cm³ to dm³ by dividing by 1000: 500 ÷ 1000 = 0.500 dm³. Then 0.20 ÷ 0.500 = 0.40 mol/dm³. The same amount in half a litre is twice as concentrated as in one litre. Trap: forgetting to convert cm³ to dm³ gives 0.0004.",
+    "explain_vi": "Nồng độ = số mol ÷ thể tích tính bằng dm³. Trước hết đổi cm³ ra dm³ bằng cách chia 1000: 500 ÷ 1000 = 0,500 dm³. Rồi 0,20 ÷ 0,500 = 0,40 mol/dm³. Cùng lượng chất trong nửa lít thì đặc gấp đôi trong một lít. Bẫy: quên đổi cm³ sang dm³ sẽ ra 0,0004."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 2,
+    "marks": 1,
+    "q": "Lan works 38 hours a week and is paid $12 per hour. What is her weekly wage?",
+    "options": [
+     "$50",
+     "$480",
+     "$456",
+     "$3.17"
+    ],
+    "answer": 2,
+    "scheme": "Wage = hours × rate = 38 × 12 = $456.",
+    "explain_en": "A time-based wage is hours worked × pay per hour. 38 × 12 = 456. So Lan earns $456 a week. A quick check: 40 × 12 = 480, and 2 fewer hours is 24 less, so 456. Trap: adding 38 and 12 makes no sense for pay.",
+    "explain_vi": "Tiền công theo thời gian = số giờ làm × tiền mỗi giờ. 38 × 12 = 456. Vậy Lan được $456 mỗi tuần. Kiểm tra nhanh: 40 × 12 = 480, bớt 2 giờ là bớt 24, còn 456. Bẫy: cộng 38 với 12 là vô nghĩa với tiền lương."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 2,
+    "marks": 1,
+    "q": "What is the percentage by mass of nitrogen in ammonium nitrate, NH₄NO₃? (Ar: N = 14, H = 1, O = 16)",
+    "options": [
+     "17.5%",
+     "35%",
+     "28%",
+     "50%"
+    ],
+    "answer": 1,
+    "scheme": "Mr = 28 + 4 + 48 = 80; % N = 28 ÷ 80 × 100 = 35%.",
+    "explain_en": "First find Mr: there are 2 N, 4 H and 3 O. 2 × 14 = 28, 4 × 1 = 4, 3 × 16 = 48, total 80. Nitrogen contributes 28. % N = 28 ÷ 80 × 100 = 35%. Trap: NH₄NO₃ has TWO nitrogen atoms, one in NH₄ and one in NO₃; counting one gives 17.5%.",
+    "explain_vi": "Trước hết tính Mr: có 2 N, 4 H và 3 O. 2 × 14 = 28, 4 × 1 = 4, 3 × 16 = 48, tổng 80. Nitrogen góp 28. % N = 28 ÷ 80 × 100 = 35%. Bẫy: NH₄NO₃ có HAI nguyên tử nitrogen, một trong NH₄ và một trong NO₃; chỉ tính một sẽ ra 17,5%."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 2,
+    "marks": 1,
+    "q": "A business needs to fill a vacancy. Which is the correct order of the recruitment and selection process?",
+    "options": [
+     "interview → advertise → job analysis → shortlist",
+     "shortlist → advertise → job description → interview",
+     "job analysis → job description → advertise → shortlist → interview",
+     "advertise → interview → job description → shortlist"
+    ],
+    "answer": 2,
+    "scheme": "Identify vacancy/job analysis → job description & person specification → advertise → shortlist → interview/test → appoint.",
+    "explain_en": "First the business works out exactly what the job involves, called job analysis. Then it writes a job description and a person specification. Next it advertises the job, inside or outside the business. Applications are compared and a shortlist is made. Finally the shortlisted people are interviewed or tested and the best one is chosen. Trap: you cannot shortlist before anyone has applied.",
+    "explain_vi": "Đầu tiên doanh nghiệp xác định chính xác công việc gồm những gì, gọi là phân tích công việc (job analysis). Rồi viết bản mô tả công việc (job description) và yêu cầu ứng viên (person specification). Tiếp theo đăng tuyển, trong hoặc ngoài doanh nghiệp. Hồ sơ được so sánh và lập danh sách rút gọn (shortlist). Cuối cùng phỏng vấn hoặc kiểm tra những người trong danh sách và chọn người tốt nhất. Bẫy: không thể lập shortlist khi chưa có ai nộp đơn."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 2,
+    "marks": 2,
+    "q": "Explain ONE disadvantage to a business of on-the-job training.",
+    "scheme": "Identify: e.g. trainer/experienced worker is less productive while teaching / bad habits may be passed on / training limited to how the business does things [1]\nDevelop: e.g. so output falls and costs per unit may rise / so the new worker may work less safely or efficiently [1]",
+    "explain_en": "In 'explain one' questions, give one point and then develop it with a consequence. One point: an experienced worker has to stop and teach the new worker. Development: so less is produced during that time, which can reduce output. Another point: the experienced worker may pass on bad habits. Development: so the new worker may not follow the safest or best method.",
+    "explain_vi": "Với câu 'explain one', nêu một ý rồi phát triển nó bằng một hệ quả. Một ý: nhân viên có kinh nghiệm phải dừng việc để dạy người mới. Phát triển: vì vậy trong thời gian đó sản xuất ít hơn, sản lượng giảm. Ý khác: nhân viên cũ có thể truyền lại thói quen xấu. Phát triển: vì vậy người mới có thể không làm theo cách an toàn hoặc tốt nhất."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 3,
+    "marks": 1,
+    "q": "A hydrocarbon contains 80% carbon and 20% hydrogen by mass. What is its empirical formula? (Ar: C = 12, H = 1)",
+    "options": [
+     "CH₃",
+     "C₄H",
+     "CH₄",
+     "CH₂"
+    ],
+    "answer": 0,
+    "scheme": "C: 80 ÷ 12 = 6.67; H: 20 ÷ 1 = 20; ratio 6.67 : 20 = 1 : 3 → CH₃.",
+    "explain_en": "Imagine 100 g of the compound: 80 g carbon and 20 g hydrogen. Change each to moles: C = 80 ÷ 12 = 6.67, H = 20 ÷ 1 = 20. Divide both by the smaller number, 6.67. That gives C = 1 and H = 3. So the empirical formula is CH₃. Trap: dividing the percentages directly, 80 : 20, gives 4 : 1, which ignores the atoms' different masses.",
+    "explain_vi": "Hình dung 100 g hợp chất: 80 g carbon và 20 g hydro. Đổi mỗi chất ra mol: C = 80 ÷ 12 = 6,67, H = 20 ÷ 1 = 20. Chia cả hai cho số nhỏ hơn, 6,67. Được C = 1 và H = 3. Vậy công thức đơn giản nhất là CH₃. Bẫy: lấy thẳng tỉ lệ phần trăm 80 : 20 ra 4 : 1, bỏ qua việc khối lượng nguyên tử khác nhau."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 3,
+    "marks": 1,
+    "q": "A hotel manager wants to keep staff with skills that are hard to find. Which method best meets the SAFETY needs in Maslow's hierarchy?",
+    "options": [
+     "holding a staff party",
+     "offering permanent contracts instead of temporary ones",
+     "giving an 'employee of the month' award",
+     "letting staff choose their own tasks"
+    ],
+    "answer": 1,
+    "scheme": "Safety needs: job security, safe conditions → permanent contracts.",
+    "explain_en": "Safety needs are about security and protection. At work, this means job security and safe working conditions. A permanent contract tells staff their job is secure. A staff party meets social needs, and an award meets esteem needs. Trap: letting staff choose their tasks links to self-actualisation, near the top of the pyramid.",
+    "explain_vi": "Nhu cầu an toàn (safety needs) liên quan đến sự ổn định và bảo vệ. Ở nơi làm việc, đó là sự ổn định công việc và điều kiện làm việc an toàn. Hợp đồng dài hạn cho nhân viên biết công việc của họ ổn định. Tiệc nhân viên đáp ứng nhu cầu xã hội, còn giải thưởng đáp ứng nhu cầu được tôn trọng. Bẫy: cho nhân viên tự chọn việc gắn với self-actualisation, gần đỉnh kim tự tháp."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 3,
+    "marks": 3,
+    "q": "How many molecules are there in 9.0 g of water? (Mr of H₂O = 18; Avogadro constant = 6.02 × 10²³)\nShow your working.",
+    "scheme": "Moles = 9.0 ÷ 18 = 0.50 mol [1]\nMolecules = 0.50 × 6.02 × 10²³ [1]\n= 3.01 × 10²³ [1]",
+    "explain_en": "Step 1: change mass to moles: 9.0 ÷ 18 = 0.50 mol. Step 2: each mole contains 6.02 × 10²³ molecules. Step 3: multiply: 0.50 × 6.02 × 10²³ = 3.01 × 10²³ molecules. Half a mole means half the Avogadro number. Trap: multiplying the mass, 9.0, by the Avogadro constant skips the mole step and gives a number 18 times too big.",
+    "explain_vi": "Bước 1: đổi khối lượng ra mol: 9,0 ÷ 18 = 0,50 mol. Bước 2: mỗi mol chứa 6,02 × 10²³ phân tử. Bước 3: nhân: 0,50 × 6,02 × 10²³ = 3,01 × 10²³ phân tử. Nửa mol thì bằng nửa số Avogadro. Bẫy: nhân thẳng khối lượng 9,0 với hằng số Avogadro là bỏ qua bước tính mol, ra số lớn gấp 18 lần."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 3,
+    "marks": 1,
+    "q": "In the reaction CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂, a student uses 0.10 mol of CaCO₃ and 0.10 mol of HCl. Which reactant is in excess?",
+    "options": [
+     "both are used up completely",
+     "calcium carbonate, because 0.10 mol needs 0.20 mol of HCl",
+     "hydrochloric acid, because there is more of it",
+     "neither, because the amounts are equal"
+    ],
+    "answer": 1,
+    "scheme": "Ratio 1 : 2; 0.10 mol CaCO₃ needs 0.20 mol HCl; only 0.10 → HCl limiting, CaCO₃ in excess.",
+    "explain_en": "Look at the ratio in the equation: 1 CaCO₃ reacts with 2 HCl. So 0.10 mol of CaCO₃ would need 0.20 mol of HCl. There is only 0.10 mol of HCl, so the acid runs out first. HCl is the limiting reactant and some CaCO₃ is left over. So calcium carbonate is in excess. Trap: equal numbers of moles do not mean they react exactly; you must use the ratio.",
+    "explain_vi": "Nhìn tỉ lệ trong phương trình: 1 CaCO₃ phản ứng với 2 HCl. Vậy 0,10 mol CaCO₃ cần 0,20 mol HCl. Chỉ có 0,10 mol HCl, nên axit hết trước. HCl là chất phản ứng hết (limiting), còn dư một phần CaCO₃. Vậy calcium carbonate dư (in excess). Bẫy: số mol bằng nhau không có nghĩa là phản ứng vừa đủ; phải dùng tỉ lệ."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "People in business",
+    "level": 3,
+    "marks": 4,
+    "q": "Pho Mai is a restaurant chain with a tall structure and centralised decision-making. Customers complain that local restaurants are slow to fix problems.\nEvaluate whether Pho Mai should change to a flatter, decentralised structure.",
+    "scheme": "Advantage: faster decisions / shorter chain of command, local managers fix problems quickly [1]\nAdvantage: managers more motivated with authority (Herzberg responsibility) [1]\nDisadvantage: less consistency across restaurants / managers may need training / wider span of control [1]\nJustified judgement linked to case (complaints about slow fixes suggest change is worth it, with training/clear rules) [1]",
+    "explain_en": "First link the problem to the structure: in a tall, centralised business, decisions travel up and down many levels, which is slow. A flatter, decentralised structure lets local managers fix problems straight away. It can also motivate managers by giving them responsibility. However, restaurants might become less consistent, and managers may need training and have wider spans of control. Because the complaint is about slow fixes, a strong answer would recommend the change, with clear rules to keep standards the same.",
+    "explain_vi": "Trước hết nối vấn đề với cơ cấu: trong doanh nghiệp nhiều tầng, tập trung, quyết định phải đi lên đi xuống nhiều cấp nên chậm. Cơ cấu phẳng hơn, phân quyền giúp quản lý tại chỗ xử lý vấn đề ngay. Nó còn có thể tạo động lực cho quản lý vì được giao trách nhiệm. Tuy nhiên, các nhà hàng có thể kém đồng đều, quản lý có thể cần đào tạo và phụ trách nhiều người hơn. Vì khách phàn nàn chuyện xử lý chậm, câu trả lời tốt nên đề xuất thay đổi, kèm quy định rõ ràng để giữ chất lượng đồng đều."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Chemistry 0620",
+   "title": "Counting atoms by weighing",
+   "text": "A single drop of water contains about 1.7 × 10²¹ water molecules. If you counted one molecule every second, it would take about 50 trillion years, much longer than the age of the universe. Chemists cannot count particles one by one, so they use the mole. By weighing 18 g of water, they know they have exactly 6.02 × 10²³ molecules.",
+   "think": "Why do you think shops sell rice by the kilogram instead of counting the grains? How is that like the mole?"
+  },
+  {
+   "subject": "Business (Edexcel 4BS1)",
+   "title": "Hawthorne's surprise",
+   "text": "In the 1920s, researchers at a factory near Chicago changed the lighting to see if workers would produce more. Output went up when the lights were brighter, but it also went up when they were made dimmer. Elton Mayo concluded that the workers worked harder simply because someone was paying attention to them. This idea, that being noticed and part of a team motivates people, changed how managers think about staff.",
+   "think": "Do you work harder when a teacher or Mum is interested in what you are doing? Why do you think that is?"
+  }
+ ]
+}
