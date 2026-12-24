@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-25",
+ "subjects": [
+  "Biology 0610",
+  "PE 0413"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 1,
+    "marks": 1,
+    "q": "What is diffusion?",
+    "options": [
+     "the net movement of particles from a region of higher concentration to a region of lower concentration",
+     "the movement of water only across a membrane",
+     "the movement of particles against a concentration gradient using energy",
+     "the movement of particles from low to high concentration without energy"
+    ],
+    "answer": 0,
+    "scheme": "Diffusion: net movement high → low concentration, down a gradient, random movement, no energy from respiration.",
+    "explain_en": "Particles in liquids and gases move about randomly all the time. Where there are many particles, more of them spread out to where there are few. So overall they move from a higher to a lower concentration. This is called moving down a concentration gradient. It needs no energy from respiration. Trap: moving from low to high concentration needs energy and is active transport.",
+    "explain_vi": "Các hạt trong chất lỏng và chất khí luôn chuyển động ngẫu nhiên. Nơi có nhiều hạt thì nhiều hạt tản ra chỗ có ít hạt. Vì vậy tổng thể chúng đi từ nơi nồng độ cao đến nơi nồng độ thấp. Đó gọi là đi xuôi gradient nồng độ (concentration gradient). Quá trình này không cần năng lượng từ hô hấp. Bẫy: đi từ nồng độ thấp đến cao cần năng lượng, đó là vận chuyển chủ động (active transport)."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the word equation for aerobic respiration?",
+    "options": [
+     "carbon dioxide + water → glucose + oxygen",
+     "glucose + oxygen → carbon dioxide + water (+ energy)",
+     "glucose → lactic acid (+ energy)",
+     "glucose + carbon dioxide → oxygen + water"
+    ],
+    "answer": 1,
+    "scheme": "Aerobic: glucose + oxygen → carbon dioxide + water + energy.",
+    "explain_en": "Aerobic means 'with oxygen'. Muscles break down glucose using oxygen to release energy. The waste products are carbon dioxide and water. It releases a lot of energy and is used in long, steady activity like jogging. Trap: carbon dioxide + water → glucose + oxygen is photosynthesis in plants, the reverse.",
+    "explain_vi": "Aerobic nghĩa là 'có oxy'. Cơ phân giải glucose bằng oxy để giải phóng năng lượng. Chất thải là carbon dioxide và nước. Quá trình này giải phóng nhiều năng lượng và dùng cho hoạt động dài, đều như chạy bộ. Bẫy: carbon dioxide + nước → glucose + oxy là quang hợp ở thực vật, ngược lại."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 1,
+    "marks": 1,
+    "q": "Which statement describes osmosis?",
+    "options": [
+     "the movement of sugar molecules through a membrane",
+     "the movement of any particle using energy",
+     "the movement of gases in the lungs",
+     "the net movement of water molecules through a partially permeable membrane from a dilute solution to a concentrated solution"
+    ],
+    "answer": 3,
+    "scheme": "Osmosis: water, through a partially permeable membrane, from high water potential (dilute) to low water potential (concentrated).",
+    "explain_en": "Osmosis is a special kind of diffusion that is only about water. It happens through a partially permeable membrane, which lets water through but not large solute molecules. Water moves from a dilute solution, which has lots of water, to a concentrated solution, which has less. In Extended terms, water moves from higher to lower water potential. Trap: osmosis is about water, not sugar or salt moving.",
+    "explain_vi": "Thẩm thấu (osmosis) là một dạng khuếch tán đặc biệt, chỉ nói về nước. Nó xảy ra qua màng bán thấm (partially permeable membrane), cho nước đi qua nhưng không cho phân tử chất tan lớn đi qua. Nước đi từ dung dịch loãng, có nhiều nước, sang dung dịch đặc, có ít nước hơn. Theo cách nói Extended, nước đi từ thế nước (water potential) cao sang thấp. Bẫy: thẩm thấu nói về nước, không phải đường hay muối di chuyển."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Which substance builds up in the muscles during hard anaerobic exercise?",
+    "options": [
+     "water",
+     "oxygen",
+     "lactic acid",
+     "glycogen"
+    ],
+    "answer": 2,
+    "scheme": "Anaerobic: glucose → lactic acid (+ small amount of energy); lactic acid → fatigue.",
+    "explain_en": "During very hard exercise, the heart and lungs cannot supply oxygen fast enough. The muscles then release energy without oxygen, which is anaerobic respiration. Glucose is broken down into lactic acid. Lactic acid builds up and causes fatigue and a burning feeling. Trap: anaerobic respiration releases much less energy than aerobic respiration.",
+    "explain_vi": "Khi tập rất nặng, tim và phổi không cung cấp oxy đủ nhanh. Cơ khi đó giải phóng năng lượng không cần oxy, gọi là hô hấp kỵ khí (anaerobic). Glucose bị phân giải thành axit lactic. Axit lactic tích tụ gây mỏi và cảm giác nóng rát. Bẫy: hô hấp kỵ khí giải phóng ít năng lượng hơn nhiều so với hô hấp hiếu khí."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 1,
+    "marks": 1,
+    "q": "Which process moves ions into a root hair cell from soil where their concentration is LOWER than in the cell?",
+    "options": [
+     "active transport",
+     "osmosis",
+     "diffusion",
+     "evaporation"
+    ],
+    "answer": 0,
+    "scheme": "Against the gradient → active transport (needs energy from respiration + carrier proteins).",
+    "explain_en": "Root hair cells often contain more mineral ions than the soil around them. To take in more, the ions must move from low to high concentration. This is against the concentration gradient. Only active transport can do this, using energy from respiration and carrier proteins in the membrane. Trap: diffusion only moves particles from high to low concentration.",
+    "explain_vi": "Tế bào lông hút thường chứa nhiều ion khoáng hơn đất xung quanh. Để hút thêm, ion phải đi từ nồng độ thấp đến cao. Đó là đi ngược gradient nồng độ. Chỉ vận chuyển chủ động (active transport) làm được, dùng năng lượng từ hô hấp và protein mang (carrier proteins) trên màng. Bẫy: khuếch tán chỉ đưa hạt từ nồng độ cao xuống thấp."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "What is EPOC (excess post-exercise oxygen consumption)?",
+    "options": [
+     "the oxygen used during a warm-up",
+     "the extra oxygen needed after exercise to recover, such as removing lactic acid",
+     "the maximum oxygen a person can take in",
+     "the oxygen stored in the muscles"
+    ],
+    "answer": 1,
+    "scheme": "EPOC (oxygen debt): extra O₂ after exercise to break down lactic acid, restore stores, return to rest.",
+    "explain_en": "After hard exercise, you keep breathing heavily even though you have stopped. This extra oxygen is called EPOC, sometimes called oxygen debt. It is used to break down lactic acid into carbon dioxide and water. It also refills oxygen stores and helps the body return to its resting state. Trap: the maximum oxygen a person can use is VO₂ max, a different idea.",
+    "explain_vi": "Sau khi tập nặng, bạn vẫn thở dốc dù đã dừng lại. Lượng oxy thêm này gọi là EPOC, đôi khi gọi là nợ oxy (oxygen debt). Nó dùng để phân giải axit lactic thành carbon dioxide và nước. Nó cũng nạp lại kho oxy và giúp cơ thể trở về trạng thái nghỉ. Bẫy: lượng oxy tối đa một người dùng được là VO₂ max, một khái niệm khác."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 2,
+    "marks": 1,
+    "q": "A potato cylinder is placed in a very concentrated sugar solution for an hour. What happens to its mass, and why?",
+    "options": [
+     "it stays the same, because potato cells have a cell wall",
+     "it increases, because water enters by osmosis",
+     "it increases, because sugar enters the potato cells",
+     "it decreases, because water leaves the potato cells by osmosis"
+    ],
+    "answer": 3,
+    "scheme": "Solution more concentrated than cell sap → water leaves by osmosis → mass falls.",
+    "explain_en": "Compare the two solutions. The sugar solution is more concentrated than the cell sap inside the potato cells. So there is more water inside the cells than outside. Water moves out of the cells by osmosis, from dilute to concentrated. The potato loses water, so its mass decreases and it becomes floppy. Trap: the cell wall stops the cell bursting, but it does not stop water leaving.",
+    "explain_vi": "So sánh hai dung dịch. Dung dịch đường đặc hơn dịch bào trong tế bào khoai tây. Như vậy bên trong tế bào có nhiều nước hơn bên ngoài. Nước đi ra khỏi tế bào bằng thẩm thấu, từ loãng sang đặc. Khoai tây mất nước, nên khối lượng giảm và nó mềm oặt. Bẫy: thành tế bào giúp tế bào không vỡ, nhưng không ngăn nước đi ra."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "Which is a SHORT-TERM effect of exercise?",
+    "options": [
+     "resting heart rate decreases",
+     "more capillaries grow around the muscles",
+     "heart rate and breathing rate increase",
+     "the heart gets bigger"
+    ],
+    "answer": 2,
+    "scheme": "Short-term (during/just after): ↑HR, ↑breathing rate/depth, ↑temperature, sweating. Long-term (weeks/months): hypertrophy, ↓resting HR, more capillaries.",
+    "explain_en": "Short-term effects happen during or just after one session of exercise. Heart rate, breathing rate and depth of breathing all increase. Body temperature rises and you sweat. Long-term effects take weeks or months of training, like a bigger, stronger heart. Trap: a lower resting heart rate and more capillaries are long-term training effects.",
+    "explain_vi": "Tác động ngắn hạn xảy ra trong hoặc ngay sau một buổi tập. Nhịp tim, nhịp thở và độ sâu nhịp thở đều tăng. Thân nhiệt tăng và bạn ra mồ hôi. Tác động dài hạn cần nhiều tuần hoặc nhiều tháng luyện tập, như tim to và khỏe hơn. Bẫy: nhịp tim nghỉ giảm và có thêm mao mạch là tác động dài hạn của luyện tập."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 2,
+    "marks": 1,
+    "q": "A potato piece has a mass of 5.0 g. After 30 minutes in pure water, its mass is 5.5 g. What is the percentage change in mass?",
+    "options": [
+     "−10%",
+     "+10%",
+     "+0.5%",
+     "+5.5%"
+    ],
+    "answer": 1,
+    "scheme": "% change = (5.5 − 5.0) ÷ 5.0 × 100 = +10%.",
+    "explain_en": "Use percentage change = (final − initial) ÷ initial × 100. The change is 5.5 − 5.0 = 0.5 g. 0.5 ÷ 5.0 = 0.1. 0.1 × 100 = 10%. The mass went up, so it is +10%; water entered by osmosis. Trap: divide by the starting mass, not the final mass.",
+    "explain_vi": "Dùng phần trăm thay đổi = (cuối − đầu) ÷ đầu × 100. Thay đổi là 5,5 − 5,0 = 0,5 g. 0,5 ÷ 5,0 = 0,1. 0,1 × 100 = 10%. Khối lượng tăng nên là +10%; nước đã đi vào bằng thẩm thấu. Bẫy: chia cho khối lượng ban đầu, không phải khối lượng cuối."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 3,
+    "q": "Compare aerobic and anaerobic respiration.",
+    "scheme": "Aerobic uses oxygen; anaerobic does not [1]\nAerobic produces carbon dioxide and water; anaerobic produces lactic acid [1]\nAerobic releases much more energy / used for long, low-intensity activity; anaerobic less energy, short high-intensity (e.g. 100 m sprint) [1]",
+    "explain_en": "A comparison needs both sides in each point. Aerobic respiration uses oxygen, but anaerobic respiration does not. Aerobic produces carbon dioxide and water, while anaerobic produces lactic acid. Aerobic releases much more energy and can go on for a long time, like a marathon. Anaerobic releases less energy, quickly, for short bursts like a 100 m sprint.",
+    "explain_vi": "Câu so sánh cần nói cả hai bên trong mỗi ý. Hô hấp hiếu khí dùng oxy, còn hô hấp kỵ khí thì không. Hiếu khí tạo ra carbon dioxide và nước, còn kỵ khí tạo ra axit lactic. Hiếu khí giải phóng nhiều năng lượng hơn và kéo dài được lâu, như chạy marathon. Kỵ khí giải phóng ít năng lượng hơn nhưng nhanh, cho những pha ngắn như chạy 100 m."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 3,
+    "marks": 1,
+    "q": "A 1 cm cube of agar has a surface area of 6 cm² and a volume of 1 cm³. A 2 cm cube has a surface area of 24 cm² and a volume of 8 cm³. Which cube will be completely coloured first when placed in dye, and why?",
+    "options": [
+     "both at the same time, because they are made of the same agar",
+     "the 2 cm cube, because it has a larger volume",
+     "the 2 cm cube, because it has a larger surface area",
+     "the 1 cm cube, because it has a larger surface area to volume ratio"
+    ],
+    "answer": 3,
+    "scheme": "SA:V 1 cm = 6:1, 2 cm = 24:8 = 3:1 → smaller cube, larger ratio, shorter distance → faster.",
+    "explain_en": "Work out each surface area to volume ratio. For the 1 cm cube: 6 ÷ 1 = 6, so 6 : 1. For the 2 cm cube: 24 ÷ 8 = 3, so 3 : 1. The small cube has more surface for each unit of volume, and the dye has a shorter distance to reach the middle. So the small cube is coloured first. Trap: the big cube has more total surface, but much more volume to fill.",
+    "explain_vi": "Tính tỉ lệ diện tích bề mặt trên thể tích của từng khối. Khối 1 cm: 6 ÷ 1 = 6, tức 6 : 1. Khối 2 cm: 24 ÷ 8 = 3, tức 3 : 1. Khối nhỏ có nhiều bề mặt hơn cho mỗi đơn vị thể tích, và thuốc nhuộm đi quãng ngắn hơn để tới tâm. Vậy khối nhỏ được nhuộm màu trước. Bẫy: khối lớn có tổng diện tích lớn hơn, nhưng thể tích cần lấp đầy lớn hơn nhiều."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 1,
+    "q": "A 400 m runner's legs feel heavy and burning in the last 100 m. Which is the best explanation?",
+    "options": [
+     "aerobic respiration has produced too much carbon dioxide in the legs",
+     "anaerobic respiration has produced lactic acid, causing muscle fatigue",
+     "the muscles have run out of water",
+     "the bones have become tired"
+    ],
+    "answer": 1,
+    "scheme": "High-intensity ~45–60 s → mainly anaerobic → lactic acid accumulates → fatigue.",
+    "explain_en": "A 400 m race is run at very high intensity for about a minute. The muscles need energy faster than oxygen can be supplied. So they rely on anaerobic respiration, which produces lactic acid. Lactic acid builds up and causes the heavy, burning feeling of fatigue. Trap: carbon dioxide from aerobic respiration is breathed out and does not cause this feeling.",
+    "explain_vi": "Chạy 400 m là cường độ rất cao trong khoảng một phút. Cơ cần năng lượng nhanh hơn tốc độ oxy được cung cấp. Vì vậy cơ dựa vào hô hấp kỵ khí, tạo ra axit lactic. Axit lactic tích tụ gây cảm giác nặng và nóng rát của sự mệt mỏi. Bẫy: carbon dioxide từ hô hấp hiếu khí được thở ra và không gây cảm giác này."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 3,
+    "marks": 1,
+    "q": "Which change would make oxygen diffuse FASTER from the alveoli into the blood?",
+    "options": [
+     "a thicker alveolus wall",
+     "a lower body temperature",
+     "a steeper concentration gradient, because blood flow carries oxygen away quickly",
+     "a smaller surface area"
+    ],
+    "answer": 2,
+    "scheme": "Faster diffusion: larger SA, shorter distance, steeper gradient, higher temperature.",
+    "explain_en": "Four factors affect the rate of diffusion. A larger surface area, a shorter distance and a higher temperature all make it faster. A steeper concentration gradient also makes it faster. Good blood flow carries oxygen away, keeping the concentration in the blood low and the gradient steep. Trap: a thicker wall makes the distance longer, so diffusion is slower.",
+    "explain_vi": "Có bốn yếu tố ảnh hưởng tốc độ khuếch tán. Diện tích bề mặt lớn hơn, quãng đường ngắn hơn và nhiệt độ cao hơn đều làm khuếch tán nhanh hơn. Gradient nồng độ dốc hơn cũng làm nhanh hơn. Dòng máu tốt mang oxy đi, giữ nồng độ oxy trong máu thấp và gradient dốc. Bẫy: thành dày hơn làm quãng đường dài hơn, nên khuếch tán chậm hơn."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 3,
+    "q": "Describe THREE long-term effects of regular aerobic training on the body and explain how one of them helps a marathon runner.",
+    "scheme": "Any two effects: heart hypertrophy / bigger stronger heart [1]; increased stroke volume / lower resting heart rate [1]; more capillaries (capillarisation) / more red blood cells [1]; stronger respiratory muscles / bigger lung capacity\nExplanation: e.g. more capillaries → more oxygen to muscles → can run longer at a higher pace without lactic acid [1]\nMax 3",
+    "explain_en": "Long-term effects come after weeks or months of training. The heart muscle gets bigger and stronger, called hypertrophy. Stroke volume increases, so resting heart rate falls. More capillaries grow around the muscles, and the body makes more red blood cells. For a marathon runner, more capillaries mean more oxygen reaches the muscles. So she can run longer at a faster pace using aerobic respiration, without building up lactic acid.",
+    "explain_vi": "Tác động dài hạn đến sau nhiều tuần hoặc nhiều tháng luyện tập. Cơ tim to và khỏe hơn, gọi là hypertrophy. Stroke volume tăng, nên nhịp tim nghỉ giảm. Thêm nhiều mao mạch quanh cơ, và cơ thể tạo nhiều hồng cầu hơn. Với vận động viên marathon, nhiều mao mạch hơn nghĩa là nhiều oxy tới cơ hơn. Vì vậy cô ấy chạy lâu hơn với tốc độ nhanh hơn bằng hô hấp hiếu khí, không tích tụ axit lactic."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 3,
+    "marks": 3,
+    "q": "A red blood cell is placed in pure water. Explain what happens to it and why a plant cell placed in pure water does not suffer the same fate.",
+    "scheme": "Water enters the red blood cell by osmosis (from dilute water to more concentrated cytoplasm) [1]\nThe cell swells and bursts because it has no cell wall [1]\nPlant cell also takes in water but the cell wall stops it bursting / it becomes turgid [1]",
+    "explain_en": "Pure water is more dilute than the inside of a red blood cell. So water moves into the cell by osmosis. A red blood cell has only a thin cell membrane, with no cell wall. It swells more and more until it bursts. A plant cell also takes in water, but its strong cellulose cell wall pushes back. The plant cell becomes firm, or turgid, instead of bursting.",
+    "explain_vi": "Nước tinh khiết loãng hơn bên trong hồng cầu. Vì vậy nước đi vào tế bào bằng thẩm thấu. Hồng cầu chỉ có màng tế bào mỏng, không có thành tế bào. Nó phồng lên mãi cho đến khi vỡ. Tế bào thực vật cũng hút nước, nhưng thành cellulose chắc khỏe đẩy ngược lại. Tế bào thực vật trở nên căng (turgid) thay vì vỡ."
+   }
+  ],
+  [
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the word equation for anaerobic respiration in muscles?",
+    "options": [
+     "glucose → lactic acid (+ energy)",
+     "glucose → alcohol + carbon dioxide",
+     "glucose + oxygen → carbon dioxide + water",
+     "lactic acid + oxygen → glucose"
+    ],
+    "answer": 0,
+    "scheme": "Anaerobic in muscles: glucose → lactic acid + energy.",
+    "explain_en": "Anaerobic means 'without oxygen'. In human muscles, glucose is broken down without oxygen into lactic acid. A small amount of energy is released quickly. This powers short, intense efforts like a sprint start. Trap: glucose → alcohol + carbon dioxide is anaerobic respiration in yeast, not in humans.",
+    "explain_vi": "Anaerobic nghĩa là 'không có oxy'. Trong cơ người, glucose bị phân giải không cần oxy thành axit lactic. Một lượng nhỏ năng lượng được giải phóng nhanh. Điều này cung cấp năng lượng cho những nỗ lực ngắn, mạnh như xuất phát chạy nước rút. Bẫy: glucose → cồn + carbon dioxide là hô hấp kỵ khí ở nấm men, không phải ở người."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 1,
+    "marks": 1,
+    "q": "Why is diffusion important to living organisms?",
+    "options": [
+     "it stores energy in cells",
+     "it gives cells their shape",
+     "it makes proteins",
+     "it moves substances such as oxygen and carbon dioxide into and out of cells"
+    ],
+    "answer": 3,
+    "scheme": "Diffusion: gas exchange (O₂/CO₂), uptake of nutrients, removal of waste.",
+    "explain_en": "Cells need oxygen and must get rid of carbon dioxide. These gases move into and out of cells by diffusion. In the lungs, oxygen diffuses into the blood. In leaves, carbon dioxide diffuses in for photosynthesis. Trap: diffusion moves substances; it does not build or store anything.",
+    "explain_vi": "Tế bào cần oxy và phải thải carbon dioxide. Các khí này đi vào và ra tế bào bằng khuếch tán. Ở phổi, oxy khuếch tán vào máu. Ở lá, carbon dioxide khuếch tán vào để quang hợp. Bẫy: khuếch tán chỉ vận chuyển chất; nó không tạo ra hay dự trữ gì."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Which activity relies MOSTLY on anaerobic respiration?",
+    "options": [
+     "a 1-hour bike ride",
+     "a 100 m sprint",
+     "a marathon",
+     "a 10 km run"
+    ],
+    "answer": 1,
+    "scheme": "Short, maximal efforts (≤ ~1 min) → anaerobic; long, steady → aerobic.",
+    "explain_en": "Anaerobic respiration supplies energy quickly but only for a short time. A 100 m sprint lasts around 10 to 15 seconds at maximum effort. There is no time for the heart and lungs to deliver enough oxygen. Long, steady events like a marathon or a 1-hour ride rely on aerobic respiration. Trap: a 10 km run feels hard but is mainly aerobic because it lasts so long.",
+    "explain_vi": "Hô hấp kỵ khí cung cấp năng lượng nhanh nhưng chỉ trong thời gian ngắn. Chạy 100 m kéo dài khoảng 10–15 giây với sức tối đa. Không đủ thời gian để tim và phổi đưa đủ oxy tới. Các môn dài và đều như marathon hay đạp xe 1 giờ dựa vào hô hấp hiếu khí. Bẫy: chạy 10 km thấy mệt nhưng chủ yếu là hiếu khí vì kéo dài lâu."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 1,
+    "marks": 1,
+    "q": "What does 'partially permeable' mean when describing a membrane?",
+    "options": [
+     "it lets nothing through",
+     "it lets some molecules through but not others",
+     "it lets everything through",
+     "it only lets large molecules through"
+    ],
+    "answer": 1,
+    "scheme": "Partially permeable: small molecules (e.g. water) pass; large ones (e.g. sucrose) do not.",
+    "explain_en": "A partially permeable membrane has tiny gaps. Small molecules, like water, can pass through. Larger molecules, like sugar (sucrose) or starch, cannot. Cell membranes are partially permeable, which makes osmosis possible. Trap: it is the small molecules, not the large ones, that get through.",
+    "explain_vi": "Màng bán thấm (partially permeable) có những lỗ rất nhỏ. Phân tử nhỏ như nước đi qua được. Phân tử lớn hơn như đường (sucrose) hay tinh bột thì không. Màng tế bào là màng bán thấm, nhờ đó mới có thẩm thấu. Bẫy: phân tử nhỏ, không phải phân tử lớn, mới đi qua được."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Why does body temperature rise during exercise?",
+    "options": [
+     "breathing faster heats the lungs",
+     "sweat makes the skin hot",
+     "the heart stops cooling the blood",
+     "muscles release extra heat as they respire faster"
+    ],
+    "answer": 3,
+    "scheme": "More respiration → more energy released, some as heat → temperature ↑ → sweating to cool.",
+    "explain_en": "During exercise, the muscles respire much faster to release energy. Not all of the energy is used for movement; a lot is released as heat. This heat warms the blood and the whole body. The body cools down by sweating, as the sweat evaporates from the skin. Trap: sweating cools you down; it does not make you hot.",
+    "explain_vi": "Khi tập luyện, cơ hô hấp nhanh hơn nhiều để giải phóng năng lượng. Không phải toàn bộ năng lượng được dùng để vận động; phần lớn tỏa ra dưới dạng nhiệt. Nhiệt này làm ấm máu và cả cơ thể. Cơ thể hạ nhiệt bằng cách đổ mồ hôi, khi mồ hôi bay hơi khỏi da. Bẫy: mồ hôi làm bạn mát đi; nó không làm bạn nóng lên."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 2,
+    "marks": 1,
+    "q": "Which is the best explanation of why active transport needs mitochondria?",
+    "options": [
+     "it needs energy from respiration to move substances against a concentration gradient",
+     "mitochondria make the membrane partially permeable",
+     "mitochondria produce water for osmosis",
+     "mitochondria store the ions being transported"
+    ],
+    "answer": 0,
+    "scheme": "Active transport needs energy (from respiration in mitochondria) + carrier proteins.",
+    "explain_en": "Active transport moves substances from low to high concentration. This is uphill, against the concentration gradient. Moving against the gradient needs energy. The energy comes from aerobic respiration in mitochondria. So cells that do lots of active transport, like root hair cells, have many mitochondria. Trap: mitochondria do not store ions or control which molecules pass the membrane.",
+    "explain_vi": "Vận chuyển chủ động đưa chất từ nồng độ thấp đến cao. Đây là đi 'ngược dốc', ngược gradient nồng độ. Đi ngược gradient cần năng lượng. Năng lượng đến từ hô hấp hiếu khí trong ty thể. Vì vậy tế bào vận chuyển chủ động nhiều, như tế bào lông hút, có nhiều ty thể. Bẫy: ty thể không dự trữ ion và không quyết định phân tử nào qua màng."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "A hockey player's recovery after a match includes a slow cool-down jog. Why does this help?",
+    "options": [
+     "it builds up more lactic acid",
+     "it keeps blood flowing to help remove lactic acid",
+     "it uses up all the oxygen in the muscles",
+     "it stops the heart beating"
+    ],
+    "answer": 1,
+    "scheme": "Cool-down: keeps HR/breathing elevated gradually → removes lactic acid, prevents blood pooling, reduces DOMS.",
+    "explain_en": "After hard exercise, the muscles contain lactic acid. A gentle cool-down keeps the heart and breathing rates raised a little. This keeps blood and oxygen flowing through the muscles. The oxygen helps break down lactic acid, so recovery is faster. It also stops blood pooling in the legs, which can cause dizziness. Trap: a cool-down is gentle; it should not create more lactic acid.",
+    "explain_vi": "Sau khi tập nặng, cơ chứa axit lactic. Thả lỏng nhẹ (cool-down) giữ nhịp tim và nhịp thở hơi cao một chút. Điều này giữ máu và oxy tiếp tục chảy qua cơ. Oxy giúp phân giải axit lactic, nên hồi phục nhanh hơn. Nó cũng ngăn máu đọng ở chân, có thể gây chóng mặt. Bẫy: cool-down nhẹ nhàng; không được tạo thêm axit lactic."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 2,
+    "marks": 1,
+    "q": "A piece of potato has a mass of 2.0 g. After an hour in a salt solution, its mass is 1.6 g. What is the percentage change in mass?",
+    "options": [
+     "+20%",
+     "−25%",
+     "−0.4%",
+     "−20%"
+    ],
+    "answer": 3,
+    "scheme": "% change = (1.6 − 2.0) ÷ 2.0 × 100 = −20%.",
+    "explain_en": "Find the change: 1.6 − 2.0 = −0.4 g. Divide by the starting mass: −0.4 ÷ 2.0 = −0.2. Multiply by 100: −20%. The minus sign shows the potato lost mass, because water left it by osmosis. Trap: dividing by the final mass, 1.6, gives −25%.",
+    "explain_vi": "Tìm thay đổi: 1,6 − 2,0 = −0,4 g. Chia cho khối lượng ban đầu: −0,4 ÷ 2,0 = −0,2. Nhân 100: −20%. Dấu trừ cho thấy khoai tây mất khối lượng, vì nước đi ra bằng thẩm thấu. Bẫy: chia cho khối lượng cuối 1,6 sẽ ra −25%."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "Which is a long-term effect of regular training on the heart?",
+    "options": [
+     "a weaker heart muscle",
+     "a higher resting heart rate",
+     "a smaller stroke volume",
+     "a lower resting heart rate"
+    ],
+    "answer": 3,
+    "scheme": "Training → hypertrophy → ↑SV → ↓resting HR (bradycardia).",
+    "explain_en": "Regular training makes the heart muscle bigger and stronger. A stronger heart pumps more blood with each beat, a bigger stroke volume. So it needs fewer beats to pump the same amount of blood at rest. This means a lower resting heart rate. Trap: a smaller stroke volume would mean a weaker heart, the opposite of what training does.",
+    "explain_vi": "Luyện tập đều đặn làm cơ tim to và khỏe hơn. Tim khỏe hơn bơm nhiều máu hơn mỗi nhịp, tức stroke volume lớn hơn. Vì vậy khi nghỉ, tim cần ít nhịp hơn để bơm cùng lượng máu. Điều này có nghĩa nhịp tim nghỉ thấp hơn. Bẫy: stroke volume nhỏ hơn nghĩa là tim yếu hơn, ngược với tác dụng của luyện tập."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 2,
+    "marks": 3,
+    "q": "State THREE factors that increase the rate of diffusion.",
+    "scheme": "Larger surface area [1]\nShorter distance / thinner surface [1]\nSteeper concentration gradient [1]\nHigher temperature [1]\nMax 3",
+    "explain_en": "Think about what helps particles spread faster. A larger surface area gives more space for particles to cross. A shorter distance, such as a thin wall, means particles reach the other side sooner. A steeper concentration gradient makes more particles move in one direction. A higher temperature gives particles more kinetic energy, so they move faster.",
+    "explain_vi": "Hãy nghĩ điều gì giúp hạt tản ra nhanh hơn. Diện tích bề mặt lớn hơn tạo thêm chỗ cho hạt đi qua. Quãng đường ngắn hơn, như thành mỏng, giúp hạt tới bên kia sớm hơn. Gradient nồng độ dốc hơn khiến nhiều hạt đi theo một hướng hơn. Nhiệt độ cao hơn cho hạt nhiều động năng hơn, nên chúng chuyển động nhanh hơn."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 3,
+    "marks": 1,
+    "q": "Fresh water fish are kept in a tank. By mistake, salt is added and the water becomes much more concentrated than the fish's body fluids. What will happen to the fish's cells?",
+    "options": [
+     "they will lose water by osmosis and shrink",
+     "they will take in salt by active transport and swell",
+     "nothing, because fish live in water",
+     "they will gain water and burst"
+    ],
+    "answer": 0,
+    "scheme": "Outside more concentrated → water leaves cells by osmosis → cells shrink/dehydrate.",
+    "explain_en": "Compare the inside and the outside. The salty water is now more concentrated than the fish's body fluids. So there is relatively more water inside the cells. Water moves out of the cells by osmosis, from dilute to concentrated. The cells lose water and shrink, which can kill the fish. Trap: cells burst only when the outside is more dilute, as in pure water.",
+    "explain_vi": "So sánh bên trong và bên ngoài. Nước mặn giờ đặc hơn dịch cơ thể cá. Như vậy bên trong tế bào có tương đối nhiều nước hơn. Nước đi ra khỏi tế bào bằng thẩm thấu, từ loãng sang đặc. Tế bào mất nước và teo lại, có thể làm cá chết. Bẫy: tế bào chỉ vỡ khi bên ngoài loãng hơn, như trong nước tinh khiết."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 1,
+    "q": "Two athletes run the same 800 m race. Athlete X breathes heavily for 10 minutes afterwards; athlete Y recovers in 4 minutes. What is the most likely reason?",
+    "options": [
+     "Y used more anaerobic respiration",
+     "Y is fitter, so produced less lactic acid and has a smaller EPOC",
+     "X is fitter, because heavy breathing shows a strong heart",
+     "X has a larger stroke volume"
+    ],
+    "answer": 1,
+    "scheme": "Fitter athlete: more aerobic capacity → less lactic acid → smaller oxygen debt → faster recovery.",
+    "explain_en": "After the race, both athletes need extra oxygen to recover, which is EPOC. The longer the heavy breathing lasts, the bigger the oxygen debt. A fitter athlete can supply more oxygen to the muscles during the race. So more energy comes from aerobic respiration and less lactic acid is made. That means a smaller EPOC and a quicker recovery for Y. Trap: breathing heavily for longer is a sign of lower fitness, not higher.",
+    "explain_vi": "Sau cuộc đua, cả hai cần thêm oxy để hồi phục, đó là EPOC. Thở dốc càng lâu thì nợ oxy càng lớn. Vận động viên khỏe hơn cung cấp được nhiều oxy cho cơ hơn trong lúc chạy. Vì vậy nhiều năng lượng đến từ hô hấp hiếu khí hơn và tạo ít axit lactic hơn. Như thế Y có EPOC nhỏ hơn và hồi phục nhanh hơn. Bẫy: thở dốc lâu hơn là dấu hiệu thể lực kém hơn, không phải tốt hơn."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain why a footballer's breathing rate stays high for several minutes after the final whistle.",
+    "scheme": "During the match, anaerobic respiration produced lactic acid / oxygen debt built up [1]\nExtra oxygen (EPOC) is needed after exercise [1]\nto break down lactic acid into carbon dioxide and water / replenish oxygen stores / return body to resting state [1]",
+    "explain_en": "During the match, the footballer made many sprints that used anaerobic respiration. This produced lactic acid and built up an oxygen debt. After the whistle, the body still needs extra oxygen to recover, called EPOC. This oxygen is used to break down lactic acid into carbon dioxide and water. It also refills the oxygen stores, so breathing stays fast until recovery is complete.",
+    "explain_vi": "Trong trận đấu, cầu thủ chạy nước rút nhiều lần bằng hô hấp kỵ khí. Điều này tạo ra axit lactic và tích lũy nợ oxy. Sau tiếng còi, cơ thể vẫn cần thêm oxy để hồi phục, gọi là EPOC. Oxy này dùng để phân giải axit lactic thành carbon dioxide và nước. Nó cũng nạp lại kho oxy, nên nhịp thở vẫn nhanh cho đến khi hồi phục xong."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 3,
+    "marks": 1,
+    "q": "Root hair cells take in nitrate ions by active transport. What would happen to nitrate uptake if the soil was waterlogged, so roots had very little oxygen?",
+    "options": [
+     "it would increase, because diffusion would take over",
+     "it would decrease, because less aerobic respiration means less energy for active transport",
+     "it would increase, because more water is available",
+     "it would stay the same, because active transport does not need energy"
+    ],
+    "answer": 1,
+    "scheme": "Low O₂ → less aerobic respiration → less energy → less active transport.",
+    "explain_en": "Active transport needs energy from respiration. Aerobic respiration needs oxygen. In waterlogged soil, the air spaces fill with water, so roots get little oxygen. Less respiration means less energy for active transport. So the root takes in fewer nitrate ions, and the plant may grow poorly. Trap: diffusion cannot take over, because the ions need to move against the gradient.",
+    "explain_vi": "Vận chuyển chủ động cần năng lượng từ hô hấp. Hô hấp hiếu khí cần oxy. Trong đất ngập nước, khe hở chứa khí bị nước lấp đầy, nên rễ nhận rất ít oxy. Hô hấp ít hơn nghĩa là ít năng lượng cho vận chuyển chủ động. Vì vậy rễ hút ít ion nitrate hơn, và cây có thể phát triển kém. Bẫy: khuếch tán không thay thế được, vì ion phải đi ngược gradient."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 3,
+    "marks": 3,
+    "q": "A student puts a few drops of perfume in one corner of a room. After a few minutes it can be smelt across the room. Use the idea of particles to explain this, and suggest why it would happen faster on a hot day.",
+    "scheme": "Perfume particles move randomly / diffuse from high concentration (corner) to low concentration (rest of room) [1]\nuntil evenly spread (net movement) [1]\nHotter: particles have more kinetic energy and move faster, so diffusion is faster [1]",
+    "explain_en": "The perfume evaporates into a gas, so at first its particles are concentrated in one corner. The particles move randomly and collide with air particles. Overall, they spread from where there are many to where there are few. This continues until they are evenly spread through the room. On a hot day, particles have more kinetic energy and move faster, so diffusion happens more quickly.",
+    "explain_vi": "Nước hoa bay hơi thành khí, nên lúc đầu các hạt tập trung ở một góc. Các hạt chuyển động ngẫu nhiên và va chạm với hạt không khí. Tổng thể, chúng tản từ nơi có nhiều đến nơi có ít. Quá trình tiếp tục cho đến khi phân bố đều khắp phòng. Ngày nóng, các hạt có nhiều động năng và chuyển động nhanh hơn, nên khuếch tán nhanh hơn."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Biology 0610",
+   "title": "Why salt kills slugs",
+   "text": "Gardeners have long known that sprinkling salt on a slug makes it shrivel. This happens because of osmosis: the salt on its moist skin makes a very concentrated solution. Water rushes out of the slug's cells into the salt, faster than the slug can replace it. Salting fish and meat preserves food in the same way, because bacteria lose water and cannot grow.",
+   "think": "Why do you think your fingers go wrinkly after a long bath, but salad leaves go limp when salad dressing sits on them for too long?"
+  },
+  {
+   "subject": "PE 0413",
+   "title": "The 'afterburn' of exercise",
+   "text": "Your body keeps using extra oxygen after hard exercise, sometimes for hours. Scientists call this EPOC, and it is why you still feel warm and breathe faster after a tough session. Interval training, with short bursts of all-out effort, creates a bigger EPOC than steady jogging of the same length. Top athletes plan recovery carefully, because muscles only get stronger while they rest.",
+   "think": "After PE or a sports match, how long does it take before your breathing feels normal again? What do you think would change that?"
+  }
+ ]
+}
