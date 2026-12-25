@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-26",
+ "subjects": [
+  "Physics 0625",
+  "Computer Science 0478"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 1,
+    "marks": 1,
+    "q": "How is thermal energy transferred through a metal spoon placed in hot tea?",
+    "options": [
+     "radiation",
+     "convection",
+     "conduction",
+     "evaporation"
+    ],
+    "answer": 2,
+    "scheme": "Solids: conduction (vibrating particles + free electrons in metals).",
+    "explain_en": "In a solid, particles are fixed in place but can vibrate. At the hot end, particles vibrate more and pass energy to their neighbours. In metals, free electrons also carry energy quickly along the spoon. This is conduction. Trap: convection needs a fluid that can flow, so it cannot happen in a solid spoon.",
+    "explain_vi": "Trong chất rắn, các hạt cố định nhưng có thể dao động. Ở đầu nóng, hạt dao động mạnh hơn và truyền năng lượng cho hạt bên cạnh. Trong kim loại, electron tự do còn mang năng lượng đi rất nhanh dọc thìa. Đó là dẫn nhiệt (conduction). Bẫy: đối lưu (convection) cần chất lưu chảy được, nên không xảy ra trong thìa rắn."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 1,
+    "marks": 1,
+    "q": "Which component of the CPU carries out calculations and logical comparisons?",
+    "options": [
+     "ALU (arithmetic logic unit)",
+     "cache",
+     "CU (control unit)",
+     "MAR (memory address register)"
+    ],
+    "answer": 0,
+    "scheme": "ALU: arithmetic + logic. CU: controls/decodes. Registers: temporary storage.",
+    "explain_en": "The CPU has several parts, each with a job. The ALU does arithmetic, such as adding, and logic, such as comparing two values. The control unit sends signals to control the other parts and decodes instructions. Registers like the MAR are tiny stores inside the CPU. Trap: cache stores data; it does not calculate.",
+    "explain_vi": "CPU có nhiều bộ phận, mỗi bộ phận một nhiệm vụ. ALU làm phép tính số học, như cộng, và phép logic, như so sánh hai giá trị. Control unit gửi tín hiệu điều khiển các bộ phận khác và giải mã lệnh. Các thanh ghi như MAR là kho lưu trữ rất nhỏ trong CPU. Bẫy: cache lưu dữ liệu; nó không tính toán."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 1,
+    "marks": 1,
+    "q": "Which type of thermal energy transfer can travel through a vacuum?",
+    "options": [
+     "infrared radiation",
+     "conduction",
+     "convection",
+     "all three"
+    ],
+    "answer": 0,
+    "scheme": "Radiation (infrared, electromagnetic waves) needs no particles → crosses a vacuum (Sun → Earth).",
+    "explain_en": "Conduction and convection both need particles to pass the energy on. A vacuum has no particles at all. Infrared radiation is an electromagnetic wave, so it does not need particles. That is how energy from the Sun crosses empty space to reach Earth. Trap: space is a vacuum, so conduction and convection cannot bring us the Sun's heat.",
+    "explain_vi": "Dẫn nhiệt và đối lưu đều cần hạt để truyền năng lượng. Chân không hoàn toàn không có hạt. Bức xạ hồng ngoại (infrared radiation) là sóng điện từ, nên không cần hạt. Đó là cách năng lượng Mặt Trời vượt qua không gian trống tới Trái Đất. Bẫy: vũ trụ là chân không, nên dẫn nhiệt và đối lưu không mang nhiệt Mặt Trời tới ta được."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 1,
+    "marks": 1,
+    "q": "Which register holds the address of the NEXT instruction to be fetched?",
+    "options": [
+     "program counter (PC)",
+     "current instruction register (CIR)",
+     "accumulator (ACC)",
+     "memory data register (MDR)"
+    ],
+    "answer": 0,
+    "scheme": "PC: address of next instruction. MAR: address being accessed. MDR: data/instruction just fetched. CIR: instruction being decoded. ACC: results.",
+    "explain_en": "Each register has its own small job. The program counter holds the address of the next instruction. After each fetch, the PC goes up by one. The MDR holds the data or instruction just fetched, and the CIR holds the instruction being decoded. Trap: the accumulator holds the results of calculations, not addresses.",
+    "explain_vi": "Mỗi thanh ghi có một nhiệm vụ nhỏ riêng. Program counter (PC) giữ địa chỉ của lệnh tiếp theo. Sau mỗi lần nạp lệnh, PC tăng thêm một. MDR giữ dữ liệu hoặc lệnh vừa nạp, còn CIR giữ lệnh đang được giải mã. Bẫy: accumulator giữ kết quả phép tính, không phải địa chỉ."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 1,
+    "marks": 1,
+    "q": "Which surface is the best emitter of infrared radiation?",
+    "options": [
+     "polished metal",
+     "shiny silver",
+     "shiny white",
+     "dull black"
+    ],
+    "answer": 3,
+    "scheme": "Dull black: best absorber and emitter. Shiny/white: poor absorber/emitter, good reflector.",
+    "explain_en": "The colour and texture of a surface affect infrared radiation. Dull black surfaces are the best at giving out infrared. They are also the best at absorbing it. Shiny, light surfaces are poor emitters and poor absorbers, but good reflectors. Trap: a good emitter is also a good absorber; the two go together.",
+    "explain_vi": "Màu sắc và độ bóng của bề mặt ảnh hưởng đến bức xạ hồng ngoại. Bề mặt đen mờ phát bức xạ hồng ngoại tốt nhất. Chúng cũng hấp thụ tốt nhất. Bề mặt sáng bóng phát và hấp thụ kém, nhưng phản xạ tốt. Bẫy: vật phát xạ tốt cũng là vật hấp thụ tốt; hai tính chất đi cùng nhau."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 2,
+    "marks": 1,
+    "q": "Why is the heating element of an electric kettle placed at the BOTTOM?",
+    "options": [
+     "heat always travels downwards",
+     "so the element touches the metal base and heats by radiation",
+     "hot water near the element rises and cooler water sinks, setting up a convection current",
+     "so the water near the top boils first"
+    ],
+    "answer": 2,
+    "scheme": "Convection: heated fluid expands, becomes less dense, rises; cooler, denser fluid sinks.",
+    "explain_en": "Water near the element is heated first. As it warms, it expands and becomes less dense, so it rises. Cooler, denser water from above sinks to take its place. This circulation is a convection current, and it heats all the water. Trap: hot fluids rise, so a heater at the top would only warm the top layer.",
+    "explain_vi": "Nước gần dây nung được làm nóng trước. Khi ấm lên, nước giãn nở và nhẹ hơn (khối lượng riêng nhỏ hơn), nên nổi lên. Nước lạnh hơn, nặng hơn ở trên chìm xuống thế chỗ. Vòng tuần hoàn này là dòng đối lưu (convection current), làm nóng toàn bộ nước. Bẫy: chất lưu nóng đi lên, nên dây nung đặt ở trên chỉ làm nóng lớp trên cùng."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 2,
+    "marks": 1,
+    "q": "What happens during the FETCH stage of the fetch–decode–execute cycle?",
+    "options": [
+     "the address in the PC is copied to the MAR and the instruction is brought from memory into the MDR",
+     "the ALU carries out the instruction",
+     "the result is stored in the accumulator",
+     "the CU works out what the instruction means"
+    ],
+    "answer": 0,
+    "scheme": "Fetch: PC → MAR; instruction from RAM via data bus → MDR → CIR; PC incremented.",
+    "explain_en": "In the fetch stage, the CPU gets the next instruction from memory. The address in the PC is copied into the MAR. The instruction at that address is sent along the data bus into the MDR, then copied to the CIR. The PC is increased by one, ready for the next instruction. Trap: working out what the instruction means is the decode stage.",
+    "explain_vi": "Ở bước fetch, CPU lấy lệnh tiếp theo từ bộ nhớ. Địa chỉ trong PC được chép vào MAR. Lệnh ở địa chỉ đó được gửi qua data bus vào MDR, rồi chép sang CIR. PC tăng thêm một, sẵn sàng cho lệnh tiếp theo. Bẫy: hiểu lệnh nghĩa là gì là bước decode."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 2,
+    "marks": 1,
+    "q": "How much energy is needed to raise the temperature of 0.20 kg of copper by 50 °C? (c = 385 J/(kg °C))",
+    "options": [
+     "19 250 J",
+     "385 J",
+     "96 250 J",
+     "3850 J"
+    ],
+    "answer": 3,
+    "scheme": "ΔE = mcΔθ = 0.20 × 385 × 50 = 3850 J.",
+    "explain_en": "Use ΔE = m c Δθ. 0.20 × 385 = 77. 77 × 50 = 3850 J. Copper has a low specific heat capacity, so it heats up with little energy. That is one reason pans often have copper bases. Trap: forgetting the 0.20 kg mass gives 19 250 J.",
+    "explain_vi": "Dùng ΔE = m c Δθ. 0,20 × 385 = 77. 77 × 50 = 3850 J. Đồng có nhiệt dung riêng thấp nên nóng lên chỉ với ít năng lượng. Đó là một lý do nhiều nồi có đáy đồng. Bẫy: quên khối lượng 0,20 kg sẽ ra 19 250 J."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 2,
+    "marks": 1,
+    "q": "Why does adding more cache memory usually make a CPU faster?",
+    "options": [
+     "frequently used instructions and data can be fetched from cache, which is faster to access than RAM",
+     "cache adds more cores",
+     "cache stores files permanently",
+     "cache increases the clock speed"
+    ],
+    "answer": 0,
+    "scheme": "Cache: small, very fast memory close to/inside CPU; fewer slow RAM accesses.",
+    "explain_en": "Cache is a small amount of very fast memory inside or very close to the CPU. It holds instructions and data that are used often. Getting them from cache is much faster than fetching them from RAM. More cache means the CPU waits less often. Trap: cache does not change the clock speed or the number of cores.",
+    "explain_vi": "Cache là một lượng nhỏ bộ nhớ rất nhanh nằm trong hoặc rất gần CPU. Nó giữ các lệnh và dữ liệu hay được dùng. Lấy chúng từ cache nhanh hơn nhiều so với lấy từ RAM. Cache nhiều hơn nghĩa là CPU ít phải chờ hơn. Bẫy: cache không thay đổi tốc độ xung nhịp hay số nhân."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 2,
+    "marks": 3,
+    "q": "Explain why a vacuum flask keeps hot drinks hot for a long time.",
+    "scheme": "Vacuum between the walls stops conduction and convection (no particles) [1]\nSilvered/shiny surfaces reduce infrared radiation (reflect it back / poor emitters) [1]\nStopper/lid reduces convection and evaporation from the top (made of insulating plastic) [1]",
+    "explain_en": "A vacuum flask stops all three types of thermal energy transfer. It has a double wall with a vacuum between, and a vacuum has no particles. So conduction and convection cannot happen across the gap. The walls are silvered, which reflects infrared radiation back towards the drink. The stopper is made of an insulator and stops hot air rising out by convection.",
+    "explain_vi": "Bình chân không (vacuum flask) ngăn cả ba cách truyền nhiệt. Nó có hai lớp thành với chân không ở giữa, mà chân không không có hạt. Vì vậy dẫn nhiệt và đối lưu không thể xảy ra qua khe đó. Thành bình được tráng bạc, phản xạ bức xạ hồng ngoại trở lại đồ uống. Nắp làm bằng chất cách nhiệt và ngăn không khí nóng bốc ra ngoài bằng đối lưu."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 3,
+    "marks": 1,
+    "q": "A computer's processor is upgraded from 2 cores to 4 cores, but one program runs no faster. What is the most likely reason?",
+    "options": [
+     "the program cannot be split into tasks that run at the same time",
+     "cores only affect storage space",
+     "more cores always slow down a computer",
+     "the clock speed was halved"
+    ],
+    "answer": 0,
+    "scheme": "More cores help only if tasks can run in parallel; single-threaded programs use one core.",
+    "explain_en": "Each core can process its own instructions at the same time as the others. This helps when work can be split into separate tasks running in parallel. But some programs are written so they can only run one step after another. Such a program only uses one core, so extra cores do not help it. Trap: more cores do not change the speed of each single core.",
+    "explain_vi": "Mỗi nhân có thể xử lý lệnh riêng cùng lúc với các nhân khác. Điều này có ích khi công việc chia được thành nhiều phần chạy song song. Nhưng có những chương trình chỉ chạy được từng bước nối tiếp nhau. Chương trình như vậy chỉ dùng một nhân, nên thêm nhân không giúp gì. Bẫy: thêm nhân không làm từng nhân chạy nhanh hơn."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 3,
+    "marks": 1,
+    "q": "On a sunny day at the beach, a cool breeze blows from the sea onto the land. Why?",
+    "options": [
+     "cold air always moves towards hot sand by conduction",
+     "the Sun pushes air from the sea onto the land",
+     "the sea is warmer, so air flows towards the land",
+     "the land heats up faster, warm air above it rises, and cooler air from over the sea moves in to replace it"
+    ],
+    "answer": 3,
+    "scheme": "Land lower c → heats faster → air above rises (convection) → cooler sea air flows in = sea breeze.",
+    "explain_en": "Land has a lower specific heat capacity than water, so it heats up faster in the sun. The air above the hot land warms, expands and rises. Cooler, denser air from above the sea flows in to replace it. This movement of air is a convection current, felt as a sea breeze. Trap: during the day the sea is cooler than the land, not warmer.",
+    "explain_vi": "Đất có nhiệt dung riêng thấp hơn nước, nên nóng lên nhanh hơn dưới nắng. Không khí phía trên đất nóng lên, giãn nở và bốc lên. Không khí mát hơn, nặng hơn phía trên biển tràn vào thế chỗ. Chuyển động không khí này là dòng đối lưu, ta cảm nhận như gió biển. Bẫy: ban ngày biển mát hơn đất, không phải ấm hơn."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 3,
+    "marks": 1,
+    "q": "Which is the BEST example of an embedded system?",
+    "options": [
+     "a laptop used for homework",
+     "a smartphone running many apps",
+     "a desktop PC used for gaming",
+     "the microprocessor that controls a washing machine's programmes"
+    ],
+    "answer": 3,
+    "scheme": "Embedded system: computer built into a larger device to do one dedicated task.",
+    "explain_en": "An embedded system is a small computer built into a bigger device. It is designed to do one particular job. In a washing machine, it controls the water, heating and spin programmes. It cannot be used for other general tasks. Trap: laptops, PCs and smartphones are general-purpose computers that run many different programs.",
+    "explain_vi": "Hệ thống nhúng (embedded system) là một máy tính nhỏ gắn bên trong thiết bị lớn hơn. Nó được thiết kế để làm một việc cụ thể. Trong máy giặt, nó điều khiển nước, nhiệt độ và chế độ vắt. Nó không dùng được cho việc chung khác. Bẫy: laptop, PC và điện thoại thông minh là máy tính đa năng chạy được nhiều chương trình khác nhau."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain how increasing the clock speed of a CPU can improve performance, and give ONE problem it can cause.",
+    "scheme": "Clock speed = number of fetch–decode–execute cycles per second [1]\nHigher clock speed means more instructions processed per second, so programs run faster [1]\nProblem: CPU produces more heat / may overheat, needs better cooling / uses more power [1]",
+    "explain_en": "Clock speed is measured in hertz and tells you how many cycles the CPU carries out each second. A 3 GHz CPU can do about 3 billion cycles per second. Each cycle can process an instruction. So a higher clock speed means more instructions per second, and programs run faster. However, running faster produces more heat, so the CPU may overheat unless it has better cooling.",
+    "explain_vi": "Tốc độ xung nhịp (clock speed) đo bằng hertz, cho biết CPU thực hiện bao nhiêu chu kỳ mỗi giây. CPU 3 GHz làm khoảng 3 tỉ chu kỳ mỗi giây. Mỗi chu kỳ có thể xử lý một lệnh. Vì vậy xung nhịp cao hơn nghĩa là nhiều lệnh hơn mỗi giây, chương trình chạy nhanh hơn. Tuy nhiên chạy nhanh hơn tỏa nhiều nhiệt hơn, nên CPU có thể quá nóng nếu không được làm mát tốt hơn."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 3,
+    "marks": 3,
+    "q": "A student holds one hand near a kettle of boiling water and the other above it. Explain why the hand above feels much hotter.",
+    "scheme": "Hand at side receives energy mainly by infrared radiation [1]\nHand above also receives energy by convection: hot air/steam rises (less dense) [1]\nSo more energy is transferred to the hand above [1]",
+    "explain_en": "Both hands receive infrared radiation from the hot kettle, which travels in all directions. Air near the kettle is heated, expands and becomes less dense. This hot air, and the steam, rises upwards by convection. So the hand above gets energy by convection as well as radiation. It receives more energy, so it feels much hotter.",
+    "explain_vi": "Cả hai tay đều nhận bức xạ hồng ngoại từ ấm nóng, bức xạ đi theo mọi hướng. Không khí gần ấm bị làm nóng, giãn nở và nhẹ hơn. Không khí nóng này, cùng hơi nước, bốc lên trên nhờ đối lưu. Vì vậy tay ở trên nhận năng lượng từ cả đối lưu lẫn bức xạ. Nó nhận nhiều năng lượng hơn, nên thấy nóng hơn nhiều."
+   }
+  ],
+  [
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 1,
+    "marks": 1,
+    "q": "In Von Neumann architecture, where are both programs and data stored?",
+    "options": [
+     "in separate memories that cannot be shared",
+     "in the same main memory",
+     "only in the CPU registers",
+     "only on the hard disk"
+    ],
+    "answer": 1,
+    "scheme": "Von Neumann: stored program concept – instructions and data share main memory (RAM).",
+    "explain_en": "The Von Neumann architecture is the basic design of most computers. Its key idea is the stored program concept. Both the program instructions and the data are kept together in main memory. The CPU fetches them one at a time to process them. Trap: registers are tiny stores inside the CPU, not where whole programs are kept.",
+    "explain_vi": "Kiến trúc Von Neumann là thiết kế cơ bản của hầu hết máy tính. Ý chính là khái niệm chương trình lưu trữ (stored program concept). Cả lệnh chương trình và dữ liệu đều nằm chung trong bộ nhớ chính. CPU nạp chúng từng cái một để xử lý. Bẫy: thanh ghi là kho rất nhỏ trong CPU, không phải nơi lưu cả chương trình."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 1,
+    "marks": 1,
+    "q": "Why are saucepan handles often made of plastic or wood?",
+    "options": [
+     "they reflect infrared radiation",
+     "they make convection currents",
+     "they are good conductors",
+     "they are poor conductors (insulators), so the handle stays cool"
+    ],
+    "answer": 3,
+    "scheme": "Plastic/wood: thermal insulators → slow conduction.",
+    "explain_en": "Metals are good thermal conductors, so the pan heats food quickly. If the handle were metal, it would also get very hot. Plastic and wood are poor conductors, called insulators. Energy passes through them very slowly, so the handle stays cool enough to hold. Trap: we want the handle to conduct badly, not well.",
+    "explain_vi": "Kim loại dẫn nhiệt tốt nên nồi làm nóng thức ăn nhanh. Nếu tay cầm bằng kim loại, nó cũng sẽ rất nóng. Nhựa và gỗ dẫn nhiệt kém, gọi là chất cách nhiệt (insulators). Năng lượng đi qua chúng rất chậm, nên tay cầm đủ mát để cầm. Bẫy: ta muốn tay cầm dẫn nhiệt kém, không phải tốt."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 1,
+    "marks": 1,
+    "q": "Which bus carries data and instructions between the CPU and memory, in both directions?",
+    "options": [
+     "control bus",
+     "data bus",
+     "address bus",
+     "USB bus"
+    ],
+    "answer": 1,
+    "scheme": "Data bus: bidirectional (data/instructions). Address bus: one-way CPU → memory. Control bus: control signals.",
+    "explain_en": "The CPU and memory are linked by three buses. The address bus carries the memory address, one way from the CPU to memory. The data bus carries the actual data and instructions, and it works in both directions. The control bus carries signals such as read and write. Trap: the address bus only goes one way.",
+    "explain_vi": "CPU và bộ nhớ được nối bằng ba bus. Address bus mang địa chỉ bộ nhớ, một chiều từ CPU tới bộ nhớ. Data bus mang dữ liệu và lệnh thật, và chạy cả hai chiều. Control bus mang tín hiệu như đọc và ghi. Bẫy: address bus chỉ chạy một chiều."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 1,
+    "marks": 1,
+    "q": "Why does a hot air balloon rise?",
+    "options": [
+     "the flame pushes the balloon up by radiation",
+     "hot air is heavier than cold air",
+     "the basket conducts heat upwards",
+     "the hot air inside is less dense than the cooler air outside"
+    ],
+    "answer": 3,
+    "scheme": "Heated air expands → less dense → rises (convection principle).",
+    "explain_en": "The burner heats the air inside the balloon. Hot air particles move faster and spread further apart. So the same mass of air takes up more space, and it becomes less dense. Air that is less dense than its surroundings rises. Trap: hot air is lighter for its volume, not heavier.",
+    "explain_vi": "Đầu đốt làm nóng không khí trong khinh khí cầu. Hạt không khí nóng chuyển động nhanh hơn và cách xa nhau hơn. Vì vậy cùng khối lượng không khí chiếm nhiều chỗ hơn, khối lượng riêng nhỏ hơn. Không khí nhẹ hơn môi trường xung quanh thì bay lên. Bẫy: không khí nóng nhẹ hơn trên cùng thể tích, không phải nặng hơn."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 1,
+    "marks": 1,
+    "q": "Which material would be best for the inside of a coat to keep you warm?",
+    "options": [
+     "a wet cloth",
+     "a thin metal sheet",
+     "a solid block of plastic",
+     "a material that traps lots of air"
+    ],
+    "answer": 3,
+    "scheme": "Trapped air: poor conductor + can't form convection currents → insulation.",
+    "explain_en": "Air is a very poor conductor of thermal energy. If air can move freely, it can still carry energy away by convection. Materials like wool or fleece trap air in tiny pockets, so it cannot circulate. This stops both conduction and convection, keeping you warm. Trap: water is a better conductor than air, so a wet coat makes you colder.",
+    "explain_vi": "Không khí dẫn nhiệt rất kém. Nếu không khí chuyển động tự do, nó vẫn mang năng lượng đi bằng đối lưu. Vật liệu như len hay nỉ giữ không khí trong những túi nhỏ, nên không khí không lưu thông được. Điều này ngăn cả dẫn nhiệt và đối lưu, giữ ấm cho bạn. Bẫy: nước dẫn nhiệt tốt hơn không khí, nên áo ướt làm bạn lạnh hơn."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 2,
+    "marks": 1,
+    "q": "What is the role of the control unit (CU)?",
+    "options": [
+     "it decodes instructions and sends control signals to manage the other parts of the computer",
+     "it stores the result of calculations",
+     "it holds the address of the next instruction",
+     "it adds numbers together"
+    ],
+    "answer": 0,
+    "scheme": "CU: decodes instructions, coordinates data movement, sends control signals via the control bus.",
+    "explain_en": "The control unit is like the manager of the CPU. It decodes each instruction to work out what needs to be done. Then it sends control signals along the control bus to the other parts. These signals make data move to the right place at the right time. Trap: adding numbers is done by the ALU, and the next address is held in the PC.",
+    "explain_vi": "Control unit giống như người quản lý của CPU. Nó giải mã từng lệnh để biết cần làm gì. Rồi nó gửi tín hiệu điều khiển qua control bus tới các bộ phận khác. Các tín hiệu này đưa dữ liệu tới đúng chỗ, đúng lúc. Bẫy: cộng số là việc của ALU, còn địa chỉ tiếp theo nằm trong PC."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 2,
+    "marks": 1,
+    "q": "Two identical cans of water, one painted dull black and one shiny silver, are left in the sun. Which statement is correct?",
+    "options": [
+     "the silver can heats up faster because it is shiny",
+     "the black can heats up faster because dull black is a better absorber of infrared",
+     "they heat up at the same rate because the water is the same",
+     "the black can stays cooler because it emits more"
+    ],
+    "answer": 1,
+    "scheme": "Dull black: good absorber → faster temperature rise in sunlight. Shiny: reflects.",
+    "explain_en": "Sunlight includes a lot of infrared radiation. A dull black surface absorbs most of the infrared that hits it. A shiny silver surface reflects most of it away. So the black can gains energy faster and its water heats up faster. Trap: black is also a good emitter, but in strong sun it absorbs far more than it gives out.",
+    "explain_vi": "Ánh nắng chứa nhiều bức xạ hồng ngoại. Bề mặt đen mờ hấp thụ phần lớn bức xạ hồng ngoại chiếu tới. Bề mặt bạc bóng phản xạ phần lớn đi. Vì vậy lon đen nhận năng lượng nhanh hơn và nước trong đó nóng lên nhanh hơn. Bẫy: màu đen cũng phát xạ tốt, nhưng dưới nắng gắt nó hấp thụ nhiều hơn hẳn lượng phát ra."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 2,
+    "marks": 1,
+    "q": "A CPU has a clock speed of 3.2 GHz. How many cycles does it carry out each second?",
+    "options": [
+     "3.2 million",
+     "3200",
+     "3.2 billion",
+     "32 billion"
+    ],
+    "answer": 2,
+    "scheme": "1 GHz = 1 000 000 000 Hz; 3.2 GHz = 3 200 000 000 cycles per second.",
+    "explain_en": "Hertz means cycles per second. Giga means one billion, or 1 000 000 000. So 3.2 GHz = 3.2 × 1 000 000 000. That is 3 200 000 000, or 3.2 billion cycles each second. Trap: mega means million, so 3.2 million would be 3.2 MHz.",
+    "explain_vi": "Hertz nghĩa là số chu kỳ mỗi giây. Giga nghĩa là một tỉ, tức 1 000 000 000. Vậy 3,2 GHz = 3,2 × 1 000 000 000. Đó là 3 200 000 000, tức 3,2 tỉ chu kỳ mỗi giây. Bẫy: mega nghĩa là triệu, nên 3,2 triệu là 3,2 MHz."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 2,
+    "marks": 1,
+    "q": "Why are metals much better thermal conductors than non-metals?",
+    "options": [
+     "non-metals have no particles",
+     "metals have free (delocalised) electrons that move and carry energy quickly",
+     "metals are always shiny",
+     "metal atoms are larger"
+    ],
+    "answer": 1,
+    "scheme": "Metals: free electrons transfer energy rapidly + lattice vibrations.",
+    "explain_en": "In all solids, energy passes along as particles vibrate and bump their neighbours. This is fairly slow. Metals also contain free electrons that can move through the whole metal. These electrons gain energy at the hot end and quickly carry it to the cold end. That makes metals excellent conductors. Trap: being shiny affects radiation, not conduction.",
+    "explain_vi": "Trong mọi chất rắn, năng lượng truyền đi khi hạt dao động và va vào hạt bên cạnh. Cách này khá chậm. Kim loại còn có electron tự do di chuyển khắp khối kim loại. Các electron này nhận năng lượng ở đầu nóng và nhanh chóng mang tới đầu lạnh. Vì vậy kim loại dẫn nhiệt rất tốt. Bẫy: độ bóng ảnh hưởng bức xạ, không phải dẫn nhiệt."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 2,
+    "marks": 3,
+    "q": "Describe what happens in the DECODE and EXECUTE stages of the fetch–decode–execute cycle.",
+    "scheme": "Decode: the instruction in the CIR is decoded/interpreted by the control unit [1]\nExecute: the instruction is carried out (e.g. calculation by the ALU, data moved/stored) [1]\nResult may be stored in the accumulator / memory; cycle repeats [1]",
+    "explain_en": "After fetching, the instruction sits in the CIR. In the decode stage, the control unit works out what the instruction means and what needs to happen. In the execute stage, the instruction is carried out. For example, the ALU might add two numbers, or data might be loaded or stored. The result is often put in the accumulator, and then the cycle repeats.",
+    "explain_vi": "Sau khi nạp, lệnh nằm trong CIR. Ở bước decode, control unit tìm hiểu lệnh nghĩa là gì và cần làm gì. Ở bước execute, lệnh được thực hiện. Ví dụ ALU cộng hai số, hoặc dữ liệu được nạp vào hay lưu lại. Kết quả thường được đặt trong accumulator, rồi chu trình lặp lại."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 3,
+    "marks": 1,
+    "q": "A fridge has its freezing compartment at the TOP. Why is this the best position?",
+    "options": [
+     "heat travels upward by conduction only",
+     "cold air rises to the top",
+     "cold air sinks, setting up a convection current that cools the whole fridge",
+     "the top is closest to the light"
+    ],
+    "answer": 2,
+    "scheme": "Cold air near freezer is denser → sinks; warmer air rises to be cooled → convection cools all.",
+    "explain_en": "Air next to the freezing compartment becomes cold. Cold air contracts, becomes denser and sinks. Warmer air from lower down rises to take its place and is cooled in turn. This sets up a convection current that cools the whole fridge. Trap: cold air sinks, so a freezer at the bottom would only cool the bottom.",
+    "explain_vi": "Không khí cạnh ngăn đá trở nên lạnh. Không khí lạnh co lại, nặng hơn và chìm xuống. Không khí ấm hơn ở dưới đi lên thế chỗ và đến lượt nó bị làm lạnh. Điều này tạo ra dòng đối lưu làm lạnh cả tủ. Bẫy: không khí lạnh chìm xuống, nên ngăn đá ở dưới chỉ làm lạnh phần dưới."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 3,
+    "marks": 1,
+    "q": "A program needs to repeat the same small loop of instructions millions of times. Which feature helps MOST to speed this up?",
+    "options": [
+     "a bigger monitor",
+     "cache, because the loop's instructions can be kept close to the CPU",
+     "a larger hard disk",
+     "more USB ports"
+    ],
+    "answer": 1,
+    "scheme": "Repeatedly used instructions → cache hits → fewer slow RAM fetches.",
+    "explain_en": "When the same instructions are used again and again, they can be kept in cache. Cache is much faster to access than RAM. So each time round the loop, the CPU fetches the instructions from cache instead of waiting for RAM. This saves a lot of time over millions of repeats. Trap: the hard disk, monitor and USB ports do not affect how quickly the CPU runs instructions.",
+    "explain_vi": "Khi cùng các lệnh được dùng đi dùng lại, chúng có thể nằm sẵn trong cache. Truy cập cache nhanh hơn nhiều so với RAM. Vì vậy mỗi vòng lặp, CPU lấy lệnh từ cache thay vì chờ RAM. Qua hàng triệu lần lặp, điều này tiết kiệm rất nhiều thời gian. Bẫy: ổ cứng, màn hình và cổng USB không ảnh hưởng tốc độ CPU chạy lệnh."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Thermal physics",
+    "level": 3,
+    "marks": 3,
+    "q": "Houses can lose a lot of thermal energy. Describe THREE ways to reduce this and say which type of energy transfer each one reduces.",
+    "scheme": "Any three, each with matching transfer: loft insulation (fibreglass traps air) – conduction/convection [1]; cavity wall insulation – convection/conduction [1]; double glazing (gap of air/vacuum) – conduction [1]; draught excluders/curtains – convection [1]; shiny foil behind radiators – radiation [1]\nMax 3",
+    "explain_en": "Think of where heat escapes: roof, walls, windows and gaps. Loft insulation traps air in fibres, reducing conduction and convection through the roof. Cavity wall insulation fills the gap between walls so air cannot circulate, reducing convection. Double glazing has a layer of air or vacuum between two panes, reducing conduction. Shiny foil behind radiators reflects infrared radiation back into the room.",
+    "explain_vi": "Hãy nghĩ nhiệt thoát ra ở đâu: mái, tường, cửa sổ và khe hở. Lớp cách nhiệt trên mái (loft insulation) giữ không khí trong sợi, giảm dẫn nhiệt và đối lưu qua mái. Cách nhiệt tường rỗng (cavity wall insulation) lấp khe giữa hai lớp tường để không khí không lưu thông, giảm đối lưu. Kính hai lớp có lớp không khí hoặc chân không giữa hai tấm kính, giảm dẫn nhiệt. Giấy bạc sau lò sưởi phản xạ bức xạ hồng ngoại trở lại phòng."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 3,
+    "marks": 1,
+    "q": "Why do many smartphones have a processor with several slower cores rather than one very fast core?",
+    "options": [
+     "one core cannot run any apps",
+     "several cores share tasks and use less power and produce less heat than one very fast core",
+     "cores replace the need for RAM",
+     "more cores make the screen brighter"
+    ],
+    "answer": 1,
+    "scheme": "Multiple cores: parallel processing with lower clock speed → less heat/battery use.",
+    "explain_en": "A very fast single core needs a high clock speed, which uses a lot of power and makes heat. A phone has a small battery and no fan. Several slower cores can share the work between them. This gets tasks done quickly while using less power and staying cooler. Trap: cores do not replace RAM, and they do not affect the screen.",
+    "explain_vi": "Một nhân rất nhanh cần xung nhịp cao, tốn nhiều điện và tỏa nhiều nhiệt. Điện thoại có pin nhỏ và không có quạt. Nhiều nhân chậm hơn có thể chia việc cho nhau. Cách này làm xong việc nhanh mà vẫn tốn ít điện và mát hơn. Bẫy: nhân không thay thế RAM, và không ảnh hưởng màn hình."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain the purpose of the MAR and the MDR during the fetch stage.",
+    "scheme": "MAR holds the address of the memory location to be read/written (copied from PC) [1]\nThe address is sent along the address bus to memory [1]\nMDR holds the data/instruction fetched from that address (sent along the data bus) before it goes to the CIR [1]",
+    "explain_en": "During fetch, the CPU needs to find the instruction in memory. The address from the PC is copied into the MAR, the memory address register. The MAR sends this address along the address bus to memory. The instruction stored at that address comes back along the data bus. It is held in the MDR, the memory data register, and then copied into the CIR.",
+    "explain_vi": "Trong bước fetch, CPU cần tìm lệnh trong bộ nhớ. Địa chỉ từ PC được chép vào MAR (memory address register). MAR gửi địa chỉ này qua address bus tới bộ nhớ. Lệnh lưu ở địa chỉ đó quay về qua data bus. Nó được giữ trong MDR (memory data register), rồi chép sang CIR."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Physics 0625",
+   "title": "Why penguins huddle",
+   "text": "Emperor penguins in Antarctica survive winds of −40 °C by huddling in groups of thousands. Being packed together reduces the surface area each penguin has exposed to the cold air. The penguins slowly shuffle so that each one takes a turn on the cold outside and in the warm middle. Inside a huddle the temperature can rise above 20 °C.",
+   "think": "Why do you think you curl up into a ball when you are cold in bed?"
+  },
+  {
+   "subject": "Computer Science 0478",
+   "title": "Billions of steps every second",
+   "text": "A modern phone processor runs at around 3 GHz, which means about 3 billion clock cycles every second, on each core. Light travels only about 10 cm in the time of one cycle. That is why chip designers keep the CPU, cache and memory as close together as possible. The first electronic computers in the 1940s filled whole rooms and managed only a few thousand steps per second.",
+   "think": "If your phone does billions of steps a second, why do you think apps still sometimes feel slow?"
+  }
+ ]
+}
