@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-27",
+ "subjects": [
+  "Chemistry 0620",
+  "Business (Edexcel 4BS1)"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the relative formula mass of ammonium sulfate, (NH₄)₂SO₄? (Ar: N = 14, H = 1, S = 32, O = 16)",
+    "options": [
+     "114",
+     "118",
+     "66",
+     "132"
+    ],
+    "answer": 3,
+    "scheme": "(NH₄)₂ = 2 × 18 = 36; SO₄ = 32 + 64 = 96; total 132.",
+    "explain_en": "Brackets mean everything inside is multiplied by the number outside. NH₄ = 14 + 4 = 18, and there are two of them: 2 × 18 = 36. SO₄ = 32 + 4 × 16 = 96. 36 + 96 = 132. Trap: ignoring the bracket and counting NH₄ only once gives 114.",
+    "explain_vi": "Dấu ngoặc nghĩa là mọi thứ bên trong nhân với số bên ngoài. NH₄ = 14 + 4 = 18, và có hai nhóm: 2 × 18 = 36. SO₄ = 32 + 4 × 16 = 96. 36 + 96 = 132. Bẫy: bỏ qua dấu ngoặc, chỉ tính NH₄ một lần sẽ ra 114."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 1,
+    "marks": 1,
+    "q": "What is a fixed cost?",
+    "options": [
+     "a cost that does not change with the level of output, such as rent",
+     "a cost that rises with each item produced, such as raw materials",
+     "the money left after all costs are paid",
+     "the price a customer pays"
+    ],
+    "answer": 0,
+    "scheme": "Fixed costs: don't vary with output (rent, salaries, insurance). Variable costs: vary with output (materials).",
+    "explain_en": "Costs are split into two types. Fixed costs stay the same whatever the business produces, like rent or insurance. Even if the business makes nothing, it still has to pay them. Variable costs change with output, like raw materials or packaging. Trap: the money left after costs is profit, not a cost.",
+    "explain_vi": "Chi phí chia làm hai loại. Chi phí cố định (fixed costs) không đổi dù doanh nghiệp sản xuất bao nhiêu, như tiền thuê hay bảo hiểm. Kể cả không sản xuất gì, vẫn phải trả. Chi phí biến đổi (variable costs) thay đổi theo sản lượng, như nguyên liệu hay bao bì. Bẫy: tiền còn lại sau chi phí là lợi nhuận, không phải chi phí."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 1,
+    "marks": 1,
+    "q": "What volume of gas does 0.25 mol occupy at room temperature and pressure?",
+    "options": [
+     "6.0 dm³",
+     "96 dm³",
+     "24 dm³",
+     "0.0104 dm³"
+    ],
+    "answer": 0,
+    "scheme": "V = n × 24 = 0.25 × 24 = 6.0 dm³.",
+    "explain_en": "At room temperature and pressure, one mole of any gas occupies 24 dm³. So volume = moles × 24. 0.25 × 24 = 6.0 dm³. A quarter of a mole takes up a quarter of 24. Trap: dividing 24 by 0.25 gives 96, which would be four moles.",
+    "explain_vi": "Ở nhiệt độ và áp suất phòng, một mol khí bất kỳ chiếm 24 dm³. Vậy thể tích = số mol × 24. 0,25 × 24 = 6,0 dm³. Một phần tư mol chiếm một phần tư của 24. Bẫy: lấy 24 chia 0,25 ra 96, tức là bốn mol."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 1,
+    "marks": 1,
+    "q": "A bakery sells 500 cakes at $4 each. What is its sales revenue?",
+    "options": [
+     "$2000",
+     "$4000",
+     "$504",
+     "$125"
+    ],
+    "answer": 0,
+    "scheme": "Revenue = price × quantity sold = 4 × 500 = $2000.",
+    "explain_en": "Sales revenue is the money a business receives from selling its products. It equals price × quantity sold. $4 × 500 = $2000. Revenue is not the same as profit, because costs have not been taken away yet. Trap: adding the price and quantity makes no sense.",
+    "explain_vi": "Doanh thu (sales revenue) là tiền doanh nghiệp nhận được từ bán sản phẩm. Nó bằng giá × số lượng bán. $4 × 500 = $2000. Doanh thu khác lợi nhuận, vì chưa trừ chi phí. Bẫy: cộng giá với số lượng là vô nghĩa."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 1,
+    "marks": 1,
+    "q": "Which is an INTERNAL source of finance?",
+    "options": [
+     "a government grant",
+     "retained profit",
+     "a bank loan",
+     "selling shares to new investors"
+    ],
+    "answer": 1,
+    "scheme": "Internal: retained profit, selling assets, owner's savings (sole trader). External: loans, overdrafts, shares, grants.",
+    "explain_en": "Internal finance comes from inside the business itself. Retained profit is profit the business keeps instead of paying it to owners. Selling assets it no longer needs is another internal source. External finance comes from outside, such as banks, new shareholders or the government. Trap: a bank loan has to be repaid with interest and comes from outside.",
+    "explain_vi": "Nguồn vốn nội bộ (internal finance) đến từ chính doanh nghiệp. Lợi nhuận giữ lại (retained profit) là lợi nhuận doanh nghiệp giữ lại thay vì chia cho chủ sở hữu. Bán tài sản không cần nữa là một nguồn nội bộ khác. Nguồn bên ngoài (external) đến từ ngân hàng, cổ đông mới hay chính phủ. Bẫy: vay ngân hàng phải trả lãi và đến từ bên ngoài."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 2,
+    "marks": 1,
+    "q": "How many moles of sodium hydroxide are in 250 cm³ of a 2.0 mol/dm³ solution?",
+    "options": [
+     "500 mol",
+     "0.50 mol",
+     "8.0 mol",
+     "0.125 mol"
+    ],
+    "answer": 1,
+    "scheme": "n = c × V(dm³) = 2.0 × 0.250 = 0.50 mol.",
+    "explain_en": "Moles = concentration × volume, with volume in dm³. Change 250 cm³ to dm³: 250 ÷ 1000 = 0.250 dm³. Then 2.0 × 0.250 = 0.50 mol. A quarter of a litre of a 2 mol/dm³ solution holds half a mole. Trap: using 250 without converting gives 500 mol.",
+    "explain_vi": "Số mol = nồng độ × thể tích, với thể tích tính bằng dm³. Đổi 250 cm³ ra dm³: 250 ÷ 1000 = 0,250 dm³. Rồi 2,0 × 0,250 = 0,50 mol. Một phần tư lít dung dịch 2 mol/dm³ chứa nửa mol. Bẫy: dùng 250 mà không đổi đơn vị sẽ ra 500 mol."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 2,
+    "marks": 1,
+    "q": "A business has fixed costs of $1200. Each unit costs $2 to make. It makes and sells 500 units at $4 each. What is its profit or loss?",
+    "options": [
+     "profit of $1000",
+     "loss of $1200",
+     "loss of $200",
+     "profit of $800"
+    ],
+    "answer": 2,
+    "scheme": "TR = 2000; TC = 1200 + 2 × 500 = 2200; profit = 2000 − 2200 = −$200 (loss).",
+    "explain_en": "Step 1: total revenue = 4 × 500 = $2000. Step 2: total variable cost = 2 × 500 = $1000. Step 3: total cost = fixed + variable = 1200 + 1000 = $2200. Step 4: profit = revenue − total cost = 2000 − 2200 = −$200. A negative answer is a loss. Trap: forgetting the fixed costs gives a profit of $1000.",
+    "explain_vi": "Bước 1: tổng doanh thu = 4 × 500 = $2000. Bước 2: tổng chi phí biến đổi = 2 × 500 = $1000. Bước 3: tổng chi phí = cố định + biến đổi = 1200 + 1000 = $2200. Bước 4: lợi nhuận = doanh thu − tổng chi phí = 2000 − 2200 = −$200. Kết quả âm là lỗ. Bẫy: quên chi phí cố định sẽ ra lãi $1000."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 2,
+    "marks": 1,
+    "q": "A compound has the empirical formula CH₂ and a relative formula mass of 56. What is its molecular formula? (Ar: C = 12, H = 1)",
+    "options": [
+     "C₂H₄",
+     "CH₂",
+     "C₄H₈",
+     "C₅H₁₀"
+    ],
+    "answer": 2,
+    "scheme": "Mr(CH₂) = 14; 56 ÷ 14 = 4 → C₄H₈.",
+    "explain_en": "The empirical formula is the simplest ratio of atoms. The molecular formula is a whole-number multiple of it. Mr of CH₂ = 12 + 2 = 14. 56 ÷ 14 = 4, so multiply every atom by 4. That gives C₄H₈. Trap: C₂H₄ has Mr 28, which is only half of 56.",
+    "explain_vi": "Công thức đơn giản nhất (empirical formula) là tỉ lệ nguyên tử tối giản. Công thức phân tử (molecular formula) là bội số nguyên của nó. Mr của CH₂ = 12 + 2 = 14. 56 ÷ 14 = 4, nên nhân mọi nguyên tử với 4. Được C₄H₈. Bẫy: C₂H₄ có Mr 28, chỉ bằng một nửa 56."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 2,
+    "marks": 1,
+    "q": "Which is the BEST source of finance for a business that needs to buy a new delivery van?",
+    "options": [
+     "asking customers to pay early",
+     "a bank overdraft",
+     "trade credit from suppliers",
+     "a bank loan repaid over several years"
+    ],
+    "answer": 3,
+    "scheme": "Long-term asset → long-term finance (loan, leasing, hire purchase). Short-term needs → overdraft, trade credit.",
+    "explain_en": "Match the source of finance to how long the need lasts. A van is a long-term asset that will be used for years. So it should be paid for with long-term finance, like a bank loan repaid over several years. Overdrafts and trade credit are short-term and are for everyday cash needs. Trap: an overdraft usually has high interest and can be cancelled by the bank.",
+    "explain_vi": "Hãy chọn nguồn vốn phù hợp với thời gian cần dùng. Xe tải là tài sản dài hạn, dùng trong nhiều năm. Vì vậy nên trả bằng vốn dài hạn, như khoản vay ngân hàng trả dần trong vài năm. Thấu chi (overdraft) và tín dụng thương mại (trade credit) là ngắn hạn, cho nhu cầu tiền mặt hằng ngày. Bẫy: thấu chi thường có lãi cao và ngân hàng có thể rút lại."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 2,
+    "marks": 3,
+    "q": "Calculate the mass of sodium chloride needed to make 200 cm³ of a 0.50 mol/dm³ solution. (Ar: Na = 23, Cl = 35.5)",
+    "scheme": "Volume = 0.200 dm³; moles = 0.50 × 0.200 = 0.10 mol [1]\nMr NaCl = 58.5 [1]\nMass = 0.10 × 58.5 = 5.85 g [1]",
+    "explain_en": "Step 1: change 200 cm³ to dm³: 200 ÷ 1000 = 0.200 dm³. Step 2: moles = concentration × volume = 0.50 × 0.200 = 0.10 mol. Step 3: Mr of NaCl = 23 + 35.5 = 58.5. Step 4: mass = moles × Mr = 0.10 × 58.5 = 5.85 g. Trap: chlorine's Ar is 35.5, not 35 or 71.",
+    "explain_vi": "Bước 1: đổi 200 cm³ ra dm³: 200 ÷ 1000 = 0,200 dm³. Bước 2: số mol = nồng độ × thể tích = 0,50 × 0,200 = 0,10 mol. Bước 3: Mr của NaCl = 23 + 35,5 = 58,5. Bước 4: khối lượng = số mol × Mr = 0,10 × 58,5 = 5,85 g. Bẫy: Ar của chlorine là 35,5, không phải 35 hay 71."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 3,
+    "marks": 1,
+    "q": "A firm has fixed costs of $3000. It sells each item for $10 and the variable cost per item is $4. What is its break-even output?",
+    "options": [
+     "214 units",
+     "500 units",
+     "300 units",
+     "750 units"
+    ],
+    "answer": 1,
+    "scheme": "Contribution per unit = 10 − 4 = $6; break-even = 3000 ÷ 6 = 500 units.",
+    "explain_en": "Break-even output is where total revenue equals total cost, so there is no profit or loss. First find the contribution per unit: price − variable cost = 10 − 4 = $6. Each item sold gives $6 towards paying the fixed costs. Break-even = fixed costs ÷ contribution = 3000 ÷ 6 = 500 units. Trap: dividing by the price only, 3000 ÷ 10, ignores the variable costs.",
+    "explain_vi": "Sản lượng hòa vốn (break-even) là khi tổng doanh thu bằng tổng chi phí, không lãi không lỗ. Trước hết tính đóng góp mỗi đơn vị (contribution): giá − chi phí biến đổi = 10 − 4 = $6. Mỗi sản phẩm bán ra góp $6 để trả chi phí cố định. Hòa vốn = chi phí cố định ÷ contribution = 3000 ÷ 6 = 500 đơn vị. Bẫy: chỉ chia cho giá, 3000 ÷ 10, là bỏ qua chi phí biến đổi."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 3,
+    "marks": 1,
+    "q": "25.0 cm³ of sodium hydroxide solution is neutralised by 20.0 cm³ of 0.100 mol/dm³ hydrochloric acid. NaOH + HCl → NaCl + H₂O. What is the concentration of the sodium hydroxide?",
+    "options": [
+     "0.0800 mol/dm³",
+     "0.125 mol/dm³",
+     "0.00200 mol/dm³",
+     "0.100 mol/dm³"
+    ],
+    "answer": 0,
+    "scheme": "n(HCl) = 0.100 × 0.0200 = 0.00200; ratio 1 : 1; c(NaOH) = 0.00200 ÷ 0.0250 = 0.0800 mol/dm³.",
+    "explain_en": "Step 1: moles of HCl = 0.100 × (20.0 ÷ 1000) = 0.00200 mol. Step 2: the equation is 1 : 1, so moles of NaOH = 0.00200 mol. Step 3: volume of NaOH = 25.0 ÷ 1000 = 0.0250 dm³. Step 4: concentration = 0.00200 ÷ 0.0250 = 0.0800 mol/dm³. Trap: 0.00200 is the number of moles, not the concentration.",
+    "explain_vi": "Bước 1: số mol HCl = 0,100 × (20,0 ÷ 1000) = 0,00200 mol. Bước 2: phương trình tỉ lệ 1 : 1, nên số mol NaOH = 0,00200 mol. Bước 3: thể tích NaOH = 25,0 ÷ 1000 = 0,0250 dm³. Bước 4: nồng độ = 0,00200 ÷ 0,0250 = 0,0800 mol/dm³. Bẫy: 0,00200 là số mol, không phải nồng độ."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 3,
+    "marks": 1,
+    "q": "A café's break-even output is 2000 drinks a month. It sells 2600. What is its margin of safety, and what does it show?",
+    "options": [
+     "−600 drinks – it is making a loss",
+     "4600 drinks – the total it can sell",
+     "2000 drinks – the drinks it must sell to cover costs",
+     "600 drinks – sales could fall by 600 before it makes a loss"
+    ],
+    "answer": 3,
+    "scheme": "Margin of safety = actual output − break-even output = 2600 − 2000 = 600.",
+    "explain_en": "The margin of safety is the gap between actual sales and break-even sales. 2600 − 2000 = 600 drinks. It shows how far sales could fall before the café starts making a loss. A bigger margin of safety means less risk. Trap: a positive margin of safety means the café is making a profit, not a loss.",
+    "explain_vi": "Biên an toàn (margin of safety) là khoảng cách giữa doanh số thực tế và doanh số hòa vốn. 2600 − 2000 = 600 ly. Nó cho biết doanh số có thể giảm bao nhiêu trước khi quán bắt đầu lỗ. Biên an toàn càng lớn thì càng ít rủi ro. Bẫy: biên an toàn dương nghĩa là quán đang lãi, không phải lỗ."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 3,
+    "marks": 3,
+    "q": "0.48 g of magnesium reacts with excess hydrochloric acid: Mg + 2HCl → MgCl₂ + H₂.\nCalculate the volume of hydrogen produced at room temperature and pressure, in cm³. (Ar: Mg = 24; 1 mol of gas = 24 dm³)",
+    "scheme": "Moles Mg = 0.48 ÷ 24 = 0.020 mol [1]\nRatio Mg : H₂ = 1 : 1 so 0.020 mol H₂; volume = 0.020 × 24 = 0.48 dm³ [1]\n= 480 cm³ [1]",
+    "explain_en": "Step 1: moles of magnesium = 0.48 ÷ 24 = 0.020 mol. Step 2: from the equation, 1 Mg makes 1 H₂, so 0.020 mol of hydrogen forms. Step 3: volume = 0.020 × 24 = 0.48 dm³. Step 4: the question asks for cm³, so multiply by 1000: 480 cm³. Trap: the 2 in front of HCl does not change the Mg to H₂ ratio, which is 1 : 1.",
+    "explain_vi": "Bước 1: số mol magnesium = 0,48 ÷ 24 = 0,020 mol. Bước 2: theo phương trình, 1 Mg tạo 1 H₂, nên có 0,020 mol hydro. Bước 3: thể tích = 0,020 × 24 = 0,48 dm³. Bước 4: đề hỏi cm³, nên nhân 1000: 480 cm³. Bẫy: số 2 trước HCl không đổi tỉ lệ Mg với H₂, vẫn là 1 : 1."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 3,
+    "marks": 4,
+    "q": "Kim's Kitchen wants $40 000 to open a second restaurant. The owner is considering a bank loan or selling shares to a new investor.\nEvaluate which source of finance Kim's Kitchen should use.",
+    "scheme": "Bank loan: owner keeps full control and all future profit [1]; but interest must be paid and repayments are needed even if the new restaurant does badly [1]\nShares: no interest/repayment, investor may bring expertise [1]; but owner loses some control and shares future profits\nJustified judgement linked to case (e.g. depends on existing profits/cash flow and how much control the owner wants) [1]",
+    "explain_en": "Start with the bank loan: the owner keeps full control and all the profit. But interest must be paid and the loan repaid, even if the new restaurant struggles. Now selling shares: there is no interest and no repayment, and the investor might bring useful experience. But the owner gives away part of the business and future profits. A strong conclusion picks one and says it depends, for example on whether the first restaurant makes enough steady profit to cover repayments.",
+    "explain_vi": "Bắt đầu với vay ngân hàng: chủ vẫn giữ toàn quyền kiểm soát và toàn bộ lợi nhuận. Nhưng phải trả lãi và trả nợ, kể cả khi nhà hàng mới làm ăn khó khăn. Giờ đến bán cổ phần: không có lãi, không phải trả nợ, và nhà đầu tư có thể mang đến kinh nghiệm hữu ích. Nhưng chủ phải chia một phần doanh nghiệp và lợi nhuận tương lai. Kết luận tốt chọn một phương án và nói nó phụ thuộc vào điều gì, ví dụ nhà hàng đầu tiên có đủ lợi nhuận ổn định để trả nợ không."
+   }
+  ],
+  [
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 1,
+    "marks": 1,
+    "q": "What is a variable cost?",
+    "options": [
+     "a one-off payment for new machinery",
+     "a cost that changes directly with the level of output",
+     "a cost that stays the same every month",
+     "the total amount of money received from sales"
+    ],
+    "answer": 1,
+    "scheme": "Variable costs rise and fall with output (ingredients, packaging, piece-rate wages).",
+    "explain_en": "A variable cost depends on how much the business produces. If a pizza shop makes more pizzas, it needs more flour and cheese. So the cost of ingredients goes up with output. If it makes nothing, variable costs are zero. Trap: costs that stay the same each month, like rent, are fixed costs.",
+    "explain_vi": "Chi phí biến đổi phụ thuộc vào lượng doanh nghiệp sản xuất. Nếu tiệm pizza làm nhiều pizza hơn, cần thêm bột và phô mai. Vì vậy chi phí nguyên liệu tăng theo sản lượng. Nếu không làm gì, chi phí biến đổi bằng 0. Bẫy: chi phí không đổi mỗi tháng, như tiền thuê, là chi phí cố định."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the empirical formula of a compound?",
+    "options": [
+     "the mass of one mole",
+     "the formula with state symbols",
+     "the actual number of each atom in one molecule",
+     "the simplest whole-number ratio of the atoms of each element in it"
+    ],
+    "answer": 3,
+    "scheme": "Empirical = simplest ratio; molecular = actual numbers (e.g. C₂H₄ → CH₂).",
+    "explain_en": "The empirical formula shows the simplest whole-number ratio of atoms. For example, ethene is C₂H₄ but its ratio of C to H is 1 : 2. So its empirical formula is CH₂. The molecular formula shows the actual number of each atom in one molecule. Trap: the empirical and molecular formulas are only the same when the ratio cannot be simplified, as in H₂O.",
+    "explain_vi": "Công thức đơn giản nhất (empirical formula) cho thấy tỉ lệ nguyên tử tối giản. Ví dụ ethene là C₂H₄ nhưng tỉ lệ C : H là 1 : 2. Nên công thức đơn giản nhất là CH₂. Công thức phân tử cho biết số nguyên tử thực trong một phân tử. Bẫy: hai công thức chỉ giống nhau khi tỉ lệ không rút gọn được, như H₂O."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 1,
+    "marks": 1,
+    "q": "What is profit?",
+    "options": [
+     "the price of one product",
+     "the money a business borrows",
+     "total revenue plus total costs",
+     "total revenue minus total costs"
+    ],
+    "answer": 3,
+    "scheme": "Profit = total revenue − total costs.",
+    "explain_en": "Profit is what is left after a business has paid all its costs. Profit = total revenue − total costs. If costs are bigger than revenue, the answer is negative, which is a loss. Businesses use profit to reward owners or to reinvest. Trap: revenue is the money coming in, not the profit.",
+    "explain_vi": "Lợi nhuận là phần còn lại sau khi doanh nghiệp trả hết chi phí. Lợi nhuận = tổng doanh thu − tổng chi phí. Nếu chi phí lớn hơn doanh thu, kết quả âm, tức là lỗ. Doanh nghiệp dùng lợi nhuận để chia cho chủ hoặc tái đầu tư. Bẫy: doanh thu là tiền đi vào, không phải lợi nhuận."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 1,
+    "marks": 1,
+    "q": "In a titration, what is the burette used for?",
+    "options": [
+     "adding an accurately measured volume of one solution to another",
+     "measuring exactly 25.0 cm³ to put in the flask",
+     "measuring the mass of a solid",
+     "heating the solution"
+    ],
+    "answer": 0,
+    "scheme": "Burette: adds variable, accurately measured volumes. Pipette: transfers a fixed volume (e.g. 25.0 cm³).",
+    "explain_en": "In a titration, a pipette measures exactly 25.0 cm³ of one solution into a conical flask. An indicator is added to the flask. The burette holds the other solution and lets you add it drop by drop. You read the burette before and after to find the exact volume added at the end point. Trap: measuring the fixed 25.0 cm³ is the pipette's job.",
+    "explain_vi": "Trong chuẩn độ, pipette đo chính xác 25,0 cm³ dung dịch thứ nhất cho vào bình nón. Thêm chất chỉ thị vào bình. Burette chứa dung dịch thứ hai và cho bạn nhỏ từng giọt. Bạn đọc burette trước và sau để biết chính xác thể tích đã thêm ở điểm kết thúc. Bẫy: đo cố định 25,0 cm³ là việc của pipette."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 1,
+    "marks": 1,
+    "q": "How many moles of carbon dioxide are in 4.4 g? (Mr = 44)",
+    "options": [
+     "0.10 mol",
+     "10 mol",
+     "193.6 mol",
+     "1.0 mol"
+    ],
+    "answer": 0,
+    "scheme": "n = 4.4 ÷ 44 = 0.10 mol.",
+    "explain_en": "Use moles = mass ÷ Mr. 4.4 ÷ 44 = 0.10. So there are 0.10 mol of carbon dioxide. One mole would be 44 g, so 4.4 g is one tenth of a mole. Trap: 44 ÷ 4.4 gives 10, the wrong way round.",
+    "explain_vi": "Dùng số mol = khối lượng ÷ Mr. 4,4 ÷ 44 = 0,10. Vậy có 0,10 mol carbon dioxide. Một mol là 44 g, nên 4,4 g là một phần mười mol. Bẫy: 44 ÷ 4,4 ra 10, chia ngược."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 2,
+    "marks": 1,
+    "q": "A shop has revenue of $20 000 and total costs of $15 000. What is its profit?",
+    "options": [
+     "$1.33",
+     "$5000",
+     "$15 000",
+     "$35 000"
+    ],
+    "answer": 1,
+    "scheme": "Profit = 20 000 − 15 000 = $5000.",
+    "explain_en": "Profit = total revenue − total costs. 20 000 − 15 000 = 5000. So the shop made a profit of $5000. If costs had been higher than revenue, it would have made a loss. Trap: adding the two figures gives $35 000, which is meaningless.",
+    "explain_vi": "Lợi nhuận = tổng doanh thu − tổng chi phí. 20 000 − 15 000 = 5000. Vậy cửa hàng lãi $5000. Nếu chi phí cao hơn doanh thu, cửa hàng sẽ lỗ. Bẫy: cộng hai số ra $35 000 là vô nghĩa."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 2,
+    "marks": 1,
+    "q": "A 10.0 g sample of impure limestone contains 8.5 g of calcium carbonate. What is its percentage purity?",
+    "options": [
+     "15%",
+     "118%",
+     "8.5%",
+     "85%"
+    ],
+    "answer": 3,
+    "scheme": "% purity = mass of pure substance ÷ mass of sample × 100 = 8.5 ÷ 10.0 × 100 = 85%.",
+    "explain_en": "Percentage purity tells you how much of a sample is the substance you want. Use mass of pure substance ÷ mass of sample × 100. 8.5 ÷ 10.0 = 0.85. 0.85 × 100 = 85%. Trap: 15% is the percentage of impurities, not the purity.",
+    "explain_vi": "Độ tinh khiết phần trăm cho biết bao nhiêu phần mẫu là chất mong muốn. Dùng khối lượng chất tinh khiết ÷ khối lượng mẫu × 100. 8,5 ÷ 10,0 = 0,85. 0,85 × 100 = 85%. Bẫy: 15% là phần tạp chất, không phải độ tinh khiết."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 2,
+    "marks": 1,
+    "q": "Why might a new small business find it difficult to get a bank loan?",
+    "options": [
+     "it already has too much retained profit",
+     "banks only lend to sole traders",
+     "loans are only for buying shares",
+     "it has no track record, so the bank sees it as a high risk"
+    ],
+    "answer": 3,
+    "scheme": "Banks assess risk: new firms lack history/collateral → harder/costlier loans.",
+    "explain_en": "Before lending, a bank asks whether the money will be paid back. A new business has no past accounts to show it can make a profit. It may also have few assets to offer as security, called collateral. So the bank sees it as a high risk and may refuse or charge more interest. Trap: a new business is unlikely to have retained profit at all.",
+    "explain_vi": "Trước khi cho vay, ngân hàng xem tiền có được trả lại không. Doanh nghiệp mới chưa có sổ sách cũ chứng minh khả năng sinh lời. Nó cũng có thể có ít tài sản để thế chấp (collateral). Vì vậy ngân hàng thấy rủi ro cao và có thể từ chối hoặc tính lãi cao hơn. Bẫy: doanh nghiệp mới khó có lợi nhuận giữ lại."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 2,
+    "marks": 1,
+    "q": "2.4 g of magnesium combines with 1.6 g of oxygen. What is the empirical formula of the oxide? (Ar: Mg = 24, O = 16)",
+    "options": [
+     "Mg₂O",
+     "MgO",
+     "MgO₂",
+     "Mg₃O₂"
+    ],
+    "answer": 1,
+    "scheme": "Mg: 2.4 ÷ 24 = 0.10; O: 1.6 ÷ 16 = 0.10; ratio 1 : 1 → MgO.",
+    "explain_en": "Change each mass to moles. Magnesium: 2.4 ÷ 24 = 0.10 mol. Oxygen: 1.6 ÷ 16 = 0.10 mol. The ratio of Mg to O is 0.10 : 0.10, which is 1 : 1. So the empirical formula is MgO. Trap: comparing the masses directly, 2.4 : 1.6, gives the wrong ratio because the atoms have different masses.",
+    "explain_vi": "Đổi từng khối lượng ra mol. Magnesium: 2,4 ÷ 24 = 0,10 mol. Oxy: 1,6 ÷ 16 = 0,10 mol. Tỉ lệ Mg : O là 0,10 : 0,10, tức 1 : 1. Vậy công thức đơn giản nhất là MgO. Bẫy: so thẳng khối lượng 2,4 : 1,6 ra tỉ lệ sai vì nguyên tử có khối lượng khác nhau."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 2,
+    "marks": 2,
+    "q": "Explain ONE advantage to a business of using retained profit as a source of finance.",
+    "scheme": "Identify: no interest to pay / does not need to be repaid / no loss of control [1]\nDevelop: so costs are lower and cash flow is not reduced by repayments / owners keep full ownership [1]",
+    "explain_en": "Give one advantage, then develop it with a 'so' or 'this means'. Retained profit is the business's own money, so no interest has to be paid. This means its costs stay lower than with a loan. Another advantage is that no new owners join the business. This means the existing owners keep full control.",
+    "explain_vi": "Nêu một ưu điểm, rồi phát triển bằng 'so' hoặc 'this means'. Lợi nhuận giữ lại là tiền của chính doanh nghiệp, nên không phải trả lãi. Điều này nghĩa là chi phí thấp hơn so với vay. Một ưu điểm khác là không có chủ sở hữu mới tham gia. Điều này nghĩa là chủ hiện tại giữ toàn quyền kiểm soát."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 3,
+    "marks": 1,
+    "q": "A firm's break-even output is 400 units. Its fixed costs then rise because rent goes up. What happens to the break-even output, assuming price and variable cost per unit stay the same?",
+    "options": [
+     "it stays the same",
+     "it becomes zero",
+     "it falls, because each unit earns more",
+     "it rises, because more units must be sold to cover the higher fixed costs"
+    ],
+    "answer": 3,
+    "scheme": "Break-even = FC ÷ contribution; FC ↑ with same contribution → break-even ↑.",
+    "explain_en": "Break-even output = fixed costs ÷ contribution per unit. The contribution per unit has not changed, because price and variable cost stay the same. But the fixed costs are now higher. So the business must sell more units to cover them. The break-even output rises above 400. Trap: higher costs never make it easier to break even.",
+    "explain_vi": "Sản lượng hòa vốn = chi phí cố định ÷ contribution mỗi đơn vị. Contribution mỗi đơn vị không đổi, vì giá và chi phí biến đổi không đổi. Nhưng chi phí cố định giờ cao hơn. Vì vậy doanh nghiệp phải bán nhiều hơn để bù lại. Sản lượng hòa vốn tăng lên trên 400. Bẫy: chi phí cao hơn không bao giờ làm hòa vốn dễ hơn."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 3,
+    "marks": 1,
+    "q": "In the reaction 2H₂ + O₂ → 2H₂O, a student mixes 4.0 g of hydrogen (Mr = 2) with 16 g of oxygen (Mr = 32). Which is the limiting reactant?",
+    "options": [
+     "hydrogen, because it has a smaller Mr",
+     "neither, because they react exactly",
+     "hydrogen, because its mass is smaller",
+     "oxygen, because 0.5 mol O₂ can only react with 1 mol H₂"
+    ],
+    "answer": 3,
+    "scheme": "H₂: 4.0 ÷ 2 = 2 mol; O₂: 16 ÷ 32 = 0.5 mol; 2 mol H₂ needs 1 mol O₂ → O₂ runs out first → limiting.",
+    "explain_en": "Change masses to moles. Hydrogen: 4.0 ÷ 2 = 2.0 mol. Oxygen: 16 ÷ 32 = 0.50 mol. The equation shows 2 H₂ react with 1 O₂, so 2.0 mol H₂ would need 1.0 mol O₂. There is only 0.50 mol O₂, so oxygen runs out first and is the limiting reactant. Trap: the smaller mass is not always the limiting reactant; compare moles using the ratio.",
+    "explain_vi": "Đổi khối lượng ra mol. Hydro: 4,0 ÷ 2 = 2,0 mol. Oxy: 16 ÷ 32 = 0,50 mol. Phương trình cho thấy 2 H₂ phản ứng với 1 O₂, nên 2,0 mol H₂ cần 1,0 mol O₂. Chỉ có 0,50 mol O₂, nên oxy hết trước và là chất phản ứng hết (limiting). Bẫy: chất có khối lượng nhỏ hơn không phải lúc nào cũng hết trước; phải so số mol theo tỉ lệ."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Stoichiometry",
+    "level": 3,
+    "marks": 3,
+    "q": "Calculate the mass of carbon dioxide produced when 10.0 g of calcium carbonate is completely decomposed: CaCO₃ → CaO + CO₂. (Mr: CaCO₃ = 100, CO₂ = 44)",
+    "scheme": "Moles CaCO₃ = 10.0 ÷ 100 = 0.100 mol [1]\nRatio 1 : 1 so 0.100 mol CO₂ [1]\nMass = 0.100 × 44 = 4.4 g [1]",
+    "explain_en": "Step 1: moles of calcium carbonate = 10.0 ÷ 100 = 0.100 mol. Step 2: the equation shows 1 CaCO₃ makes 1 CO₂. So 0.100 mol of CO₂ is produced. Step 3: mass of CO₂ = 0.100 × 44 = 4.4 g. Check: 10.0 g of solid loses 4.4 g as gas, leaving 5.6 g of CaO, which matches conservation of mass.",
+    "explain_vi": "Bước 1: số mol calcium carbonate = 10,0 ÷ 100 = 0,100 mol. Bước 2: phương trình cho thấy 1 CaCO₃ tạo 1 CO₂. Vậy tạo ra 0,100 mol CO₂. Bước 3: khối lượng CO₂ = 0,100 × 44 = 4,4 g. Kiểm tra: 10,0 g chất rắn mất 4,4 g thành khí, còn 5,6 g CaO, đúng với định luật bảo toàn khối lượng."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 3,
+    "marks": 1,
+    "q": "A business has a gross profit of $6000 on sales revenue of $20 000. What is its gross profit margin?",
+    "options": [
+     "30%",
+     "$14 000",
+     "3.3%",
+     "70%"
+    ],
+    "answer": 0,
+    "scheme": "GPM = gross profit ÷ revenue × 100 = 6000 ÷ 20 000 × 100 = 30%.",
+    "explain_en": "Gross profit margin shows what percentage of each sale is gross profit. Use gross profit ÷ sales revenue × 100. 6000 ÷ 20 000 = 0.30. 0.30 × 100 = 30%. So 30 cents of every dollar of sales is gross profit. Trap: dividing revenue by profit gives 3.3, the wrong way round.",
+    "explain_vi": "Biên lợi nhuận gộp (gross profit margin) cho biết bao nhiêu phần trăm mỗi lần bán là lợi nhuận gộp. Dùng lợi nhuận gộp ÷ doanh thu × 100. 6000 ÷ 20 000 = 0,30. 0,30 × 100 = 30%. Vậy cứ mỗi đô la doanh thu có 30 xu lợi nhuận gộp. Bẫy: chia doanh thu cho lợi nhuận ra 3,3, ngược chiều."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 3,
+    "marks": 4,
+    "q": "Bean There coffee shop has fixed costs of $2400 a month. It sells coffee at $3 and the variable cost of each cup is $1.\n(a) Calculate the break-even output per month. (b) The shop sells 1500 cups a month. Calculate the margin of safety and explain what it shows.",
+    "scheme": "(a) Contribution = 3 − 1 = $2 [1]; break-even = 2400 ÷ 2 = 1200 cups [1]\n(b) Margin of safety = 1500 − 1200 = 300 cups [1]; sales could fall by 300 cups before the shop makes a loss [1]",
+    "explain_en": "Part (a): contribution per cup = price − variable cost = 3 − 1 = $2. Break-even = fixed costs ÷ contribution = 2400 ÷ 2 = 1200 cups. Part (b): margin of safety = actual sales − break-even = 1500 − 1200 = 300 cups. This means sales could drop by 300 cups a month before the shop starts making a loss. Trap: show the working in each step; the method earns marks even if one number slips.",
+    "explain_vi": "Phần (a): contribution mỗi ly = giá − chi phí biến đổi = 3 − 1 = $2. Hòa vốn = chi phí cố định ÷ contribution = 2400 ÷ 2 = 1200 ly. Phần (b): biên an toàn = doanh số thực tế − hòa vốn = 1500 − 1200 = 300 ly. Nghĩa là doanh số có thể giảm 300 ly mỗi tháng trước khi quán bắt đầu lỗ. Bẫy: ghi rõ cách làm từng bước; phương pháp đúng vẫn được điểm dù sai một con số."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Chemistry 0620",
+   "title": "Chemists who count by weighing",
+   "text": "Pharmacists and chemists making medicines must get the amount of each ingredient exactly right. A paracetamol tablet contains 500 mg of the drug, which is about 2 × 10²¹ molecules. Factories use mole calculations to work out how much of each starting chemical to buy and mix. Getting the ratio wrong wastes expensive chemicals, or leaves dangerous leftovers in the product.",
+   "think": "If you were baking 3 times the usual number of cakes, how would you work out how much of each ingredient you need? How is that like using an equation's ratio?"
+  },
+  {
+   "subject": "Business (Edexcel 4BS1)",
+   "title": "The lemonade stand test",
+   "text": "Many famous business people say they first learned about money with a small stall, like a lemonade or snack stand. Even a tiny stand has fixed costs, such as a table or a sign, and variable costs, such as cups and lemons. Selling a few cups may not cover the fixed costs, but each extra cup adds a little contribution. Once you pass break-even, every extra sale is profit.",
+   "think": "If you sold drinks at school sports day, what would your fixed and variable costs be, and how many drinks would you need to sell to break even?"
+  }
+ ]
+}
