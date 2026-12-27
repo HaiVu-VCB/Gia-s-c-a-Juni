@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-28",
+ "subjects": [
+  "Biology 0610",
+  "PE 0413"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 1,
+    "marks": 1,
+    "q": "What is a 'turgid' plant cell?",
+    "options": [
+     "a cell that has burst",
+     "a cell with no vacuole",
+     "a cell that has lost water and is floppy",
+     "a cell that is swollen and firm because its vacuole is full of water"
+    ],
+    "answer": 3,
+    "scheme": "Turgid: water in by osmosis → vacuole full → cytoplasm pushes on cell wall → firm.",
+    "explain_en": "When a plant cell takes in water by osmosis, its vacuole fills up. The cytoplasm and membrane push outwards against the cell wall. The strong cell wall pushes back, so the cell becomes firm. This is called turgid, and turgid cells help support the plant. Trap: plant cells do not burst, because the cell wall stops them.",
+    "explain_vi": "Khi tế bào thực vật hút nước bằng thẩm thấu, không bào của nó đầy lên. Tế bào chất và màng đẩy ra ngoài lên thành tế bào. Thành tế bào chắc khỏe đẩy ngược lại, nên tế bào trở nên căng. Đó gọi là trương nước (turgid), và tế bào trương nước giúp nâng đỡ cây. Bẫy: tế bào thực vật không vỡ, vì thành tế bào ngăn lại."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "In a lever system, what is the fulcrum?",
+    "options": [
+     "the pivot point around which the lever turns",
+     "the bone that moves",
+     "the force applied by the muscle",
+     "the weight being moved"
+    ],
+    "answer": 0,
+    "scheme": "Lever parts: fulcrum (pivot = joint), effort (muscle force), load (weight/resistance), lever (bone).",
+    "explain_en": "In the body, a lever system has four parts. The lever is a bone. The fulcrum is the pivot, which is the joint. The effort is the force from the muscle, and the load is the weight being moved. Trap: the muscle provides the effort, not the fulcrum.",
+    "explain_vi": "Trong cơ thể, hệ đòn bẩy có bốn phần. Đòn bẩy là xương. Điểm tựa (fulcrum) là khớp. Lực (effort) là lực từ cơ, còn tải (load) là trọng lượng cần di chuyển. Bẫy: cơ tạo ra lực (effort), không phải điểm tựa."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 1,
+    "marks": 1,
+    "q": "What happens to a plant cell placed in a very concentrated salt solution?",
+    "options": [
+     "it takes in water and becomes turgid",
+     "it bursts",
+     "water leaves by osmosis and the cytoplasm pulls away from the cell wall (plasmolysis)",
+     "salt enters and it swells"
+    ],
+    "answer": 2,
+    "scheme": "Concentrated outside → water out → flaccid → plasmolysed (membrane pulls from wall).",
+    "explain_en": "The salt solution is more concentrated than the cell sap. So water moves out of the cell by osmosis. First the cell becomes flaccid, or soft. If it keeps losing water, the cytoplasm and membrane pull away from the cell wall. This is called plasmolysis. Trap: the cell wall stays in place; it is the inside that shrinks.",
+    "explain_vi": "Dung dịch muối đặc hơn dịch bào. Vì vậy nước đi ra khỏi tế bào bằng thẩm thấu. Đầu tiên tế bào trở nên mềm (flaccid). Nếu tiếp tục mất nước, tế bào chất và màng tách khỏi thành tế bào. Đó gọi là co nguyên sinh (plasmolysis). Bẫy: thành tế bào vẫn giữ nguyên; chính phần bên trong co lại."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the equation linking force, mass and acceleration?",
+    "options": [
+     "F = m + a",
+     "F = a ÷ m",
+     "F = m ÷ a",
+     "F = m × a"
+    ],
+    "answer": 3,
+    "scheme": "Newton's second law: force (N) = mass (kg) × acceleration (m/s²).",
+    "explain_en": "A bigger force makes an object speed up more. A bigger mass needs more force for the same acceleration. These ideas give force = mass × acceleration, F = m × a. Force is in newtons, mass in kilograms and acceleration in m/s². Trap: dividing mass by acceleration does not give force.",
+    "explain_vi": "Lực lớn hơn làm vật tăng tốc nhiều hơn. Khối lượng lớn hơn cần lực lớn hơn để có cùng gia tốc. Từ đó có lực = khối lượng × gia tốc, F = m × a. Lực tính bằng newton, khối lượng bằng kg, gia tốc bằng m/s². Bẫy: chia khối lượng cho gia tốc không ra lực."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 1,
+    "marks": 1,
+    "q": "Which process needs energy from respiration?",
+    "options": [
+     "osmosis",
+     "all three",
+     "diffusion",
+     "active transport"
+    ],
+    "answer": 3,
+    "scheme": "Only active transport needs energy; diffusion and osmosis are passive.",
+    "explain_en": "Diffusion and osmosis happen down a concentration gradient. Particles move because of their own random movement, so no extra energy is needed. These are called passive processes. Active transport moves substances against the gradient, which needs energy. That energy comes from respiration. Trap: osmosis does not need energy, even though water moves a lot.",
+    "explain_vi": "Khuếch tán và thẩm thấu xảy ra xuôi gradient nồng độ. Các hạt di chuyển nhờ chuyển động ngẫu nhiên của chính chúng, nên không cần thêm năng lượng. Đây là các quá trình thụ động (passive). Vận chuyển chủ động đưa chất ngược gradient, cần năng lượng. Năng lượng đó đến từ hô hấp. Bẫy: thẩm thấu không cần năng lượng, dù nước di chuyển nhiều."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "During a calf raise (standing on tiptoes), the ball of the foot is the fulcrum, the body's weight is the load in the middle, and the calf muscle pulls up at the heel. Which class of lever is this?",
+    "options": [
+     "third class",
+     "fourth class",
+     "second class",
+     "first class"
+    ],
+    "answer": 2,
+    "scheme": "Second class: load in the middle (F–L–E). First: fulcrum in middle (L–F–E). Third: effort in middle (F–E–L).",
+    "explain_en": "To find the class, ask which part is in the middle. First class has the fulcrum in the middle, like a seesaw. Second class has the load in the middle, like a wheelbarrow. Third class has the effort in the middle. In a calf raise, the load is between the fulcrum and the effort, so it is second class. Trap: there are only three classes of lever.",
+    "explain_vi": "Để biết loại đòn bẩy, hỏi phần nào nằm giữa. Loại 1 có điểm tựa ở giữa, như bập bênh. Loại 2 có tải ở giữa, như xe cút kít. Loại 3 có lực ở giữa. Khi nhón gót, tải nằm giữa điểm tựa và lực, nên là loại 2. Bẫy: chỉ có ba loại đòn bẩy."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 2,
+    "marks": 1,
+    "q": "Potato cylinders are put in sucrose solutions of different concentrations. Their mass does not change in the 0.3 mol/dm³ solution. What does this show?",
+    "options": [
+     "0.3 mol/dm³ is the most concentrated solution",
+     "the potato cells are dead",
+     "the potato cell sap has about the same concentration as 0.3 mol/dm³ sucrose, so there is no net movement of water",
+     "sucrose cannot pass through the cell wall"
+    ],
+    "answer": 2,
+    "scheme": "No change in mass → equal water potential → no net osmosis.",
+    "explain_en": "Water moves by osmosis only when there is a difference in concentration. If the mass does not change, there is no net movement of water. This means the solution and the cell sap have about the same concentration. So the cell sap is about 0.3 mol/dm³. Trap: water still moves both ways, but the amounts in and out are equal.",
+    "explain_vi": "Nước chỉ di chuyển bằng thẩm thấu khi có chênh lệch nồng độ. Nếu khối lượng không đổi, không có dòng nước thực (net movement). Nghĩa là dung dịch và dịch bào có nồng độ gần bằng nhau. Vậy dịch bào khoảng 0,3 mol/dm³. Bẫy: nước vẫn đi cả hai chiều, nhưng lượng vào và ra bằng nhau."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "A 60 kg sprinter accelerates at 3.0 m/s² out of the blocks. What force is needed?",
+    "options": [
+     "0.05 N",
+     "180 N",
+     "63 N",
+     "20 N"
+    ],
+    "answer": 1,
+    "scheme": "F = m × a = 60 × 3.0 = 180 N.",
+    "explain_en": "Use F = m × a. The mass is 60 kg and the acceleration is 3.0 m/s². 60 × 3.0 = 180. So the force needed is 180 N. This force comes from the sprinter pushing back against the blocks. Trap: dividing 60 by 3 gives 20, which is wrong.",
+    "explain_vi": "Dùng F = m × a. Khối lượng 60 kg và gia tốc 3,0 m/s². 60 × 3,0 = 180. Vậy lực cần là 180 N. Lực này đến từ việc vận động viên đẩy ngược vào bàn đạp. Bẫy: lấy 60 chia 3 ra 20 là sai."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 2,
+    "marks": 1,
+    "q": "Why are plant cells in a wilting plant described as 'flaccid'?",
+    "options": [
+     "they have burst",
+     "they have gained extra cell walls",
+     "they have lost water, so they are no longer pressing firmly against their cell walls",
+     "they have taken in too much water"
+    ],
+    "answer": 2,
+    "scheme": "Flaccid: lost water → less turgor pressure → cells soft → plant wilts.",
+    "explain_en": "A healthy plant's cells are turgid, which keeps the stem and leaves upright. When a plant does not get enough water, its cells lose water by osmosis. The vacuoles shrink and stop pressing on the cell walls. The cells become soft, called flaccid, and the plant droops. Trap: wilting is caused by too little water, not too much.",
+    "explain_vi": "Tế bào của cây khỏe thì trương nước (turgid), giữ thân và lá đứng thẳng. Khi cây thiếu nước, tế bào mất nước bằng thẩm thấu. Không bào co lại và không còn ép lên thành tế bào. Tế bào trở nên mềm (flaccid), và cây rũ xuống. Bẫy: héo là do thiếu nước, không phải thừa nước."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 3,
+    "q": "Name the class of lever used at the elbow during a biceps curl and describe its arrangement.",
+    "scheme": "Third-class lever [1]\nFulcrum = elbow joint, effort = biceps pulling on the forearm (radius) between fulcrum and load [1]\nLoad = weight in the hand / forearm, effort is in the middle [1]",
+    "explain_en": "First, find the three parts. The fulcrum is the elbow joint. The effort is the biceps, which pulls on the forearm just below the elbow. The load is the weight held in the hand. The effort is in the middle, between the fulcrum and the load. So it is a third-class lever, the most common type in the body.",
+    "explain_vi": "Trước hết tìm ba phần. Điểm tựa (fulcrum) là khớp khuỷu tay. Lực (effort) là cơ nhị đầu (biceps), kéo vào cẳng tay ngay dưới khuỷu. Tải (load) là quả tạ trong tay. Lực nằm giữa, giữa điểm tựa và tải. Vậy đây là đòn bẩy loại 3, loại phổ biến nhất trong cơ thể."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 3,
+    "marks": 1,
+    "q": "A potato cylinder has a mass of 4.0 g at the start. After soaking in a sugar solution its mass is 3.4 g. What is the percentage change in mass?",
+    "options": [
+     "+15%",
+     "−0.6%",
+     "−17.6%",
+     "−15%"
+    ],
+    "answer": 3,
+    "scheme": "% change = (3.4 − 4.0) ÷ 4.0 × 100 = −15%.",
+    "explain_en": "Find the change: 3.4 − 4.0 = −0.6 g. Divide by the starting mass: −0.6 ÷ 4.0 = −0.15. Multiply by 100: −15%. The negative sign shows the potato lost water by osmosis. Trap: dividing by the final mass, 3.4, gives −17.6%.",
+    "explain_vi": "Tìm thay đổi: 3,4 − 4,0 = −0,6 g. Chia cho khối lượng ban đầu: −0,6 ÷ 4,0 = −0,15. Nhân 100: −15%. Dấu âm cho thấy khoai tây mất nước bằng thẩm thấu. Bẫy: chia cho khối lượng cuối 3,4 ra −17,6%."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 1,
+    "q": "A footballer heads a ball. The neck is the fulcrum, the neck muscles at the back pull down, and the weight of the head is in front. Which class of lever is this, and why?",
+    "options": [
+     "it is not a lever",
+     "third class, because the effort is in the middle",
+     "first class, because the fulcrum is between the effort and the load",
+     "second class, because the load is in the middle"
+    ],
+    "answer": 2,
+    "scheme": "Neck: load (face/head weight) – fulcrum (atlas joint) – effort (neck extensors) → first class.",
+    "explain_en": "Picture the head tipping at the top of the spine. The joint at the top of the neck is the fulcrum. The weight of the front of the head is the load on one side. The muscles at the back of the neck provide the effort on the other side. The fulcrum is in the middle, so it is a first-class lever, like a seesaw. Trap: always find what is in the middle before naming the class.",
+    "explain_vi": "Hình dung đầu nghiêng ở đỉnh cột sống. Khớp ở đỉnh cổ là điểm tựa. Trọng lượng phần trước của đầu là tải ở một bên. Cơ phía sau cổ tạo lực ở bên kia. Điểm tựa nằm giữa, nên đây là đòn bẩy loại 1, như bập bênh. Bẫy: luôn tìm xem phần nào nằm giữa trước khi gọi tên loại."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 3,
+    "marks": 1,
+    "q": "Cells lining the small intestine absorb glucose even when there is more glucose inside the cells than in the gut. Which process makes this possible, and which feature would these cells have?",
+    "options": [
+     "diffusion; a thin cell wall",
+     "osmosis; a large vacuole",
+     "diffusion; many chloroplasts",
+     "active transport; many mitochondria"
+    ],
+    "answer": 3,
+    "scheme": "Against gradient → active transport → needs ATP/energy → many mitochondria.",
+    "explain_en": "Glucose is moving from a lower concentration in the gut to a higher concentration in the cells. This is against the concentration gradient. So it must be active transport, which needs energy. Energy comes from respiration in mitochondria. So these cells have many mitochondria. Trap: animal cells have no cell wall or chloroplasts.",
+    "explain_vi": "Glucose đang đi từ nồng độ thấp trong ruột đến nồng độ cao trong tế bào. Đây là ngược gradient nồng độ. Vậy phải là vận chuyển chủ động, cần năng lượng. Năng lượng đến từ hô hấp trong ty thể. Vì vậy các tế bào này có nhiều ty thể. Bẫy: tế bào động vật không có thành tế bào hay lục lạp."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 3,
+    "q": "A 0.50 kg ball is kicked and accelerates at 200 m/s². (a) Calculate the force on the ball. (b) Explain why a stronger leg muscle helps the player kick the ball further.",
+    "scheme": "(a) F = m × a = 0.50 × 200 [1] = 100 N [1]\n(b) Stronger muscle gives a larger force, so a greater acceleration of the ball (a = F ÷ m), so it leaves the foot faster and travels further [1]",
+    "explain_en": "Part (a): use F = m × a. 0.50 × 200 = 100 N. Part (b): rearranged, a = F ÷ m. The ball's mass stays the same. So a stronger muscle that gives a larger force produces a bigger acceleration. The ball leaves the foot at a higher speed and travels further.",
+    "explain_vi": "Phần (a): dùng F = m × a. 0,50 × 200 = 100 N. Phần (b): biến đổi ra a = F ÷ m. Khối lượng quả bóng không đổi. Vậy cơ khỏe hơn tạo lực lớn hơn sẽ cho gia tốc lớn hơn. Quả bóng rời chân với tốc độ cao hơn và bay xa hơn."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain why watering a plant with very salty water can make it wilt.",
+    "scheme": "Salty water in the soil is more concentrated than the cell sap in root cells [1]\nSo water leaves the root cells (or is not absorbed) by osmosis [1]\nCells lose water and become flaccid, so the plant loses support and wilts [1]",
+    "explain_en": "Start with the roots: they normally take in water by osmosis because the soil water is more dilute than the cell sap. Salty water makes the soil solution more concentrated than the cell sap. Now water moves out of the root cells instead of in. The plant's cells lose water and become flaccid. Without turgid cells to support it, the plant wilts.",
+    "explain_vi": "Bắt đầu từ rễ: bình thường rễ hút nước bằng thẩm thấu vì nước trong đất loãng hơn dịch bào. Nước mặn làm dung dịch đất đặc hơn dịch bào. Giờ nước đi ra khỏi tế bào rễ thay vì đi vào. Tế bào của cây mất nước và trở nên mềm (flaccid). Không còn tế bào trương nước để nâng đỡ, cây héo rũ."
+   }
+  ],
+  [
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "Which class of lever has the EFFORT in the middle, between the fulcrum and the load?",
+    "options": [
+     "none",
+     "first class",
+     "second class",
+     "third class"
+    ],
+    "answer": 3,
+    "scheme": "Remember 1-2-3 = F-L-E in the middle: 1st fulcrum, 2nd load, 3rd effort.",
+    "explain_en": "A memory trick is 'F, L, E' for 1, 2, 3. First class has the Fulcrum in the middle. Second class has the Load in the middle. Third class has the Effort in the middle. Most levers in the body, like the elbow in a biceps curl, are third class. Trap: second class has the load, not the effort, in the middle.",
+    "explain_vi": "Mẹo nhớ là 'F, L, E' cho 1, 2, 3. Loại 1 có điểm tựa (Fulcrum) ở giữa. Loại 2 có tải (Load) ở giữa. Loại 3 có lực (Effort) ở giữa. Hầu hết đòn bẩy trong cơ thể, như khuỷu tay khi cuộn tạ, là loại 3. Bẫy: loại 2 có tải ở giữa, không phải lực."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 1,
+    "marks": 1,
+    "q": "Which example involves osmosis?",
+    "options": [
+     "a perfume smell spreading through a room",
+     "a root hair cell taking in water from the soil",
+     "a root hair cell taking in mineral ions against a gradient",
+     "oxygen moving into the blood in the lungs"
+    ],
+    "answer": 1,
+    "scheme": "Osmosis = water across a partially permeable membrane.",
+    "explain_en": "Osmosis is only about water crossing a partially permeable membrane. A root hair cell taking in water from the soil is osmosis. Oxygen entering the blood and perfume spreading are diffusion of gases. Mineral ions moving against a gradient is active transport. Trap: if the substance is not water, it is not osmosis.",
+    "explain_vi": "Thẩm thấu chỉ nói về nước đi qua màng bán thấm. Tế bào lông hút hút nước từ đất là thẩm thấu. Oxy vào máu và mùi nước hoa lan ra là khuếch tán chất khí. Ion khoáng đi ngược gradient là vận chuyển chủ động. Bẫy: nếu chất không phải là nước thì không phải thẩm thấu."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "In a lever system in the body, what usually provides the effort?",
+    "options": [
+     "the weight of a ball",
+     "a muscle contracting",
+     "a ligament",
+     "a joint"
+    ],
+    "answer": 1,
+    "scheme": "Effort = muscle; fulcrum = joint; lever = bone; load = body weight/object.",
+    "explain_en": "Muscles pull on bones by contracting. This pull is the effort force. The joint is the fulcrum that the bone turns around. The load is the weight of the body part or object being moved. Trap: ligaments join bone to bone; they hold joints together but do not provide effort.",
+    "explain_vi": "Cơ kéo xương bằng cách co lại. Lực kéo này là lực (effort). Khớp là điểm tựa để xương xoay quanh. Tải là trọng lượng của bộ phận cơ thể hoặc vật được di chuyển. Bẫy: dây chằng nối xương với xương; chúng giữ khớp nhưng không tạo lực."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the 'concentration gradient'?",
+    "options": [
+     "the speed at which particles move",
+     "the difference in concentration between two areas",
+     "the size of a particle",
+     "the thickness of a cell membrane"
+    ],
+    "answer": 1,
+    "scheme": "Concentration gradient = difference in concentration; steeper → faster diffusion.",
+    "explain_en": "A concentration gradient is the difference in concentration between two regions. Particles diffuse from the higher to the lower concentration, 'down' the gradient. The bigger the difference, the steeper the gradient. A steeper gradient means faster diffusion. Trap: it is a difference between two places, not a property of one particle.",
+    "explain_vi": "Gradient nồng độ là chênh lệch nồng độ giữa hai vùng. Các hạt khuếch tán từ nồng độ cao xuống thấp, 'xuôi' gradient. Chênh lệch càng lớn thì gradient càng dốc. Gradient dốc hơn nghĩa là khuếch tán nhanh hơn. Bẫy: đó là chênh lệch giữa hai nơi, không phải tính chất của một hạt."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the unit of force?",
+    "options": [
+     "newton (N)",
+     "joule (J)",
+     "kilogram (kg)",
+     "metre per second (m/s)"
+    ],
+    "answer": 0,
+    "scheme": "Force: N; mass: kg; velocity: m/s; energy/work: J.",
+    "explain_en": "Force is measured in newtons, written N. Mass is measured in kilograms. Speed and velocity are measured in metres per second. Energy and work done are measured in joules. Trap: weight is a force, so it is in newtons, but mass is in kilograms.",
+    "explain_vi": "Lực đo bằng newton, viết là N. Khối lượng đo bằng kilogram. Tốc độ và vận tốc đo bằng mét trên giây. Năng lượng và công đo bằng joule. Bẫy: trọng lượng là lực nên tính bằng newton, còn khối lượng tính bằng kilogram."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 2,
+    "marks": 1,
+    "q": "Red blood cells are placed in a salt solution that is MORE concentrated than their cytoplasm. What will happen?",
+    "options": [
+     "they take in water and burst",
+     "they stay the same",
+     "they lose water by osmosis and shrink",
+     "they take in salt and grow"
+    ],
+    "answer": 2,
+    "scheme": "Animal cell in concentrated solution → water out → shrinks (crenated).",
+    "explain_en": "Compare the solutions. The salt solution outside is more concentrated than the cytoplasm inside. So water moves out of the cells by osmosis. Red blood cells have no cell wall, so they shrink and look wrinkled. Trap: cells burst only when the outside is more dilute than the inside.",
+    "explain_vi": "So sánh các dung dịch. Dung dịch muối bên ngoài đặc hơn tế bào chất bên trong. Vì vậy nước đi ra khỏi tế bào bằng thẩm thấu. Hồng cầu không có thành tế bào, nên chúng co lại và nhăn nheo. Bẫy: tế bào chỉ vỡ khi bên ngoài loãng hơn bên trong."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "A 70 kg cyclist and bike produce a resultant force of 140 N. What is the acceleration?",
+    "options": [
+     "2.0 m/s²",
+     "9800 m/s²",
+     "210 m/s²",
+     "0.5 m/s²"
+    ],
+    "answer": 0,
+    "scheme": "a = F ÷ m = 140 ÷ 70 = 2.0 m/s².",
+    "explain_en": "Rearrange F = m × a to give a = F ÷ m. The force is 140 N and the mass is 70 kg. 140 ÷ 70 = 2.0. So the acceleration is 2.0 m/s². Trap: dividing 70 by 140 gives 0.5, the wrong way round.",
+    "explain_vi": "Biến đổi F = m × a thành a = F ÷ m. Lực là 140 N và khối lượng là 70 kg. 140 ÷ 70 = 2,0. Vậy gia tốc là 2,0 m/s². Bẫy: lấy 70 chia 140 ra 0,5, chia ngược."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 2,
+    "marks": 1,
+    "q": "Why is it important that plant cells are usually turgid?",
+    "options": [
+     "turgid cells photosynthesise without light",
+     "turgid cells do not need water",
+     "turgid cells press against each other and support the stem and leaves",
+     "turgid cells are dead"
+    ],
+    "answer": 2,
+    "scheme": "Turgor pressure supports non-woody plants (stems upright, leaves spread for light).",
+    "explain_en": "Turgid cells are full of water and press firmly against their cell walls. Lots of turgid cells pressing together make the stem stiff. This holds the plant upright and spreads the leaves out to catch light. Soft-stemmed plants depend on this support. Trap: turgid cells are alive and still need water to stay turgid.",
+    "explain_vi": "Tế bào trương nước đầy nước và ép chặt lên thành tế bào. Nhiều tế bào trương nước ép vào nhau làm thân cứng. Điều này giữ cây đứng thẳng và xòe lá ra để đón ánh sáng. Cây thân mềm phụ thuộc vào sự nâng đỡ này. Bẫy: tế bào trương nước còn sống và vẫn cần nước để giữ trương."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "Why does a heavier shot put need a bigger force to give it the same acceleration as a lighter one?",
+    "options": [
+     "F = m × a, so a larger mass needs a larger force for the same acceleration",
+     "heavier objects always fall slower",
+     "force does not depend on mass",
+     "lighter objects have more inertia"
+    ],
+    "answer": 0,
+    "scheme": "F = m × a: same a, larger m → larger F.",
+    "explain_en": "Use F = m × a. If we want the same acceleration, a stays the same. A larger mass, m, makes the product bigger. So a bigger force is needed. That is why shot putters need very strong muscles. Trap: heavier objects have MORE inertia, so they resist changes in motion more.",
+    "explain_vi": "Dùng F = m × a. Nếu muốn cùng gia tốc thì a không đổi. Khối lượng m lớn hơn làm tích lớn hơn. Vì vậy cần lực lớn hơn. Đó là lý do vận động viên đẩy tạ cần cơ rất khỏe. Bẫy: vật nặng hơn có quán tính LỚN hơn, nên chống lại thay đổi chuyển động nhiều hơn."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 2,
+    "marks": 3,
+    "q": "Describe how you could investigate the effect of sugar solution concentration on potato tissue.",
+    "scheme": "Cut equal-sized potato cylinders, blot dry and weigh each [1]\nPlace each in a different concentration of sugar solution (e.g. 0, 0.2, 0.4 … mol/dm³) for the same time at the same temperature [1]\nRemove, blot dry, reweigh and calculate percentage change in mass [1]",
+    "explain_en": "Cut several potato cylinders of the same size with a cork borer. Blot them dry and weigh each one. Put each cylinder into a different concentration of sugar solution, keeping time and temperature the same. After about 30 minutes, take them out, blot them dry and weigh them again. Calculate the percentage change in mass, so cylinders that started with different masses can be compared fairly.",
+    "explain_vi": "Cắt nhiều khúc khoai tây cùng kích thước bằng dụng cụ khoan nút (cork borer). Thấm khô và cân từng khúc. Cho mỗi khúc vào một nồng độ dung dịch đường khác nhau, giữ thời gian và nhiệt độ như nhau. Sau khoảng 30 phút, lấy ra, thấm khô và cân lại. Tính phần trăm thay đổi khối lượng, để so sánh công bằng các khúc có khối lượng ban đầu khác nhau."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 1,
+    "q": "Third-class levers are common in the body even though they need a large effort to move a small load. What is their main advantage?",
+    "options": [
+     "they give a large range of movement and speed at the end of the limb",
+     "they need very little muscle force",
+     "they always lift heavier loads",
+     "they stop joints from moving"
+    ],
+    "answer": 0,
+    "scheme": "Third-class: mechanical disadvantage (effort arm < load arm) but large range of motion + speed.",
+    "explain_en": "In a third-class lever, the effort is close to the fulcrum and the load is far away. This means the muscle must pull hard to move the load. But a small shortening of the muscle makes the end of the limb move a long way, very quickly. This is great for throwing, kicking and hitting. Trap: second-class levers are the ones that can move heavy loads with little effort.",
+    "explain_vi": "Ở đòn bẩy loại 3, lực đặt gần điểm tựa còn tải ở xa. Nghĩa là cơ phải kéo mạnh để di chuyển tải. Nhưng chỉ cần cơ co ngắn một chút là đầu chi di chuyển một quãng dài, rất nhanh. Điều này rất tốt cho ném, sút và đánh bóng. Bẫy: đòn bẩy loại 2 mới là loại nâng vật nặng mà tốn ít lực."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 3,
+    "marks": 1,
+    "q": "A student puts a visking tubing bag of strong sugar solution into a beaker of pure water. After an hour, the bag is bigger and firmer. Why?",
+    "options": [
+     "water moved into the bag by osmosis, because the solution inside was more concentrated",
+     "air entered the bag through the tubing",
+     "the bag absorbed heat and expanded",
+     "sugar moved out of the bag into the water"
+    ],
+    "answer": 0,
+    "scheme": "Visking = partially permeable; water in (dilute → concentrated); sugar too big to pass.",
+    "explain_en": "Visking tubing acts like a partially permeable membrane. Small water molecules can pass through, but large sugar molecules cannot. The water outside is more dilute than the sugar solution inside. So water moves into the bag by osmosis. The bag fills up, getting bigger and firmer, like a turgid cell. Trap: sugar molecules are too large to leave the bag.",
+    "explain_vi": "Túi visking hoạt động như màng bán thấm. Phân tử nước nhỏ đi qua được, còn phân tử đường lớn thì không. Nước bên ngoài loãng hơn dung dịch đường bên trong. Vì vậy nước đi vào túi bằng thẩm thấu. Túi đầy lên, to và căng hơn, giống một tế bào trương nước. Bẫy: phân tử đường quá lớn để ra khỏi túi."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 3,
+    "q": "Draw on your knowledge of levers to explain why a long-handled tennis racket helps a player hit the ball faster.",
+    "scheme": "The arm and racket act as a (third-class) lever with the shoulder/elbow as fulcrum [1]\nA longer lever means the end of the racket travels a greater distance in the same time [1]\nSo the racket head moves faster, giving the ball a greater speed [1]",
+    "explain_en": "The arm swinging from the shoulder is a third-class lever. The racket makes this lever longer. When the arm turns through the same angle in the same time, the far end of a longer lever travels further. Travelling further in the same time means moving faster. So the racket head hits the ball at a higher speed.",
+    "explain_vi": "Cánh tay vung từ vai là đòn bẩy loại 3. Vợt làm đòn bẩy này dài hơn. Khi cánh tay xoay cùng một góc trong cùng thời gian, đầu xa của đòn bẩy dài hơn đi được quãng xa hơn. Đi xa hơn trong cùng thời gian nghĩa là nhanh hơn. Vì vậy mặt vợt đánh vào bóng với tốc độ cao hơn."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 3,
+    "marks": 1,
+    "q": "Why do plant root hair cells stop absorbing mineral ions if the roots are treated with a poison that stops respiration?",
+    "options": [
+     "the cell wall dissolves",
+     "active transport needs energy from respiration, so ions can no longer be moved against the gradient",
+     "diffusion becomes faster",
+     "osmosis stops"
+    ],
+    "answer": 1,
+    "scheme": "No respiration → no energy → no active transport.",
+    "explain_en": "Root hair cells take in mineral ions by active transport. Active transport moves ions against the concentration gradient using energy. That energy comes from respiration. A poison that stops respiration stops the energy supply. So active transport stops and ions are no longer taken in. Trap: osmosis of water would continue, because it does not need energy.",
+    "explain_vi": "Tế bào lông hút hấp thụ ion khoáng bằng vận chuyển chủ động. Vận chuyển chủ động đưa ion ngược gradient nồng độ bằng năng lượng. Năng lượng đó đến từ hô hấp. Chất độc làm ngừng hô hấp sẽ cắt nguồn năng lượng. Vì vậy vận chuyển chủ động dừng và không hút thêm ion. Bẫy: thẩm thấu nước vẫn tiếp tục, vì nó không cần năng lượng."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Movement into and out of cells",
+    "level": 3,
+    "marks": 3,
+    "q": "Compare diffusion and active transport.",
+    "scheme": "Diffusion: down a concentration gradient (high → low); active transport: against the gradient (low → high) [1]\nDiffusion needs no energy from respiration; active transport needs energy from respiration [1]\nActive transport uses carrier proteins in the membrane; diffusion does not need them [1]",
+    "explain_en": "A comparison needs both processes in each point. Diffusion moves particles from high to low concentration, but active transport moves them from low to high. Diffusion needs no energy from respiration, but active transport does. Active transport uses carrier proteins in the cell membrane. Diffusion can happen directly through the membrane without them.",
+    "explain_vi": "Câu so sánh cần nói cả hai quá trình trong mỗi ý. Khuếch tán đưa hạt từ nồng độ cao đến thấp, còn vận chuyển chủ động đưa từ thấp đến cao. Khuếch tán không cần năng lượng từ hô hấp, còn vận chuyển chủ động thì cần. Vận chuyển chủ động dùng protein mang (carrier proteins) trên màng tế bào. Khuếch tán có thể xảy ra trực tiếp qua màng mà không cần chúng."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Biology 0610",
+   "title": "Why crisp lettuce goes soggy",
+   "text": "Supermarkets spray fresh vegetables with water to keep them looking crisp. The water enters the cells by osmosis and keeps them turgid. If you put salad dressing on lettuce too early, the salt and sugar pull water out of the leaves. The cells become flaccid and the lettuce goes limp in just a few minutes.",
+   "think": "If your lettuce has gone a bit limp, what could you do to make it crisp again? Try it at home!"
+  },
+  {
+   "subject": "PE 0413",
+   "title": "The body's levers",
+   "text": "Most levers in your body are third-class levers, where the muscle attaches close to the joint. This means your biceps must pull with a force several times bigger than the weight in your hand. The trade-off is speed: your hand moves much faster and further than the muscle shortens. Baseball pitchers use these levers to throw balls at over 150 km/h.",
+   "think": "Why do you think long-armed athletes are often good at swimming, throwing or tennis?"
+  }
+ ]
+}
