@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-29",
+ "subjects": [
+  "Physics 0625",
+  "Computer Science 0478"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 1,
+    "marks": 1,
+    "q": "What does a wave transfer from one place to another?",
+    "options": [
+     "both matter and energy",
+     "energy, without transferring matter",
+     "only sound",
+     "matter, without transferring energy"
+    ],
+    "answer": 1,
+    "scheme": "Waves transfer energy (and information) without transferring matter.",
+    "explain_en": "Think of a ripple spreading across a pond. A floating leaf bobs up and down but does not travel with the ripple. The water particles only move about a fixed point. What travels outwards is energy. Trap: the water itself does not move across the pond with the wave.",
+    "explain_vi": "Hãy nghĩ đến gợn sóng lan trên mặt ao. Chiếc lá nổi nhấp nhô lên xuống nhưng không đi theo gợn sóng. Các hạt nước chỉ dao động quanh một điểm cố định. Thứ lan ra ngoài là năng lượng. Bẫy: bản thân nước không di chuyển qua ao cùng với sóng."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 1,
+    "marks": 1,
+    "q": "Which type of memory is volatile, so its contents are lost when the power is turned off?",
+    "options": [
+     "optical disc",
+     "RAM",
+     "ROM",
+     "solid-state drive"
+    ],
+    "answer": 1,
+    "scheme": "RAM: volatile, read/write, holds running programs/data. ROM: non-volatile, read-only, holds start-up instructions (BIOS).",
+    "explain_en": "Volatile means the memory needs power to keep its data. RAM is volatile, so everything in it is lost when the computer is switched off. RAM holds the programs and data currently in use. ROM is non-volatile and keeps the start-up instructions even without power. Trap: SSDs and optical discs are secondary storage and are non-volatile.",
+    "explain_vi": "Volatile nghĩa là bộ nhớ cần điện để giữ dữ liệu. RAM là volatile, nên mọi thứ trong đó mất khi tắt máy. RAM chứa các chương trình và dữ liệu đang được dùng. ROM là non-volatile, giữ các lệnh khởi động kể cả khi không có điện. Bẫy: SSD và đĩa quang là bộ nhớ thứ cấp và không mất dữ liệu khi tắt điện."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 1,
+    "marks": 1,
+    "q": "In a transverse wave, how do the particles vibrate compared with the direction the wave travels?",
+    "options": [
+     "they do not vibrate",
+     "at right angles (perpendicular) to it",
+     "in circles only",
+     "in the same direction (parallel)"
+    ],
+    "answer": 1,
+    "scheme": "Transverse: vibrations ⊥ direction of travel (light, water waves). Longitudinal: vibrations ∥ (sound).",
+    "explain_en": "There are two types of wave. In a transverse wave, the vibrations are at right angles to the direction of travel. Light and water waves are transverse. In a longitudinal wave, the vibrations are along the direction of travel. Sound is longitudinal. Trap: 'parallel' describes longitudinal waves.",
+    "explain_vi": "Có hai loại sóng. Ở sóng ngang (transverse), dao động vuông góc với hướng truyền. Ánh sáng và sóng nước là sóng ngang. Ở sóng dọc (longitudinal), dao động dọc theo hướng truyền. Âm thanh là sóng dọc. Bẫy: 'song song' là mô tả sóng dọc."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 1,
+    "marks": 1,
+    "q": "Which device on a network connects different networks together and forwards data packets to their destination?",
+    "options": [
+     "keyboard",
+     "router",
+     "network interface card",
+     "monitor"
+    ],
+    "answer": 1,
+    "scheme": "Router: receives packets, reads destination IP, forwards between networks (e.g. home LAN ↔ internet).",
+    "explain_en": "A router links two or more networks, such as your home network and the internet. When a data packet arrives, the router reads its destination IP address. It then sends the packet on towards the right network. A network interface card is the part inside each device that lets it connect to a network. Trap: monitors and keyboards are output and input devices, not network devices.",
+    "explain_vi": "Router nối hai hay nhiều mạng, như mạng ở nhà với internet. Khi một gói tin đến, router đọc địa chỉ IP đích. Rồi nó gửi gói tin đi tiếp về đúng mạng. Card mạng (network interface card) là bộ phận trong mỗi thiết bị giúp nó kết nối mạng. Bẫy: màn hình và bàn phím là thiết bị ra và vào, không phải thiết bị mạng."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the frequency of a wave?",
+    "options": [
+     "the height of a crest from the middle",
+     "the distance between two crests",
+     "the number of waves passing a point each second",
+     "the speed of the wave"
+    ],
+    "answer": 2,
+    "scheme": "Frequency (Hz) = waves per second. Wavelength = crest to crest. Amplitude = rest to crest.",
+    "explain_en": "Frequency tells you how many complete waves pass a point every second. It is measured in hertz, Hz. One hertz is one wave per second. The distance between two crests is the wavelength. The height from the middle to a crest is the amplitude. Trap: frequency is not the same as speed.",
+    "explain_vi": "Tần số (frequency) cho biết có bao nhiêu sóng hoàn chỉnh đi qua một điểm mỗi giây. Nó đo bằng hertz, Hz. Một hertz là một sóng mỗi giây. Khoảng cách giữa hai đỉnh là bước sóng (wavelength). Độ cao từ vị trí cân bằng đến đỉnh là biên độ (amplitude). Bẫy: tần số không phải là tốc độ."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 2,
+    "marks": 1,
+    "q": "A wave has a frequency of 50 Hz and a wavelength of 0.40 m. What is its speed?",
+    "options": [
+     "0.008 m/s",
+     "125 m/s",
+     "20 m/s",
+     "50.4 m/s"
+    ],
+    "answer": 2,
+    "scheme": "v = f × λ = 50 × 0.40 = 20 m/s.",
+    "explain_en": "Use the wave equation: speed = frequency × wavelength, v = f λ. f is 50 Hz and λ is 0.40 m. 50 × 0.40 = 20. So the speed is 20 m/s. Trap: dividing 50 by 0.40 gives 125, which uses the formula the wrong way.",
+    "explain_vi": "Dùng phương trình sóng: tốc độ = tần số × bước sóng, v = f λ. f là 50 Hz và λ là 0,40 m. 50 × 0,40 = 20. Vậy tốc độ là 20 m/s. Bẫy: lấy 50 chia 0,40 ra 125, dùng sai công thức."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 2,
+    "marks": 1,
+    "q": "Why does a computer use virtual memory?",
+    "options": [
+     "when RAM is full, part of secondary storage is used as extra RAM so programs can keep running",
+     "to store files permanently",
+     "to make the computer faster than with RAM alone",
+     "to protect against viruses"
+    ],
+    "answer": 0,
+    "scheme": "Virtual memory: area of secondary storage used when RAM full; data swapped; slower (disk thrashing).",
+    "explain_en": "Programs and data that are running must be held in RAM. If too many are open, RAM fills up. The computer then moves some data it is not using right now onto secondary storage. This area is called virtual memory, and it lets programs keep running. Trap: virtual memory is much slower than RAM, so using it a lot makes the computer slower, not faster.",
+    "explain_vi": "Chương trình và dữ liệu đang chạy phải nằm trong RAM. Nếu mở quá nhiều, RAM đầy. Khi đó máy tính chuyển một số dữ liệu chưa dùng ngay sang bộ nhớ thứ cấp. Vùng này gọi là bộ nhớ ảo (virtual memory), giúp chương trình tiếp tục chạy. Bẫy: bộ nhớ ảo chậm hơn RAM nhiều, nên dùng nhiều sẽ làm máy chậm đi, không nhanh hơn."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 2,
+    "marks": 1,
+    "q": "A sound wave travels at 340 m/s and has a frequency of 170 Hz. What is its wavelength?",
+    "options": [
+     "0.5 m",
+     "57 800 m",
+     "2.0 m",
+     "510 m"
+    ],
+    "answer": 2,
+    "scheme": "λ = v ÷ f = 340 ÷ 170 = 2.0 m.",
+    "explain_en": "Rearrange v = f λ to give λ = v ÷ f. The speed is 340 m/s and the frequency is 170 Hz. 340 ÷ 170 = 2.0. So the wavelength is 2.0 m. Trap: 170 ÷ 340 gives 0.5, the wrong way round.",
+    "explain_vi": "Biến đổi v = f λ thành λ = v ÷ f. Tốc độ là 340 m/s và tần số là 170 Hz. 340 ÷ 170 = 2,0. Vậy bước sóng là 2,0 m. Bẫy: 170 ÷ 340 ra 0,5, chia ngược."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 2,
+    "marks": 1,
+    "q": "Which is an advantage of a solid-state drive (SSD) over a magnetic hard disk drive?",
+    "options": [
+     "it can only be read, not written",
+     "it has no moving parts, so it is faster and more durable",
+     "it is always cheaper per gigabyte",
+     "it uses lasers to read data"
+    ],
+    "answer": 1,
+    "scheme": "SSD: flash memory, no moving parts → faster access, robust, light, low power; but higher cost/GB, limited writes.",
+    "explain_en": "A magnetic hard disk has spinning platters and a moving read/write head. An SSD stores data in flash memory chips with no moving parts. So an SSD can find data much faster. It is also harder to damage if dropped, quieter and uses less power. Trap: SSDs usually cost more per gigabyte, and lasers are used by optical discs.",
+    "explain_vi": "Ổ cứng từ (HDD) có đĩa quay và đầu đọc/ghi di chuyển. SSD lưu dữ liệu trong chip bộ nhớ flash, không có bộ phận chuyển động. Vì vậy SSD tìm dữ liệu nhanh hơn nhiều. Nó cũng khó hỏng khi rơi, êm hơn và tốn ít điện hơn. Bẫy: SSD thường đắt hơn mỗi gigabyte, còn tia laser là của đĩa quang."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 2,
+    "marks": 3,
+    "q": "Describe the difference between transverse and longitudinal waves. Give one example of each.",
+    "scheme": "Transverse: vibrations perpendicular to the direction of energy transfer [1]\nLongitudinal: vibrations parallel to the direction of energy transfer (compressions and rarefactions) [1]\nExamples: transverse – light/water waves/any EM wave; longitudinal – sound [1]",
+    "explain_en": "Compare how the particles vibrate in each type. In a transverse wave, vibrations are at right angles to the direction the energy travels. Light, radio waves and water waves are transverse. In a longitudinal wave, vibrations are back and forth along the direction of travel. This makes compressions and rarefactions, and sound is the main example.",
+    "explain_vi": "So sánh cách các hạt dao động ở mỗi loại. Ở sóng ngang, dao động vuông góc với hướng năng lượng truyền đi. Ánh sáng, sóng radio và sóng nước là sóng ngang. Ở sóng dọc, dao động qua lại dọc theo hướng truyền. Điều này tạo ra vùng nén (compressions) và vùng giãn (rarefactions), và âm thanh là ví dụ chính."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 3,
+    "marks": 1,
+    "q": "A school wants to store students' work so it can be opened from any device at home or school. Which is the BEST choice and why?",
+    "options": [
+     "cloud storage, because files are stored on remote servers reached over the internet",
+     "ROM, because it never loses data",
+     "RAM in each computer, because it is fastest",
+     "a USB flash drive, because it never gets lost"
+    ],
+    "answer": 0,
+    "scheme": "Cloud: access anywhere with internet, backed up by provider; needs internet, security/privacy concerns, subscription.",
+    "explain_en": "The need here is to open files from many devices in different places. Cloud storage keeps files on remote servers owned by a provider. Any device with an internet connection can reach them. The provider also backs up the data. Trap: RAM is volatile and ROM cannot be written to, so neither can store students' work.",
+    "explain_vi": "Nhu cầu ở đây là mở file từ nhiều thiết bị ở nhiều nơi. Lưu trữ đám mây (cloud storage) giữ file trên máy chủ từ xa của nhà cung cấp. Thiết bị nào có internet cũng truy cập được. Nhà cung cấp còn sao lưu dữ liệu. Bẫy: RAM mất dữ liệu khi tắt điện, còn ROM không ghi được, nên không cái nào lưu được bài của học sinh."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 3,
+    "marks": 1,
+    "q": "A student sees 10 water waves pass a post in 5.0 s. The waves are 1.5 m apart. What is the wave speed?",
+    "options": [
+     "7.5 m/s",
+     "3.0 m/s",
+     "15 m/s",
+     "0.75 m/s"
+    ],
+    "answer": 1,
+    "scheme": "f = 10 ÷ 5.0 = 2.0 Hz; v = f λ = 2.0 × 1.5 = 3.0 m/s.",
+    "explain_en": "Step 1: find the frequency, waves per second: 10 ÷ 5.0 = 2.0 Hz. Step 2: the distance between waves is the wavelength, 1.5 m. Step 3: use v = f λ = 2.0 × 1.5 = 3.0 m/s. Check: in 5 s, 10 waves of 1.5 m pass, which is 15 m in 5 s, 3 m/s. Trap: using 10 as the frequency forgets to divide by the time.",
+    "explain_vi": "Bước 1: tìm tần số, số sóng mỗi giây: 10 ÷ 5,0 = 2,0 Hz. Bước 2: khoảng cách giữa các sóng là bước sóng, 1,5 m. Bước 3: dùng v = f λ = 2,0 × 1,5 = 3,0 m/s. Kiểm tra: trong 5 s có 10 sóng dài 1,5 m đi qua, tức 15 m trong 5 s, bằng 3 m/s. Bẫy: lấy 10 làm tần số là quên chia cho thời gian."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 3,
+    "marks": 1,
+    "q": "Every network interface card has a MAC address. Why is it different from an IP address?",
+    "options": [
+     "the MAC address changes every time you connect",
+     "the IP address is printed on the device",
+     "they are exactly the same thing",
+     "the MAC address is fixed by the manufacturer to identify the device, while the IP address can change depending on the network"
+    ],
+    "answer": 3,
+    "scheme": "MAC: 48-bit, hex, assigned by manufacturer, unique to NIC, usually unchanged. IP: assigned by network, can be dynamic.",
+    "explain_en": "A MAC address is given to a network interface card when it is made. It identifies that particular device and usually never changes. It is 48 bits, written as 12 hexadecimal digits. An IP address is given by the network the device joins, so it can change. When you take a laptop from home to school, its IP address changes but its MAC address stays the same. Trap: they are two different addresses used for different jobs.",
+    "explain_vi": "Địa chỉ MAC được gán cho card mạng khi sản xuất. Nó xác định đúng thiết bị đó và thường không đổi. Nó dài 48 bit, viết bằng 12 chữ số thập lục phân. Địa chỉ IP do mạng mà thiết bị kết nối cấp, nên có thể thay đổi. Khi mang laptop từ nhà tới trường, IP thay đổi nhưng MAC giữ nguyên. Bẫy: đó là hai địa chỉ khác nhau dùng cho việc khác nhau."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain why a computer becomes slow when it relies heavily on virtual memory.",
+    "scheme": "Virtual memory is on secondary storage, which is much slower to access than RAM [1]\nData/pages have to be swapped between RAM and secondary storage repeatedly [1]\nThe CPU spends time waiting for data instead of processing (disk thrashing) [1]",
+    "explain_en": "Virtual memory is a part of secondary storage used as extra RAM. Secondary storage is much slower to read and write than RAM. When RAM is very full, the computer keeps moving data back and forth between RAM and virtual memory. The CPU has to wait while this happens instead of processing instructions. Adding more RAM is the best fix.",
+    "explain_vi": "Bộ nhớ ảo là một phần bộ nhớ thứ cấp dùng như RAM bổ sung. Bộ nhớ thứ cấp đọc ghi chậm hơn RAM nhiều. Khi RAM quá đầy, máy tính liên tục chuyển dữ liệu qua lại giữa RAM và bộ nhớ ảo. CPU phải chờ trong lúc đó thay vì xử lý lệnh. Thêm RAM là cách khắc phục tốt nhất."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 3,
+    "marks": 3,
+    "q": "Water waves move from deep water into shallow water. Their frequency stays the same, but they slow down. Explain what happens to their wavelength, and name this effect.",
+    "scheme": "Using v = f λ, f is constant so if v decreases, λ decreases [1]\nWaves get closer together / shorter wavelength [1]\nThis is refraction (waves may also change direction if they meet the boundary at an angle) [1]",
+    "explain_en": "Start with the wave equation, v = f λ. The frequency does not change, because the source keeps making the same number of waves per second. If speed goes down and frequency stays the same, the wavelength must go down too. So the waves bunch closer together in shallow water. This change of speed at a boundary is called refraction, and it can also bend the waves.",
+    "explain_vi": "Bắt đầu từ phương trình sóng, v = f λ. Tần số không đổi, vì nguồn vẫn tạo cùng số sóng mỗi giây. Nếu tốc độ giảm mà tần số không đổi, bước sóng cũng phải giảm. Vì vậy sóng dồn sát nhau hơn ở vùng nước nông. Sự thay đổi tốc độ ở ranh giới này gọi là khúc xạ (refraction), và nó cũng có thể làm sóng đổi hướng."
+   }
+  ],
+  [
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 1,
+    "marks": 1,
+    "q": "What is stored in ROM?",
+    "options": [
+     "the web pages you have visited",
+     "the start-up instructions (bootstrap/BIOS) needed when the computer is turned on",
+     "all the apps you have installed",
+     "the documents you are currently editing"
+    ],
+    "answer": 1,
+    "scheme": "ROM: non-volatile, read-only, holds firmware/boot instructions.",
+    "explain_en": "When you switch on a computer, RAM is empty. The CPU needs instructions to get started and load the operating system. These start-up instructions are kept in ROM. ROM is non-volatile and read-only, so they are always there and cannot be changed by accident. Trap: the documents you are editing are held in RAM.",
+    "explain_vi": "Khi bật máy tính, RAM đang trống. CPU cần lệnh để khởi động và nạp hệ điều hành. Các lệnh khởi động này nằm trong ROM. ROM không mất dữ liệu khi tắt điện và chỉ đọc, nên các lệnh luôn ở đó và không bị sửa nhầm. Bẫy: tài liệu đang sửa nằm trong RAM."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the amplitude of a wave?",
+    "options": [
+     "the distance between two troughs",
+     "the number of waves per second",
+     "the time for one wave",
+     "the maximum distance a point moves from its rest position"
+    ],
+    "answer": 3,
+    "scheme": "Amplitude = max displacement from rest (bigger amplitude → more energy, louder/brighter).",
+    "explain_en": "Amplitude is how far a point on the wave moves from its rest position. It is measured from the middle line to the top of a crest. A bigger amplitude means the wave carries more energy. For sound, a bigger amplitude means a louder sound. Trap: the distance from crest to trough is twice the amplitude.",
+    "explain_vi": "Biên độ (amplitude) là khoảng cách lớn nhất một điểm trên sóng rời khỏi vị trí cân bằng. Nó đo từ đường giữa lên đỉnh sóng. Biên độ lớn hơn nghĩa là sóng mang nhiều năng lượng hơn. Với âm thanh, biên độ lớn hơn nghĩa là âm to hơn. Bẫy: khoảng cách từ đỉnh xuống đáy bằng hai lần biên độ."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 1,
+    "marks": 1,
+    "q": "Which type of secondary storage uses a laser to read data?",
+    "options": [
+     "solid state, such as a USB flash drive",
+     "magnetic, such as a hard disk",
+     "optical, such as a DVD",
+     "RAM"
+    ],
+    "answer": 2,
+    "scheme": "Optical (CD/DVD/Blu-ray): laser reads pits/lands. Magnetic: magnetised platters. Solid state: flash memory.",
+    "explain_en": "Optical discs like CDs, DVDs and Blu-ray discs store data as tiny pits and flat areas. A laser shines on the disc, and the reflections are read as 1s and 0s. Magnetic hard disks store data as magnetised areas on spinning platters. Solid-state storage uses flash memory chips. Trap: RAM is primary memory, not secondary storage.",
+    "explain_vi": "Đĩa quang như CD, DVD và Blu-ray lưu dữ liệu dưới dạng những hố nhỏ và vùng phẳng. Tia laser chiếu lên đĩa, phần phản xạ được đọc thành 1 và 0. Ổ cứng từ lưu dữ liệu dưới dạng các vùng từ hóa trên đĩa quay. Bộ nhớ thể rắn dùng chip bộ nhớ flash. Bẫy: RAM là bộ nhớ chính, không phải bộ nhớ thứ cấp."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the wavelength of a wave?",
+    "options": [
+     "the distance from one crest to the next crest",
+     "the speed of the crest",
+     "the number of crests per second",
+     "the height of a crest"
+    ],
+    "answer": 0,
+    "scheme": "Wavelength (λ, metres) = distance between two adjacent identical points (crest–crest).",
+    "explain_en": "Wavelength is the length of one complete wave. It is measured from one crest to the next crest, or one trough to the next trough. It is given the symbol λ, the Greek letter lambda. It is measured in metres. Trap: the height of a crest from the middle is the amplitude.",
+    "explain_vi": "Bước sóng là độ dài của một sóng hoàn chỉnh. Nó đo từ đỉnh này đến đỉnh kế tiếp, hoặc từ đáy này đến đáy kế tiếp. Ký hiệu là λ, chữ lambda trong tiếng Hy Lạp. Đơn vị là mét. Bẫy: độ cao của đỉnh so với đường giữa là biên độ."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 1,
+    "marks": 1,
+    "q": "Which is an input device?",
+    "options": [
+     "microphone",
+     "speaker",
+     "printer",
+     "monitor"
+    ],
+    "answer": 0,
+    "scheme": "Input: sends data into the computer (microphone, keyboard, sensor, scanner). Output: shows results (speaker, printer, monitor).",
+    "explain_en": "An input device sends data into the computer. A microphone turns sound into data the computer can store and process. Speakers, printers and monitors are output devices. They take data from the computer and present it to the user. Trap: a speaker and a microphone look similar but work in opposite directions.",
+    "explain_vi": "Thiết bị vào (input) đưa dữ liệu vào máy tính. Micro biến âm thanh thành dữ liệu để máy tính lưu và xử lý. Loa, máy in và màn hình là thiết bị ra (output). Chúng lấy dữ liệu từ máy tính và trình bày cho người dùng. Bẫy: loa và micro trông giống nhau nhưng hoạt động theo chiều ngược nhau."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 2,
+    "marks": 1,
+    "q": "A wave has a period of 0.020 s. What is its frequency?",
+    "options": [
+     "500 Hz",
+     "0.020 Hz",
+     "50 Hz",
+     "20 Hz"
+    ],
+    "answer": 2,
+    "scheme": "f = 1 ÷ T = 1 ÷ 0.020 = 50 Hz.",
+    "explain_en": "The period is the time for one complete wave to pass. Frequency is the number of waves per second. So frequency = 1 ÷ period. 1 ÷ 0.020 = 50. So the frequency is 50 Hz. Trap: the period and frequency are not the same number; one is the reciprocal of the other.",
+    "explain_vi": "Chu kỳ (period) là thời gian để một sóng hoàn chỉnh đi qua. Tần số là số sóng mỗi giây. Vậy tần số = 1 ÷ chu kỳ. 1 ÷ 0,020 = 50. Vậy tần số là 50 Hz. Bẫy: chu kỳ và tần số không phải cùng một số; số này là nghịch đảo của số kia."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 2,
+    "marks": 1,
+    "q": "Which sensor would be MOST suitable for a system that switches on street lights when it gets dark?",
+    "options": [
+     "humidity sensor",
+     "light sensor",
+     "pressure sensor",
+     "temperature sensor"
+    ],
+    "answer": 1,
+    "scheme": "Light sensor measures light level → microprocessor compares with set value → turns lights on.",
+    "explain_en": "The system needs to know how bright or dark it is outside. A light sensor measures the light level and sends data to a microprocessor. The microprocessor compares the reading with a set value. If it is darker than the set value, it switches the lights on. Trap: temperature can be the same at day and night, so it is not a reliable signal.",
+    "explain_vi": "Hệ thống cần biết bên ngoài sáng hay tối thế nào. Cảm biến ánh sáng đo mức sáng và gửi dữ liệu tới bộ vi xử lý. Bộ vi xử lý so sánh số đo với một giá trị đặt trước. Nếu tối hơn giá trị đó, nó bật đèn. Bẫy: nhiệt độ có thể như nhau giữa ngày và đêm, nên không phải tín hiệu đáng tin."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 2,
+    "marks": 1,
+    "q": "Which wave property changes when a wave passes through a narrow gap and spreads out?",
+    "options": [
+     "its frequency doubles",
+     "its direction spreads out (diffraction), but its wavelength stays the same",
+     "its speed drops to zero",
+     "its wavelength becomes zero"
+    ],
+    "answer": 1,
+    "scheme": "Diffraction: spreading through a gap/round an edge; λ, f, v unchanged; most when gap ≈ λ.",
+    "explain_en": "When waves pass through a gap, they spread out on the other side. This spreading is called diffraction. The speed, frequency and wavelength do not change. Only the direction of parts of the wave changes. Diffraction is greatest when the gap is about the same size as the wavelength. Trap: diffraction is different from refraction, which involves a change of speed.",
+    "explain_vi": "Khi sóng đi qua khe hở, chúng tỏa rộng ra ở phía bên kia. Hiện tượng này gọi là nhiễu xạ (diffraction). Tốc độ, tần số và bước sóng không đổi. Chỉ có hướng của một phần sóng thay đổi. Nhiễu xạ mạnh nhất khi khe hở có kích thước gần bằng bước sóng. Bẫy: nhiễu xạ khác khúc xạ, khúc xạ là khi tốc độ thay đổi."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 2,
+    "marks": 1,
+    "q": "How many bits are there in an IPv4 address?",
+    "options": [
+     "32",
+     "48",
+     "64",
+     "128"
+    ],
+    "answer": 0,
+    "scheme": "IPv4: 32 bits (4 × 8-bit denary numbers). IPv6: 128 bits (hex). MAC: 48 bits.",
+    "explain_en": "An IPv4 address is made of 32 bits. It is written as four denary numbers from 0 to 255, separated by dots, like 192.168.1.10. Each number uses 8 bits, and 4 × 8 = 32. IPv6 uses 128 bits because the world was running out of IPv4 addresses. Trap: 48 bits is the length of a MAC address.",
+    "explain_vi": "Địa chỉ IPv4 gồm 32 bit. Nó được viết thành bốn số thập phân từ 0 đến 255, cách nhau bằng dấu chấm, như 192.168.1.10. Mỗi số dùng 8 bit, và 4 × 8 = 32. IPv6 dùng 128 bit vì thế giới sắp hết địa chỉ IPv4. Bẫy: 48 bit là độ dài của địa chỉ MAC."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 2,
+    "marks": 2,
+    "q": "A water wave has a speed of 3.0 m/s and a wavelength of 1.5 m. Calculate its frequency. Show your working.",
+    "scheme": "f = v ÷ λ [1]\n= 3.0 ÷ 1.5 = 2.0 Hz [1]",
+    "explain_en": "Start from the wave equation, v = f λ. Rearrange it for frequency: f = v ÷ λ. Put in the numbers: 3.0 ÷ 1.5. That gives 2.0. Write the unit: 2.0 Hz.",
+    "explain_vi": "Bắt đầu từ phương trình sóng, v = f λ. Biến đổi để tìm tần số: f = v ÷ λ. Thay số vào: 3,0 ÷ 1,5. Được 2,0. Ghi đơn vị: 2,0 Hz."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 3,
+    "marks": 1,
+    "q": "An automatic greenhouse keeps the temperature between 20 °C and 25 °C. The sensor reads 27 °C. What should happen next?",
+    "options": [
+     "the microprocessor turns off the sensor",
+     "the sensor turns on the heater",
+     "the microprocessor compares 27 with 25 and sends a signal to an actuator to open the windows or turn on a fan",
+     "nothing, because 27 °C is close enough"
+    ],
+    "answer": 2,
+    "scheme": "Control loop: sensor → ADC → microprocessor compares with preset → actuator → repeat.",
+    "explain_en": "In an automated system, the sensor sends readings to a microprocessor. The microprocessor compares each reading with the preset range of 20 to 25 °C. 27 °C is above the maximum, so it is too hot. The microprocessor sends a signal to an actuator, such as a motor that opens the windows or a fan. The process repeats continuously. Trap: turning on a heater would make it even hotter.",
+    "explain_vi": "Trong hệ thống tự động, cảm biến gửi số đo tới bộ vi xử lý. Bộ vi xử lý so sánh từng số đo với khoảng đặt trước 20 đến 25 °C. 27 °C cao hơn mức tối đa, nên quá nóng. Bộ vi xử lý gửi tín hiệu tới cơ cấu chấp hành (actuator), như động cơ mở cửa sổ hoặc quạt. Quá trình lặp lại liên tục. Bẫy: bật máy sưởi sẽ làm còn nóng hơn."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 3,
+    "marks": 1,
+    "q": "Sound travels faster in water than in air. When a sound wave passes from air into water, which quantity stays the same?",
+    "options": [
+     "speed",
+     "all three change",
+     "wavelength",
+     "frequency"
+    ],
+    "answer": 3,
+    "scheme": "Frequency set by source → unchanged at boundary; v changes → λ changes.",
+    "explain_en": "The frequency of a wave is set by the source that makes it. When the wave crosses into a new material, the source has not changed. So the frequency stays the same. The speed changes because the material is different. Using v = f λ, if speed goes up and frequency stays the same, the wavelength goes up. Trap: frequency never changes when a wave crosses a boundary.",
+    "explain_vi": "Tần số của sóng do nguồn tạo ra quyết định. Khi sóng đi vào môi trường mới, nguồn không thay đổi. Vì vậy tần số giữ nguyên. Tốc độ thay đổi vì môi trường khác. Theo v = f λ, nếu tốc độ tăng mà tần số không đổi, bước sóng tăng. Bẫy: tần số không bao giờ thay đổi khi sóng đi qua ranh giới."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 3,
+    "marks": 3,
+    "q": "Compare RAM and ROM.",
+    "scheme": "RAM is volatile (loses data without power); ROM is non-volatile [1]\nRAM can be read and written; ROM is read-only [1]\nRAM holds programs/data currently in use; ROM holds start-up instructions (bootstrap/BIOS) [1]",
+    "explain_en": "A comparison needs both in each point. RAM loses its contents when the power is off, but ROM keeps them. RAM can be read from and written to, but ROM can only be read. RAM stores the programs and data currently in use. ROM stores the start-up instructions the computer needs when it is switched on.",
+    "explain_vi": "Câu so sánh cần nói cả hai trong mỗi ý. RAM mất dữ liệu khi tắt điện, còn ROM thì giữ lại. RAM đọc và ghi được, còn ROM chỉ đọc được. RAM lưu chương trình và dữ liệu đang dùng. ROM lưu các lệnh khởi động mà máy tính cần khi bật lên."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 3,
+    "marks": 1,
+    "q": "A boat moves up and down 30 times in one minute as waves pass. The waves travel at 4.0 m/s. What is the wavelength?",
+    "options": [
+     "120 m",
+     "2.0 m",
+     "0.13 m",
+     "8.0 m"
+    ],
+    "answer": 3,
+    "scheme": "f = 30 ÷ 60 = 0.50 Hz; λ = v ÷ f = 4.0 ÷ 0.50 = 8.0 m.",
+    "explain_en": "Step 1: frequency must be per second. 30 waves in 60 s gives 30 ÷ 60 = 0.50 Hz. Step 2: rearrange v = f λ to give λ = v ÷ f. Step 3: 4.0 ÷ 0.50 = 8.0 m. Trap: using 30 as the frequency forgets that it was per minute, not per second.",
+    "explain_vi": "Bước 1: tần số phải tính theo giây. 30 sóng trong 60 s cho 30 ÷ 60 = 0,50 Hz. Bước 2: biến đổi v = f λ thành λ = v ÷ f. Bước 3: 4,0 ÷ 0,50 = 8,0 m. Bẫy: lấy 30 làm tần số là quên rằng đó là mỗi phút, không phải mỗi giây."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Hardware",
+    "level": 3,
+    "marks": 3,
+    "q": "A student wants to choose between an SSD and a magnetic hard disk for a new laptop. Give ONE advantage and ONE disadvantage of choosing the SSD, and explain each.",
+    "scheme": "Advantage: e.g. faster access time, so programs load quickly / no moving parts, so less likely to be damaged if the laptop is dropped / lighter and uses less power, so battery lasts longer [1 + 1 explanation]\nDisadvantage: e.g. higher cost per GB, so less storage for the same money / limited number of write cycles [1]\nMax 3",
+    "explain_en": "For each point, state it and then say why it matters for a laptop. Advantage: an SSD has no moving parts, so it is less likely to break if the laptop is dropped. It also reads data faster, so the laptop starts up and opens programs quickly. Disadvantage: SSDs usually cost more per gigabyte. So for the same price, the student would get less storage space.",
+    "explain_vi": "Với mỗi ý, nêu ý đó rồi giải thích vì sao quan trọng với laptop. Ưu điểm: SSD không có bộ phận chuyển động, nên ít hỏng nếu làm rơi laptop. Nó còn đọc dữ liệu nhanh hơn, nên laptop khởi động và mở chương trình nhanh. Nhược điểm: SSD thường đắt hơn mỗi gigabyte. Vì vậy với cùng số tiền, học sinh sẽ có ít dung lượng hơn."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Physics 0625",
+   "title": "Waves that cross oceans",
+   "text": "A tsunami can travel across the Pacific Ocean at over 700 km/h, as fast as a jet plane. In deep water its wavelength can be over 100 km, but it is often less than 1 m high, so ships barely notice it. As it reaches shallow water near the coast, it slows down. Its wavelength shrinks and the energy piles up, making the wave grow many metres tall.",
+   "think": "Why do you think a tsunami becomes so much taller when it reaches the coast, even though it was small in the open ocean?"
+  },
+  {
+   "subject": "Computer Science 0478",
+   "title": "The internet's address shortage",
+   "text": "IPv4 addresses use 32 bits, which allows about 4.3 billion different addresses. That sounded like plenty in the 1980s, but today there are far more phones, laptops and smart devices than that. IPv6 uses 128 bits, enough for about 340 undecillion addresses, a 39-digit number. That is enough to give every grain of sand on Earth trillions of addresses.",
+   "think": "How many devices in your home connect to the internet? Count them with Mum and guess how many your whole street might have."
+  }
+ ]
+}
