@@ -6,6 +6,9 @@ const st={get:(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:JSON.
 const {SUBJ,ORDER,byCode}=window.JUNI;
 
 /* ---------- dates (Vietnam time) ---------- */
+/* special review set mode: ?set=NAME loads data/sets/NAME.json as practice (no money), stored separately */
+const SETNAME=(new URLSearchParams(location.search).get("set")||"").toLowerCase().replace(/[^a-z0-9-]/g,"");
+if(SETNAME){const g0=st.get,s0=st.set,ns=k=>/^juni-(lang|subj|tab)$/.test(k)||!k.startsWith("juni-")?k:"juni-set-"+SETNAME+":"+k;st.get=(k,d)=>g0(ns(k),d);st.set=(k,v)=>s0(ns(k),v)}
 const todayISO=()=>new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Ho_Chi_Minh",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
 const toUTC=iso=>{const[y,m,d]=iso.split("-").map(Number);return Date.UTC(y,m-1,d)};
 const addDays=(iso,n)=>new Date(toUTC(iso)+n*864e5).toISOString().slice(0,10);
@@ -121,7 +124,7 @@ function drawToday(){
   if(!TODAY){box.innerHTML=`<div class="card muted">Loading today's questions…</div>`;return}
   if(!S)loadSession();
   const N=S.items.length,mc=S.items.filter(it=>qOf(it).options).length,revN=S.items.filter(it=>it.rev).length,hardN=S.items.filter(it=>it.hard).length;
-  const head=`<div class="card" style="margin-top:6px"><div class="qh"><div><p class="muted" style="margin:0">${esc(fmtDate(TODAY.date))}</p><h2 style="margin:0">${P===WKP?"📝 Weekly review test":P?`📚 Review paper ${P} of ${MAXP-1}`:"⭐ Today's main paper"}</h2></div><label class="muted">Explain in <select id="lang"><option>English</option><option>Tiếng Việt</option></select></label></div><p class="muted" style="margin:6px 0 0">${P===WKP?`Questions from this week · up to ${VND(REW.weekly)} reward`:P?"Practice to understand – no money":esc(TODAY.subjects.join(" · "))}${P&&P!==WKP?"":""} · ${N} questions (${mc} multiple choice + ${N-mc} written)${revN?` · ${revN} mistake${revN>1?"s":""} coming back`:""}${hardN?` · ${hardN} harder question${hardN>1?"s":""} for topics you're good at`:""}</p></div>`;
+  const head=`<div class="card" style="margin-top:6px"><div class="qh"><div><p class="muted" style="margin:0">${esc(fmtDate(TODAY.date))}</p><h2 style="margin:0">${P===WKP?"📝 Weekly review test":P?`📚 Review paper ${P} of ${MAXP-1}`:(SETNAME?"❤️ Review paper 1":"⭐ Today's main paper")}</h2></div><label class="muted">Explain in <select id="lang"><option>English</option><option>Tiếng Việt</option></select></label></div><p class="muted" style="margin:6px 0 0">${P===WKP?`Questions from this week · up to ${VND(REW.weekly)} reward`:P?"Practice to understand – no money":esc(TODAY.subjects.join(" · "))}${P&&P!==WKP?"":""} · ${N} questions (${mc} multiple choice + ${N-mc} written)${revN?` · ${revN} mistake${revN>1?"s":""} coming back`:""}${hardN?` · ${hardN} harder question${hardN>1?"s":""} for topics you're good at`:""}</p></div>`;
   let body="";
   if(PR){box.innerHTML=practiceView();return}
   if(S.phase==="ready"){
@@ -284,13 +287,13 @@ function payload(date,r,sfx){
     let ans=a;if(q.options&&a!=null&&a!==""){const qq=it?qOf(it):q;ans=(qq&&qq.options?qq.options[a]:a)}
     return{id:x.id,subject:q.subject||x.s,topic:x.t,type:(q.options?"MCQ":"Written")+" L"+(x.lv||lvOf(q,x.id))+(x.rep?" repeat":""),m:x.m,g:x.g,ms:x.ms,rev:x.rev,hard:x.hard,a:(ans==null?"":ans)+(x.why?" || WHY: "+x.why:"")}});
   const set=SETS.find(z=>z.date===date);
-  return{key:CFG.key,date:date+sfx,subjects:(sfx==="-wk"?"Weekly test: ":sfx?"Review "+sfx.slice(2)+": ":"Main: ")+(set?set.subjects.join(" + "):""),score:r.score,max:r.max,pts:Math.round(r.score/r.max*100),secs:Math.round(r.items.reduce((a,x)=>a+x.ms,0)/1000),n:r.items.length,wrong:r.items.filter(x=>x.g<x.m).length,reviewed:!!r.reviewed,items};
+  return{key:CFG.key,date:(SETNAME?SETNAME+"-":"")+date+sfx,subjects:(SETNAME?"Special review "+(set&&set.title?set.title:SETNAME)+" (no money) – ":"")+(sfx==="-wk"?"Weekly test: ":sfx?"Review "+sfx.slice(2)+": ":"Main: ")+(set?set.subjects.join(" + "):""),score:r.score,max:r.max,pts:Math.round(r.score/r.max*100),secs:Math.round(r.items.reduce((a,x)=>a+x.ms,0)/1000),n:r.items.length,wrong:r.items.filter(x=>x.g<x.m).length,reviewed:!!r.reviewed,items};
 }
 function syncAll(){
   if(!CFG.url||!navigator.onLine)return;
   const R=RES();
   Object.entries(R).forEach(([date,r0])=>{
-    const pr=r0.practice;if(pr&&pr.n&&pr.sent!==pr.n){fetch(CFG.url,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({key:CFG.key,date:date+"-practice",subjects:"Practice, no money ("+pr.rounds+" rounds)",score:pr.correct,max:pr.n,pts:pr.pts,secs:0,n:pr.n,wrong:pr.n-pr.correct,reviewed:true,items:[]})}).then(()=>{const R2=RES();if(R2[date]&&R2[date].practice){R2[date].practice.sent=pr.n;st.set("juni-results",R2)}}).catch(()=>{})}
+    const pr=r0.practice;if(pr&&pr.n&&pr.sent!==pr.n){fetch(CFG.url,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({key:CFG.key,date:(SETNAME?SETNAME+"-":"")+date+"-practice",subjects:"Practice, no money ("+pr.rounds+" rounds)",score:pr.correct,max:pr.n,pts:pr.pts,secs:0,n:pr.n,wrong:pr.n-pr.correct,reviewed:true,items:[]})}).then(()=>{const R2=RES();if(R2[date]&&R2[date].practice){R2[date].practice.sent=pr.n;st.set("juni-results",R2)}}).catch(()=>{})}
     [[r0,""],...(r0.bonus||[]).map((b,i)=>[b,"-b"+(i+1)]),[r0.wk,"-wk"]].forEach(([r,sfx],k)=>{
       if(!r||!r.items||!r.items.length)return;
       if(!r)return;const tag=r.reviewed?"r":"g";if(r.sent===tag)return;
@@ -501,6 +504,9 @@ $("r-list").addEventListener("change",e=>{const r=e.target.closest("input[type=r
 function drawSyl(){const S0=SUBJ[subj];
   $("syl").innerHTML=`<h2>${esc(S0.board)}</h2><p class="muted" style="margin-top:0">${esc(S0.note)}</p><h3>Exams</h3><table><thead><tr><th>Paper</th><th>Time</th><th class="n">Marks</th><th class="n">Weight</th></tr></thead><tbody>${S0.papers.map(p=>`<tr><td>${esc(p[0])}</td><td style="white-space:nowrap">${esc(p[1])}</td><td class="n">${esc(p[2])}</td><td class="n">${esc(p[3])}</td></tr>`).join("")}</tbody></table><h3 style="margin-top:16px">Topics</h3><ol class="tp">${S0.topics.map(t=>`<li>${esc(t)}</li>`).join("")}</ol>`}
 
+/* ---------- special review sets ---------- */
+function setBanner(sp){const el=$("today");if(!el)return;el.insertAdjacentHTML("beforebegin",`<div class="card" style="border:2px solid #e66;background:#fff5f5"><b>❤️ Special review: ${esc(sp.title||SETNAME)}</b><br><span class="muted">Practice from Mum – no money, but it helps you understand. Your results go to Mum.</span><br><a href="./">← Back to today's paper</a></div>`)}
+function setLinks(list){const el=$("today");if(!el)return;el.insertAdjacentHTML("beforebegin",list.map(x=>`<div class="card" style="border:2px solid #e66;background:#fff5f5"><a href="?set=${encodeURIComponent(x.id)}" style="font-weight:bold">❤️ Special review: ${esc(x.title)}</a><br><span class="muted">${esc(x.note||"Extra practice from Mum (no money).")}</span></div>`).join(""))}
 /* ---------- start ---------- */
 drawSubjs();showTab(tab);
 try{speechSynthesis.getVoices()}catch(e){}
@@ -514,10 +520,13 @@ try{speechSynthesis.getVoices()}catch(e){}
   REWARDS=rw;
   const today=todayISO();
   const dates=(ix.dates||[]).filter(d=>d<=today).sort();
-  SETS=(await Promise.all(dates.map(d=>fetch(`data/daily/${d}.json`).then(r=>r.ok?r.json():null).catch(()=>null)))).filter(Boolean);
+  if(SETNAME){const sp=await fetch(`data/sets/${SETNAME}.json`,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null);
+    if(!sp)throw new Error("set");SETS=[{...sp,date:today}];setBanner(sp)}
+  else{SETS=(await Promise.all(dates.map(d=>fetch(`data/daily/${d}.json`).then(r=>r.ok?r.json():null).catch(()=>null)))).filter(Boolean);
+    (ix.sets||[]).length&&setLinks(ix.sets)}
   SETS.forEach(s=>{if(s.papers){s.questions=s.papers[0];s.bonus=s.papers.slice(1)}s.questions.forEach((q,i)=>POOL[s.date+"-q"+(i+1)]=q);(s.hard||[]).forEach((q,i)=>POOL[s.date+"-h"+(i+1)]=q);(s.bonus||[]).forEach((b,k)=>b.forEach((q,i)=>POOL[s.date+"-b"+(k+1)+"-q"+(i+1)]=q))});
   TODAY=SETS[SETS.length-1]||null;
-  CURIOUS=SETS.flatMap(z=>(z.curious||[]).map(c=>({...c,date:z.date})));if(rw&&rw.rewards)REW={...REW,...rw.rewards};if(rw&&rw.mum_pin_sha256)MUMPIN=rw.mum_pin_sha256;
+  CURIOUS=SETS.flatMap(z=>(z.curious||[]).map(c=>({...c,date:z.date})));if(rw&&rw.rewards)REW={...REW,...rw.rewards};if(SETNAME)Object.keys(REW).forEach(k=>{if(k!=="cap")REW[k]=0});if(rw&&rw.mum_pin_sha256)MUMPIN=rw.mum_pin_sha256;
   if(TODAY){P=+st.get(PKEY(),0)||0;const r0=RES()[TODAY.date];if(P&&P!==WKP&&!(r0&&r0.reviewed))P=0;if(P===WKP&&!(r0&&r0.wk)&&!st.get("juni-session-"+TODAY.date+"-wk",null))P=0}
   if(tab==="today")drawToday();else showTab(tab);
   syncAll();

@@ -17,5 +17,12 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29"
+ ],
+ "sets": [
+  {
+   "id": "heart",
+   "title": "Heart and circulation",
+   "note": "2 papers on the heart, blood vessels, blood and cardiac output – like your dissection lesson. Practice from Mum, no money."
+  }
  ]
 }

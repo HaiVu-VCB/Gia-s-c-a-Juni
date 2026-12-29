@@ -1,0 +1,496 @@
+{
+ "date": "heart",
+ "title": "Heart and circulation review",
+ "subjects": [
+  "Biology 0610",
+  "PE 0413"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 1,
+    "marks": 1,
+    "q": "Which blood vessel carries blood from the heart to the lungs?",
+    "options": [
+     "pulmonary artery",
+     "vena cava",
+     "pulmonary vein",
+     "aorta"
+    ],
+    "answer": 0,
+    "scheme": "Pulmonary artery: right ventricle → lungs (deoxygenated). Pulmonary vein: lungs → left atrium (oxygenated).",
+    "explain_en": "'Pulmonary' means to do with the lungs. Arteries carry blood away from the heart. So the pulmonary artery carries blood from the heart to the lungs. It leaves the right ventricle and carries deoxygenated blood. Trap: it is the only artery that carries deoxygenated blood, which surprises many students.",
+    "explain_vi": "'Pulmonary' nghĩa là liên quan đến phổi. Động mạch đưa máu rời khỏi tim. Vậy động mạch phổi (pulmonary artery) đưa máu từ tim lên phổi. Nó đi ra từ tâm thất phải và mang máu nghèo oxy. Bẫy: đây là động mạch duy nhất mang máu nghèo oxy, điều nhiều bạn bất ngờ."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the job of the valves in the heart?",
+    "options": [
+     "to carry oxygen",
+     "to pump blood around the body",
+     "to stop blood flowing backwards",
+     "to separate the left and right sides"
+    ],
+    "answer": 2,
+    "scheme": "Valves (atrioventricular, semilunar) prevent backflow. Septum separates sides.",
+    "explain_en": "When the heart muscle contracts, blood is pushed forwards. Valves are flaps that close behind the blood. This stops it flowing back the wrong way. The 'lub-dub' sound of the heartbeat is the valves snapping shut. Trap: the wall between the left and right sides is the septum, not a valve.",
+    "explain_vi": "Khi cơ tim co, máu bị đẩy về phía trước. Van là những lá đóng lại phía sau dòng máu. Điều này ngăn máu chảy ngược. Tiếng 'thình thịch' của nhịp tim là tiếng các van đóng lại. Bẫy: vách giữa tim trái và tim phải là vách ngăn (septum), không phải van."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 1,
+    "marks": 1,
+    "q": "Which part of the blood is the liquid that carries dissolved glucose, carbon dioxide and hormones?",
+    "options": [
+     "platelets",
+     "plasma",
+     "white blood cells",
+     "red blood cells"
+    ],
+    "answer": 1,
+    "scheme": "Plasma transports dissolved substances (glucose, CO₂, urea, hormones, proteins) and heat.",
+    "explain_en": "About half of blood is a yellowish liquid called plasma. Many substances dissolve in plasma and are carried around the body. These include glucose, amino acids, carbon dioxide, urea and hormones. Red blood cells carry oxygen, not glucose. Trap: platelets are cell fragments that help clotting.",
+    "explain_vi": "Khoảng một nửa máu là chất lỏng màu vàng nhạt gọi là huyết tương (plasma). Nhiều chất hòa tan trong huyết tương và được chở khắp cơ thể. Gồm glucose, amino acid, carbon dioxide, urea và hormone. Hồng cầu chở oxy, không phải glucose. Bẫy: tiểu cầu là mảnh tế bào giúp đông máu."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 1,
+    "marks": 1,
+    "q": "Which chamber of the heart receives oxygenated blood from the lungs?",
+    "options": [
+     "right atrium",
+     "left atrium",
+     "left ventricle",
+     "right ventricle"
+    ],
+    "answer": 1,
+    "scheme": "Pulmonary vein → left atrium → left ventricle → aorta.",
+    "explain_en": "Blood picks up oxygen in the lungs. It returns to the heart through the pulmonary vein. The pulmonary vein empties into the left atrium. Atria are the top chambers that receive blood. Trap: the right atrium receives deoxygenated blood from the body through the vena cava.",
+    "explain_vi": "Máu nhận oxy ở phổi. Nó quay về tim qua tĩnh mạch phổi (pulmonary vein). Tĩnh mạch phổi đổ vào tâm nhĩ trái (left atrium). Tâm nhĩ là các ngăn trên, nhận máu về. Bẫy: tâm nhĩ phải nhận máu nghèo oxy từ cơ thể qua tĩnh mạch chủ (vena cava)."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "What is cardiac output?",
+    "options": [
+     "the volume of blood pumped in one beat",
+     "the number of heartbeats in one minute",
+     "the pressure of blood in the arteries",
+     "the volume of blood pumped by the heart in one minute"
+    ],
+    "answer": 3,
+    "scheme": "Cardiac output (L/min) = stroke volume × heart rate.",
+    "explain_en": "Cardiac output tells you how much blood the heart pumps each minute. It depends on two things: how much blood each beat pushes out, and how many beats there are each minute. So cardiac output = stroke volume × heart rate. During exercise both go up, so cardiac output rises a lot. Trap: beats per minute is heart rate, and blood per beat is stroke volume.",
+    "explain_vi": "Cardiac output cho biết tim bơm bao nhiêu máu mỗi phút. Nó phụ thuộc hai yếu tố: mỗi nhịp đẩy ra bao nhiêu máu, và mỗi phút có bao nhiêu nhịp. Vậy cardiac output = stroke volume × heart rate. Khi tập luyện cả hai đều tăng, nên cardiac output tăng rất nhiều. Bẫy: số nhịp mỗi phút là heart rate, còn máu mỗi nhịp là stroke volume."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 2,
+    "marks": 1,
+    "q": "Why is the wall of an artery thick and elastic, while a capillary wall is only one cell thick?",
+    "options": [
+     "arteries need to let substances diffuse out",
+     "capillaries carry blood at higher pressure",
+     "both have the same structure",
+     "arteries carry blood at high pressure, while capillaries need a short distance for diffusion"
+    ],
+    "answer": 3,
+    "scheme": "Artery: high pressure → thick, muscular, elastic. Capillary: exchange → one cell thick, short diffusion distance.",
+    "explain_en": "Each vessel's structure suits its job. Arteries receive blood straight from the ventricles at high pressure. Their thick, elastic walls stop them bursting and help keep blood flowing. Capillaries are where substances are exchanged with the tissues. A wall one cell thick gives a very short distance for diffusion of oxygen and glucose. Trap: capillaries carry blood at low pressure.",
+    "explain_vi": "Cấu tạo mỗi loại mạch phù hợp với nhiệm vụ. Động mạch nhận máu trực tiếp từ tâm thất với áp suất cao. Thành dày, đàn hồi giúp chúng không vỡ và giữ máu chảy liên tục. Mao mạch là nơi trao đổi chất với các mô. Thành dày một lớp tế bào tạo quãng đường khuếch tán rất ngắn cho oxy và glucose. Bẫy: máu trong mao mạch có áp suất thấp."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "An athlete has a stroke volume of 80 mL and a heart rate of 75 bpm. What is her cardiac output?",
+    "options": [
+     "6.0 L/min",
+     "0.94 L/min",
+     "60 L/min",
+     "155 mL/min"
+    ],
+    "answer": 0,
+    "scheme": "CO = SV × HR = 80 × 75 = 6000 mL/min = 6.0 L/min.",
+    "explain_en": "Use cardiac output = stroke volume × heart rate. Always multiply, never add. 80 × 75 = 6000 mL per minute. Divide by 1000 to change mL into litres: 6.0 L/min. Trap: adding 80 + 75 gives 155, which has no meaning.",
+    "explain_vi": "Dùng cardiac output = stroke volume × heart rate. Luôn nhân, không bao giờ cộng. 80 × 75 = 6000 mL mỗi phút. Chia 1000 để đổi mL sang lít: 6,0 L/phút. Bẫy: cộng 80 + 75 ra 155, không có ý nghĩa."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 2,
+    "marks": 1,
+    "q": "What is the role of the septum in the heart?",
+    "options": [
+     "it stops blood flowing back into the atria",
+     "it pumps blood to the lungs",
+     "it separates oxygenated blood on the left from deoxygenated blood on the right",
+     "it supplies the heart muscle with oxygen"
+    ],
+    "answer": 2,
+    "scheme": "Septum: muscular wall between left and right sides → no mixing of oxygenated and deoxygenated blood.",
+    "explain_en": "The septum is the thick wall of muscle down the middle of the heart. The left side holds oxygenated blood going to the body. The right side holds deoxygenated blood going to the lungs. The septum keeps the two separate, so the body gets blood that is fully oxygenated. Trap: the coronary arteries, not the septum, supply the heart muscle.",
+    "explain_vi": "Vách ngăn (septum) là bức tường cơ dày ở giữa tim. Bên trái chứa máu giàu oxy đi tới cơ thể. Bên phải chứa máu nghèo oxy đi lên phổi. Vách ngăn giữ hai loại máu tách riêng, để cơ thể nhận máu giàu oxy hoàn toàn. Bẫy: động mạch vành (coronary arteries), không phải vách ngăn, nuôi cơ tim."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 2,
+    "marks": 1,
+    "q": "Which type of white blood cell engulfs and digests pathogens?",
+    "options": [
+     "platelet",
+     "red blood cell",
+     "lymphocyte",
+     "phagocyte"
+    ],
+    "answer": 3,
+    "scheme": "Phagocytes: phagocytosis (engulf + digest). Lymphocytes: make antibodies.",
+    "explain_en": "There are two main types of white blood cell. Phagocytes surround a pathogen, take it inside and digest it. This is called phagocytosis. Lymphocytes make antibodies, which stick to pathogens and help destroy them. Trap: platelets help clotting and are not white blood cells.",
+    "explain_vi": "Có hai loại bạch cầu chính. Thực bào (phagocyte) bao quanh mầm bệnh, nuốt vào trong và tiêu hóa nó. Quá trình này gọi là thực bào (phagocytosis). Tế bào lympho (lymphocyte) tạo kháng thể, bám vào mầm bệnh và giúp tiêu diệt chúng. Bẫy: tiểu cầu giúp đông máu và không phải bạch cầu."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 2,
+    "marks": 3,
+    "q": "Describe how a blood clot forms at a cut in the skin.",
+    "scheme": "Platelets collect at the wound [1]\nSoluble fibrinogen is changed into insoluble fibrin [1]\nFibrin forms a mesh of threads that traps red blood cells, forming a clot / scab that stops blood loss and entry of pathogens [1]",
+    "explain_en": "When the skin is cut, platelets gather at the wound. They release chemicals that change a soluble protein in plasma, fibrinogen. Fibrinogen turns into fibrin, which is insoluble. Fibrin forms a mesh of long threads across the wound. Red blood cells get trapped in the mesh, making a clot that dries into a scab and keeps pathogens out.",
+    "explain_vi": "Khi da bị đứt, tiểu cầu tập trung ở vết thương. Chúng giải phóng chất làm biến đổi một protein hòa tan trong huyết tương là fibrinogen. Fibrinogen biến thành fibrin, không tan. Fibrin tạo thành lưới sợi dài phủ qua vết thương. Hồng cầu bị mắc vào lưới, tạo cục máu đông rồi khô thành vảy và ngăn mầm bệnh xâm nhập."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 3,
+    "marks": 1,
+    "q": "Fish have a single circulation, but mammals have a double circulation. What is the main advantage of a double circulation?",
+    "options": [
+     "blood passes through the heart only once",
+     "the heart needs only one ventricle",
+     "oxygenated and deoxygenated blood mix",
+     "blood returns to the heart after the lungs, so it can be pumped to the body at high pressure"
+    ],
+    "answer": 3,
+    "scheme": "Double circulation: heart → lungs → heart → body. Blood re-pressurised after lungs → faster delivery of O₂ to tissues; lower pressure in lungs protects capillaries.",
+    "explain_en": "In a double circulation, blood passes through the heart twice for each trip around the body. After picking up oxygen in the lungs, it returns to the heart. The left ventricle then pumps it to the body at high pressure. This delivers oxygen quickly, which mammals need because they are active and keep a high body temperature. It also lets blood go to the lungs at lower pressure, which protects the delicate lung capillaries. Trap: in fish, blood loses pressure in the gills before going to the body.",
+    "explain_vi": "Trong tuần hoàn kép, máu đi qua tim hai lần cho mỗi vòng quanh cơ thể. Sau khi nhận oxy ở phổi, máu quay về tim. Tâm thất trái sau đó bơm máu đi cơ thể với áp suất cao. Điều này đưa oxy tới nhanh, cần thiết vì động vật có vú hoạt động nhiều và giữ thân nhiệt cao. Nó cũng cho máu lên phổi với áp suất thấp hơn, bảo vệ mao mạch phổi mỏng manh. Bẫy: ở cá, máu mất áp suất ở mang trước khi đi tới cơ thể."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 3,
+    "marks": 1,
+    "q": "In a heart dissection, a student pushes a probe through the semilunar valve at the base of the aorta. Which chamber will the probe enter?",
+    "options": [
+     "left ventricle",
+     "right ventricle",
+     "right atrium",
+     "left atrium"
+    ],
+    "answer": 0,
+    "scheme": "Aorta leaves the left ventricle; semilunar valves at the base of aorta and pulmonary artery.",
+    "explain_en": "Semilunar valves sit where the two big arteries leave the ventricles. The aorta carries blood to the body. Blood is pumped into the aorta by the left ventricle. So a probe pushed down through the aortic valve goes into the left ventricle. Trap: the pulmonary artery, not the aorta, comes from the right ventricle.",
+    "explain_vi": "Van bán nguyệt (semilunar valves) nằm ở chỗ hai động mạch lớn rời tâm thất. Động mạch chủ (aorta) đưa máu tới cơ thể. Máu được tâm thất trái bơm vào động mạch chủ. Vậy que dò đẩy xuống qua van động mạch chủ sẽ đi vào tâm thất trái. Bẫy: động mạch phổi, không phải động mạch chủ, xuất phát từ tâm thất phải."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 3,
+    "marks": 1,
+    "q": "Which change is a risk factor for coronary heart disease?",
+    "options": [
+     "a diet rich in fruit and vegetables",
+     "a diet high in saturated fat, leading to fatty deposits in the coronary arteries",
+     "not smoking",
+     "regular aerobic exercise"
+    ],
+    "answer": 1,
+    "scheme": "CHD risk factors: diet high in saturated fat/salt, smoking, stress, lack of exercise, genetics, age, male sex.",
+    "explain_en": "Coronary arteries supply the heart muscle itself with oxygen and glucose. Fatty deposits can build up inside them and narrow them. Then less oxygen reaches the heart muscle, which can cause a heart attack. A diet high in saturated fat, smoking, stress and lack of exercise all increase the risk. Trap: regular exercise and a healthy diet REDUCE the risk.",
+    "explain_vi": "Động mạch vành (coronary arteries) cung cấp oxy và glucose cho chính cơ tim. Mỡ có thể tích tụ bên trong và làm chúng hẹp lại. Khi đó ít oxy tới cơ tim hơn, có thể gây nhồi máu cơ tim. Ăn nhiều chất béo bão hòa, hút thuốc, căng thẳng và ít vận động đều làm tăng nguy cơ. Bẫy: tập luyện đều và ăn uống lành mạnh làm GIẢM nguy cơ."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain why heart rate increases during exercise.",
+    "scheme": "Muscles respire faster / need more energy [1]\nSo more oxygen and glucose must be delivered to the muscles [1]\nAnd more carbon dioxide (and lactic acid) must be removed; faster heart rate pumps more blood per minute [1]",
+    "explain_en": "Start with the muscles: during exercise they contract more, so they need more energy. That energy comes from respiration, which needs oxygen and glucose. A faster heart rate pumps more blood each minute. This delivers more oxygen and glucose to the muscles. It also removes the extra carbon dioxide more quickly.",
+    "explain_vi": "Bắt đầu từ cơ: khi tập luyện, cơ co nhiều hơn nên cần nhiều năng lượng hơn. Năng lượng đến từ hô hấp, cần oxy và glucose. Nhịp tim nhanh hơn bơm nhiều máu hơn mỗi phút. Điều này đưa nhiều oxy và glucose tới cơ hơn. Nó cũng thải lượng carbon dioxide dư thừa nhanh hơn."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 3,
+    "q": "During a match, a footballer's stroke volume rises from 70 mL to 110 mL and her heart rate rises from 65 to 160 bpm. Calculate her cardiac output before and during the match, and the increase. Show your working.",
+    "scheme": "Before: 70 × 65 = 4550 mL/min = 4.55 L/min [1]\nDuring: 110 × 160 = 17 600 mL/min = 17.6 L/min [1]\nIncrease = 17.6 − 4.55 = 13.05 L/min (≈ 13 L/min) [1]",
+    "explain_en": "Use cardiac output = stroke volume × heart rate, and remember to multiply. Before: 70 × 65 = 4550 mL/min, which is 4.55 L/min. During: 110 × 160 = 17 600 mL/min, which is 17.6 L/min. Increase: 17.6 − 4.55 = 13.05 L/min. Her heart pumps nearly four times as much blood during the match.",
+    "explain_vi": "Dùng cardiac output = stroke volume × heart rate, và nhớ là nhân. Trước trận: 70 × 65 = 4550 mL/phút, tức 4,55 L/phút. Trong trận: 110 × 160 = 17 600 mL/phút, tức 17,6 L/phút. Phần tăng: 17,6 − 4,55 = 13,05 L/phút. Tim cô ấy bơm gấp gần bốn lần lượng máu trong trận đấu."
+   }
+  ],
+  [
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 1,
+    "marks": 1,
+    "q": "Which blood vessel carries oxygenated blood from the heart to the body?",
+    "options": [
+     "pulmonary artery",
+     "aorta",
+     "vena cava",
+     "pulmonary vein"
+    ],
+    "answer": 1,
+    "scheme": "Aorta: left ventricle → body (oxygenated, highest pressure).",
+    "explain_en": "The aorta is the largest artery in the body. It leaves the left ventricle. It carries oxygenated blood at high pressure to all parts of the body. Branches of the aorta take blood to the head, arms, organs and legs. Trap: the vena cava brings deoxygenated blood BACK to the heart.",
+    "explain_vi": "Động mạch chủ (aorta) là động mạch lớn nhất cơ thể. Nó xuất phát từ tâm thất trái. Nó mang máu giàu oxy với áp suất cao tới mọi bộ phận cơ thể. Các nhánh của động mạch chủ đưa máu tới đầu, tay, các cơ quan và chân. Bẫy: tĩnh mạch chủ (vena cava) đưa máu nghèo oxy TRỞ VỀ tim."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 1,
+    "marks": 1,
+    "q": "Which blood vessels supply the heart muscle itself with oxygen?",
+    "options": [
+     "the vena cava",
+     "pulmonary veins",
+     "coronary arteries",
+     "capillaries in the lungs"
+    ],
+    "answer": 2,
+    "scheme": "Coronary arteries branch from the aorta and supply heart muscle.",
+    "explain_en": "The heart muscle works non-stop, so it needs a constant supply of oxygen and glucose. It cannot take these from the blood passing through its chambers. Instead, coronary arteries branch off the aorta and spread over the surface of the heart. If they become blocked, part of the heart muscle is starved of oxygen. Trap: pulmonary veins carry blood from the lungs to the heart's chambers, not to its muscle.",
+    "explain_vi": "Cơ tim làm việc không ngừng, nên cần oxy và glucose liên tục. Nó không lấy được các chất này từ máu đi qua các ngăn tim. Thay vào đó, động mạch vành (coronary arteries) tách ra từ động mạch chủ và trải khắp bề mặt tim. Nếu chúng bị tắc, một phần cơ tim bị thiếu oxy. Bẫy: tĩnh mạch phổi đưa máu từ phổi vào các ngăn tim, không phải tới cơ tim."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 1,
+    "marks": 1,
+    "q": "Which blood cell has no nucleus and is shaped like a biconcave disc?",
+    "options": [
+     "lymphocyte",
+     "red blood cell",
+     "platelet",
+     "phagocyte"
+    ],
+    "answer": 1,
+    "scheme": "RBC: biconcave (large SA), no nucleus (more haemoglobin), flexible.",
+    "explain_en": "Red blood cells are shaped like a disc that is pushed in on both sides, called biconcave. This shape gives a large surface area for oxygen to diffuse in and out. They have no nucleus, which leaves more room for haemoglobin. They are also flexible, so they can squeeze through narrow capillaries. Trap: white blood cells all have a nucleus.",
+    "explain_vi": "Hồng cầu có hình đĩa lõm hai mặt (biconcave). Hình dạng này tạo diện tích bề mặt lớn để oxy khuếch tán vào ra. Chúng không có nhân, dành thêm chỗ cho haemoglobin. Chúng cũng mềm dẻo, nên lách được qua mao mạch hẹp. Bẫy: mọi loại bạch cầu đều có nhân."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 1,
+    "marks": 1,
+    "q": "What is stroke volume measured in?",
+    "options": [
+     "beats per minute",
+     "millimetres of mercury",
+     "litres per minute",
+     "millilitres per beat"
+    ],
+    "answer": 3,
+    "scheme": "SV: mL per beat; HR: bpm; CO: L/min.",
+    "explain_en": "Stroke volume is the volume of blood pumped out by the left ventricle in one beat. It is a volume, so it is measured in millilitres, mL. A typical resting value is about 70 mL per beat. Heart rate is in beats per minute and cardiac output in litres per minute. Trap: mmHg is used for blood pressure.",
+    "explain_vi": "Stroke volume là thể tích máu tâm thất trái đẩy ra trong một nhịp. Nó là thể tích, nên đo bằng mililít, mL. Giá trị khi nghỉ khoảng 70 mL mỗi nhịp. Heart rate tính bằng nhịp/phút và cardiac output tính bằng lít/phút. Bẫy: mmHg dùng cho huyết áp."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 1,
+    "marks": 1,
+    "q": "In which blood vessels does exchange of substances between blood and body cells take place?",
+    "options": [
+     "the aorta",
+     "capillaries",
+     "arteries",
+     "veins"
+    ],
+    "answer": 1,
+    "scheme": "Capillaries: one cell thick, close to every cell → diffusion of O₂, glucose, CO₂.",
+    "explain_en": "Capillaries are the smallest blood vessels. They form networks that pass very close to every cell in the body. Their walls are only one cell thick. Oxygen and glucose diffuse out to the cells, and carbon dioxide diffuses in. Trap: artery and vein walls are too thick for substances to diffuse through.",
+    "explain_vi": "Mao mạch là mạch máu nhỏ nhất. Chúng tạo mạng lưới đi rất gần mọi tế bào trong cơ thể. Thành mao mạch chỉ dày một lớp tế bào. Oxy và glucose khuếch tán ra tế bào, còn carbon dioxide khuếch tán vào. Bẫy: thành động mạch và tĩnh mạch quá dày để các chất khuếch tán qua."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 2,
+    "marks": 1,
+    "q": "Why do veins have a wider lumen (space inside) than arteries?",
+    "options": [
+     "veins carry more oxygen",
+     "blood in veins is at low pressure, so a wide lumen reduces resistance to flow",
+     "veins need to withstand high pressure",
+     "veins exchange substances with cells"
+    ],
+    "answer": 1,
+    "scheme": "Veins: low pressure → wide lumen (less resistance), thin walls, valves.",
+    "explain_en": "Blood in veins has already passed through the capillaries, so its pressure is low. A wide lumen makes it easier for this slow, low-pressure blood to flow. Veins also have valves to stop it flowing backwards. Squeezing by nearby muscles helps push blood back to the heart. Trap: it is arteries that need thick walls for high pressure.",
+    "explain_vi": "Máu trong tĩnh mạch đã đi qua mao mạch, nên áp suất thấp. Lòng mạch rộng giúp dòng máu chậm, áp suất thấp này chảy dễ hơn. Tĩnh mạch còn có van để máu không chảy ngược. Cơ xung quanh co bóp giúp đẩy máu về tim. Bẫy: động mạch mới cần thành dày để chịu áp suất cao."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 2,
+    "marks": 1,
+    "q": "A student says: 'Arteries always carry oxygenated blood.' Which example proves this is wrong?",
+    "options": [
+     "the vena cava carries deoxygenated blood",
+     "the pulmonary artery carries deoxygenated blood to the lungs",
+     "the aorta carries oxygenated blood",
+     "capillaries carry both types"
+    ],
+    "answer": 1,
+    "scheme": "Arteries are defined by direction (away from heart), not oxygen content. Pulmonary artery = deoxygenated.",
+    "explain_en": "Arteries are named because they carry blood AWAY from the heart, not because of oxygen. Most arteries do carry oxygenated blood. But the pulmonary artery carries deoxygenated blood from the right ventricle to the lungs. In the same way, the pulmonary vein carries oxygenated blood. Trap: the aorta example supports the statement; it does not disprove it.",
+    "explain_vi": "Động mạch được gọi tên vì chúng đưa máu RỜI KHỎI tim, không phải vì oxy. Hầu hết động mạch mang máu giàu oxy. Nhưng động mạch phổi mang máu nghèo oxy từ tâm thất phải lên phổi. Tương tự, tĩnh mạch phổi mang máu giàu oxy. Bẫy: ví dụ động mạch chủ ủng hộ câu nói; nó không bác bỏ câu nói."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 2,
+    "marks": 1,
+    "q": "A runner's cardiac output during a race is 20 L/min and her heart rate is 160 bpm. What is her stroke volume?",
+    "options": [
+     "8 mL",
+     "0.125 mL",
+     "125 mL",
+     "3200 mL"
+    ],
+    "answer": 2,
+    "scheme": "SV = CO ÷ HR = 20 000 mL ÷ 160 = 125 mL.",
+    "explain_en": "Rearrange cardiac output = stroke volume × heart rate to give stroke volume = cardiac output ÷ heart rate. First change litres to millilitres: 20 L = 20 000 mL. Then 20 000 ÷ 160 = 125. So the stroke volume is 125 mL per beat. Trap: forgetting to convert litres to mL gives 0.125.",
+    "explain_vi": "Biến đổi cardiac output = stroke volume × heart rate thành stroke volume = cardiac output ÷ heart rate. Trước hết đổi lít sang mililít: 20 L = 20 000 mL. Rồi 20 000 ÷ 160 = 125. Vậy stroke volume là 125 mL mỗi nhịp. Bẫy: quên đổi lít sang mL sẽ ra 0,125."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 2,
+    "marks": 1,
+    "q": "What do the atrioventricular valves do when the ventricles contract?",
+    "options": [
+     "they close, so blood cannot flow back into the atria",
+     "they push blood into the aorta",
+     "they stay open all the time",
+     "they open to let blood into the atria"
+    ],
+    "answer": 0,
+    "scheme": "Ventricles contract → AV valves (tricuspid/bicuspid) shut → blood goes into arteries, not back to atria.",
+    "explain_en": "Atrioventricular valves sit between each atrium and ventricle. When the atria contract, these valves open so blood can fill the ventricles. When the ventricles then contract, pressure rises and the valves snap shut. This forces blood up into the arteries instead of back into the atria. Trap: the valves do not push blood; muscle contraction does.",
+    "explain_vi": "Van nhĩ thất (atrioventricular valves) nằm giữa mỗi tâm nhĩ và tâm thất. Khi tâm nhĩ co, các van này mở để máu xuống đầy tâm thất. Khi tâm thất co, áp suất tăng và các van đóng sập lại. Điều này buộc máu đi lên động mạch thay vì quay về tâm nhĩ. Bẫy: van không đẩy máu; chính sự co cơ mới đẩy."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 2,
+    "marks": 3,
+    "q": "Name the blood vessels that carry blood into and out of the RIGHT side of the heart, and say whether the blood is oxygenated or deoxygenated.",
+    "scheme": "In: vena cava, into the right atrium [1]\nOut: pulmonary artery, from the right ventricle to the lungs [1]\nBoth carry deoxygenated blood [1]",
+    "explain_en": "The right side of the heart deals with blood coming back from the body. This blood has given its oxygen to the cells, so it is deoxygenated. It enters the right atrium through the vena cava. It leaves the right ventricle through the pulmonary artery, which takes it to the lungs. So both vessels on the right side carry deoxygenated blood.",
+    "explain_vi": "Bên phải của tim nhận máu trở về từ cơ thể. Máu này đã nhường oxy cho tế bào, nên nghèo oxy. Nó vào tâm nhĩ phải qua tĩnh mạch chủ (vena cava). Nó rời tâm thất phải qua động mạch phổi (pulmonary artery) để lên phổi. Vậy cả hai mạch ở bên phải đều mang máu nghèo oxy."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 3,
+    "marks": 1,
+    "q": "A person's coronary artery becomes partly blocked. Why might they feel chest pain when they run, but not at rest?",
+    "options": [
+     "less blood is needed during exercise",
+     "during exercise the heart muscle needs more oxygen, but the narrow artery cannot supply enough",
+     "running makes the blockage disappear",
+     "the heart stops beating during exercise"
+    ],
+    "answer": 1,
+    "scheme": "Exercise → heart works harder → more O₂ demand; narrowed coronary artery limits supply → angina.",
+    "explain_en": "At rest, the heart beats slowly and its muscle needs only a little oxygen. A partly blocked artery can still deliver enough. When running, the heart beats faster and harder, so its muscle needs much more oxygen. The narrowed artery cannot let enough blood through. The heart muscle is short of oxygen, which causes chest pain. Trap: the heart needs MORE blood during exercise, not less.",
+    "explain_vi": "Khi nghỉ, tim đập chậm và cơ tim chỉ cần ít oxy. Động mạch bị tắc một phần vẫn cung cấp đủ. Khi chạy, tim đập nhanh và mạnh hơn, nên cơ tim cần nhiều oxy hơn hẳn. Động mạch bị hẹp không cho đủ máu đi qua. Cơ tim thiếu oxy, gây đau ngực. Bẫy: khi tập luyện tim cần NHIỀU máu hơn, không phải ít hơn."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 3,
+    "marks": 1,
+    "q": "In a heart dissection, a student notices the wall of the left ventricle is about three times thicker than the right. Which explanation is correct?",
+    "options": [
+     "the left ventricle holds more blood",
+     "the right ventricle does not contract",
+     "the left ventricle pumps blood to the lungs",
+     "the left ventricle must produce a higher pressure to pump blood all round the body"
+    ],
+    "answer": 3,
+    "scheme": "LV pumps to whole body (long distance, high resistance) → thicker muscle → higher pressure; RV only to nearby lungs.",
+    "explain_en": "Both ventricles pump the same volume of blood each beat. But the right ventricle only sends blood to the lungs, which are close by. The left ventricle sends blood all around the body, which needs a much higher pressure. More muscle contracts more strongly and produces that higher pressure. Trap: the volumes are equal; only the pressure differs.",
+    "explain_vi": "Hai tâm thất bơm cùng một thể tích máu mỗi nhịp. Nhưng tâm thất phải chỉ đưa máu lên phổi, ở rất gần. Tâm thất trái đưa máu đi khắp cơ thể, cần áp suất cao hơn nhiều. Nhiều cơ hơn thì co mạnh hơn và tạo ra áp suất cao hơn. Bẫy: thể tích bằng nhau; chỉ áp suất khác nhau."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Anatomy and physiology",
+    "level": 3,
+    "marks": 1,
+    "q": "After six months of endurance training, an athlete's resting heart rate falls from 72 to 56 bpm, but her resting cardiac output stays at about 5 L/min. Which is the best explanation?",
+    "options": [
+     "her blood has become thicker",
+     "her heart has become smaller",
+     "her heart muscle is stronger, so her stroke volume has increased",
+     "her stroke volume has decreased"
+    ],
+    "answer": 2,
+    "scheme": "Same CO, lower HR → larger SV (cardiac hypertrophy).",
+    "explain_en": "Cardiac output = stroke volume × heart rate. Her cardiac output has not changed, but her heart rate has fallen. For the product to stay the same, stroke volume must have gone up. Training makes the heart muscle bigger and stronger, so it pumps more blood each beat. Trap: a lower resting heart rate is a sign of a fitter, stronger heart.",
+    "explain_vi": "Cardiac output = stroke volume × heart rate. Cardiac output không đổi nhưng heart rate giảm. Để tích không đổi, stroke volume phải tăng. Luyện tập làm cơ tim to và khỏe hơn, nên mỗi nhịp bơm được nhiều máu hơn. Bẫy: nhịp tim nghỉ thấp hơn là dấu hiệu tim khỏe hơn."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 3,
+    "marks": 3,
+    "q": "Suggest THREE ways a person could reduce their risk of coronary heart disease, and explain how one of them helps.",
+    "scheme": "Any three: eat less saturated fat / less salt; do not smoke; exercise regularly; reduce stress; keep a healthy body mass [1 each, max 2]\nExplanation e.g. less saturated fat → less cholesterol/fatty deposits in coronary arteries → arteries stay wide so heart muscle gets enough oxygen [1]",
+    "explain_en": "Coronary heart disease happens when fatty deposits narrow the coronary arteries. To lower the risk, a person can eat less saturated fat and salt, stop smoking, exercise regularly and reduce stress. For example, eating less saturated fat means less cholesterol builds up in the artery walls. The coronary arteries stay wide. So the heart muscle keeps getting enough oxygen and glucose.",
+    "explain_vi": "Bệnh mạch vành xảy ra khi mỡ tích tụ làm hẹp động mạch vành. Để giảm nguy cơ, có thể ăn ít chất béo bão hòa và muối, bỏ thuốc lá, tập luyện đều và giảm căng thẳng. Ví dụ, ăn ít chất béo bão hòa nghĩa là ít cholesterol tích tụ ở thành động mạch. Động mạch vành giữ được độ rộng. Vì vậy cơ tim tiếp tục nhận đủ oxy và glucose."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Transport in animals",
+    "level": 3,
+    "marks": 3,
+    "q": "Describe the role of lymphocytes in defending the body against disease.",
+    "scheme": "Lymphocytes produce antibodies [1]\nAntibodies are specific / bind to antigens on a particular pathogen [1]\nThis helps destroy the pathogen or marks it for phagocytes (memory cells give long-term immunity) [1]",
+    "explain_en": "Lymphocytes are one of the two main types of white blood cell. When a pathogen enters the body, lymphocytes make antibodies. Each antibody has a shape that fits the antigens on one particular type of pathogen. Antibodies stick to the pathogens and help destroy them, or make them easier for phagocytes to engulf. Some lymphocytes become memory cells, so the body can respond faster next time.",
+    "explain_vi": "Tế bào lympho là một trong hai loại bạch cầu chính. Khi mầm bệnh vào cơ thể, tế bào lympho tạo kháng thể. Mỗi kháng thể có hình dạng khớp với kháng nguyên (antigen) trên một loại mầm bệnh nhất định. Kháng thể bám vào mầm bệnh và giúp tiêu diệt chúng, hoặc giúp thực bào nuốt chúng dễ hơn. Một số tế bào lympho trở thành tế bào nhớ, nên lần sau cơ thể phản ứng nhanh hơn."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Biology 0610",
+   "title": "Your heart's lifetime work",
+   "text": "Your heart beats about 100 000 times a day, without ever taking a break. In an average lifetime that is about 3 billion beats. Each day it pumps around 7000 litres of blood, enough to fill a small swimming pool every few weeks. If all your blood vessels were laid end to end, they would stretch around the Earth more than twice, and most of that length is capillaries.",
+   "think": "In the dissection at school, what surprised you most about how the heart looked? Ask Mum if she can guess which side is the left ventricle."
+  },
+  {
+   "subject": "PE 0413",
+   "title": "The athlete's heart",
+   "text": "Doctors sometimes find that top endurance athletes have hearts that look bigger than normal on a scan. This is called 'athlete's heart' and it is a healthy change from training. The bigger, stronger left ventricle pumps more blood with each beat. That is why some athletes have resting heart rates in the 30s or 40s, while still getting all the oxygen their body needs.",
+   "think": "Measure your resting pulse and Mum's. Whose is lower, and why do you think that is?"
+  }
+ ]
+}
