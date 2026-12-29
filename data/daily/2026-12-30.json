@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-30",
+ "subjects": [
+  "Chemistry 0620",
+  "Business (Edexcel 4BS1)"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 1,
+    "marks": 1,
+    "q": "What is electrolysis?",
+    "options": [
+     "dissolving a salt in water",
+     "burning a metal in oxygen",
+     "the breakdown of an ionic compound, when molten or in solution, by passing an electric current through it",
+     "the reaction between an acid and a base"
+    ],
+    "answer": 2,
+    "scheme": "Electrolysis: decomposition of an ionic compound (molten or aqueous) by electricity.",
+    "explain_en": "Electrolysis uses electricity to split up a compound. The compound must be ionic, and it must be molten or dissolved in water. Then its ions are free to move. Positive ions move to the negative electrode and negative ions move to the positive electrode. Trap: a solid ionic compound cannot be electrolysed, because its ions cannot move.",
+    "explain_vi": "Điện phân dùng điện để tách một hợp chất. Hợp chất phải là hợp chất ion, và phải nóng chảy hoặc hòa tan trong nước. Khi đó các ion di chuyển tự do được. Ion dương đi về điện cực âm, ion âm đi về điện cực dương. Bẫy: hợp chất ion ở thể rắn không điện phân được, vì ion không di chuyển được."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 1,
+    "marks": 1,
+    "q": "What does a cash flow forecast show?",
+    "options": [
+     "the profit a business made last year",
+     "the expected cash coming into and going out of a business over future months",
+     "the value of everything a business owns",
+     "the number of products sold"
+    ],
+    "answer": 1,
+    "scheme": "Cash flow forecast: predicted inflows, outflows, net cash flow, opening and closing balances, usually monthly.",
+    "explain_en": "A cash flow forecast is a prediction of the money coming in and going out each month. Cash inflows include sales and loans. Cash outflows include wages, rent and buying stock. It helps a business see when it might run short of cash. Trap: profit and cash are different, so a profitable business can still run out of cash.",
+    "explain_vi": "Dự báo dòng tiền (cash flow forecast) là dự đoán tiền vào và tiền ra mỗi tháng. Tiền vào gồm doanh thu bán hàng và khoản vay. Tiền ra gồm lương, tiền thuê và mua hàng. Nó giúp doanh nghiệp thấy khi nào có thể thiếu tiền mặt. Bẫy: lợi nhuận và tiền mặt khác nhau, nên doanh nghiệp có lãi vẫn có thể hết tiền mặt."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 1,
+    "marks": 1,
+    "q": "In electrolysis, what is the negative electrode called?",
+    "options": [
+     "cell",
+     "anode",
+     "cathode",
+     "electrolyte"
+    ],
+    "answer": 2,
+    "scheme": "Cathode = negative (cations go there). Anode = positive (anions go there). Memory: PANIC – Positive Anode, Negative Is Cathode.",
+    "explain_en": "Electrolysis uses two electrodes. The negative electrode is the cathode, and positive ions (cations) move towards it. The positive electrode is the anode, and negative ions (anions) move towards it. A memory trick is PANIC: Positive is Anode, Negative Is Cathode. Trap: the electrolyte is the liquid or solution, not an electrode.",
+    "explain_vi": "Điện phân dùng hai điện cực. Điện cực âm là cathode, và ion dương (cation) đi về phía nó. Điện cực dương là anode, và ion âm (anion) đi về phía nó. Mẹo nhớ là PANIC: Positive là Anode, Negative Is Cathode. Bẫy: chất điện ly (electrolyte) là chất lỏng hay dung dịch, không phải điện cực."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 1,
+    "marks": 1,
+    "q": "Which is a cash OUTFLOW for a business?",
+    "options": [
+     "paying wages to staff",
+     "cash sales to customers",
+     "a bank loan received",
+     "money from selling an old machine"
+    ],
+    "answer": 0,
+    "scheme": "Outflows: wages, rent, stock purchases, loan repayments. Inflows: sales, loans received, asset sales, owner capital.",
+    "explain_en": "A cash outflow is money leaving the business. Paying wages, rent, bills and suppliers are all outflows. Cash inflows are money coming in, like sales to customers or a bank loan. Selling an old machine also brings cash in. Trap: a loan is an inflow when you receive it, and an outflow when you repay it.",
+    "explain_vi": "Tiền ra (cash outflow) là tiền rời khỏi doanh nghiệp. Trả lương, tiền thuê, hóa đơn và nhà cung cấp đều là tiền ra. Tiền vào (cash inflow) là tiền đi vào, như bán hàng cho khách hoặc khoản vay ngân hàng. Bán máy cũ cũng mang tiền vào. Bẫy: khoản vay là tiền vào khi nhận, và là tiền ra khi trả nợ."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 1,
+    "marks": 1,
+    "q": "Molten lead(II) bromide is electrolysed. What forms at the cathode?",
+    "options": [
+     "hydrogen",
+     "oxygen",
+     "bromine",
+     "lead"
+    ],
+    "answer": 3,
+    "scheme": "Molten binary compound: metal at cathode (Pb²⁺ + 2e⁻ → Pb), non-metal at anode (2Br⁻ → Br₂ + 2e⁻).",
+    "explain_en": "Molten lead(II) bromide contains Pb²⁺ ions and Br⁻ ions. The positive lead ions are attracted to the negative cathode. There they gain electrons and become lead metal. The negative bromide ions go to the anode and form bromine gas. Trap: there is no water in a molten compound, so hydrogen and oxygen cannot form.",
+    "explain_vi": "Lead(II) bromide nóng chảy chứa ion Pb²⁺ và ion Br⁻. Ion chì dương bị hút về cathode âm. Ở đó chúng nhận electron và trở thành kim loại chì. Ion bromide âm đi về anode và tạo khí bromine. Bẫy: hợp chất nóng chảy không có nước, nên không thể tạo hydro hay oxy."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 2,
+    "marks": 1,
+    "q": "Why does solid sodium chloride NOT conduct electricity, but molten sodium chloride does?",
+    "options": [
+     "the solid is a metal",
+     "the solid has no ions",
+     "molten sodium chloride contains free electrons",
+     "in the solid the ions are fixed in place; when molten they are free to move"
+    ],
+    "answer": 3,
+    "scheme": "Ionic solid: ions in fixed lattice. Molten/aqueous: mobile ions carry charge.",
+    "explain_en": "Sodium chloride is made of Na⁺ and Cl⁻ ions. In the solid, the ions are held tightly in a giant lattice and cannot move. To conduct, charged particles must be able to move. When it melts, the ions are free to move and carry the charge. Trap: ionic compounds conduct using moving ions, not free electrons like metals.",
+    "explain_vi": "Sodium chloride gồm ion Na⁺ và Cl⁻. Ở thể rắn, các ion bị giữ chặt trong mạng tinh thể khổng lồ và không di chuyển được. Để dẫn điện, hạt mang điện phải di chuyển được. Khi nóng chảy, ion tự do di chuyển và mang điện. Bẫy: hợp chất ion dẫn điện nhờ ion di chuyển, không phải electron tự do như kim loại."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 2,
+    "marks": 1,
+    "q": "A business has an opening cash balance of $2000. In March, inflows are $5000 and outflows are $6500. What is the closing balance?",
+    "options": [
+     "$500",
+     "−$1500",
+     "$3500",
+     "$13 500"
+    ],
+    "answer": 0,
+    "scheme": "Net cash flow = 5000 − 6500 = −1500; closing = opening + net = 2000 − 1500 = $500.",
+    "explain_en": "Step 1: net cash flow = inflows − outflows = 5000 − 6500 = −$1500. Step 2: closing balance = opening balance + net cash flow. 2000 + (−1500) = $500. The closing balance becomes next month's opening balance. Trap: −$1500 is the net cash flow, not the closing balance.",
+    "explain_vi": "Bước 1: dòng tiền ròng = tiền vào − tiền ra = 5000 − 6500 = −$1500. Bước 2: số dư cuối kỳ = số dư đầu kỳ + dòng tiền ròng. 2000 + (−1500) = $500. Số dư cuối kỳ trở thành số dư đầu kỳ của tháng sau. Bẫy: −$1500 là dòng tiền ròng, không phải số dư cuối kỳ."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 2,
+    "marks": 1,
+    "q": "Concentrated aqueous sodium chloride (brine) is electrolysed. What is produced at the cathode?",
+    "options": [
+     "oxygen",
+     "chlorine",
+     "sodium",
+     "hydrogen"
+    ],
+    "answer": 3,
+    "scheme": "Brine: cathode H₂ (Na more reactive than H), anode Cl₂ (concentrated halide), NaOH left in solution.",
+    "explain_en": "Brine contains Na⁺, Cl⁻, H⁺ and OH⁻ ions, because water is present. At the cathode, either sodium or hydrogen could form. Sodium is more reactive than hydrogen, so hydrogen is produced instead. At the anode, chlorine forms because the chloride is concentrated. Sodium hydroxide is left in the solution. Trap: sodium metal only forms from MOLTEN sodium chloride.",
+    "explain_vi": "Nước muối đặc chứa ion Na⁺, Cl⁻, H⁺ và OH⁻, vì có nước. Ở cathode, có thể tạo sodium hoặc hydro. Sodium hoạt động mạnh hơn hydro, nên tạo ra hydro. Ở anode, tạo chlorine vì chloride đậm đặc. Sodium hydroxide còn lại trong dung dịch. Bẫy: kim loại sodium chỉ tạo ra từ sodium chloride NÓNG CHẢY."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 2,
+    "marks": 1,
+    "q": "A business has revenue of $50 000 and cost of sales of $30 000. What is its gross profit?",
+    "options": [
+     "$80 000",
+     "$1.67",
+     "$20 000",
+     "$30 000"
+    ],
+    "answer": 2,
+    "scheme": "Gross profit = revenue − cost of sales = 50 000 − 30 000 = $20 000.",
+    "explain_en": "Gross profit is the profit made from trading, before paying general expenses. Gross profit = revenue − cost of sales. Cost of sales is the direct cost of the goods sold, like stock bought for resale. 50 000 − 30 000 = $20 000. Trap: gross profit is not net profit; expenses like rent and salaries still need to be taken away.",
+    "explain_vi": "Lợi nhuận gộp (gross profit) là lợi nhuận từ hoạt động mua bán, trước khi trả chi phí chung. Lợi nhuận gộp = doanh thu − giá vốn hàng bán. Giá vốn (cost of sales) là chi phí trực tiếp của hàng đã bán, như hàng mua về để bán lại. 50 000 − 30 000 = $20 000. Bẫy: lợi nhuận gộp không phải lợi nhuận ròng; vẫn phải trừ chi phí như tiền thuê và lương."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 2,
+    "marks": 3,
+    "q": "Describe how you would electroplate a metal key with copper.",
+    "scheme": "Key is the cathode (negative electrode) [1]\nAnode is a piece of pure copper (positive electrode) [1]\nElectrolyte contains copper ions, e.g. copper(II) sulfate solution [1]",
+    "explain_en": "Electroplating coats an object with a thin layer of metal using electrolysis. The object to be plated, the key, is made the cathode. The anode is made of the plating metal, pure copper. The electrolyte must contain ions of that metal, such as copper(II) sulfate solution. Copper ions are attracted to the key, gain electrons and form a copper layer on it.",
+    "explain_vi": "Mạ điện (electroplating) phủ một lớp kim loại mỏng lên vật bằng điện phân. Vật cần mạ, chiếc chìa khóa, làm cathode. Anode làm bằng kim loại mạ, đồng tinh khiết. Chất điện ly phải chứa ion của kim loại đó, như dung dịch copper(II) sulfate. Ion đồng bị hút về chìa khóa, nhận electron và tạo lớp đồng trên đó."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 3,
+    "marks": 1,
+    "q": "A shop has gross profit of $20 000, expenses of $12 000 and revenue of $50 000. What is its net profit margin?",
+    "options": [
+     "40%",
+     "16%",
+     "24%",
+     "62.5%"
+    ],
+    "answer": 1,
+    "scheme": "Net profit = 20 000 − 12 000 = 8000; NPM = 8000 ÷ 50 000 × 100 = 16%.",
+    "explain_en": "Step 1: net profit = gross profit − expenses = 20 000 − 12 000 = $8000. Step 2: net profit margin = net profit ÷ revenue × 100. 8000 ÷ 50 000 = 0.16. 0.16 × 100 = 16%. Trap: 40% is the gross profit margin, 20 000 ÷ 50 000.",
+    "explain_vi": "Bước 1: lợi nhuận ròng = lợi nhuận gộp − chi phí = 20 000 − 12 000 = $8000. Bước 2: biên lợi nhuận ròng = lợi nhuận ròng ÷ doanh thu × 100. 8000 ÷ 50 000 = 0,16. 0,16 × 100 = 16%. Bẫy: 40% là biên lợi nhuận gộp, 20 000 ÷ 50 000."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 3,
+    "marks": 1,
+    "q": "Which is the correct half-equation for the reaction at the anode when molten lead(II) bromide is electrolysed?",
+    "options": [
+     "2Br⁻ → Br₂ + 2e⁻",
+     "Br₂ + 2e⁻ → 2Br⁻",
+     "Pb²⁺ + 2e⁻ → Pb",
+     "2Br⁻ + 2e⁻ → Br₂"
+    ],
+    "answer": 0,
+    "scheme": "Anode: oxidation (loss of electrons) 2Br⁻ → Br₂ + 2e⁻. Cathode: reduction Pb²⁺ + 2e⁻ → Pb.",
+    "explain_en": "At the anode, negative ions lose electrons, which is oxidation. Two bromide ions each lose one electron and join to make a bromine molecule. So 2Br⁻ → Br₂ + 2e⁻. The electrons appear on the right because they are given away. Trap: Pb²⁺ + 2e⁻ → Pb happens at the cathode, where ions gain electrons.",
+    "explain_vi": "Ở anode, ion âm mất electron, đó là sự oxi hóa. Hai ion bromide mỗi ion mất một electron và kết hợp thành một phân tử bromine. Vậy 2Br⁻ → Br₂ + 2e⁻. Electron nằm bên phải vì chúng bị cho đi. Bẫy: Pb²⁺ + 2e⁻ → Pb xảy ra ở cathode, nơi ion nhận electron."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 3,
+    "marks": 1,
+    "q": "A profitable furniture maker runs out of cash. What is the MOST likely reason?",
+    "options": [
+     "customers are given long credit periods, so cash arrives months after the sale",
+     "it pays its suppliers late",
+     "it has too few products",
+     "its prices are too high"
+    ],
+    "answer": 0,
+    "scheme": "Cash flow problems: long customer credit, overstocking, poor forecasting, unexpected costs, paying suppliers too early.",
+    "explain_en": "Profit counts a sale when it is made, but cash only arrives when the customer pays. If customers get 90 days to pay, the business may wait months for its money. Meanwhile it must still pay wages, rent and suppliers. So it can run out of cash even while making a profit. Trap: paying suppliers late actually helps cash flow, because cash stays in the business longer.",
+    "explain_vi": "Lợi nhuận tính một lần bán ngay khi bán, nhưng tiền mặt chỉ về khi khách trả. Nếu khách được 90 ngày để trả, doanh nghiệp có thể chờ hàng tháng mới có tiền. Trong khi đó vẫn phải trả lương, tiền thuê và nhà cung cấp. Vì vậy có thể hết tiền mặt dù đang có lãi. Bẫy: trả nhà cung cấp chậm lại giúp dòng tiền, vì tiền ở lại doanh nghiệp lâu hơn."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 3,
+    "marks": 3,
+    "q": "In a hydrogen–oxygen fuel cell, hydrogen reacts with oxygen to produce electricity. Give the word equation for the overall reaction and TWO advantages of fuel cells in cars compared with petrol engines.",
+    "scheme": "hydrogen + oxygen → water [1]\nAny two: only product is water / no CO₂ or pollutants at the point of use [1]; more efficient / fewer moving parts / quieter [1]\nMax 3",
+    "explain_en": "A fuel cell combines hydrogen and oxygen to release energy as electricity. The overall reaction is hydrogen + oxygen → water. The only product is water, so no carbon dioxide or other pollutants come out of the car. Fuel cells are also more efficient and quieter than petrol engines. However, hydrogen is hard to store and is often made using fossil fuels.",
+    "explain_vi": "Pin nhiên liệu (fuel cell) kết hợp hydro và oxy để giải phóng năng lượng dưới dạng điện. Phản ứng tổng là hydro + oxy → nước. Sản phẩm duy nhất là nước, nên xe không thải carbon dioxide hay chất ô nhiễm khác. Pin nhiên liệu còn hiệu quả hơn và êm hơn động cơ xăng. Tuy nhiên hydro khó lưu trữ và thường được sản xuất bằng nhiên liệu hóa thạch."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 3,
+    "marks": 4,
+    "q": "Sunny Ices sells ice cream from a beach kiosk. Its cash flow forecast shows a negative closing balance from November to February.\nEvaluate TWO ways Sunny Ices could solve this cash flow problem.",
+    "scheme": "Method 1, e.g. arrange a bank overdraft for the winter months – quick and flexible [1]; but interest charges, and bank may refuse [1]\nMethod 2, e.g. delay payments to suppliers / reduce stock bought in winter / sell other products in winter (hot drinks) [1]; with a drawback (supplier relations, lost sales)\nJustified judgement linked to seasonal nature of the business (e.g. overdraft is best because the shortfall is temporary and predictable) [1]",
+    "explain_en": "First notice why the problem happens: ice cream sales fall in winter, so it is seasonal and predictable. One solution is a bank overdraft for those months, which is quick and only used when needed. But overdrafts charge high interest and the bank may refuse. Another solution is to cut outflows, such as buying less stock in winter, or to add inflows by selling hot drinks. A strong conclusion would say an overdraft suits a short, predictable shortfall, ideally with winter products too.",
+    "explain_vi": "Trước hết nhận ra vì sao có vấn đề: doanh thu kem giảm vào mùa đông, nên đây là vấn đề theo mùa và dự đoán được. Một cách là thấu chi ngân hàng cho những tháng đó, nhanh và chỉ dùng khi cần. Nhưng thấu chi tính lãi cao và ngân hàng có thể từ chối. Cách khác là giảm tiền ra, như mua ít hàng hơn vào mùa đông, hoặc tăng tiền vào bằng cách bán đồ uống nóng. Kết luận tốt nên nói thấu chi phù hợp với thiếu hụt ngắn và dự đoán được, tốt nhất kết hợp bán thêm sản phẩm mùa đông."
+   }
+  ],
+  [
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 1,
+    "marks": 1,
+    "q": "What is net cash flow?",
+    "options": [
+     "total sales minus total costs",
+     "the amount of money in the bank at the start of the month",
+     "cash inflows minus cash outflows for a period",
+     "the value of the business's assets"
+    ],
+    "answer": 2,
+    "scheme": "Net cash flow = inflows − outflows (can be negative).",
+    "explain_en": "Net cash flow shows whether more cash came in or went out during a period. Net cash flow = cash inflows − cash outflows. If outflows are bigger, net cash flow is negative. It is then added to the opening balance to find the closing balance. Trap: revenue minus costs is profit, not cash flow.",
+    "explain_vi": "Dòng tiền ròng (net cash flow) cho biết trong một kỳ tiền vào nhiều hơn hay tiền ra nhiều hơn. Dòng tiền ròng = tiền vào − tiền ra. Nếu tiền ra lớn hơn, dòng tiền ròng âm. Sau đó cộng vào số dư đầu kỳ để ra số dư cuối kỳ. Bẫy: doanh thu trừ chi phí là lợi nhuận, không phải dòng tiền."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the electrolyte in electrolysis?",
+    "options": [
+     "the molten or dissolved ionic compound that conducts electricity",
+     "the wire carrying electrons",
+     "the metal rod connected to the battery",
+     "the gas made at the anode"
+    ],
+    "answer": 0,
+    "scheme": "Electrolyte: molten/aqueous ionic substance, conducts by moving ions, decomposed.",
+    "explain_en": "The electrolyte is the liquid that is broken down in electrolysis. It is an ionic compound that is either molten or dissolved in water. Its ions move to the electrodes, carrying the current through the liquid. Electrons flow through the wires, but ions carry the charge in the electrolyte. Trap: the metal rods are the electrodes.",
+    "explain_vi": "Chất điện ly (electrolyte) là chất lỏng bị phân hủy trong điện phân. Đó là hợp chất ion ở dạng nóng chảy hoặc hòa tan trong nước. Các ion di chuyển về điện cực, mang dòng điện qua chất lỏng. Electron chạy trong dây dẫn, còn ion mang điện trong chất điện ly. Bẫy: các thanh kim loại là điện cực."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the difference between gross profit and net profit?",
+    "options": [
+     "there is no difference",
+     "net profit is gross profit minus expenses such as rent and salaries",
+     "gross profit is always smaller than net profit",
+     "net profit includes cost of sales only"
+    ],
+    "answer": 1,
+    "scheme": "GP = revenue − cost of sales; NP = GP − expenses (overheads).",
+    "explain_en": "Gross profit = revenue − cost of sales. It shows the profit from buying and selling the products. Net profit = gross profit − expenses, such as rent, salaries, advertising and insurance. Net profit is what is left after all costs. Trap: net profit is normally smaller than gross profit, because more costs have been taken away.",
+    "explain_vi": "Lợi nhuận gộp = doanh thu − giá vốn hàng bán. Nó cho biết lợi nhuận từ việc mua và bán sản phẩm. Lợi nhuận ròng = lợi nhuận gộp − chi phí, như tiền thuê, lương, quảng cáo và bảo hiểm. Lợi nhuận ròng là phần còn lại sau mọi chi phí. Bẫy: lợi nhuận ròng thường nhỏ hơn lợi nhuận gộp, vì đã trừ thêm chi phí."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 1,
+    "marks": 1,
+    "q": "In electrolysis, which ions move towards the anode?",
+    "options": [
+     "negative ions (anions)",
+     "positive ions (cations)",
+     "electrons only",
+     "neutral atoms"
+    ],
+    "answer": 0,
+    "scheme": "Opposites attract: anions (−) → anode (+); cations (+) → cathode (−).",
+    "explain_en": "Opposite charges attract. The anode is positive, so it attracts negative ions, called anions. The cathode is negative, so it attracts positive ions, called cations. For example, chloride ions, Cl⁻, move to the anode. Trap: metal ions and hydrogen ions are positive, so they go to the cathode.",
+    "explain_vi": "Điện tích trái dấu hút nhau. Anode là cực dương, nên hút ion âm, gọi là anion. Cathode là cực âm, nên hút ion dương, gọi là cation. Ví dụ ion chloride Cl⁻ đi về anode. Bẫy: ion kim loại và ion hydro mang điện dương, nên đi về cathode."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 1,
+    "marks": 1,
+    "q": "Why are inert electrodes such as graphite or platinum often used in electrolysis?",
+    "options": [
+     "they are magnetic",
+     "they dissolve to provide ions",
+     "they make the reaction slower",
+     "they do not react with the electrolyte or the products"
+    ],
+    "answer": 3,
+    "scheme": "Inert electrodes conduct but don't take part in the reaction.",
+    "explain_en": "Electrodes must conduct electricity. Inert electrodes, like graphite or platinum, conduct but do not react with the electrolyte or with the products. So the only changes come from the ions in the electrolyte. In electroplating, however, an active copper anode is used on purpose so it dissolves. Trap: inert means unreactive, not magnetic.",
+    "explain_vi": "Điện cực phải dẫn điện. Điện cực trơ (inert) như graphite hay platinum dẫn điện nhưng không phản ứng với chất điện ly hay sản phẩm. Vì vậy mọi thay đổi chỉ đến từ các ion trong chất điện ly. Tuy nhiên khi mạ điện, người ta cố ý dùng anode đồng hoạt động để nó tan ra. Bẫy: inert nghĩa là không phản ứng, không phải có từ tính."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 2,
+    "marks": 1,
+    "q": "Dilute sulfuric acid is electrolysed with inert electrodes. What forms at the anode?",
+    "options": [
+     "sulfur",
+     "sulfur dioxide",
+     "oxygen",
+     "hydrogen"
+    ],
+    "answer": 2,
+    "scheme": "Dilute acid/water: cathode H₂, anode O₂ (from OH⁻/water); volume ratio H₂ : O₂ = 2 : 1.",
+    "explain_en": "Dilute sulfuric acid contains H⁺, SO₄²⁻ and OH⁻ ions from water. At the anode, sulfate ions do not discharge easily, so hydroxide ions from water lose electrons instead. This produces oxygen gas. Hydrogen forms at the cathode, with twice the volume of oxygen. Trap: sulfate ions stay in solution; sulfur is not produced.",
+    "explain_vi": "Axit sulfuric loãng chứa ion H⁺, SO₄²⁻ và OH⁻ từ nước. Ở anode, ion sulfate khó bị phóng điện, nên ion hydroxide từ nước mất electron thay vào đó. Điều này tạo khí oxy. Hydro tạo ra ở cathode, với thể tích gấp đôi oxy. Bẫy: ion sulfate ở lại trong dung dịch; không tạo ra lưu huỳnh."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 2,
+    "marks": 1,
+    "q": "A café's cash flow forecast shows: opening balance $1000, January net cash flow +$500, February net cash flow −$2000. What is the closing balance at the end of February?",
+    "options": [
+     "$3500",
+     "$1500",
+     "−$2000",
+     "−$500"
+    ],
+    "answer": 3,
+    "scheme": "Jan closing = 1000 + 500 = 1500 (= Feb opening); Feb closing = 1500 − 2000 = −$500.",
+    "explain_en": "Work month by month. January: 1000 + 500 = $1500 at the end of January. This becomes February's opening balance. February: 1500 − 2000 = −$500. A negative closing balance means the café needs extra finance, like an overdraft. Trap: you must carry January's closing balance into February.",
+    "explain_vi": "Tính từng tháng. Tháng 1: 1000 + 500 = $1500 cuối tháng 1. Số này thành số dư đầu kỳ tháng 2. Tháng 2: 1500 − 2000 = −$500. Số dư cuối kỳ âm nghĩa là quán cần thêm vốn, như thấu chi. Bẫy: phải mang số dư cuối tháng 1 sang tháng 2."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 2,
+    "marks": 1,
+    "q": "Copper(II) sulfate solution is electrolysed with inert electrodes. What do you observe at the cathode?",
+    "options": [
+     "the electrode dissolves",
+     "bubbles of chlorine",
+     "a pink-brown coating of copper forms",
+     "bubbles of hydrogen"
+    ],
+    "answer": 2,
+    "scheme": "Cu²⁺ less reactive than H → copper deposited at cathode (Cu²⁺ + 2e⁻ → Cu); O₂ at anode; blue colour fades.",
+    "explain_en": "The solution contains Cu²⁺ and H⁺ ions. Copper is less reactive than hydrogen, so copper ions gain electrons more easily. Copper metal forms as a pink-brown coating on the cathode. Oxygen bubbles form at the anode. The blue colour of the solution fades as copper ions are used up. Trap: hydrogen forms at the cathode only when the metal is more reactive than hydrogen.",
+    "explain_vi": "Dung dịch chứa ion Cu²⁺ và H⁺. Đồng kém hoạt động hơn hydro, nên ion đồng nhận electron dễ hơn. Kim loại đồng tạo thành lớp phủ màu hồng nâu trên cathode. Bọt khí oxy xuất hiện ở anode. Màu xanh của dung dịch nhạt dần khi ion đồng bị dùng hết. Bẫy: hydro chỉ tạo ra ở cathode khi kim loại hoạt động mạnh hơn hydro."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 2,
+    "marks": 1,
+    "q": "Which is a current liability?",
+    "options": [
+     "a factory building",
+     "a 10-year bank loan",
+     "money owed to suppliers (trade payables) due within a year",
+     "cash in the bank"
+    ],
+    "answer": 2,
+    "scheme": "Current liabilities: owed within 12 months (trade payables, overdraft). Non-current: long-term loans. Assets: buildings, cash.",
+    "explain_en": "Liabilities are amounts a business owes. Current liabilities must be paid within a year, such as money owed to suppliers or an overdraft. Non-current liabilities, like a 10-year loan, are paid back over a longer time. Buildings and cash are assets, which the business owns. Trap: a long-term loan is a liability, but not a current one.",
+    "explain_vi": "Nợ phải trả (liabilities) là các khoản doanh nghiệp nợ. Nợ ngắn hạn (current liabilities) phải trả trong vòng một năm, như tiền nợ nhà cung cấp hay thấu chi. Nợ dài hạn, như khoản vay 10 năm, được trả trong thời gian dài hơn. Nhà xưởng và tiền mặt là tài sản (assets), thứ doanh nghiệp sở hữu. Bẫy: khoản vay dài hạn là nợ phải trả, nhưng không phải nợ ngắn hạn."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 2,
+    "marks": 2,
+    "q": "Explain why sodium is NOT produced at the cathode when concentrated aqueous sodium chloride is electrolysed.",
+    "scheme": "Sodium is more reactive than hydrogen [1]\nSo hydrogen ions (from water) are discharged instead, producing hydrogen gas [1]",
+    "explain_en": "In a solution, water provides hydrogen ions as well as the sodium ions. At the cathode, the less reactive of the two is discharged. Sodium is much more reactive than hydrogen. So hydrogen ions gain electrons and hydrogen gas bubbles off instead. The sodium ions stay in the solution, forming sodium hydroxide.",
+    "explain_vi": "Trong dung dịch, nước cung cấp ion hydro cùng với ion sodium. Ở cathode, chất kém hoạt động hơn trong hai chất sẽ bị phóng điện. Sodium hoạt động mạnh hơn hydro rất nhiều. Vì vậy ion hydro nhận electron và khí hydro sủi bọt thay vào đó. Ion sodium ở lại trong dung dịch, tạo sodium hydroxide."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 3,
+    "marks": 1,
+    "q": "A business's net profit margin falls from 15% to 9%, but its gross profit margin stays the same. What is the most likely cause?",
+    "options": [
+     "its selling price has increased",
+     "its cost of sales has increased",
+     "its expenses, such as rent or salaries, have increased",
+     "its revenue has doubled"
+    ],
+    "answer": 2,
+    "scheme": "GPM same → trading unchanged; NPM falls → expenses (overheads) rose relative to revenue.",
+    "explain_en": "Gross profit margin depends on revenue and cost of sales. Since it stayed the same, the buying and selling of products is just as profitable. Net profit margin also takes away expenses. If net margin falls while gross margin stays the same, expenses must have risen. For example, rent or salaries may have gone up. Trap: a rise in cost of sales would lower the gross profit margin too.",
+    "explain_vi": "Biên lợi nhuận gộp phụ thuộc doanh thu và giá vốn. Vì nó không đổi, việc mua bán sản phẩm vẫn sinh lời như cũ. Biên lợi nhuận ròng còn trừ thêm chi phí. Nếu biên ròng giảm mà biên gộp không đổi, chi phí phải đã tăng. Ví dụ tiền thuê hay lương có thể đã tăng. Bẫy: giá vốn tăng thì biên lợi nhuận gộp cũng sẽ giảm."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 3,
+    "marks": 1,
+    "q": "During the electrolysis of acidified water, 40 cm³ of hydrogen is collected. What volume of oxygen is produced at the same time?",
+    "options": [
+     "80 cm³",
+     "20 cm³",
+     "10 cm³",
+     "40 cm³"
+    ],
+    "answer": 1,
+    "scheme": "2H₂O → 2H₂ + O₂: volume ratio H₂ : O₂ = 2 : 1 → 40 ÷ 2 = 20 cm³.",
+    "explain_en": "The overall reaction is 2H₂O → 2H₂ + O₂. For every 2 molecules of hydrogen, 1 molecule of oxygen forms. Equal moles of gas take up equal volumes, so the volume ratio is also 2 : 1. 40 ÷ 2 = 20 cm³ of oxygen. Trap: water is H₂O, so there is twice as much hydrogen as oxygen, not the other way round.",
+    "explain_vi": "Phản ứng tổng là 2H₂O → 2H₂ + O₂. Cứ 2 phân tử hydro thì có 1 phân tử oxy. Số mol khí bằng nhau thì thể tích bằng nhau, nên tỉ lệ thể tích cũng là 2 : 1. 40 ÷ 2 = 20 cm³ oxy. Bẫy: nước là H₂O, nên hydro nhiều gấp đôi oxy, không phải ngược lại."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 3,
+    "marks": 3,
+    "q": "Molten aluminium oxide is electrolysed to extract aluminium. Explain why the carbon anodes have to be replaced regularly.",
+    "scheme": "Oxygen is produced at the anode [1]\nThe hot oxygen reacts with the carbon anode to form carbon dioxide [1]\nSo the anodes burn away / wear down and must be replaced [1]",
+    "explain_en": "In aluminium extraction, aluminium forms at the cathode and oxygen forms at the anode. The anodes are made of carbon, and the cell is extremely hot. At that temperature, oxygen reacts with the carbon. This makes carbon dioxide, so the anodes slowly burn away. They must be replaced regularly, which adds to the cost.",
+    "explain_vi": "Khi tách nhôm, nhôm tạo ra ở cathode và oxy tạo ra ở anode. Anode làm bằng carbon, và bể điện phân cực kỳ nóng. Ở nhiệt độ đó, oxy phản ứng với carbon. Phản ứng tạo carbon dioxide, nên anode dần bị đốt cháy. Chúng phải được thay định kỳ, làm tăng chi phí."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 3,
+    "marks": 1,
+    "q": "A business sells $10 000 of goods in March but gives customers 60 days to pay. How does this sale appear in March?",
+    "options": [
+     "it is a cash outflow in March",
+     "it does not appear anywhere until May",
+     "it counts as revenue in March, but the cash inflow appears in May",
+     "it is a cash inflow in March only"
+    ],
+    "answer": 2,
+    "scheme": "Revenue recognised at sale; cash flow when paid → profit ≠ cash.",
+    "explain_en": "Revenue is recorded when the sale is made, so the $10 000 counts as March revenue. But no cash arrives until the customer pays. With 60 days' credit, the cash comes in around May. So March's profit looks good, while March's cash flow does not include this money. This timing gap is why profit and cash are different. Trap: it is never an outflow, because money is coming in, just later.",
+    "explain_vi": "Doanh thu được ghi nhận khi bán hàng, nên $10 000 tính là doanh thu tháng 3. Nhưng tiền chưa về cho đến khi khách trả. Với 60 ngày tín dụng, tiền về khoảng tháng 5. Vì vậy lợi nhuận tháng 3 trông tốt, còn dòng tiền tháng 3 không có khoản này. Khoảng lệch thời gian này là lý do lợi nhuận và tiền mặt khác nhau. Bẫy: đây không bao giờ là tiền ra, vì tiền đang đi vào, chỉ là muộn hơn."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Business finance",
+    "level": 3,
+    "marks": 4,
+    "q": "Bright Bikes has revenue of $80 000, cost of sales of $48 000 and expenses of $20 000.\n(a) Calculate the gross profit margin. (b) Calculate the net profit margin. Show your working.",
+    "scheme": "(a) GP = 80 000 − 48 000 = $32 000 [1]; GPM = 32 000 ÷ 80 000 × 100 = 40% [1]\n(b) NP = 32 000 − 20 000 = $12 000 [1]; NPM = 12 000 ÷ 80 000 × 100 = 15% [1]",
+    "explain_en": "Part (a): gross profit = revenue − cost of sales = 80 000 − 48 000 = $32 000. Gross profit margin = 32 000 ÷ 80 000 × 100 = 40%. Part (b): net profit = gross profit − expenses = 32 000 − 20 000 = $12 000. Net profit margin = 12 000 ÷ 80 000 × 100 = 15%. Trap: always divide by revenue in both margins, not by gross profit.",
+    "explain_vi": "Phần (a): lợi nhuận gộp = doanh thu − giá vốn = 80 000 − 48 000 = $32 000. Biên lợi nhuận gộp = 32 000 ÷ 80 000 × 100 = 40%. Phần (b): lợi nhuận ròng = lợi nhuận gộp − chi phí = 32 000 − 20 000 = $12 000. Biên lợi nhuận ròng = 12 000 ÷ 80 000 × 100 = 15%. Bẫy: cả hai biên đều chia cho doanh thu, không chia cho lợi nhuận gộp."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Chemistry 0620",
+   "title": "The metal that was worth more than gold",
+   "text": "In the 1850s, aluminium was so hard to extract that it cost more than gold. Napoleon III is said to have served his most important guests with aluminium cutlery, while others used gold. In 1886, two young chemists in different countries independently discovered how to extract it cheaply using electrolysis. Today aluminium is so cheap we wrap sandwiches in it.",
+   "think": "Why do you think we recycle aluminium cans instead of just making new aluminium? (Hint: think about the electricity needed.)"
+  },
+  {
+   "subject": "Business (Edexcel 4BS1)",
+   "title": "Profitable but bankrupt",
+   "text": "Many businesses that close down are actually making a profit on paper. The problem is cash: they have sold goods, but customers have not paid yet, while wages and rent are due now. Business advisers often say 'cash is king' because a business cannot pay its bills with profit. That is why banks and investors look closely at cash flow forecasts.",
+   "think": "If you lent your pocket money to friends and they promised to pay you back next month, what problems might you have this month?"
+  }
+ ]
+}
