@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-31",
+ "subjects": [
+  "Biology 0610",
+  "PE 0413"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Biology 0610",
+    "topic": "Biological molecules",
+    "level": 1,
+    "marks": 1,
+    "q": "Which chemical elements are found in ALL carbohydrates?",
+    "options": [
+     "carbon, hydrogen and oxygen",
+     "carbon, hydrogen and nitrogen",
+     "carbon, oxygen and sulfur",
+     "hydrogen, oxygen and nitrogen"
+    ],
+    "answer": 0,
+    "scheme": "Carbohydrates and fats: C, H, O. Proteins: C, H, O, N (some S).",
+    "explain_en": "Carbohydrates are made only of carbon, hydrogen and oxygen. Fats and oils contain the same three elements, but in different proportions. Proteins also contain nitrogen, and some contain sulfur. So nitrogen is the element that marks out proteins. Trap: carbohydrates never contain nitrogen.",
+    "explain_vi": "Carbohydrate chỉ gồm carbon, hydro và oxy. Chất béo và dầu chứa cùng ba nguyên tố đó, nhưng tỉ lệ khác. Protein còn chứa nitrogen, và một số chứa lưu huỳnh. Vì vậy nitrogen là nguyên tố đặc trưng của protein. Bẫy: carbohydrate không bao giờ chứa nitrogen."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Health, fitness and training",
+    "level": 1,
+    "marks": 1,
+    "q": "How does the World Health Organization (WHO) define health?",
+    "options": [
+     "having a low body weight",
+     "not having any illness",
+     "being able to run a marathon",
+     "a state of complete physical, mental and social well-being, not merely the absence of disease or infirmity"
+    ],
+    "answer": 3,
+    "scheme": "WHO: physical + mental + social well-being, not just absence of disease.",
+    "explain_en": "The WHO definition has three parts: physical, mental and social well-being. Physical well-being means your body works properly. Mental well-being means you can cope with stress and feel good about yourself. Social well-being means having good relationships and support. Trap: health is more than just not being ill.",
+    "explain_vi": "Định nghĩa của WHO có ba phần: khỏe mạnh về thể chất, tinh thần và xã hội. Thể chất nghĩa là cơ thể hoạt động bình thường. Tinh thần nghĩa là bạn đối phó được căng thẳng và cảm thấy tốt về bản thân. Xã hội nghĩa là có các mối quan hệ và sự hỗ trợ tốt. Bẫy: sức khỏe không chỉ là không bị bệnh."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Biological molecules",
+    "level": 1,
+    "marks": 1,
+    "q": "Which reagent is used to test for starch, and what is a positive result?",
+    "options": [
+     "ethanol – a milky emulsion forms",
+     "iodine solution – turns from orange-brown to blue-black",
+     "biuret solution – turns purple",
+     "Benedict's solution – turns brick-red"
+    ],
+    "answer": 1,
+    "scheme": "Starch: iodine → blue-black. Reducing sugar: Benedict's + heat → brick-red. Protein: biuret → purple. Fat: ethanol → milky.",
+    "explain_en": "Each food test uses a different reagent. Iodine solution is orange-brown. If starch is present, it turns blue-black. Benedict's tests for reducing sugars, biuret tests for proteins, and the ethanol emulsion test is for fats. Trap: the iodine test needs no heating.",
+    "explain_vi": "Mỗi phép thử thực phẩm dùng một thuốc thử khác nhau. Dung dịch iodine màu nâu cam. Nếu có tinh bột, nó chuyển sang xanh đen. Benedict's thử đường khử, biuret thử protein, còn phép thử nhũ tương ethanol là cho chất béo. Bẫy: phép thử iodine không cần đun nóng."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Health, fitness and training",
+    "level": 1,
+    "marks": 1,
+    "q": "Which component of fitness is the ability to change the position of the body quickly and with control?",
+    "options": [
+     "agility",
+     "reaction time",
+     "flexibility",
+     "muscular endurance"
+    ],
+    "answer": 0,
+    "scheme": "Agility: change direction quickly with control (e.g. Illinois agility run).",
+    "explain_en": "Agility is about changing direction quickly while staying in control. A netball player dodging a defender needs good agility. It is measured with the Illinois agility run. Flexibility is the range of movement at a joint. Trap: reaction time is how quickly you respond to a signal, not how quickly you change direction.",
+    "explain_vi": "Sự khéo léo (agility) là khả năng đổi hướng nhanh mà vẫn kiểm soát được. Cầu thủ bóng rổ né hậu vệ cần agility tốt. Nó được đo bằng bài chạy Illinois. Sự linh hoạt (flexibility) là biên độ cử động ở một khớp. Bẫy: thời gian phản ứng (reaction time) là tốc độ phản ứng với tín hiệu, không phải tốc độ đổi hướng."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Biological molecules",
+    "level": 1,
+    "marks": 1,
+    "q": "What are proteins made from?",
+    "options": [
+     "amino acids",
+     "nucleotides only",
+     "fatty acids and glycerol",
+     "glucose molecules"
+    ],
+    "answer": 0,
+    "scheme": "Proteins ← amino acids. Starch/glycogen/cellulose ← glucose. Fats ← fatty acids + glycerol.",
+    "explain_en": "Large biological molecules are built from smaller units. Proteins are long chains of amino acids. Starch, glycogen and cellulose are chains of glucose. Fats and oils are made from fatty acids and glycerol. Trap: there are about 20 different amino acids, and their order decides the protein's shape.",
+    "explain_vi": "Các phân tử sinh học lớn được tạo từ những đơn vị nhỏ hơn. Protein là chuỗi dài các amino acid. Tinh bột, glycogen và cellulose là chuỗi glucose. Chất béo và dầu được tạo từ fatty acid và glycerol. Bẫy: có khoảng 20 loại amino acid, và thứ tự của chúng quyết định hình dạng protein."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Biological molecules",
+    "level": 2,
+    "marks": 1,
+    "q": "A student adds Benedict's solution to a food sample but sees no colour change. What has the student most likely forgotten?",
+    "options": [
+     "to cool the mixture in ice",
+     "to add iodine",
+     "to heat the mixture in a hot water bath",
+     "to add ethanol"
+    ],
+    "answer": 2,
+    "scheme": "Benedict's test must be heated (≈ 80 °C water bath); blue → green/yellow/orange/brick-red.",
+    "explain_en": "The Benedict's test for reducing sugars only works when heated. Put the tube in a hot water bath for a few minutes. If reducing sugar is present, the blue solution changes to green, yellow, orange or brick-red. More sugar gives a colour further along that range. Trap: without heating, the solution stays blue even if sugar is present.",
+    "explain_vi": "Phép thử Benedict's cho đường khử chỉ hoạt động khi đun nóng. Đặt ống nghiệm vào nồi nước nóng vài phút. Nếu có đường khử, dung dịch xanh dương chuyển sang xanh lá, vàng, cam hoặc đỏ gạch. Càng nhiều đường thì màu càng về cuối dãy. Bẫy: nếu không đun, dung dịch vẫn xanh dù có đường."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Health, fitness and training",
+    "level": 2,
+    "marks": 1,
+    "q": "Which fitness test measures cardiovascular endurance (aerobic fitness)?",
+    "options": [
+     "the sit and reach test",
+     "the ruler drop test",
+     "the multi-stage fitness test (bleep test)",
+     "the 30 m sprint"
+    ],
+    "answer": 2,
+    "scheme": "Bleep test / Cooper 12-min run → cardiovascular endurance (estimate VO₂ max). Sit and reach → flexibility. 30 m → speed. Ruler drop → reaction time.",
+    "explain_en": "Cardiovascular endurance is how well the heart and lungs supply oxygen during long exercise. The multi-stage fitness test, or bleep test, measures this. You run 20 m shuttles in time with beeps that get faster. The level you reach can be used to estimate VO₂ max. Trap: the 30 m sprint measures speed, not endurance.",
+    "explain_vi": "Sức bền tim mạch là khả năng tim và phổi cung cấp oxy khi vận động lâu. Bài kiểm tra chạy con thoi nhiều cấp độ, hay bleep test, đo điều này. Bạn chạy con thoi 20 m theo tiếng bíp ngày càng nhanh. Cấp độ đạt được dùng để ước tính VO₂ max. Bẫy: chạy 30 m đo tốc độ, không phải sức bền."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Biological molecules",
+    "level": 2,
+    "marks": 1,
+    "q": "Why is starch, rather than glucose, used as a storage molecule in plants?",
+    "options": [
+     "starch is insoluble, so it does not affect osmosis in cells",
+     "starch contains nitrogen",
+     "starch dissolves more easily",
+     "starch is sweeter"
+    ],
+    "answer": 0,
+    "scheme": "Starch: large, insoluble → no osmotic effect, compact store; glucose soluble → would draw water in.",
+    "explain_en": "Glucose is soluble, so large amounts would make the cell sap very concentrated. Water would then rush in by osmosis. Starch is a large, insoluble molecule made of many glucose units. So it can be stored in large amounts without affecting osmosis. When the plant needs energy, starch is broken back down into glucose. Trap: starch does not taste sweet and does not dissolve easily.",
+    "explain_vi": "Glucose tan trong nước, nên lượng lớn sẽ làm dịch bào rất đặc. Khi đó nước sẽ tràn vào bằng thẩm thấu. Tinh bột là phân tử lớn, không tan, gồm nhiều đơn vị glucose. Vì vậy có thể dự trữ nhiều mà không ảnh hưởng thẩm thấu. Khi cây cần năng lượng, tinh bột được phân giải trở lại thành glucose. Bẫy: tinh bột không ngọt và không dễ tan."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Health, fitness and training",
+    "level": 2,
+    "marks": 1,
+    "q": "A 15-year-old eats 2500 kcal a day but uses 2800 kcal. If this continues, what will happen?",
+    "options": [
+     "she will lose body mass, because energy output is greater than energy input",
+     "she will gain muscle quickly",
+     "she will gain body mass",
+     "her body mass will stay the same"
+    ],
+    "answer": 0,
+    "scheme": "Energy balance: input < output → negative balance → body uses stores → mass ↓.",
+    "explain_en": "Energy balance compares energy taken in from food with energy used. Here she uses 2800 kcal but only eats 2500 kcal. That is a shortfall of 300 kcal a day. The body makes up the difference by using its energy stores, such as fat. So her body mass will fall. Trap: gaining mass happens when energy input is greater than output.",
+    "explain_vi": "Cân bằng năng lượng so sánh năng lượng nạp vào từ thức ăn với năng lượng sử dụng. Ở đây cô ấy dùng 2800 kcal nhưng chỉ ăn 2500 kcal. Thiếu 300 kcal mỗi ngày. Cơ thể bù phần thiếu bằng năng lượng dự trữ, như mỡ. Vì vậy khối lượng cơ thể sẽ giảm. Bẫy: tăng cân xảy ra khi năng lượng nạp vào lớn hơn năng lượng sử dụng."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Biological molecules",
+    "level": 2,
+    "marks": 3,
+    "q": "Describe how you would test a sample of milk for protein, and give the positive result.",
+    "scheme": "Add biuret solution (or sodium hydroxide then copper(II) sulfate) to the milk [1]\nShake / mix gently (no heating needed) [1]\nPositive result: blue changes to purple / violet [1]",
+    "explain_en": "Put a small amount of milk in a test tube. Add biuret solution, or sodium hydroxide followed by a few drops of dilute copper(II) sulfate. Mix gently; no heating is needed. If protein is present, the blue colour changes to purple. If there is no protein, it stays blue.",
+    "explain_vi": "Cho một ít sữa vào ống nghiệm. Thêm dung dịch biuret, hoặc sodium hydroxide rồi vài giọt copper(II) sulfate loãng. Lắc nhẹ; không cần đun. Nếu có protein, màu xanh dương chuyển sang tím. Nếu không có protein, vẫn giữ màu xanh."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Biological molecules",
+    "level": 3,
+    "marks": 1,
+    "q": "In a DNA molecule, 30% of the bases are adenine (A). What percentage are cytosine (C)?",
+    "options": [
+     "30%",
+     "20%",
+     "70%",
+     "40%"
+    ],
+    "answer": 1,
+    "scheme": "A = T = 30% → A + T = 60% → C + G = 40% → C = 20%.",
+    "explain_en": "In DNA, bases pair up: A always pairs with T, and C always pairs with G. So the amount of A equals the amount of T, which is 30%. A + T = 60%, leaving 40% for C and G together. C equals G, so each is 20%. Trap: 40% is C and G together, not C on its own.",
+    "explain_vi": "Trong DNA, các base bắt cặp: A luôn với T, C luôn với G. Vì vậy lượng A bằng lượng T, là 30%. A + T = 60%, còn lại 40% cho C và G. C bằng G, nên mỗi loại 20%. Bẫy: 40% là C và G cộng lại, không phải riêng C."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Health, fitness and training",
+    "level": 3,
+    "marks": 1,
+    "q": "A footballer has excellent cardiovascular endurance but poor speed. Which fitness test would show her WEAKNESS most clearly?",
+    "options": [
+     "sit and reach test",
+     "Cooper 12-minute run",
+     "30 m sprint test",
+     "multi-stage fitness test"
+    ],
+    "answer": 2,
+    "scheme": "Test matches component: speed → 30 m sprint.",
+    "explain_en": "To find a weakness, choose the test that measures that component. Speed is the ability to move the body quickly over a short distance. The 30 m sprint test measures speed. The bleep test and Cooper run measure cardiovascular endurance, which is her strength. Trap: the sit and reach test measures flexibility.",
+    "explain_vi": "Để tìm điểm yếu, chọn bài kiểm tra đo đúng thành phần đó. Tốc độ là khả năng di chuyển cơ thể nhanh trên quãng ngắn. Bài chạy 30 m đo tốc độ. Bleep test và chạy Cooper đo sức bền tim mạch, vốn là điểm mạnh của cô ấy. Bẫy: sit and reach đo độ linh hoạt."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Biological molecules",
+    "level": 3,
+    "marks": 1,
+    "q": "A food is tested: iodine stays orange-brown, Benedict's turns brick-red, biuret stays blue, ethanol gives a clear solution. What does the food contain?",
+    "options": [
+     "fat and protein",
+     "starch only",
+     "reducing sugar only",
+     "starch and protein"
+    ],
+    "answer": 2,
+    "scheme": "Only Benedict's positive → reducing sugar; others negative.",
+    "explain_en": "Go through each test one by one. Iodine stayed orange-brown, so there is no starch. Benedict's turned brick-red, so a reducing sugar is present. Biuret stayed blue, so there is no protein. The ethanol test stayed clear, so there is no fat. Trap: a negative result is the reagent's starting colour, not a change.",
+    "explain_vi": "Xét từng phép thử. Iodine vẫn nâu cam, nên không có tinh bột. Benedict's chuyển đỏ gạch, nên có đường khử. Biuret vẫn xanh dương, nên không có protein. Phép thử ethanol vẫn trong, nên không có chất béo. Bẫy: kết quả âm tính là giữ màu ban đầu của thuốc thử, không đổi màu."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Health, fitness and training",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain why a 400 m runner and a marathon runner would choose different fitness tests to measure their most important component of fitness.",
+    "scheme": "Marathon runner relies on cardiovascular endurance – use multi-stage fitness test / Cooper run [1]\n400 m runner relies on speed / anaerobic power (and muscular endurance) – use 30 m sprint (or similar) [1]\nTests must match the demands of the event / be valid for the component [1]",
+    "explain_en": "A fitness test is only useful if it measures what matters for the sport. A marathon lasts over two hours, so cardiovascular endurance is the key component. The multi-stage fitness test or Cooper 12-minute run measures this. A 400 m race lasts under a minute, so speed and anaerobic power matter most. A sprint test such as the 30 m sprint is more valid for that runner.",
+    "explain_vi": "Bài kiểm tra thể lực chỉ có ích khi đo đúng thứ quan trọng với môn thể thao. Marathon kéo dài hơn hai giờ, nên sức bền tim mạch là thành phần chính. Bleep test hoặc chạy Cooper 12 phút đo điều này. Chạy 400 m kéo dài chưa tới một phút, nên tốc độ và sức mạnh kỵ khí quan trọng nhất. Bài chạy nước rút như 30 m phù hợp (valid) hơn với vận động viên đó."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Biological molecules",
+    "level": 3,
+    "marks": 3,
+    "q": "Describe the structure of a DNA molecule.",
+    "scheme": "Two strands coiled to form a double helix [1]\nEach strand has a sequence of bases (A, T, C, G) [1]\nBases pair across the strands: A with T and C with G, held by hydrogen bonds / complementary pairing [1]",
+    "explain_en": "DNA is made of two long strands twisted around each other into a double helix. Each strand carries a sequence of four bases: A, T, C and G. The bases on one strand pair with bases on the other strand. A always pairs with T, and C always pairs with G. This complementary pairing holds the strands together and lets DNA be copied accurately.",
+    "explain_vi": "DNA gồm hai mạch dài xoắn quanh nhau thành chuỗi xoắn kép (double helix). Mỗi mạch mang một trình tự bốn loại base: A, T, C và G. Base trên mạch này bắt cặp với base trên mạch kia. A luôn bắt cặp với T, C luôn bắt cặp với G. Sự bắt cặp bổ sung này giữ hai mạch với nhau và giúp DNA được sao chép chính xác."
+   }
+  ],
+  [
+   {
+    "subject": "PE 0413",
+    "topic": "Health, fitness and training",
+    "level": 1,
+    "marks": 1,
+    "q": "Which fitness test measures flexibility?",
+    "options": [
+     "ruler drop test",
+     "sit and reach test",
+     "standing broad jump",
+     "multi-stage fitness test"
+    ],
+    "answer": 1,
+    "scheme": "Sit and reach: flexibility (hamstrings/lower back).",
+    "explain_en": "Flexibility is the range of movement possible at a joint. The sit and reach test measures flexibility of the lower back and hamstrings. You sit with straight legs and reach forward as far as you can along a box. The further you reach, the more flexible you are. Trap: the ruler drop test measures reaction time.",
+    "explain_vi": "Độ linh hoạt (flexibility) là biên độ cử động có thể ở một khớp. Bài sit and reach đo độ linh hoạt của lưng dưới và cơ đùi sau. Bạn ngồi duỗi thẳng chân và với về phía trước xa nhất có thể dọc theo hộp. Với càng xa thì càng linh hoạt. Bẫy: bài thả thước (ruler drop) đo thời gian phản ứng."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Biological molecules",
+    "level": 1,
+    "marks": 1,
+    "q": "What are fats and oils made from?",
+    "options": [
+     "glucose",
+     "amino acids",
+     "bases",
+     "fatty acids and glycerol"
+    ],
+    "answer": 3,
+    "scheme": "Lipids: fatty acids + glycerol.",
+    "explain_en": "Fats and oils are a type of lipid. Each fat molecule is built from glycerol joined to fatty acids. Fats are solid at room temperature, while oils are liquid. They store a lot of energy and help insulate the body. Trap: amino acids make proteins, and glucose makes carbohydrates like starch.",
+    "explain_vi": "Chất béo và dầu là một loại lipid. Mỗi phân tử chất béo được tạo từ glycerol gắn với các fatty acid. Chất béo ở thể rắn ở nhiệt độ phòng, còn dầu ở thể lỏng. Chúng dự trữ nhiều năng lượng và giúp giữ ấm cơ thể. Bẫy: amino acid tạo protein, còn glucose tạo carbohydrate như tinh bột."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Health, fitness and training",
+    "level": 1,
+    "marks": 1,
+    "q": "Which component of fitness does the ruler drop test measure?",
+    "options": [
+     "power",
+     "balance",
+     "coordination",
+     "reaction time"
+    ],
+    "answer": 3,
+    "scheme": "Ruler drop → reaction time; stork stand → balance; vertical jump → power; wall toss → coordination.",
+    "explain_en": "In the ruler drop test, a partner drops a ruler without warning. You catch it as quickly as possible. The shorter the distance it falls, the faster your reaction time. Reaction time matters for sprint starts and goalkeepers. Trap: the stork stand tests balance and the wall toss tests coordination.",
+    "explain_vi": "Trong bài thả thước, bạn cùng tập thả thước mà không báo trước. Bạn bắt nó nhanh nhất có thể. Thước rơi quãng càng ngắn thì thời gian phản ứng càng nhanh. Thời gian phản ứng quan trọng khi xuất phát chạy nước rút và với thủ môn. Bẫy: đứng một chân (stork stand) đo thăng bằng, còn ném bóng tường đo khả năng phối hợp."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Biological molecules",
+    "level": 1,
+    "marks": 1,
+    "q": "What is the positive result of the ethanol emulsion test for fats?",
+    "options": [
+     "the solution turns brick-red",
+     "the solution turns purple",
+     "the solution turns blue-black",
+     "a cloudy white emulsion forms when the ethanol is added to water"
+    ],
+    "answer": 3,
+    "scheme": "Fat: dissolve in ethanol, pour into water → cloudy white emulsion.",
+    "explain_en": "In the emulsion test, the food is shaken with ethanol to dissolve any fat. The ethanol is then poured into water. Fat cannot stay dissolved in water, so it forms tiny droplets. These make the mixture look cloudy and white, called an emulsion. Trap: blue-black is the iodine test for starch.",
+    "explain_vi": "Trong phép thử nhũ tương, thực phẩm được lắc với ethanol để hòa tan chất béo. Sau đó đổ ethanol vào nước. Chất béo không tan trong nước, nên tạo thành giọt nhỏ li ti. Các giọt này làm hỗn hợp đục trắng, gọi là nhũ tương (emulsion). Bẫy: xanh đen là phép thử iodine cho tinh bột."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Biological molecules",
+    "level": 1,
+    "marks": 1,
+    "q": "Which carbohydrate is stored in the liver and muscles of animals?",
+    "options": [
+     "sucrose",
+     "glycogen",
+     "cellulose",
+     "starch"
+    ],
+    "answer": 1,
+    "scheme": "Animals store glycogen; plants store starch; cellulose = plant cell walls.",
+    "explain_en": "Animals store glucose as glycogen, mainly in the liver and muscles. Plants store glucose as starch. Cellulose is used by plants to build cell walls. All three are made of many glucose units joined together. Trap: animals do not store starch.",
+    "explain_vi": "Động vật dự trữ glucose dưới dạng glycogen, chủ yếu ở gan và cơ. Thực vật dự trữ glucose dưới dạng tinh bột. Cellulose được thực vật dùng để xây thành tế bào. Cả ba đều gồm nhiều đơn vị glucose nối với nhau. Bẫy: động vật không dự trữ tinh bột."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Health, fitness and training",
+    "level": 2,
+    "marks": 1,
+    "q": "What is VO₂ max?",
+    "options": [
+     "the largest breath a person can take",
+     "the maximum heart rate",
+     "the time taken to recover after exercise",
+     "the maximum volume of oxygen the body can take in and use per minute"
+    ],
+    "answer": 3,
+    "scheme": "VO₂ max: max O₂ uptake and use (mL/kg/min) – best measure of aerobic fitness.",
+    "explain_en": "VO₂ max is the largest amount of oxygen your body can take in, transport and use each minute. It is often measured in millilitres per kilogram of body mass per minute. A higher VO₂ max means better aerobic fitness. Endurance training can raise it. Trap: the largest breath is vital capacity, a lung volume.",
+    "explain_vi": "VO₂ max là lượng oxy lớn nhất cơ thể có thể hấp thụ, vận chuyển và sử dụng mỗi phút. Nó thường đo bằng mililít trên kilogram khối lượng cơ thể mỗi phút. VO₂ max cao hơn nghĩa là thể lực hiếu khí tốt hơn. Tập sức bền có thể làm tăng nó. Bẫy: hơi thở lớn nhất là vital capacity, một thể tích phổi."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Biological molecules",
+    "level": 2,
+    "marks": 1,
+    "q": "Why is water important as a solvent in living organisms?",
+    "options": [
+     "it is used to build proteins",
+     "it stores more energy than fat",
+     "it makes cells rigid without dissolving anything",
+     "many substances dissolve in it, so they can be transported and can react"
+    ],
+    "answer": 3,
+    "scheme": "Water: solvent for transport (plasma, xylem), reactions in cytoplasm, excretion (urea).",
+    "explain_en": "Many substances dissolve in water, such as glucose, salts and urea. In the blood, plasma is mostly water, so dissolved substances can be carried around the body. Chemical reactions in cells happen in the watery cytoplasm. Urea leaves the body dissolved in urine. Trap: water contains no energy for the body to use.",
+    "explain_vi": "Nhiều chất tan trong nước, như glucose, muối và urea. Trong máu, huyết tương chủ yếu là nước, nên các chất hòa tan được chở khắp cơ thể. Các phản ứng hóa học trong tế bào xảy ra trong tế bào chất chứa nhiều nước. Urea rời cơ thể dưới dạng hòa tan trong nước tiểu. Bẫy: nước không chứa năng lượng cho cơ thể dùng."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Health, fitness and training",
+    "level": 2,
+    "marks": 1,
+    "q": "Using 220 − age, a 14-year-old's maximum heart rate is 206 bpm. Roughly what is the heart rate range for aerobic training at 60–80% of maximum?",
+    "options": [
+     "60–80 bpm",
+     "100–120 bpm",
+     "124–165 bpm",
+     "165–206 bpm"
+    ],
+    "answer": 2,
+    "scheme": "0.60 × 206 ≈ 124; 0.80 × 206 ≈ 165 bpm.",
+    "explain_en": "First find 60% of 206: 0.60 × 206 = 123.6, about 124 bpm. Then 80% of 206: 0.80 × 206 = 164.8, about 165 bpm. So the aerobic training zone is about 124 to 165 bpm. Training in this range improves cardiovascular endurance. Trap: 60–80 bpm are percentages, not heart rates.",
+    "explain_vi": "Trước hết tính 60% của 206: 0,60 × 206 = 123,6, khoảng 124 nhịp/phút. Rồi 80% của 206: 0,80 × 206 = 164,8, khoảng 165 nhịp/phút. Vậy vùng tập hiếu khí khoảng 124 đến 165 nhịp/phút. Tập trong khoảng này cải thiện sức bền tim mạch. Bẫy: 60–80 là phần trăm, không phải nhịp tim."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Biological molecules",
+    "level": 2,
+    "marks": 1,
+    "q": "What colour does Benedict's solution turn if a LARGE amount of reducing sugar is present?",
+    "options": [
+     "purple",
+     "blue",
+     "green",
+     "brick-red"
+    ],
+    "answer": 3,
+    "scheme": "Benedict's colour scale: blue (none) → green → yellow → orange → brick-red (most).",
+    "explain_en": "Benedict's solution starts blue. When heated with reducing sugar, the colour changes. A little sugar gives green, more gives yellow or orange. A large amount gives brick-red. So the colour shows roughly how much sugar there is. Trap: purple is the biuret test for protein.",
+    "explain_vi": "Dung dịch Benedict's lúc đầu xanh dương. Khi đun với đường khử, màu thay đổi. Ít đường cho màu xanh lá, nhiều hơn cho vàng hoặc cam. Rất nhiều đường cho màu đỏ gạch. Vì vậy màu sắc cho biết sơ bộ lượng đường. Bẫy: màu tím là phép thử biuret cho protein."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Health, fitness and training",
+    "level": 2,
+    "marks": 2,
+    "q": "Name TWO components of fitness that a basketball player needs and give a reason for each.",
+    "scheme": "Any two with reasons, e.g. agility – to dodge defenders / change direction [1]; power – to jump for rebounds / shots [1]; coordination – to dribble and shoot accurately; speed – fast breaks; cardiovascular endurance – to keep going for the whole game\nMax 2",
+    "explain_en": "Think about what a basketball player does during a game. They dodge defenders, which needs agility. They jump for rebounds and shots, which needs power. They dribble while moving, which needs coordination. They also run up and down for 40 minutes, which needs cardiovascular endurance. Always link each component to a real action in the sport.",
+    "explain_vi": "Hãy nghĩ cầu thủ bóng rổ làm gì trong trận. Họ né hậu vệ, cần sự khéo léo (agility). Họ bật nhảy tranh bóng bật bảng và ném rổ, cần sức bật (power). Họ dẫn bóng khi di chuyển, cần khả năng phối hợp (coordination). Họ còn chạy lên xuống suốt 40 phút, cần sức bền tim mạch. Luôn nối mỗi thành phần với một động tác thật trong môn thể thao."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Biological molecules",
+    "level": 3,
+    "marks": 1,
+    "q": "A section of one DNA strand has the base sequence A T T G C A. What is the sequence on the matching (complementary) strand?",
+    "options": [
+     "T A A G C T",
+     "A T T G C A",
+     "T A A C G T",
+     "G C C A T G"
+    ],
+    "answer": 2,
+    "scheme": "Complementary pairing: A–T, T–A, G–C, C–G.",
+    "explain_en": "Use the base pairing rules: A pairs with T, and C pairs with G. Go through the sequence one base at a time. A→T, T→A, T→A, G→C, C→G, A→T. So the complementary strand is T A A C G T. Trap: copying the same sequence ignores the pairing rules.",
+    "explain_vi": "Dùng quy tắc bắt cặp base: A với T, C với G. Xét từng base một. A→T, T→A, T→A, G→C, C→G, A→T. Vậy mạch bổ sung là T A A C G T. Bẫy: chép lại y nguyên trình tự là bỏ qua quy tắc bắt cặp."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Health, fitness and training",
+    "level": 3,
+    "marks": 1,
+    "q": "Two students take the multi-stage fitness test. One reaches level 12, the other level 6. What is the most likely difference between them?",
+    "options": [
+     "the first is more flexible",
+     "the first has a higher VO₂ max and better cardiovascular endurance",
+     "the first has a faster reaction time",
+     "the second has better aerobic fitness"
+    ],
+    "answer": 1,
+    "scheme": "Higher bleep test level → better aerobic capacity / higher estimated VO₂ max.",
+    "explain_en": "The multi-stage fitness test gets faster at each level. Reaching a higher level means you can keep running for longer at higher speeds. This depends on how well your body takes in and uses oxygen. So the student reaching level 12 is likely to have a higher VO₂ max. This shows better cardiovascular endurance. Trap: the test does not measure flexibility or reaction time.",
+    "explain_vi": "Bài bleep test nhanh dần qua mỗi cấp độ. Đạt cấp cao hơn nghĩa là bạn chạy được lâu hơn với tốc độ cao hơn. Điều này phụ thuộc vào khả năng cơ thể hấp thụ và dùng oxy. Vì vậy học sinh đạt cấp 12 có khả năng có VO₂ max cao hơn. Điều đó cho thấy sức bền tim mạch tốt hơn. Bẫy: bài kiểm tra không đo độ linh hoạt hay thời gian phản ứng."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Biological molecules",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain why a protein's function depends on the sequence of amino acids in it.",
+    "scheme": "The sequence of amino acids determines how the chain folds [1]\nThis gives the protein a specific 3D shape [1]\nThe shape decides its function, e.g. the active site of an enzyme / shape of an antibody fits its target [1]",
+    "explain_en": "A protein is a chain of amino acids in a particular order. That order decides how the chain folds up. Folding gives each protein its own three-dimensional shape. The shape is what lets the protein do its job. For example, an enzyme's active site must fit its substrate, and an antibody must fit its antigen.",
+    "explain_vi": "Protein là chuỗi amino acid theo một thứ tự nhất định. Thứ tự đó quyết định chuỗi gấp cuộn thế nào. Sự gấp cuộn cho mỗi protein một hình dạng ba chiều riêng. Hình dạng giúp protein thực hiện nhiệm vụ. Ví dụ, vùng hoạt động (active site) của enzyme phải khớp với cơ chất, và kháng thể phải khớp với kháng nguyên."
+   },
+   {
+    "subject": "Biology 0610",
+    "topic": "Biological molecules",
+    "level": 3,
+    "marks": 1,
+    "q": "Why do plant cell walls contain cellulose rather than starch, even though both are made of glucose?",
+    "options": [
+     "cellulose contains nitrogen",
+     "cellulose dissolves easily in water",
+     "starch is too strong for cell walls",
+     "cellulose forms strong fibres that give the wall strength, while starch is used for storage"
+    ],
+    "answer": 3,
+    "scheme": "Same monomer, different linking → cellulose strong fibres (structural); starch compact store.",
+    "explain_en": "Starch and cellulose are both made of glucose, but the glucose units are joined in different ways. Cellulose forms long, straight chains that bundle into strong fibres. These fibres make the cell wall tough. Starch forms coiled chains that pack together compactly for storage. Trap: cellulose does not dissolve in water, which is why it works as a wall.",
+    "explain_vi": "Tinh bột và cellulose đều gồm glucose, nhưng các đơn vị glucose nối với nhau theo cách khác. Cellulose tạo chuỗi dài, thẳng, bó lại thành sợi chắc. Các sợi này làm thành tế bào bền chắc. Tinh bột tạo chuỗi cuộn xoắn, xếp gọn để dự trữ. Bẫy: cellulose không tan trong nước, nhờ vậy mới làm thành tế bào được."
+   },
+   {
+    "subject": "PE 0413",
+    "topic": "Health, fitness and training",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain why a balanced diet is important for an athlete, referring to carbohydrates, protein and water.",
+    "scheme": "Carbohydrates: main energy source for exercise / stored as glycogen in muscles and liver [1]\nProtein: growth and repair of muscle tissue after training [1]\nWater: prevents dehydration, replaces sweat, helps control body temperature / transport [1]",
+    "explain_en": "Each nutrient has a job. Carbohydrates are the body's main energy source and are stored as glycogen in muscles and the liver. Athletes need plenty to fuel training and matches. Protein is needed to grow and repair muscle after hard training. Water replaces fluid lost in sweat, prevents dehydration and helps control body temperature.",
+    "explain_vi": "Mỗi chất dinh dưỡng có một nhiệm vụ. Carbohydrate là nguồn năng lượng chính của cơ thể và được dự trữ dưới dạng glycogen ở cơ và gan. Vận động viên cần nhiều để tập luyện và thi đấu. Protein cần để phát triển và phục hồi cơ sau khi tập nặng. Nước bù lượng mất qua mồ hôi, chống mất nước và giúp điều hòa thân nhiệt."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Biology 0610",
+   "title": "Two metres of DNA in every cell",
+   "text": "If you unwound the DNA from just one of your cells, it would be about 2 metres long. It fits inside a nucleus far smaller than a pinhead by being tightly coiled. The structure of DNA was worked out in 1953, using X-ray photos taken by Rosalind Franklin. Her famous 'Photo 51' showed the double helix shape, and today every new life starts by copying DNA using the simple A–T and C–G pairing rules.",
+   "think": "If DNA is the same in every cell of your body, how do you think a skin cell 'knows' to be different from a muscle cell?"
+  },
+  {
+   "subject": "PE 0413",
+   "title": "The bleep test's beginnings",
+   "text": "The multi-stage fitness test, or bleep test, was developed in the early 1980s by researchers in Canada. Before that, testing aerobic fitness usually needed a treadmill and lab equipment. The bleep test needs only a 20 m space and a recording, so whole classes can do it at once. Some professional footballers reach level 15 or higher.",
+   "think": "Which fitness test do you think you would do best in, and which component of fitness would you most like to improve?"
+  }
+ ]
+}
