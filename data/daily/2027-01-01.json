@@ -1,0 +1,495 @@
+{
+ "date": "2027-01-01",
+ "subjects": [
+  "Physics 0625",
+  "Computer Science 0478"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 1,
+    "marks": 1,
+    "q": "When light reflects from a plane mirror, how does the angle of reflection compare with the angle of incidence?",
+    "options": [
+     "they are equal",
+     "they always add up to 90°",
+     "the angle of reflection is always smaller",
+     "the angle of reflection is always larger"
+    ],
+    "answer": 0,
+    "scheme": "Law of reflection: angle of incidence = angle of reflection, both measured from the normal.",
+    "explain_en": "Draw the normal, a line at 90° to the mirror where the ray hits. Measure the incoming ray's angle from the normal: that is the angle of incidence. Measure the reflected ray's angle from the normal too. The law of reflection says these two angles are equal. Trap: angles are measured from the normal, not from the mirror surface.",
+    "explain_vi": "Vẽ pháp tuyến (normal), đường vuông góc 90° với gương tại điểm tia chạm. Đo góc của tia tới so với pháp tuyến: đó là góc tới (angle of incidence). Đo góc của tia phản xạ so với pháp tuyến. Định luật phản xạ nói hai góc này bằng nhau. Bẫy: góc được đo từ pháp tuyến, không phải từ mặt gương."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Software",
+    "level": 1,
+    "marks": 1,
+    "q": "Which of these is an example of SYSTEM software?",
+    "options": [
+     "a web browser game",
+     "a word processor",
+     "a photo-editing app",
+     "an operating system"
+    ],
+    "answer": 3,
+    "scheme": "System software runs/manages the computer (OS, utilities, compilers); application software does user tasks.",
+    "explain_en": "Software is split into system software and application software. System software runs and manages the computer itself. Examples are the operating system and utility programs such as anti-virus. Application software lets the user do a task, like writing or editing photos. Trap: a program you use every day can still be application software.",
+    "explain_vi": "Phần mềm chia thành phần mềm hệ thống (system software) và phần mềm ứng dụng (application software). Phần mềm hệ thống chạy và quản lý chính máy tính. Ví dụ là hệ điều hành và các tiện ích như phần mềm diệt virus. Phần mềm ứng dụng giúp người dùng làm một việc, như viết văn bản hay sửa ảnh. Bẫy: chương trình dùng hằng ngày vẫn có thể là phần mềm ứng dụng."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 1,
+    "marks": 1,
+    "q": "Which part of the electromagnetic spectrum has the LONGEST wavelength?",
+    "options": [
+     "X-rays",
+     "visible light",
+     "gamma rays",
+     "radio waves"
+    ],
+    "answer": 3,
+    "scheme": "Order (long λ → short λ): radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.",
+    "explain_en": "The electromagnetic spectrum is ordered by wavelength. Radio waves have the longest wavelength and the lowest frequency. Then come microwaves, infrared, visible light, ultraviolet and X-rays. Gamma rays have the shortest wavelength and the highest frequency. Trap: all of them travel at the same speed in a vacuum.",
+    "explain_vi": "Phổ điện từ (electromagnetic spectrum) được sắp theo bước sóng. Sóng radio có bước sóng dài nhất và tần số thấp nhất. Tiếp theo là vi sóng, hồng ngoại, ánh sáng nhìn thấy, tử ngoại và tia X. Tia gamma có bước sóng ngắn nhất và tần số cao nhất. Bẫy: tất cả đều truyền cùng tốc độ trong chân không."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Software",
+    "level": 1,
+    "marks": 1,
+    "q": "What does a compiler do?",
+    "options": [
+     "converts assembly language only",
+     "translates and runs one line at a time",
+     "translates the whole high-level program into machine code before it is run",
+     "checks a computer for viruses"
+    ],
+    "answer": 2,
+    "scheme": "Compiler: whole program → executable machine code; interpreter: line by line each run; assembler: assembly → machine code.",
+    "explain_en": "A compiler reads the whole high-level program. It translates it all into machine code at once. The result is an executable file that can run without the compiler. An interpreter instead translates and runs one line at a time. Trap: converting assembly language is the job of an assembler.",
+    "explain_vi": "Trình biên dịch (compiler) đọc toàn bộ chương trình bậc cao. Nó dịch tất cả sang mã máy (machine code) một lần. Kết quả là một file thực thi chạy được mà không cần compiler. Trình thông dịch (interpreter) thì dịch và chạy từng dòng một. Bẫy: dịch hợp ngữ (assembly) là việc của assembler."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 1,
+    "marks": 1,
+    "q": "Sound cannot travel through which of these?",
+    "options": [
+     "water",
+     "steel",
+     "a vacuum",
+     "air"
+    ],
+    "answer": 2,
+    "scheme": "Sound is a longitudinal mechanical wave – needs a medium (particles to vibrate).",
+    "explain_en": "Sound is made by vibrating particles passing the vibration along. Solids, liquids and gases all contain particles, so sound can travel through them. A vacuum has no particles. So there is nothing to pass the vibration on, and sound cannot travel. Trap: light can cross a vacuum, but sound cannot.",
+    "explain_vi": "Âm thanh được tạo khi các hạt dao động truyền dao động cho nhau. Chất rắn, lỏng và khí đều có hạt, nên âm truyền được qua chúng. Chân không (vacuum) không có hạt. Vì vậy không có gì để truyền dao động, và âm không thể truyền đi. Bẫy: ánh sáng đi qua chân không được, còn âm thanh thì không."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 2,
+    "marks": 1,
+    "q": "Light passes from air into a glass block at an angle. What happens to the ray?",
+    "options": [
+     "it slows down and bends away from the normal",
+     "it keeps the same speed and direction",
+     "it slows down and bends towards the normal",
+     "it speeds up and bends away from the normal"
+    ],
+    "answer": 2,
+    "scheme": "Air → glass (denser): speed ↓, ray bends towards the normal (refraction).",
+    "explain_en": "Refraction is the change of direction when a wave changes speed. Light travels more slowly in glass than in air. When it enters glass at an angle, it slows down. This makes the ray bend towards the normal. When it leaves the glass back into air, it speeds up and bends away from the normal. Trap: along the normal (at 0°) it slows down but does not bend.",
+    "explain_vi": "Khúc xạ (refraction) là sự đổi hướng khi sóng đổi tốc độ. Ánh sáng đi chậm hơn trong thủy tinh so với trong không khí. Khi đi vào thủy tinh theo một góc, nó chậm lại. Điều này làm tia bẻ cong về phía pháp tuyến. Khi ra lại không khí, nó nhanh lên và bẻ cong xa pháp tuyến. Bẫy: đi dọc pháp tuyến (góc 0°) thì chậm lại nhưng không bẻ cong."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Software",
+    "level": 2,
+    "marks": 1,
+    "q": "A printer runs out of paper while printing. How does the processor find out?",
+    "options": [
+     "the compiler checks the printer",
+     "the user must type a command in machine code",
+     "the processor restarts the computer",
+     "the printer sends an interrupt signal to the processor"
+    ],
+    "answer": 3,
+    "scheme": "Interrupt: signal from hardware/software needing attention → processor saves current task, runs interrupt service routine.",
+    "explain_en": "An interrupt is a signal sent to the processor to say something needs attention. Hardware such as a printer or keyboard can send one. Software can too, for example when a program tries to divide by zero. The processor pauses its current task and saves its state. It then runs a routine to handle the interrupt, and returns to the task afterwards. Trap: the processor does not restart the computer.",
+    "explain_vi": "Ngắt (interrupt) là tín hiệu gửi tới bộ xử lý báo có việc cần chú ý. Phần cứng như máy in hay bàn phím có thể gửi ngắt. Phần mềm cũng vậy, ví dụ khi chương trình chia cho 0. Bộ xử lý tạm dừng việc đang làm và lưu trạng thái. Sau đó chạy một thủ tục xử lý ngắt, rồi quay lại việc cũ. Bẫy: bộ xử lý không khởi động lại máy."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 2,
+    "marks": 1,
+    "q": "A converging lens forms a real image on a screen. What can you say about this image?",
+    "options": [
+     "it can only be seen by looking through the lens",
+     "it is formed where rays actually meet, so it can be shown on a screen",
+     "it is always larger than the object",
+     "it is always upright"
+    ],
+    "answer": 1,
+    "scheme": "Real image: rays actually converge → can be projected; usually inverted. Virtual image: rays only appear to come from it.",
+    "explain_en": "A real image forms where light rays actually meet after passing through the lens. Because the light really arrives there, it can be caught on a screen. A virtual image is where rays only seem to come from, so no screen can show it. A real image from a single converging lens is inverted. Its size depends on how far the object is from the lens. Trap: real images are not always magnified.",
+    "explain_vi": "Ảnh thật (real image) tạo ra tại nơi các tia sáng thực sự gặp nhau sau thấu kính. Vì ánh sáng thực sự tới đó, nên có thể hứng ảnh trên màn. Ảnh ảo (virtual image) là nơi tia sáng chỉ có vẻ phát ra, nên không hứng được trên màn. Ảnh thật qua một thấu kính hội tụ là ảnh ngược. Kích thước ảnh phụ thuộc vật cách thấu kính bao xa. Bẫy: ảnh thật không phải lúc nào cũng phóng to."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Software",
+    "level": 2,
+    "marks": 1,
+    "q": "Why might a programmer use an interpreter rather than a compiler while writing and testing code?",
+    "options": [
+     "it hides the source code from users",
+     "it produces a faster executable file",
+     "it does not need the source code",
+     "it stops at the first error, so errors can be found and fixed line by line"
+    ],
+    "answer": 3,
+    "scheme": "Interpreter: runs line by line, stops at error → easier debugging. Compiler: reports all errors after full translation; produces fast executable.",
+    "explain_en": "An interpreter translates and runs code one line at a time. When it meets an error, it stops and shows where the error is. The programmer can fix it and run the code again straight away. This makes testing and debugging easier during development. A compiler is better for the final version, because it produces a fast executable file. Trap: the interpreter does not create an executable file.",
+    "explain_vi": "Trình thông dịch dịch và chạy mã từng dòng một. Khi gặp lỗi, nó dừng lại và chỉ ra lỗi ở đâu. Lập trình viên sửa và chạy lại ngay. Điều này giúp kiểm thử và gỡ lỗi (debugging) dễ hơn khi đang phát triển. Trình biên dịch hợp hơn cho bản cuối, vì nó tạo file thực thi chạy nhanh. Bẫy: trình thông dịch không tạo file thực thi."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 2,
+    "marks": 3,
+    "q": "Explain why you see lightning before you hear the thunder, even though both are made at the same moment.",
+    "scheme": "Light travels much faster than sound [1]\nLight ≈ 3 × 10⁸ m/s; sound in air ≈ 330–350 m/s [1]\nSo light reaches you almost instantly while sound takes longer to cover the same distance (about 3 s per km) [1]",
+    "explain_en": "Lightning and thunder are produced together. Light travels at about 300 000 000 m/s. Sound in air travels at only about 340 m/s. So over the same distance, the light arrives almost instantly. The sound takes about 3 seconds to travel each kilometre, so you hear thunder later.",
+    "explain_vi": "Tia chớp và tiếng sấm được tạo ra cùng lúc. Ánh sáng đi khoảng 300 000 000 m/s. Âm thanh trong không khí chỉ đi khoảng 340 m/s. Vì vậy trên cùng quãng đường, ánh sáng tới gần như ngay lập tức. Âm thanh mất khoảng 3 giây cho mỗi kilômét, nên bạn nghe tiếng sấm sau."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 3,
+    "marks": 1,
+    "q": "A ship sends a sound pulse to the sea bed. The echo returns after 0.40 s. Sound travels at 1500 m/s in sea water. How deep is the sea?",
+    "options": [
+     "150 m",
+     "3750 m",
+     "300 m",
+     "600 m"
+    ],
+    "answer": 2,
+    "scheme": "distance = speed × time = 1500 × 0.40 = 600 m (there and back) → depth = 600 ÷ 2 = 300 m.",
+    "explain_en": "Use distance = speed × time. 1500 m/s × 0.40 s = 600 m. But the echo travelled down to the sea bed and back up again. So 600 m is twice the depth. Depth = 600 ÷ 2 = 300 m. Trap: forgetting to halve gives 600 m.",
+    "explain_vi": "Dùng quãng đường = tốc độ × thời gian. 1500 m/s × 0,40 s = 600 m. Nhưng tiếng vọng đi xuống đáy biển rồi quay lên. Vậy 600 m là gấp đôi độ sâu. Độ sâu = 600 ÷ 2 = 300 m. Bẫy: quên chia đôi sẽ ra 600 m."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Software",
+    "level": 3,
+    "marks": 1,
+    "q": "A company's app must run on many different types of processor. Why is it written in a high-level language rather than assembly language?",
+    "options": [
+     "high-level languages run directly on the CPU without translation",
+     "assembly language cannot control hardware",
+     "high-level code can be translated for each processor, whereas assembly is specific to one processor type",
+     "high-level code always uses less memory"
+    ],
+    "answer": 2,
+    "scheme": "High-level: portable (translated per platform), easier to read/debug. Low-level/assembly: processor-specific, direct hardware control.",
+    "explain_en": "Assembly language is written for one particular type of processor. Code written for one processor will not run on another. High-level languages are independent of the processor. The same source code can be compiled or interpreted for each type of machine. This makes high-level code portable, and it is also easier to read and fix. Trap: high-level code still needs translating before the CPU can run it.",
+    "explain_vi": "Hợp ngữ (assembly) được viết cho một loại bộ xử lý cụ thể. Mã viết cho bộ xử lý này sẽ không chạy trên loại khác. Ngôn ngữ bậc cao không phụ thuộc bộ xử lý. Cùng một mã nguồn có thể biên dịch hoặc thông dịch cho từng loại máy. Điều này làm mã bậc cao có tính di động (portable), lại dễ đọc và dễ sửa. Bẫy: mã bậc cao vẫn cần dịch trước khi CPU chạy được."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 3,
+    "marks": 1,
+    "q": "Light travels from glass (refractive index 1.5) into air. Above what angle of incidence in the glass will total internal reflection happen?",
+    "options": [
+     "about 90°",
+     "about 30°",
+     "about 42°",
+     "about 56°"
+    ],
+    "answer": 2,
+    "scheme": "sin c = 1/n = 1/1.5 = 0.667 → c ≈ 41.8°. Angles of incidence greater than c → total internal reflection.",
+    "explain_en": "Total internal reflection happens when light in a denser material hits the boundary at more than the critical angle. The critical angle c is found from sin c = 1/n. Here sin c = 1 ÷ 1.5 = 0.667. Using inverse sine, c ≈ 41.8°, about 42°. So above about 42°, all the light reflects back into the glass. Trap: it only happens going from the denser material into the less dense one.",
+    "explain_vi": "Phản xạ toàn phần (total internal reflection) xảy ra khi ánh sáng trong môi trường đặc hơn chạm mặt ranh giới với góc lớn hơn góc tới hạn (critical angle). Góc tới hạn c tính bằng sin c = 1/n. Ở đây sin c = 1 ÷ 1,5 = 0,667. Dùng sin⁻¹, c ≈ 41,8°, khoảng 42°. Vậy trên khoảng 42°, toàn bộ ánh sáng phản xạ lại vào thủy tinh. Bẫy: nó chỉ xảy ra khi đi từ môi trường đặc hơn sang môi trường kém đặc hơn."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Software",
+    "level": 3,
+    "marks": 4,
+    "q": "Describe FOUR functions of an operating system.",
+    "scheme": "Any four, e.g.: manages memory (allocates RAM to programs) [1]; manages files (save, delete, folders) [1]; manages peripherals/devices using drivers [1]; handles interrupts [1]; provides a user interface [1]; manages multitasking / processor time [1]; manages security, e.g. user accounts and passwords [1]\nMax 4",
+    "explain_en": "The operating system sits between the user, the programs and the hardware. It manages memory, deciding which program gets which part of RAM. It manages files and folders on storage. It controls devices such as printers using drivers, and it handles interrupts. It provides the user interface and manages security, such as user log-ins and passwords.",
+    "explain_vi": "Hệ điều hành đứng giữa người dùng, chương trình và phần cứng. Nó quản lý bộ nhớ, quyết định chương trình nào dùng phần RAM nào. Nó quản lý file và thư mục trên bộ lưu trữ. Nó điều khiển thiết bị như máy in bằng driver, và xử lý ngắt (interrupt). Nó cung cấp giao diện người dùng và quản lý bảo mật, như đăng nhập và mật khẩu."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 3,
+    "marks": 3,
+    "q": "A student says: 'Gamma rays are dangerous because they travel faster than radio waves.' Explain what is wrong with this statement.",
+    "scheme": "All electromagnetic waves travel at the same speed in a vacuum (3 × 10⁸ m/s) [1]\nGamma rays have a much higher frequency / shorter wavelength [1]\nHigher frequency means more energy, so gamma is ionising and can damage cells/DNA [1]",
+    "explain_en": "First check the claim about speed. All electromagnetic waves travel at the same speed in a vacuum, 3 × 10⁸ m/s. So gamma rays are not faster than radio waves. What is different is their frequency: gamma rays have a much higher frequency and shorter wavelength. Higher frequency waves carry more energy, so gamma rays are ionising and can damage cells and DNA.",
+    "explain_vi": "Trước hết kiểm tra ý về tốc độ. Mọi sóng điện từ đều truyền cùng tốc độ trong chân không, 3 × 10⁸ m/s. Vậy tia gamma không nhanh hơn sóng radio. Điểm khác là tần số: tia gamma có tần số cao hơn nhiều và bước sóng ngắn hơn. Sóng tần số cao mang nhiều năng lượng hơn, nên tia gamma gây ion hóa (ionising) và có thể làm hỏng tế bào và DNA."
+   }
+  ],
+  [
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Software",
+    "level": 1,
+    "marks": 1,
+    "q": "What is firmware?",
+    "options": [
+     "software stored permanently in non-volatile memory that controls a device's hardware",
+     "a type of virus",
+     "a program that translates assembly language",
+     "a game installed on a phone"
+    ],
+    "answer": 0,
+    "scheme": "Firmware: built-in program in ROM/flash controlling hardware, e.g. BIOS/bootloader, washing machine controller.",
+    "explain_en": "Firmware is software built into a device. It is stored in non-volatile memory, such as ROM or flash, so it stays when the power is off. It controls the device's hardware directly. Examples include the start-up program (BIOS) of a computer and the program inside a washing machine. Trap: firmware is not the same as an app the user installs.",
+    "explain_vi": "Firmware là phần mềm gắn sẵn trong thiết bị. Nó được lưu trong bộ nhớ không mất dữ liệu (non-volatile), như ROM hoặc flash, nên còn khi tắt nguồn. Nó điều khiển trực tiếp phần cứng của thiết bị. Ví dụ là chương trình khởi động (BIOS) của máy tính và chương trình trong máy giặt. Bẫy: firmware không giống ứng dụng người dùng tự cài."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 1,
+    "marks": 1,
+    "q": "Which type of electromagnetic wave is used in TV remote controls?",
+    "options": [
+     "infrared",
+     "ultraviolet",
+     "X-rays",
+     "gamma rays"
+    ],
+    "answer": 0,
+    "scheme": "Uses: radio – broadcasting; microwave – satellite/phones; infrared – remotes, thermal imaging; visible – fibre optics; UV – security marks; X-ray – medical images; gamma – sterilising.",
+    "explain_en": "Each part of the electromagnetic spectrum has typical uses. Infrared is used in TV remote controls and in thermal imaging cameras. Microwaves are used for mobile phones and satellite links. X-rays are used for medical images, and gamma rays for sterilising equipment. Trap: ultraviolet is used for security marks, not remotes.",
+    "explain_vi": "Mỗi phần của phổ điện từ có những ứng dụng điển hình. Hồng ngoại (infrared) dùng cho điều khiển TV và camera ảnh nhiệt. Vi sóng dùng cho điện thoại di động và liên lạc vệ tinh. Tia X dùng chụp ảnh y tế, còn tia gamma để tiệt trùng dụng cụ. Bẫy: tử ngoại (ultraviolet) dùng cho dấu bảo mật, không phải điều khiển."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Software",
+    "level": 1,
+    "marks": 1,
+    "q": "Which of these is a feature of an IDE (integrated development environment)?",
+    "options": [
+     "a network router",
+     "an optical disc drive",
+     "a firewall",
+     "a code editor with error diagnostics"
+    ],
+    "answer": 3,
+    "scheme": "IDE features: code editor, run-time environment, translator, error diagnostics, auto-completion, auto-correction, prettyprint.",
+    "explain_en": "An IDE is a program that helps programmers write and test code. It includes a code editor to type the program. It has error diagnostics that highlight mistakes. It often offers auto-completion, prettyprinting and a built-in translator to run the code. Trap: a firewall is security software, not part of an IDE.",
+    "explain_vi": "IDE là chương trình giúp lập trình viên viết và kiểm thử mã. Nó có trình soạn mã (code editor) để gõ chương trình. Nó có chẩn đoán lỗi (error diagnostics) đánh dấu chỗ sai. Thường có tự hoàn thành (auto-completion), định dạng đẹp (prettyprint) và bộ dịch có sẵn để chạy mã. Bẫy: tường lửa (firewall) là phần mềm bảo mật, không thuộc IDE."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 1,
+    "marks": 1,
+    "q": "Which property of a sound wave decides its PITCH?",
+    "options": [
+     "amplitude",
+     "frequency",
+     "the material it travels through",
+     "speed"
+    ],
+    "answer": 1,
+    "scheme": "Pitch ↔ frequency; loudness ↔ amplitude.",
+    "explain_en": "Pitch is how high or low a sound seems. It depends on the frequency of the wave. A higher frequency gives a higher pitch. Loudness depends on the amplitude. Trap: a louder sound is not a higher sound.",
+    "explain_vi": "Độ cao (pitch) là âm nghe trầm hay bổng. Nó phụ thuộc vào tần số của sóng. Tần số cao hơn cho âm cao hơn. Độ to phụ thuộc biên độ (amplitude). Bẫy: âm to hơn không phải là âm cao hơn."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Software",
+    "level": 1,
+    "marks": 1,
+    "q": "Which type of software would a user run to write an essay?",
+    "options": [
+     "firmware",
+     "a utility program",
+     "an operating system",
+     "application software"
+    ],
+    "answer": 3,
+    "scheme": "Application software: user tasks (word processor, spreadsheet, browser).",
+    "explain_en": "A word processor is used to write an essay. It is application software, because it lets the user do a task. The operating system runs underneath to manage the computer. Utility programs do maintenance jobs, such as backup or anti-virus. Trap: the word processor needs the operating system, but it is not part of it.",
+    "explain_vi": "Phần mềm soạn thảo văn bản dùng để viết bài luận. Nó là phần mềm ứng dụng, vì giúp người dùng làm một việc. Hệ điều hành chạy bên dưới để quản lý máy. Phần mềm tiện ích làm việc bảo trì, như sao lưu hay diệt virus. Bẫy: phần mềm soạn thảo cần hệ điều hành, nhưng không phải là một phần của nó."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 2,
+    "marks": 1,
+    "q": "What happens when white light passes through a glass prism?",
+    "options": [
+     "the light is absorbed and turns into heat only",
+     "it is split into a spectrum because each colour is refracted by a different amount",
+     "it reflects straight back",
+     "all colours bend by the same amount"
+    ],
+    "answer": 1,
+    "scheme": "Dispersion: different frequencies refract by different amounts; violet bends most, red least.",
+    "explain_en": "White light is a mixture of colours with different frequencies. When it enters the prism, each colour slows down by a slightly different amount. So each colour is refracted through a slightly different angle. Violet bends the most and red bends the least. The colours spread out into a spectrum; this is called dispersion. Trap: the prism does not add colour to the light.",
+    "explain_vi": "Ánh sáng trắng là hỗn hợp các màu có tần số khác nhau. Khi vào lăng kính, mỗi màu chậm lại một lượng hơi khác nhau. Vì vậy mỗi màu bị khúc xạ một góc hơi khác nhau. Màu tím lệch nhiều nhất, màu đỏ lệch ít nhất. Các màu tách ra thành quang phổ; gọi là tán sắc (dispersion). Bẫy: lăng kính không thêm màu vào ánh sáng."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Software",
+    "level": 2,
+    "marks": 1,
+    "q": "Why is assembly language translated by an assembler rather than a compiler?",
+    "options": [
+     "assembly code is already machine code",
+     "assembly language is a high-level language",
+     "each assembly instruction maps directly to one machine code instruction",
+     "assemblers can translate any language"
+    ],
+    "answer": 2,
+    "scheme": "Assembly uses mnemonics (e.g. LDA, ADD) → one-to-one with machine code → assembler.",
+    "explain_en": "Assembly language uses short words called mnemonics, such as LDA or ADD. Each mnemonic stands for one machine code instruction. An assembler simply converts each mnemonic into its matching binary instruction. A compiler is needed for high-level languages, where one line may become many machine code instructions. Trap: assembly code still has to be translated; it is not binary.",
+    "explain_vi": "Hợp ngữ dùng các từ ngắn gọi là mnemonic, như LDA hay ADD. Mỗi mnemonic tương ứng một lệnh mã máy. Assembler chỉ đơn giản đổi mỗi mnemonic thành lệnh nhị phân tương ứng. Compiler cần cho ngôn ngữ bậc cao, nơi một dòng có thể thành nhiều lệnh mã máy. Bẫy: hợp ngữ vẫn phải được dịch; nó không phải nhị phân."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 2,
+    "marks": 1,
+    "q": "Light travels at 3.0 × 10⁸ m/s in air and 2.0 × 10⁸ m/s in glass. What is the refractive index of the glass?",
+    "options": [
+     "0.67",
+     "1.0",
+     "6.0",
+     "1.5"
+    ],
+    "answer": 3,
+    "scheme": "n = speed in air (vacuum) ÷ speed in material = 3.0 ÷ 2.0 = 1.5.",
+    "explain_en": "The refractive index tells you how much light slows down in a material. n = speed of light in air ÷ speed of light in the material. n = 3.0 × 10⁸ ÷ 2.0 × 10⁸. The powers of ten cancel, so n = 3.0 ÷ 2.0 = 1.5. Trap: dividing the other way gives 0.67, but a refractive index is never less than 1.",
+    "explain_vi": "Chiết suất (refractive index) cho biết ánh sáng chậm lại bao nhiêu trong một chất. n = tốc độ ánh sáng trong không khí ÷ tốc độ trong chất đó. n = 3,0 × 10⁸ ÷ 2,0 × 10⁸. Lũy thừa của 10 triệt tiêu, nên n = 3,0 ÷ 2,0 = 1,5. Bẫy: chia ngược sẽ ra 0,67, nhưng chiết suất không bao giờ nhỏ hơn 1."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Software",
+    "level": 2,
+    "marks": 1,
+    "q": "A game is distributed to customers as a compiled executable file. What is one advantage of this for the company?",
+    "options": [
+     "customers can easily edit the source code",
+     "it can run on any type of processor without change",
+     "customers can run it without needing the translator, and the source code stays hidden",
+     "errors are shown line by line while it runs"
+    ],
+    "answer": 2,
+    "scheme": "Compiled executable: no translator needed, runs fast, source code not shared. But platform-specific.",
+    "explain_en": "A compiler turns the source code into an executable file once. Customers can run that file without having the compiler installed. The executable usually runs quickly. The company does not have to share its source code, so it is harder to copy or change. Trap: an executable is made for one type of processor and operating system.",
+    "explain_vi": "Compiler biến mã nguồn thành file thực thi một lần. Khách hàng chạy file đó mà không cần cài compiler. File thực thi thường chạy nhanh. Công ty không phải chia sẻ mã nguồn, nên khó bị sao chép hay sửa. Bẫy: file thực thi được tạo cho một loại bộ xử lý và hệ điều hành cụ thể."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 2,
+    "marks": 3,
+    "q": "An object is placed 2 cm in front of a plane mirror. Describe THREE features of the image formed.",
+    "scheme": "Virtual (cannot be shown on a screen) [1]\nUpright and the same size as the object [1]\nSame distance behind the mirror as the object is in front (2 cm) / laterally inverted [1]",
+    "explain_en": "A plane mirror always forms the same type of image. The image is virtual, because the reflected rays only seem to come from behind the mirror. It is upright, not upside down. It is the same size as the object. It appears the same distance behind the mirror as the object is in front, here 2 cm, and it is laterally inverted (left and right swapped).",
+    "explain_vi": "Gương phẳng luôn tạo cùng một loại ảnh. Ảnh là ảnh ảo (virtual), vì tia phản xạ chỉ có vẻ phát ra từ sau gương. Ảnh cùng chiều, không lộn ngược. Ảnh cùng kích thước với vật. Ảnh ở sau gương cách gương bằng khoảng vật ở trước, ở đây là 2 cm, và bị đảo trái phải (laterally inverted)."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Software",
+    "level": 3,
+    "marks": 1,
+    "q": "A student's program crashes when the user enters a letter instead of a number. Which part of an IDE would best help them find the line causing the problem?",
+    "options": [
+     "the file manager",
+     "prettyprinting",
+     "error diagnostics / debugging tools such as breakpoints",
+     "auto-completion"
+    ],
+    "answer": 2,
+    "scheme": "Run-time errors → debugging tools (breakpoints, stepping, variable watch, error diagnostics) locate the faulty line.",
+    "explain_en": "This is a run-time error: the program starts, but fails when given bad input. Error diagnostics and debugging tools are designed to find such errors. A breakpoint pauses the program at a chosen line. The student can then step through line by line and watch the variable values. Trap: auto-completion and prettyprinting help write code neatly, but do not find errors.",
+    "explain_vi": "Đây là lỗi lúc chạy (run-time error): chương trình khởi động được nhưng hỏng khi nhập sai. Chẩn đoán lỗi và công cụ gỡ lỗi được tạo ra để tìm loại lỗi này. Điểm dừng (breakpoint) tạm dừng chương trình ở dòng đã chọn. Học sinh có thể chạy từng dòng và xem giá trị biến. Bẫy: auto-completion và prettyprint giúp viết mã gọn, nhưng không tìm lỗi."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 3,
+    "marks": 1,
+    "q": "A wave has a speed of 3.0 × 10⁸ m/s and a frequency of 1.0 × 10¹⁵ Hz. What is its wavelength, and which region of the spectrum is it in?",
+    "options": [
+     "3.0 × 10⁻⁷ m – ultraviolet",
+     "3.0 × 10⁷ m – radio waves",
+     "3.0 × 10²³ m – gamma rays",
+     "3.0 × 10⁻⁷ m – radio waves"
+    ],
+    "answer": 0,
+    "scheme": "λ = v ÷ f = 3.0 × 10⁸ ÷ 1.0 × 10¹⁵ = 3.0 × 10⁻⁷ m = 300 nm → just shorter than violet (≈ 400 nm) → ultraviolet.",
+    "explain_en": "Use wavelength = speed ÷ frequency. 3.0 × 10⁸ ÷ 1.0 × 10¹⁵. Subtract the powers: 8 − 15 = −7. So the wavelength is 3.0 × 10⁻⁷ m, which is 300 nm. Visible light runs from about 400 nm to 700 nm, so 300 nm is just shorter than violet. That makes it ultraviolet. Trap: multiplying instead of dividing gives a huge number that makes no sense.",
+    "explain_vi": "Dùng bước sóng = tốc độ ÷ tần số. 3,0 × 10⁸ ÷ 1,0 × 10¹⁵. Trừ số mũ: 8 − 15 = −7. Vậy bước sóng là 3,0 × 10⁻⁷ m, tức 300 nm. Ánh sáng nhìn thấy khoảng 400 nm đến 700 nm, nên 300 nm ngắn hơn màu tím một chút. Đó là tử ngoại (ultraviolet). Bẫy: nhân thay vì chia sẽ ra số khổng lồ vô lý."
+   },
+   {
+    "subject": "Computer Science 0478",
+    "topic": "Software",
+    "level": 3,
+    "marks": 4,
+    "q": "Compare a compiler and an interpreter. Give TWO differences.",
+    "scheme": "Compiler translates the whole program at once; interpreter translates and runs one line at a time [1][1]\nCompiler produces an executable file / interpreter does not (needs interpreter every time) [1][1]\nCompiler reports all errors after translation; interpreter stops at the first error [1][1]\nAny two differences, each with both sides [2 marks each]",
+    "explain_en": "Compare the two side by side on each point. A compiler translates the whole program in one go, while an interpreter translates and runs one line at a time. A compiler produces an executable file, so the translator is not needed again. An interpreter must be present every time the program runs. A compiler reports all the errors at the end, while an interpreter stops at the first error it meets.",
+    "explain_vi": "So sánh song song từng điểm. Compiler dịch cả chương trình một lần, còn interpreter dịch và chạy từng dòng. Compiler tạo file thực thi, nên không cần bộ dịch nữa. Interpreter phải có mặt mỗi lần chạy chương trình. Compiler báo tất cả lỗi ở cuối, còn interpreter dừng ở lỗi đầu tiên gặp."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 3,
+    "marks": 1,
+    "q": "An ultrasound scanner uses sound of frequency 2.0 MHz in body tissue, where sound travels at 1500 m/s. What is the wavelength?",
+    "options": [
+     "750 m",
+     "0.0013 m",
+     "0.75 mm",
+     "3.0 × 10⁹ m"
+    ],
+    "answer": 2,
+    "scheme": "λ = v ÷ f = 1500 ÷ 2.0 × 10⁶ = 7.5 × 10⁻⁴ m = 0.75 mm.",
+    "explain_en": "First convert the frequency: 2.0 MHz = 2.0 × 10⁶ Hz. Use wavelength = speed ÷ frequency. 1500 ÷ 2 000 000 = 0.00075 m. Change to millimetres by multiplying by 1000: 0.75 mm. This tiny wavelength is why ultrasound can show small details inside the body. Trap: forgetting the 'mega' (× 10⁶) gives 750 m.",
+    "explain_vi": "Trước hết đổi tần số: 2,0 MHz = 2,0 × 10⁶ Hz. Dùng bước sóng = tốc độ ÷ tần số. 1500 ÷ 2 000 000 = 0,00075 m. Đổi sang milimét bằng cách nhân 1000: 0,75 mm. Bước sóng rất nhỏ này giúp siêu âm thấy chi tiết nhỏ trong cơ thể. Bẫy: quên 'mega' (× 10⁶) sẽ ra 750 m."
+   },
+   {
+    "subject": "Physics 0625",
+    "topic": "Waves",
+    "level": 3,
+    "marks": 3,
+    "q": "Explain how optical fibres carry light signals along a curved path.",
+    "scheme": "Light enters the fibre and hits the inner surface at an angle greater than the critical angle [1]\nSo total internal reflection happens (no light escapes) [1]\nThis repeats many times along the fibre, so light follows the bends to the other end [1]",
+    "explain_en": "An optical fibre is a thin strand of glass. Light enters one end and hits the inside wall of the fibre. Because the angle of incidence is greater than the critical angle, total internal reflection happens. No light escapes through the wall; it all reflects back inside. This happens again and again, so the light zig-zags along the fibre, even around bends.",
+    "explain_vi": "Sợi quang (optical fibre) là một sợi thủy tinh mảnh. Ánh sáng vào một đầu và chạm thành trong của sợi. Vì góc tới lớn hơn góc tới hạn, xảy ra phản xạ toàn phần. Không có ánh sáng thoát qua thành; tất cả phản xạ lại bên trong. Điều này lặp đi lặp lại, nên ánh sáng đi zig-zag dọc sợi, kể cả qua chỗ uốn cong."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Physics 0625",
+   "title": "Why the sky is blue",
+   "text": "Sunlight contains every colour, but air molecules scatter short wavelengths much more than long ones. Blue light has a short wavelength, so it is bounced around the whole sky and reaches your eyes from every direction. At sunset, sunlight travels through much more air, so most of the blue is scattered away before it reaches you. What is left is the orange and red light, which is why sunsets glow.",
+   "think": "If you stood on the Moon, where there is no air, what colour do you think the sky would be in the daytime?"
+  },
+  {
+   "subject": "Computer Science 0478",
+   "title": "The first compiler",
+   "text": "In the early 1950s, most people believed computers could only understand numbers. Grace Hopper, a US Navy mathematician, built one of the first compilers so people could write programs using English-like words. Many experts said it was impossible – until it worked. Her ideas led to COBOL, a language still running in many banks today.",
+   "think": "Why do you think people were so sure a computer could never understand words?"
+  }
+ ]
+}
