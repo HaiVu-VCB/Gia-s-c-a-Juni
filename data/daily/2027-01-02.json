@@ -1,0 +1,495 @@
+{
+ "date": "2027-01-02",
+ "subjects": [
+  "Chemistry 0620",
+  "Business (Edexcel 4BS1)"
+ ],
+ "papers": [
+  [
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 1,
+    "marks": 1,
+    "q": "During electrolysis, how does the electric current travel through the ELECTROLYTE?",
+    "options": [
+     "as moving protons only",
+     "as moving atoms",
+     "as moving ions",
+     "as moving electrons"
+    ],
+    "answer": 2,
+    "scheme": "Metal wires/electrodes: electrons flow. Electrolyte: ions move (cations → cathode, anions → anode).",
+    "explain_en": "Electric charge moves in two different ways in an electrolysis circuit. In the wires and electrodes, electrons flow. In the electrolyte, there are no free electrons. Instead, the ions move: positive ions to the cathode and negative ions to the anode. This is why an electrolyte must be molten or dissolved, so the ions are free to move. Trap: electrons do not travel through the electrolyte.",
+    "explain_vi": "Điện tích di chuyển theo hai cách khác nhau trong mạch điện phân. Trong dây dẫn và điện cực, electron chạy. Trong chất điện ly (electrolyte), không có electron tự do. Thay vào đó, ion di chuyển: ion dương về cathode, ion âm về anode. Vì vậy chất điện ly phải nóng chảy hoặc hòa tan, để ion được tự do di chuyển. Bẫy: electron không đi qua chất điện ly."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Marketing",
+    "level": 1,
+    "marks": 1,
+    "q": "What is market research?",
+    "options": [
+     "calculating the break-even point",
+     "making a product in a factory",
+     "paying staff wages",
+     "collecting and analysing information about customers, competitors and the market"
+    ],
+    "answer": 3,
+    "scheme": "Market research: gathering + analysing data on customer needs, competitors, market trends – reduces risk.",
+    "explain_en": "Market research means finding out about the market before making decisions. A business collects information about what customers want and what competitors do. It then analyses the information to spot trends. This helps the business reduce the risk of launching a product nobody buys. Trap: market research is about information, not production or finance.",
+    "explain_vi": "Nghiên cứu thị trường (market research) là tìm hiểu thị trường trước khi ra quyết định. Doanh nghiệp thu thập thông tin về mong muốn của khách hàng và việc làm của đối thủ. Sau đó phân tích thông tin để thấy xu hướng. Điều này giúp giảm rủi ro tung ra sản phẩm không ai mua. Bẫy: nghiên cứu thị trường là về thông tin, không phải sản xuất hay tài chính."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 1,
+    "marks": 1,
+    "q": "Which statement about the anode in electrolysis is correct?",
+    "options": [
+     "it is the positive electrode, where negative ions lose electrons",
+     "it is the positive electrode, where positive ions gain electrons",
+     "it is the negative electrode, where metals form",
+     "it is the electrode where hydrogen always forms"
+    ],
+    "answer": 0,
+    "scheme": "Anode = positive; anions lose electrons (oxidation). Cathode = negative; cations gain electrons (reduction).",
+    "explain_en": "The anode is connected to the positive terminal of the power supply. Negative ions are attracted to it. At the anode, these ions lose electrons. Losing electrons is called oxidation. At the cathode, positive ions gain electrons, which is reduction. Trap: metals and hydrogen form at the cathode, not the anode.",
+    "explain_vi": "Anode nối với cực dương của nguồn điện. Ion âm bị hút về đó. Tại anode, các ion này mất electron. Mất electron gọi là sự oxi hóa (oxidation). Tại cathode, ion dương nhận electron, là sự khử (reduction). Bẫy: kim loại và hydro tạo ra ở cathode, không phải anode."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Marketing",
+    "level": 1,
+    "marks": 1,
+    "q": "Which is an example of PRIMARY market research?",
+    "options": [
+     "using newspaper articles about the market",
+     "reading a government report on population",
+     "looking at a competitor's website",
+     "giving a questionnaire to customers in a shopping centre"
+    ],
+    "answer": 3,
+    "scheme": "Primary (field) research: new data collected first-hand (surveys, interviews, focus groups, observation). Secondary (desk): existing data.",
+    "explain_en": "Primary research collects new information first-hand for a specific purpose. Questionnaires, interviews, focus groups and observation are all primary research. Secondary research uses information that already exists. Government reports, websites and newspaper articles are secondary sources. Trap: looking at a competitor's website is secondary, even though it is about competitors.",
+    "explain_vi": "Nghiên cứu sơ cấp (primary research) thu thập thông tin mới, trực tiếp, cho một mục đích cụ thể. Bảng hỏi, phỏng vấn, nhóm tập trung (focus group) và quan sát đều là nghiên cứu sơ cấp. Nghiên cứu thứ cấp (secondary research) dùng thông tin đã có sẵn. Báo cáo chính phủ, trang web và bài báo là nguồn thứ cấp. Bẫy: xem trang web đối thủ là thứ cấp, dù nó nói về đối thủ."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Marketing",
+    "level": 1,
+    "marks": 1,
+    "q": "What is market segmentation?",
+    "options": [
+     "dividing a market into groups of customers with similar characteristics",
+     "joining two businesses together",
+     "selling the same product to everyone in the same way",
+     "cutting the price of a product"
+    ],
+    "answer": 0,
+    "scheme": "Segmentation by age, gender, income, location, lifestyle → target each group.",
+    "explain_en": "A market is made up of many different customers. Market segmentation divides them into groups that share features. Common ways are age, gender, income, location and lifestyle. The business can then target each group with suitable products and advertising. Trap: selling the same thing the same way to everyone is mass marketing, the opposite of segmentation.",
+    "explain_vi": "Một thị trường gồm nhiều loại khách hàng khác nhau. Phân khúc thị trường (market segmentation) chia họ thành các nhóm có đặc điểm chung. Cách thường dùng là theo tuổi, giới tính, thu nhập, nơi sống và lối sống. Doanh nghiệp có thể nhắm đến từng nhóm với sản phẩm và quảng cáo phù hợp. Bẫy: bán cùng một thứ theo cùng một cách cho mọi người là mass marketing, ngược với phân khúc."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 2,
+    "marks": 1,
+    "q": "Aqueous copper(II) chloride is electrolysed with graphite electrodes. What forms at each electrode?",
+    "options": [
+     "chlorine at the cathode and copper at the anode",
+     "copper at the cathode and oxygen at the anode",
+     "hydrogen at the cathode and chlorine at the anode",
+     "copper at the cathode and chlorine at the anode"
+    ],
+    "answer": 3,
+    "scheme": "Cathode: Cu less reactive than H → Cu deposited. Anode: Cl⁻ present (halide) → Cl₂.",
+    "explain_en": "At the cathode, there are Cu²⁺ ions and H⁺ ions from water. The less reactive element is discharged, and copper is less reactive than hydrogen. So copper is deposited at the cathode. At the anode, there are Cl⁻ ions and OH⁻ ions. Because a halide is present, chlorine gas forms. Trap: hydrogen forms at the cathode only when the metal is more reactive than hydrogen.",
+    "explain_vi": "Tại cathode có ion Cu²⁺ và ion H⁺ từ nước. Nguyên tố kém hoạt động hơn được giải phóng, và đồng kém hoạt động hơn hydro. Vì vậy đồng bám vào cathode. Tại anode có ion Cl⁻ và ion OH⁻. Vì có halide, khí chlorine được tạo ra. Bẫy: hydro chỉ tạo ở cathode khi kim loại hoạt động mạnh hơn hydro."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Marketing",
+    "level": 2,
+    "marks": 1,
+    "q": "A new gym business wants to find out how much local people would pay for membership. Why might it choose primary research rather than secondary research?",
+    "options": [
+     "secondary research cannot be about prices",
+     "primary research takes less time",
+     "the information is specific to its own local customers and up to date",
+     "primary research is always cheaper"
+    ],
+    "answer": 2,
+    "scheme": "Primary: specific, up to date, owned by the business; but costly and slow. Secondary: cheap, quick, may be out of date/not specific.",
+    "explain_en": "The gym needs to know what people in its own area would pay. Secondary data may be about a different area or out of date. Primary research, such as a local survey, gives information exactly about its customers. It is also fresh and belongs only to the gym, so competitors do not have it. The downside is that primary research usually costs more and takes longer. Trap: primary research is not cheaper.",
+    "explain_vi": "Phòng gym cần biết người dân khu vực của mình sẵn sàng trả bao nhiêu. Dữ liệu thứ cấp có thể về khu vực khác hoặc đã cũ. Nghiên cứu sơ cấp, như khảo sát tại chỗ, cho thông tin đúng về khách hàng của mình. Thông tin còn mới và chỉ gym có, đối thủ không có. Nhược điểm là nghiên cứu sơ cấp thường tốn tiền và thời gian hơn. Bẫy: nghiên cứu sơ cấp không rẻ hơn."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 2,
+    "marks": 1,
+    "q": "Which is the correct half-equation for the reaction at the cathode when copper(II) sulfate solution is electrolysed?",
+    "options": [
+     "Cu²⁺ → Cu + 2e⁻",
+     "Cu²⁺ + 2e⁻ → Cu",
+     "2H⁺ → H₂ + 2e⁻",
+     "Cu → Cu²⁺ + 2e⁻"
+    ],
+    "answer": 1,
+    "scheme": "Cathode = reduction = gain of electrons: electrons on the LEFT. Cu²⁺ + 2e⁻ → Cu.",
+    "explain_en": "At the cathode, positive ions gain electrons. So the electrons must appear on the left side of the half-equation. Each Cu²⁺ ion needs two electrons to become a copper atom. So the half-equation is Cu²⁺ + 2e⁻ → Cu. Check the charges: 2+ and 2− on the left give 0, the same as the right. Trap: Cu → Cu²⁺ + 2e⁻ is oxidation, which happens at an anode.",
+    "explain_vi": "Tại cathode, ion dương nhận electron. Vì vậy electron phải nằm bên trái của bán phương trình. Mỗi ion Cu²⁺ cần hai electron để thành nguyên tử đồng. Vậy bán phương trình là Cu²⁺ + 2e⁻ → Cu. Kiểm tra điện tích: 2+ và 2− bên trái cho 0, bằng bên phải. Bẫy: Cu → Cu²⁺ + 2e⁻ là sự oxi hóa, xảy ra ở anode."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Marketing",
+    "level": 2,
+    "marks": 1,
+    "q": "A company sells luxury handmade watches to a small group of very wealthy customers. What type of market is this?",
+    "options": [
+     "a niche market",
+     "a primary market",
+     "a mass market",
+     "a secondary market"
+    ],
+    "answer": 0,
+    "scheme": "Niche: small, specialised segment, often high price, less competition. Mass: large, many customers, standard products.",
+    "explain_en": "A niche market is a small, specialised part of a larger market. Luxury handmade watches are sold to only a few wealthy buyers. These customers want something special and will pay a high price. A mass market sells standard products to very large numbers of customers. Trap: 'primary' and 'secondary' describe types of research, not markets.",
+    "explain_vi": "Thị trường ngách (niche market) là một phần nhỏ, chuyên biệt của thị trường lớn. Đồng hồ thủ công sang trọng chỉ bán cho một ít người giàu. Những khách này muốn thứ đặc biệt và sẵn sàng trả giá cao. Thị trường đại chúng (mass market) bán sản phẩm tiêu chuẩn cho rất nhiều khách. Bẫy: 'primary' và 'secondary' là loại nghiên cứu, không phải thị trường."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 2,
+    "marks": 3,
+    "q": "Impure copper can be purified by electrolysis. Describe how this is done and what happens at each electrode.",
+    "scheme": "Impure copper is the anode; a thin sheet of pure copper is the cathode; electrolyte is copper(II) sulfate solution [1]\nAt the anode copper atoms lose electrons and dissolve as Cu²⁺ ions (impurities fall as sludge) [1]\nAt the cathode Cu²⁺ ions gain electrons and pure copper is deposited, so the cathode gets thicker [1]",
+    "explain_en": "Make the impure copper the anode and a thin strip of pure copper the cathode. Use copper(II) sulfate solution as the electrolyte. At the anode, copper atoms lose electrons and go into solution as Cu²⁺ ions. Impurities do not dissolve and fall to the bottom as sludge. At the cathode, Cu²⁺ ions gain electrons, so pure copper builds up and the cathode gets thicker.",
+    "explain_vi": "Cho đồng không tinh khiết làm anode và một lá đồng tinh khiết mỏng làm cathode. Dùng dung dịch copper(II) sulfate làm chất điện ly. Tại anode, nguyên tử đồng mất electron và tan vào dung dịch thành ion Cu²⁺. Tạp chất không tan và rơi xuống đáy thành bùn (sludge). Tại cathode, ion Cu²⁺ nhận electron, nên đồng tinh khiết bám dày dần và cathode dày lên."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Marketing",
+    "level": 3,
+    "marks": 1,
+    "q": "A market is worth $2 000 000 a year. A juice company has sales of $300 000 in this market. What is its market share?",
+    "options": [
+     "15%",
+     "30%",
+     "6.7%",
+     "0.15%"
+    ],
+    "answer": 0,
+    "scheme": "Market share = (business sales ÷ total market sales) × 100 = 300 000 ÷ 2 000 000 × 100 = 15%.",
+    "explain_en": "Market share shows what fraction of all sales in a market one business makes. Market share = business sales ÷ total market sales × 100. 300 000 ÷ 2 000 000 = 0.15. Multiply by 100 to get 15%. Trap: forgetting to multiply by 100 gives 0.15, and dividing the wrong way gives about 6.7.",
+    "explain_vi": "Thị phần (market share) cho biết một doanh nghiệp chiếm bao nhiêu phần doanh số của cả thị trường. Thị phần = doanh số doanh nghiệp ÷ tổng doanh số thị trường × 100. 300 000 ÷ 2 000 000 = 0,15. Nhân 100 được 15%. Bẫy: quên nhân 100 sẽ ra 0,15, còn chia ngược sẽ ra khoảng 6,7."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 3,
+    "marks": 1,
+    "q": "Dilute aqueous sodium chloride is electrolysed with inert electrodes. What is the main product at the anode?",
+    "options": [
+     "oxygen",
+     "hydrogen",
+     "sodium",
+     "chlorine"
+    ],
+    "answer": 0,
+    "scheme": "Dilute halide solution → OH⁻ discharged → O₂ at anode. Concentrated → Cl₂.",
+    "explain_en": "At the anode there are two kinds of negative ion: Cl⁻ and OH⁻ from water. In a concentrated solution there are lots of Cl⁻ ions, so chlorine forms. In a dilute solution there are few Cl⁻ ions. So hydroxide ions are discharged instead, and oxygen forms. The product depends on concentration as well as on which ions are present. Trap: sodium never forms from an aqueous solution.",
+    "explain_vi": "Tại anode có hai loại ion âm: Cl⁻ và OH⁻ từ nước. Trong dung dịch đặc có nhiều ion Cl⁻, nên tạo chlorine. Trong dung dịch loãng có ít ion Cl⁻. Vì vậy ion hydroxide được giải phóng thay thế, và tạo oxy. Sản phẩm phụ thuộc vào nồng độ cũng như loại ion có mặt. Bẫy: natri không bao giờ tạo ra từ dung dịch nước."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Marketing",
+    "level": 3,
+    "marks": 1,
+    "q": "A sports shoe brand sees that teenagers now care more about shoes made from recycled materials. What is the BEST response?",
+    "options": [
+     "ignore it because current sales are good",
+     "cut prices on all existing shoes",
+     "stop selling to teenagers",
+     "research this change and adapt products and promotion to meet the new customer need"
+    ],
+    "answer": 3,
+    "scheme": "Marketing role: identify and respond to changing customer needs → keep customers, gain competitive advantage.",
+    "explain_en": "One key role of marketing is to spot changes in what customers want. Here, teenagers are starting to value recycled materials. If the brand ignores this, competitors may win those customers. The best response is to research the trend and adapt, for example by making recycled shoes and advertising them. This helps the brand keep customers and stay competitive. Trap: cutting prices does not meet the new need.",
+    "explain_vi": "Một vai trò chính của marketing là nhận ra sự thay đổi trong mong muốn của khách hàng. Ở đây, thanh thiếu niên bắt đầu coi trọng vật liệu tái chế. Nếu hãng bỏ qua, đối thủ có thể giành mất khách. Cách tốt nhất là nghiên cứu xu hướng và thay đổi, ví dụ làm giày tái chế và quảng cáo nó. Điều này giúp giữ khách và giữ sức cạnh tranh. Bẫy: giảm giá không đáp ứng nhu cầu mới."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 3,
+    "marks": 3,
+    "q": "A student wants to electroplate a steel spoon with silver. Explain which object should be the cathode, what the anode and electrolyte should be, and why.",
+    "scheme": "The steel spoon is the cathode, because positive metal ions are attracted to it and are reduced / deposited there [1]\nThe anode is a piece of silver, which dissolves to replace the silver ions used up [1]\nThe electrolyte contains silver ions, e.g. silver nitrate solution [1]",
+    "explain_en": "In electroplating, the object to be coated is always the cathode. Positive silver ions are attracted to it, gain electrons and form a thin layer of silver. The anode is made of the plating metal, here silver. It dissolves to release new Ag⁺ ions, replacing those used up. The electrolyte must contain silver ions, for example silver nitrate solution.",
+    "explain_vi": "Khi mạ điện (electroplating), vật cần mạ luôn là cathode. Ion bạc dương bị hút tới nó, nhận electron và tạo lớp bạc mỏng. Anode làm bằng kim loại mạ, ở đây là bạc. Nó tan ra để cung cấp ion Ag⁺ mới, thay cho ion đã dùng. Chất điện ly phải chứa ion bạc, ví dụ dung dịch silver nitrate."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Marketing",
+    "level": 3,
+    "marks": 4,
+    "q": "Tasty Bites is a small bakery planning to sell vegan cakes. The owner has a small budget and little time.\nDiscuss whether Tasty Bites should use primary or secondary market research.",
+    "scheme": "Primary: specific to its own customers, e.g. tasting sessions / survey in the shop [1]; up to date and not available to competitors [1]\nBut primary costs money and takes time, a problem with a small budget and little time [1]\nSecondary: cheap and quick, e.g. online reports on the growth of veganism [1]; but may be out of date or not about its local area [1]\nConclusion with justification, e.g. start with cheap secondary data, then a small survey of existing customers [1]\nMax 4",
+    "explain_en": "A 'discuss' question needs both sides and a conclusion. Primary research, such as asking shop customers to taste a vegan cake, gives information exactly about Tasty Bites' customers. It is up to date and competitors cannot see it. However, it costs money and time, and the owner has little of both. Secondary research, such as online reports on veganism, is cheap and quick but may not match her local area. A good conclusion could be: start with secondary data, then do a small, cheap survey of existing customers.",
+    "explain_vi": "Câu 'discuss' cần hai mặt và một kết luận. Nghiên cứu sơ cấp, như mời khách trong tiệm nếm thử bánh chay, cho thông tin đúng về khách của Tasty Bites. Thông tin mới và đối thủ không thấy được. Tuy nhiên nó tốn tiền và thời gian, mà chủ tiệm có ít cả hai. Nghiên cứu thứ cấp, như báo cáo trên mạng về xu hướng ăn chay, rẻ và nhanh nhưng có thể không khớp khu vực của tiệm. Kết luận tốt có thể là: bắt đầu bằng dữ liệu thứ cấp, rồi làm một khảo sát nhỏ, rẻ với khách quen."
+   }
+  ],
+  [
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Marketing",
+    "level": 1,
+    "marks": 1,
+    "q": "Which is an example of SECONDARY market research?",
+    "options": [
+     "observing shoppers in a store",
+     "holding a focus group",
+     "interviewing customers",
+     "using published statistics on household spending"
+    ],
+    "answer": 3,
+    "scheme": "Secondary (desk) research uses data that already exists: government statistics, market reports, internet, newspapers.",
+    "explain_en": "Secondary research uses information that someone else has already collected. Published statistics on household spending are an example. It is usually cheap and quick to find. Focus groups, interviews and observation collect new data, so they are primary research. Trap: data being about customers does not make it primary.",
+    "explain_vi": "Nghiên cứu thứ cấp dùng thông tin người khác đã thu thập sẵn. Số liệu công bố về chi tiêu hộ gia đình là một ví dụ. Nó thường rẻ và nhanh. Focus group, phỏng vấn và quan sát thu thập dữ liệu mới, nên là nghiên cứu sơ cấp. Bẫy: dữ liệu nói về khách hàng không có nghĩa là sơ cấp."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 1,
+    "marks": 1,
+    "q": "In which state must an ionic compound be for electrolysis to happen?",
+    "options": [
+     "molten or dissolved in water",
+     "solid",
+     "frozen",
+     "as a fine powder"
+    ],
+    "answer": 0,
+    "scheme": "Ions must be free to move: molten or aqueous.",
+    "explain_en": "Electrolysis needs ions that can move to the electrodes. In a solid ionic compound, the ions are held in fixed positions in a lattice. When the compound is melted, the lattice breaks down and the ions can move. When it dissolves in water, the ions also become free to move. Trap: crushing a solid into powder does not free the ions.",
+    "explain_vi": "Điện phân cần ion di chuyển được tới điện cực. Trong hợp chất ion rắn, ion bị giữ cố định trong mạng tinh thể. Khi nóng chảy, mạng tinh thể bị phá vỡ và ion di chuyển được. Khi hòa tan trong nước, ion cũng tự do di chuyển. Bẫy: nghiền chất rắn thành bột không giải phóng ion."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Marketing",
+    "level": 1,
+    "marks": 1,
+    "q": "What is one purpose of marketing?",
+    "options": [
+     "to keep the accounts of a business",
+     "to buy raw materials at the lowest price",
+     "to recruit new workers",
+     "to identify and meet customer needs"
+    ],
+    "answer": 3,
+    "scheme": "Marketing: identify customer needs, satisfy them profitably, build brand/loyalty, increase sales/market share.",
+    "explain_en": "Marketing is about the customer. It finds out what customers need and want. It then helps the business meet those needs with the right product, price, place and promotion. Good marketing can raise sales, build loyalty and increase market share. Trap: keeping accounts is finance, and recruiting is human resources.",
+    "explain_vi": "Marketing xoay quanh khách hàng. Nó tìm ra khách hàng cần và muốn gì. Sau đó giúp doanh nghiệp đáp ứng bằng sản phẩm, giá, kênh phân phối và quảng bá phù hợp. Marketing tốt có thể tăng doanh số, xây lòng trung thành và tăng thị phần. Bẫy: ghi sổ sách là tài chính, còn tuyển dụng là nhân sự."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 1,
+    "marks": 1,
+    "q": "What is formed at the cathode when molten potassium iodide is electrolysed?",
+    "options": [
+     "oxygen",
+     "iodine",
+     "hydrogen",
+     "potassium"
+    ],
+    "answer": 3,
+    "scheme": "Molten binary compound: metal at cathode, non-metal at anode. K⁺ → K; I⁻ → I₂.",
+    "explain_en": "A molten compound contains only its own two ions, here K⁺ and I⁻. Positive potassium ions go to the cathode and gain electrons. So potassium metal forms at the cathode. Negative iodide ions go to the anode and form iodine. Trap: there is no water in a molten compound, so hydrogen and oxygen cannot form.",
+    "explain_vi": "Hợp chất nóng chảy chỉ chứa hai loại ion của nó, ở đây là K⁺ và I⁻. Ion kali dương về cathode và nhận electron. Vì vậy kim loại kali tạo ra ở cathode. Ion iodide âm về anode và tạo iodine. Bẫy: hợp chất nóng chảy không có nước, nên không thể tạo hydro hay oxy."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 1,
+    "marks": 1,
+    "q": "Which substance is produced in a hydrogen–oxygen fuel cell?",
+    "options": [
+     "water",
+     "hydrogen chloride",
+     "carbon dioxide",
+     "methane"
+    ],
+    "answer": 0,
+    "scheme": "Fuel cell: hydrogen + oxygen → water; only product is water.",
+    "explain_en": "A fuel cell turns chemical energy straight into electrical energy. Hydrogen and oxygen are fed in. They react to form water. The word equation is hydrogen + oxygen → water. Trap: there is no carbon in the fuel, so no carbon dioxide is made.",
+    "explain_vi": "Pin nhiên liệu (fuel cell) biến năng lượng hóa học trực tiếp thành điện năng. Hydro và oxy được đưa vào. Chúng phản ứng tạo ra nước. Phương trình chữ: hydro + oxy → nước. Bẫy: nhiên liệu không có carbon, nên không tạo carbon dioxide."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Marketing",
+    "level": 2,
+    "marks": 1,
+    "q": "Why might the results of a small questionnaire of 20 people be unreliable?",
+    "options": [
+     "questionnaires are secondary research",
+     "the sample is too small to represent the whole market",
+     "questionnaires cannot ask about prices",
+     "20 people is too expensive to survey"
+    ],
+    "answer": 1,
+    "scheme": "Reliability depends on sample size and representativeness; also question bias.",
+    "explain_en": "A questionnaire only asks a sample of the market, not everyone. If the sample is very small, it may not represent all customers. For example, 20 people might all be the same age or live in one street. So the results may not show what the wider market thinks. Biased or leading questions can also make results unreliable. Trap: questionnaires are primary research, not secondary.",
+    "explain_vi": "Bảng hỏi chỉ hỏi một mẫu (sample) của thị trường, không hỏi hết mọi người. Nếu mẫu quá nhỏ, nó có thể không đại diện cho tất cả khách hàng. Ví dụ, 20 người có thể cùng tuổi hoặc cùng sống một con phố. Vì vậy kết quả có thể không thể hiện ý kiến của cả thị trường. Câu hỏi thiên lệch hay gợi ý cũng làm kết quả kém tin cậy. Bẫy: bảng hỏi là nghiên cứu sơ cấp, không phải thứ cấp."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 2,
+    "marks": 1,
+    "q": "Why does the mass of the cathode increase when an iron nail is electroplated with nickel?",
+    "options": [
+     "nickel ions gain electrons and are deposited as nickel atoms on the nail",
+     "the nail absorbs water from the electrolyte",
+     "electrons are heavy and build up on the nail",
+     "iron ions move from the anode to the nail"
+    ],
+    "answer": 0,
+    "scheme": "Ni²⁺ + 2e⁻ → Ni deposited on cathode → mass ↑; Ni anode loses mass.",
+    "explain_en": "The iron nail is the cathode. Nickel ions, Ni²⁺, in the electrolyte are attracted to it. Each ion gains two electrons and becomes a nickel atom. These atoms stick to the nail as a metal layer. So the nail gets heavier, while the nickel anode gets lighter as it dissolves. Trap: the mass of electrons is far too small to notice.",
+    "explain_vi": "Đinh sắt là cathode. Ion nickel, Ni²⁺, trong chất điện ly bị hút tới đó. Mỗi ion nhận hai electron và thành nguyên tử nickel. Các nguyên tử này bám lên đinh thành lớp kim loại. Vì vậy đinh nặng hơn, còn anode nickel nhẹ đi khi tan ra. Bẫy: khối lượng electron quá nhỏ để nhận thấy."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Marketing",
+    "level": 2,
+    "marks": 1,
+    "q": "A toy company segments its market by age. Which is the main benefit?",
+    "options": [
+     "it no longer needs market research",
+     "it can design products and adverts that suit each age group, so more people buy",
+     "it will never have competitors",
+     "it can sell exactly the same product to everyone"
+    ],
+    "answer": 1,
+    "scheme": "Segmentation → targeted products/promotion → higher sales, less wasted advertising.",
+    "explain_en": "Different age groups want different toys. By segmenting by age, the company can design toys that suit each group. It can also place adverts where each group will see them. This reduces wasted spending on adverts that reach the wrong people. As a result, more customers are likely to buy. Trap: segmentation still needs research to understand each group.",
+    "explain_vi": "Mỗi nhóm tuổi muốn loại đồ chơi khác nhau. Khi phân khúc theo tuổi, công ty có thể thiết kế đồ chơi hợp với từng nhóm. Công ty cũng đặt quảng cáo ở nơi mỗi nhóm nhìn thấy. Điều này giảm tiền quảng cáo lãng phí cho người không đúng đối tượng. Kết quả là nhiều khách có khả năng mua hơn. Bẫy: phân khúc vẫn cần nghiên cứu để hiểu từng nhóm."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 2,
+    "marks": 1,
+    "q": "Which is the correct half-equation at the anode when concentrated sodium chloride solution is electrolysed?",
+    "options": [
+     "2Cl⁻ → Cl₂ + 2e⁻",
+     "Na⁺ + e⁻ → Na",
+     "Cl₂ + 2e⁻ → 2Cl⁻",
+     "2H⁺ + 2e⁻ → H₂"
+    ],
+    "answer": 0,
+    "scheme": "Anode: oxidation, electrons on RIGHT. 2Cl⁻ → Cl₂ + 2e⁻.",
+    "explain_en": "At the anode, negative ions lose electrons. So the electrons appear on the right side of the half-equation. Two chloride ions are needed to make one Cl₂ molecule. Each loses one electron, so two electrons are released. The half-equation is 2Cl⁻ → Cl₂ + 2e⁻. Trap: 2H⁺ + 2e⁻ → H₂ is the reaction at the cathode.",
+    "explain_vi": "Tại anode, ion âm mất electron. Vì vậy electron nằm bên phải của bán phương trình. Cần hai ion chloride để tạo một phân tử Cl₂. Mỗi ion mất một electron, nên giải phóng hai electron. Bán phương trình là 2Cl⁻ → Cl₂ + 2e⁻. Bẫy: 2H⁺ + 2e⁻ → H₂ là phản ứng ở cathode."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Marketing",
+    "level": 2,
+    "marks": 3,
+    "q": "Explain ONE advantage and ONE disadvantage for a business of selling to a mass market.",
+    "scheme": "Advantage: large number of potential customers, so high sales volume [1]; allows economies of scale / lower cost per unit [1]\nDisadvantage: strong competition / products less tailored, so customers may switch [1]\nMax 3 (one developed advantage + one disadvantage)",
+    "explain_en": "A mass market has a very large number of customers. This means the business can sell in large quantities. Producing so much lowers the cost per unit, which is called economies of scale. However, many competitors sell similar products in a mass market. Because products are standard, customers can easily switch to a rival, so competition is fierce.",
+    "explain_vi": "Thị trường đại chúng có rất nhiều khách hàng. Nghĩa là doanh nghiệp có thể bán số lượng lớn. Sản xuất nhiều làm giảm chi phí trên mỗi sản phẩm, gọi là lợi thế kinh tế theo quy mô (economies of scale). Tuy nhiên, nhiều đối thủ bán sản phẩm tương tự trên thị trường đại chúng. Vì sản phẩm chuẩn hóa, khách dễ đổi sang đối thủ, nên cạnh tranh gay gắt."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 3,
+    "marks": 1,
+    "q": "Why are hydrogen fuel cells used in some buses instead of petrol engines?",
+    "options": [
+     "fuel cells work without any fuel",
+     "hydrogen is always made without using fossil fuels",
+     "hydrogen is easy and cheap to store",
+     "the only product is water, so they release no carbon dioxide at the point of use"
+    ],
+    "answer": 3,
+    "scheme": "Adv: only water, no CO₂/CO/NOx at use, efficient. Disadv: H₂ flammable, hard to store (high pressure), often made from fossil fuels.",
+    "explain_en": "A hydrogen fuel cell produces electricity from hydrogen and oxygen. Its only waste product is water. So a fuel-cell bus gives out no carbon dioxide or other pollutants in the street. However, hydrogen is a gas that is hard to store; it needs strong tanks at high pressure. Much hydrogen is still made using fossil fuels, which does release carbon dioxide. Trap: 'no emissions at the bus' does not mean 'no emissions anywhere'.",
+    "explain_vi": "Pin nhiên liệu hydro tạo điện từ hydro và oxy. Chất thải duy nhất là nước. Vì vậy xe buýt dùng pin nhiên liệu không thải carbon dioxide hay chất ô nhiễm ra đường. Tuy nhiên, hydro là khí khó lưu trữ; cần bình chắc chịu áp suất cao. Nhiều hydro vẫn được sản xuất bằng nhiên liệu hóa thạch, có thải carbon dioxide. Bẫy: 'không thải ở xe' không có nghĩa là 'không thải ở đâu cả'."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Marketing",
+    "level": 3,
+    "marks": 1,
+    "q": "Last year the smartphone case market was worth $5 000 000 and CaseCo's sales were $500 000. This year the market grew to $8 000 000 and CaseCo's sales rose to $640 000. What happened to CaseCo's market share?",
+    "options": [
+     "it fell from 10% to 8%",
+     "it stayed the same at 10%",
+     "it rose from 10% to 12.8%",
+     "it rose from 8% to 10%"
+    ],
+    "answer": 0,
+    "scheme": "Last year 500 000 ÷ 5 000 000 = 10%; this year 640 000 ÷ 8 000 000 = 8% → share fell although sales rose.",
+    "explain_en": "Work out each year separately. Last year: 500 000 ÷ 5 000 000 × 100 = 10%. This year: 640 000 ÷ 8 000 000 × 100 = 8%. So CaseCo's market share fell from 10% to 8%. Its sales grew, but the whole market grew faster. Trap: higher sales do not always mean a higher market share.",
+    "explain_vi": "Tính riêng từng năm. Năm ngoái: 500 000 ÷ 5 000 000 × 100 = 10%. Năm nay: 640 000 ÷ 8 000 000 × 100 = 8%. Vậy thị phần của CaseCo giảm từ 10% xuống 8%. Doanh số của nó tăng, nhưng cả thị trường tăng nhanh hơn. Bẫy: doanh số cao hơn không phải lúc nào cũng có nghĩa là thị phần cao hơn."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 3,
+    "marks": 3,
+    "q": "Aqueous potassium sulfate is electrolysed with inert electrodes. Predict the products at each electrode and explain your answer.",
+    "scheme": "Cathode: hydrogen, because potassium is more reactive than hydrogen [1]\nAnode: oxygen, because sulfate ions are not discharged / no halide present, so hydroxide ions (from water) are discharged [1]\nCorrect reference to ions from water (H⁺ and OH⁻) being present [1]",
+    "explain_en": "First list the ions present: K⁺ and SO₄²⁻ from the salt, and H⁺ and OH⁻ from water. At the cathode, the less reactive of potassium and hydrogen is discharged. Potassium is very reactive, so hydrogen gas forms. At the anode, there is no halide, and sulfate ions are not discharged. So hydroxide ions lose electrons and oxygen gas forms.",
+    "explain_vi": "Trước hết liệt kê các ion có mặt: K⁺ và SO₄²⁻ từ muối, H⁺ và OH⁻ từ nước. Tại cathode, nguyên tố kém hoạt động hơn giữa kali và hydro được giải phóng. Kali hoạt động rất mạnh, nên khí hydro tạo ra. Tại anode, không có halide, và ion sulfate không bị giải phóng. Vì vậy ion hydroxide mất electron và tạo khí oxy."
+   },
+   {
+    "subject": "Chemistry 0620",
+    "topic": "Electrochemistry",
+    "level": 3,
+    "marks": 1,
+    "q": "In the electrolysis of molten lead(II) bromide, 0.02 mol of lead forms at the cathode. How many moles of bromine (Br₂) form at the anode?",
+    "options": [
+     "0.02 mol",
+     "0.04 mol",
+     "0.01 mol",
+     "0.08 mol"
+    ],
+    "answer": 0,
+    "scheme": "Pb²⁺ + 2e⁻ → Pb; 2Br⁻ → Br₂ + 2e⁻. Same electrons → 1 mol Pb : 1 mol Br₂ → 0.02 mol.",
+    "explain_en": "Write both half-equations. Cathode: Pb²⁺ + 2e⁻ → Pb. Anode: 2Br⁻ → Br₂ + 2e⁻. Both use 2 electrons per particle made. The same electrons flow through both electrodes. So 1 mol of Pb forms for every 1 mol of Br₂, giving 0.02 mol of Br₂. Trap: doubling because of the '2Br⁻' gives 0.04 mol, but that counts bromide ions, not Br₂ molecules.",
+    "explain_vi": "Viết hai bán phương trình. Cathode: Pb²⁺ + 2e⁻ → Pb. Anode: 2Br⁻ → Br₂ + 2e⁻. Cả hai đều dùng 2 electron cho mỗi hạt tạo ra. Cùng một dòng electron chạy qua cả hai điện cực. Vậy cứ 1 mol Pb thì có 1 mol Br₂, tức 0,02 mol Br₂. Bẫy: nhân đôi vì '2Br⁻' ra 0,04 mol, nhưng đó là số ion bromide, không phải phân tử Br₂."
+   },
+   {
+    "subject": "Business (Edexcel 4BS1)",
+    "topic": "Marketing",
+    "level": 3,
+    "marks": 4,
+    "q": "GreenBottle sells reusable water bottles to the mass market. It is thinking of launching a premium range for serious hikers, a niche market.\nDiscuss whether GreenBottle should enter the niche market.",
+    "scheme": "For: hikers may pay higher prices, giving higher profit margins [1]; less competition than in the mass market [1]; spreads risk / builds brand image [1]\nAgainst: small number of customers, so limited total sales [1]; needs new market research and product design, which costs money [1]\nConclusion with justification, e.g. enter if research shows enough hikers will pay a premium [1]\nMax 4",
+    "explain_en": "A 'discuss' answer weighs both sides, then decides. Entering the niche could let GreenBottle charge higher prices, because hikers value quality. There may be fewer competitors, and it spreads risk beyond the mass market. On the other hand, the niche has far fewer customers, so total sales may be small. It would also need new research and design, which costs money. A justified conclusion could be: enter only if market research shows enough hikers willing to pay a premium.",
+    "explain_vi": "Câu 'discuss' cân nhắc hai mặt, rồi quyết định. Vào thị trường ngách có thể giúp GreenBottle bán giá cao hơn, vì người leo núi coi trọng chất lượng. Có thể ít đối thủ hơn, và rủi ro được phân tán ngoài thị trường đại chúng. Mặt khác, thị trường ngách có ít khách hơn nhiều, nên tổng doanh số có thể nhỏ. Nó cũng cần nghiên cứu và thiết kế mới, tốn tiền. Kết luận có lý lẽ có thể là: chỉ vào nếu nghiên cứu thị trường cho thấy đủ người leo núi sẵn sàng trả giá cao."
+   }
+  ]
+ ],
+ "curious": [
+  {
+   "subject": "Chemistry 0620",
+   "title": "Aluminium was once worth more than gold",
+   "text": "Before electrolysis was used to extract it, aluminium was incredibly hard to get pure. In the 1850s it cost more than gold, and Emperor Napoleon III gave his most honoured guests aluminium cutlery. In 1886 two young scientists, one in the USA and one in France, each found how to extract it by electrolysis. Within a few years the price fell so much that today we wrap sandwiches in it.",
+   "think": "Can you think of something that is expensive today that might become cheap and ordinary in the future? Why?"
+  },
+  {
+   "subject": "Business (Edexcel 4BS1)",
+   "title": "The ketchup that went to the wrong market",
+   "text": "In 2000 a famous ketchup brand launched bright green and purple ketchup for children. At first sales soared, because kids loved the colours. But parents, who actually did the shopping, were less keen, and sales dropped sharply. Within a few years the coloured ketchups were gone.",
+   "think": "Who is the real customer for a product like children's ketchup: the child or the parent? How would you research what each of them wants?"
+  }
+ ]
+}
